@@ -44,7 +44,7 @@ db/
       <round>/
         feature.json  qualifying.json  sprint.json          { results: [...] }
         feature1.json feature2.json qualifying1.json qualifying2.json   (double-header rounds)
-        sprintqualifying.json                                  (F1 sprint rounds from 2023, decision 10)
+        sprintqualifying.json                                  (F1 sprint rounds from 2023, decisions 10 and 11)
 imports/<year>/<series>/[<round>/]<session>.csv   source CSVs for the converter
 assets/circuits/<circuit ID>.webp, assets/skylines/<circuit ID>.webp
 generate_season_rules.py
