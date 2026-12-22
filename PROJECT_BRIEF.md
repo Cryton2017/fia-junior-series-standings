@@ -1,0 +1,79 @@
+# Project Brief: FIA Junior Series Standings
+
+## 1. Summary
+
+The database behind **The Pitwall** app (repository `MotoTracker`). It's a folder of JSON files that the app reads straight from this repository's `main` branch through `raw.githubusercontent.com`, so GitHub is the server and the files are the API. It holds:
+
+- **Formula 1, every season from 1950 to 2025:** calendars, driver standings, constructor standings (from 1958, when the championship began), race results, qualifying (from 1994) and sprints (from 2021). The current F1 season isn't here; the app gets it live from Jolpica.
+- **Formula 2 and Formula 3, 2026:** calendars, standings and every session's results, made from CSVs with the converter.
+- **Formula 2 and Formula 3, 2027 calendars:** rounds and dates from the FIA's announcement of 5 October 2026 (14 F2 rounds, 10 F3), without session times until the FIA publishes them (decision 6).
+- **Circuit facts** (`db/circuits.json`) and each season's **laps and distances** (`db/<year>/season_rules.json`).
+- **The CSVs** the junior data was made from (`imports/`), and circuit maps and skylines (`assets/`).
+
+There is almost no code: one Python script, `generate_season_rules.py`.
+
+**Where things are up to** (22 December 2026): F1 from 1950 to 2025 and F2 and F3 for 2026 are in `db/`. The 2025 F2 CSVs are in `imports/2025/f2/` but haven't been converted, so 2025 F2 isn't in `db/`. The data work in The Pitwall's overhaul (its brief, phase 3) will change this repository: more junior seasons, and one driver ID across series (section 5).
+
+## 2. How the three repositories fit together
+
+```
+ Jolpica (api.jolpi.ca) ──► fia-junior-series-data-converter/f1_app/fetch_f1_data.py ──┐
+                                                                                        ▼
+ F2/F3 websites ──► CSVs in imports/ ──► converter (app/converter.py) ──► JSON ──► db/ (this repo)
+                                                                                        │
+                                       The Pitwall app reads db/ live from main ◄───────┘
+                                       (and the current F1 season from Jolpica)
+```
+
+- **fia-junior-series-data-converter** makes the JSON: `app/converter.py` turns F2 and F3 CSVs into Jolpica-shaped JSON, and `f1_app/fetch_f1_data.py` downloads a whole F1 season from Jolpica into `db/<year>/f1/`.
+- **This repository** stores it. Converted files are copied into `db/` by hand and committed.
+- **The Pitwall** reads it. Every installed copy of the app reads `main` live, so **a commit here is a release**: it reaches every user at once.
+
+## 3. Layout
+
+```
+db/
+  circuits.json                     circuit facts, keyed by circuit ID
+  <year>/
+    season_rules.json               laps and distances: circuit ID → series → rules
+    <series>/                       f1, f2 or f3
+      calendar.json                 { races: [{ round, slug, name, track, sessions }] }
+      driverStandings.json          { standings: [...] }
+      constructorStandings.json     { standings: [...] }   (F1 from 1958)
+      <round>/
+        feature.json  qualifying.json  sprint.json          { results: [...] }
+        feature1.json feature2.json qualifying1.json qualifying2.json   (double-header rounds)
+imports/<year>/<series>/[<round>/]<session>.csv   source CSVs for the converter
+assets/circuits/<circuit ID>.webp, assets/skylines/<circuit ID>.webp
+generate_season_rules.py
+```
+
+### Shapes
+Everything follows Jolpica's (Ergast's) shape, so the app reads every series the same way.
+- **Calendar:** `round` (string), `slug` (Jolpica's `circuitId`), `name`, `track`, and `sessions`: session key → ISO time in UTC (`fp1`, `fp2`, `fp3`, `practice`, `qualifying`, `sprintqualifying`, `sprint`, `feature`, and numbered keys for double headers). Old seasons with no session times use `T00:00:00Z`. A future round whose timetable isn't published has `"sessions": {}` and `"dates": { "start", "end" }` (local dates, `YYYY-MM-DD`), and gets its session times once they're out (decision 6).
+- **Standings:** `position`, `points`, `wins`, `Driver` (`driverId`, `givenName`, `familyName`), and `Constructors` (a list) for drivers or `Constructor` for teams. F1 files are Jolpica's own records, with extra fields.
+- **Results:** `position`, `Driver`, `Constructor`, `Time` (`time`, and `group` / `groupPosition` for split junior qualifying, `"NA"` when not split), `status`. A cancelled session is `{ "results": [], "sessionStatus": "Cancelled" }`.
+- **Circuits:** `country`, `timezone` (IANA, used for the app's Track Time), `length`, `corners`, `firstGP`, `lapRecords` per series. 30 circuits (Istanbul Park added for 2027; it has no images in `assets/` yet).
+- **Season rules:** `featureLaps`, `featureDistance`, `hasSprint`, `sprintLaps` per circuit and series, made by `generate_season_rules.py` from the results and `circuits.json`.
+
+### IDs
+- **Circuits:** Jolpica's `circuitId` everywhere: calendars, `circuits.json`, season rules and image names. The app's bundled images use the same IDs.
+- **Teams:** F1 uses Jolpica's `constructorId`. F2 and F3 use the converter's IDs (`campos`, `art_grand_prix`, `invicta`, …), which must match The Pitwall's `TEAM_COLORS`.
+- **Drivers:** F1 uses Jolpica's `driverId` (`norris`, `max_verstappen`). Junior standings use `given-family` slugs (`rafael-camara`); junior results have no `driverId` at all. So the same driver has different IDs as they move up (section 5).
+
+## 4. Rules for changing the data
+- **Keep released app versions working.** Don't rename or move files or folders, and don't remove or rename fields. Add new files and fields alongside the old ones.
+- Keep Jolpica's shape. A change to it is a change in all three repositories, and needs the user's agreement first.
+- New circuits need an entry in `circuits.json` (with the IANA time zone) and images named by circuit ID, and the app needs its own images for them too (The Pitwall brief, section 7, issue 5).
+- Check JSON is valid before committing; one broken file breaks that screen for every user.
+
+## 5. Known issues
+1. **Driver IDs differ between series** and are missing from junior results (section 3). The Pitwall needs one ID per driver for their whole career (its decision 14).
+2. **2025 F2 isn't converted**, and there are no F2 or F3 seasons before 2025.
+3. **`season_rules.json` is keyed by circuit**, so a season that visits a circuit twice (2020 Bahrain and Silverstone, Austria in 2020 and 2021) can hold only one set of laps for it.
+4. **`circuits.json` covers 30 circuits**, so most historic F1 circuits have no facts.
+5. **The images in `assets/` aren't used by the app yet**; it bundles its own copies.
+6. **Whitespace differs:** converted junior files use a compact hand style, F1 files are `indent=2`. Harmless, but noisy in diffs.
+
+## 6. Decisions
+The numbered decision log is in `DECISIONS.md`.
