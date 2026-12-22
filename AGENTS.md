@@ -6,13 +6,13 @@ This repository is the JSON database behind The Pitwall app (repository `MotoTra
 
 ## Commands
 - `python generate_season_rules.py`: rebuild every `db/<year>/season_rules.json` from the results and `db/circuits.json`
-- To check every JSON file parses: `python -c "import json,glob;[json.load(open(f,encoding='utf-8')) for f in glob.glob('db/**/*.json',recursive=True)]"`
+- `python check_data.py`: check every file in `db/` before committing: the JSON parses, session and results-file names are known, session times are UTC or a date, `dates` are real days, and from 2023 every circuit is in `circuits.json`. It changes nothing
 
 ## Rules
 - **A commit to `main` is a release.** Every installed copy of The Pitwall reads `main` live. Never rename, move or delete files or folders in `db/`, and never remove or rename fields, unless the user agrees and the app has been changed to match. Add alongside instead.
 - Keep Jolpica's (Ergast's) JSON shape (brief, section 3). A change to the shape is a change in all three repositories (this one, `MotoTracker` and `fia-junior-series-data-converter`), and needs the user's agreement first.
 - Circuits are identified by Jolpica's `circuitId`, everywhere.
-- Check every JSON file parses before committing.
+- Run `python check_data.py` before every commit, and fix what it reports.
 - Don't edit files in `imports/` by hand; they're the source CSVs as downloaded.
 
 ## Workflow
