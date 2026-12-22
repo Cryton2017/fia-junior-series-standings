@@ -231,4 +231,13 @@
     "firstGP": "2020",
     "lapRecords": { "f1": "1:18.750 (L. Hamilton, 2020)" }
   }
+,
+  "istanbul": {
+    "country": "Turkey",
+    "timezone": "Europe/Istanbul",
+    "length": "5.338 km",
+    "corners": 14,
+    "firstGP": "2005",
+    "lapRecords": { "f1": "1:24.770 (J. P. Montoya, 2005)" }
+  }
 }
