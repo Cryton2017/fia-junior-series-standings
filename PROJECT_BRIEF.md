@@ -4,7 +4,8 @@
 
 The database behind **The Pitwall** app (repository `MotoTracker`). It's a folder of JSON files that the app reads straight from this repository's `main` branch through `raw.githubusercontent.com`, so GitHub is the server and the files are the API. It holds:
 
-- **Formula 1, every season from 1950 to 2025:** calendars, driver standings, constructor standings (from 1958, when the championship began), race results, qualifying (from 1994) and sprints (from 2021). The current F1 season isn't here; the app gets it live from Jolpica.
+- **Formula 1, every season from 1950 to 2026:** calendars, driver standings, constructor standings (from 1958, when the championship began), race results, qualifying (from 1994) and sprints (from 2021). 2026 was added from Jolpica once it finished (22 December 2026). The app reads the current F1 season from Jolpica first, and this repository is its fallback.
+- **Formula 1, 2027 calendar:** 24 rounds with their dates, and the published sprint, qualifying and race times. Practice and sprint qualifying times are only known for Bahrain so far (decision 7).
 - **Formula 2 and Formula 3, 2026:** calendars, standings and every session's results, made from CSVs with the converter.
 - **Formula 2 and Formula 3, 2027 calendars:** rounds and dates from the FIA's announcement of 5 October 2026 (14 F2 rounds, 10 F3), without session times until the FIA publishes them (decision 6).
 - **Circuit facts** (`db/circuits.json`) and each season's **laps and distances** (`db/<year>/season_rules.json`).
@@ -12,7 +13,7 @@ The database behind **The Pitwall** app (repository `MotoTracker`). It's a folde
 
 There is almost no code: one Python script, `generate_season_rules.py`.
 
-**Where things are up to** (22 December 2026): F1 from 1950 to 2025 and F2 and F3 for 2026 are in `db/`. The 2025 F2 CSVs are in `imports/2025/f2/` but haven't been converted, so 2025 F2 isn't in `db/`. The data work in The Pitwall's overhaul (its brief, phase 3) will change this repository: more junior seasons, and one driver ID across series (section 5).
+**Where things are up to** (22 December 2026): F1 from 1950 to 2026, F2 and F3 for 2026, and the 2027 calendars of all three series are in `db/`. The 2025 F2 CSVs are in `imports/2025/f2/` but haven't been converted, so 2025 F2 isn't in `db/`. The data work in The Pitwall's overhaul (its brief, phase 3) will change this repository: more junior seasons, and one driver ID across series (section 5).
 
 ## 2. How the three repositories fit together
 
