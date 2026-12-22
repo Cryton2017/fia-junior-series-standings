@@ -1,0 +1,303 @@
+{
+  "races": [
+    {
+      "round": "1",
+      "slug": "albert_park",
+      "name": "Australian Grand Prix",
+      "track": "Albert Park Grand Prix Circuit",
+      "sessions": {
+        "fp1": "2026-03-06T01:30:00Z",
+        "fp2": "2026-03-06T05:00:00Z",
+        "fp3": "2026-03-07T01:30:00Z",
+        "qualifying": "2026-03-07T05:00:00Z",
+        "feature": "2026-03-08T04:00:00Z"
+      }
+    },
+    {
+      "round": "2",
+      "slug": "shanghai",
+      "name": "Chinese Grand Prix",
+      "track": "Shanghai International Circuit",
+      "sessions": {
+        "fp1": "2026-03-13T03:30:00Z",
+        "qualifying": "2026-03-14T07:00:00Z",
+        "sprintqualifying": "2026-03-13T07:30:00Z",
+        "sprint": "2026-03-14T03:00:00Z",
+        "feature": "2026-03-15T07:00:00Z"
+      }
+    },
+    {
+      "round": "3",
+      "slug": "suzuka",
+      "name": "Japanese Grand Prix",
+      "track": "Suzuka Circuit",
+      "sessions": {
+        "fp1": "2026-03-27T02:30:00Z",
+        "fp2": "2026-03-27T06:00:00Z",
+        "fp3": "2026-03-28T02:30:00Z",
+        "qualifying": "2026-03-28T06:00:00Z",
+        "feature": "2026-03-29T05:00:00Z"
+      }
+    },
+    {
+      "round": "4",
+      "slug": "miami",
+      "name": "Miami Grand Prix",
+      "track": "Miami International Autodrome",
+      "sessions": {
+        "fp1": "2026-05-01T16:00:00Z",
+        "qualifying": "2026-05-02T20:00:00Z",
+        "sprintqualifying": "2026-05-01T20:30:00Z",
+        "sprint": "2026-05-02T16:00:00Z",
+        "feature": "2026-05-03T20:00:00Z"
+      }
+    },
+    {
+      "round": "5",
+      "slug": "villeneuve",
+      "name": "Canadian Grand Prix",
+      "track": "Circuit Gilles Villeneuve",
+      "sessions": {
+        "fp1": "2026-05-22T16:30:00Z",
+        "qualifying": "2026-05-23T20:00:00Z",
+        "sprintqualifying": "2026-05-22T20:30:00Z",
+        "sprint": "2026-05-23T16:00:00Z",
+        "feature": "2026-05-24T20:00:00Z"
+      }
+    },
+    {
+      "round": "6",
+      "slug": "monaco",
+      "name": "Monaco Grand Prix",
+      "track": "Circuit de Monaco",
+      "sessions": {
+        "fp1": "2026-06-05T11:30:00Z",
+        "fp2": "2026-06-05T15:00:00Z",
+        "fp3": "2026-06-06T10:30:00Z",
+        "qualifying": "2026-06-06T14:00:00Z",
+        "feature": "2026-06-07T13:00:00Z"
+      }
+    },
+    {
+      "round": "7",
+      "slug": "catalunya",
+      "name": "Barcelona Grand Prix",
+      "track": "Circuit de Barcelona-Catalunya",
+      "sessions": {
+        "fp1": "2026-06-12T11:30:00Z",
+        "fp2": "2026-06-12T15:00:00Z",
+        "fp3": "2026-06-13T10:30:00Z",
+        "qualifying": "2026-06-13T14:00:00Z",
+        "feature": "2026-06-14T13:00:00Z"
+      }
+    },
+    {
+      "round": "8",
+      "slug": "red_bull_ring",
+      "name": "Austrian Grand Prix",
+      "track": "Red Bull Ring",
+      "sessions": {
+        "fp1": "2026-06-26T11:30:00Z",
+        "fp2": "2026-06-26T15:00:00Z",
+        "fp3": "2026-06-27T10:30:00Z",
+        "qualifying": "2026-06-27T14:00:00Z",
+        "feature": "2026-06-28T13:00:00Z"
+      }
+    },
+    {
+      "round": "9",
+      "slug": "silverstone",
+      "name": "British Grand Prix",
+      "track": "Silverstone Circuit",
+      "sessions": {
+        "fp1": "2026-07-03T11:30:00Z",
+        "qualifying": "2026-07-04T15:00:00Z",
+        "sprintqualifying": "2026-07-03T15:30:00Z",
+        "sprint": "2026-07-04T11:00:00Z",
+        "feature": "2026-07-05T14:00:00Z"
+      }
+    },
+    {
+      "round": "10",
+      "slug": "spa",
+      "name": "Belgian Grand Prix",
+      "track": "Circuit de Spa-Francorchamps",
+      "sessions": {
+        "fp1": "2026-07-17T11:30:00Z",
+        "fp2": "2026-07-17T15:00:00Z",
+        "fp3": "2026-07-18T10:30:00Z",
+        "qualifying": "2026-07-18T14:00:00Z",
+        "feature": "2026-07-19T13:00:00Z"
+      }
+    },
+    {
+      "round": "11",
+      "slug": "hungaroring",
+      "name": "Hungarian Grand Prix",
+      "track": "Hungaroring",
+      "sessions": {
+        "fp1": "2026-07-24T11:30:00Z",
+        "fp2": "2026-07-24T15:00:00Z",
+        "fp3": "2026-07-25T10:30:00Z",
+        "qualifying": "2026-07-25T14:00:00Z",
+        "feature": "2026-07-26T13:00:00Z"
+      }
+    },
+    {
+      "round": "12",
+      "slug": "zandvoort",
+      "name": "Dutch Grand Prix",
+      "track": "Circuit Park Zandvoort",
+      "sessions": {
+        "fp1": "2026-08-21T10:30:00Z",
+        "qualifying": "2026-08-22T14:00:00Z",
+        "sprintqualifying": "2026-08-21T14:30:00Z",
+        "sprint": "2026-08-22T10:00:00Z",
+        "feature": "2026-08-23T13:00:00Z"
+      }
+    },
+    {
+      "round": "13",
+      "slug": "monza",
+      "name": "Italian Grand Prix",
+      "track": "Autodromo Nazionale di Monza",
+      "sessions": {
+        "fp1": "2026-09-04T10:30:00Z",
+        "fp2": "2026-09-04T14:00:00Z",
+        "fp3": "2026-09-05T10:30:00Z",
+        "qualifying": "2026-09-05T14:00:00Z",
+        "feature": "2026-09-06T13:00:00Z"
+      }
+    },
+    {
+      "round": "14",
+      "slug": "madring",
+      "name": "Spanish Grand Prix",
+      "track": "Madring",
+      "sessions": {
+        "fp1": "2026-09-11T11:30:00Z",
+        "fp2": "2026-09-11T15:00:00Z",
+        "fp3": "2026-09-12T10:30:00Z",
+        "qualifying": "2026-09-12T14:00:00Z",
+        "feature": "2026-09-13T13:00:00Z"
+      }
+    },
+    {
+      "round": "15",
+      "slug": "baku",
+      "name": "Azerbaijan Grand Prix",
+      "track": "Baku City Circuit",
+      "sessions": {
+        "fp1": "2026-09-24T08:30:00Z",
+        "fp2": "2026-09-24T12:00:00Z",
+        "fp3": "2026-09-25T08:30:00Z",
+        "qualifying": "2026-09-25T12:00:00Z",
+        "feature": "2026-09-26T11:00:00Z"
+      }
+    },
+    {
+      "round": "16",
+      "slug": "sepang",
+      "name": "Bahrain Grand Prix in Malaysia",
+      "track": "Sepang International Circuit",
+      "sessions": {
+        "fp1": "2026-10-02T04:30:00Z",
+        "fp2": "2026-10-02T08:00:00Z",
+        "fp3": "2026-10-03T04:30:00Z",
+        "qualifying": "2026-10-03T08:00:00Z",
+        "feature": "2026-10-04T07:00:00Z"
+      }
+    },
+    {
+      "round": "17",
+      "slug": "marina_bay",
+      "name": "Singapore Grand Prix",
+      "track": "Marina Bay Street Circuit",
+      "sessions": {
+        "fp1": "2026-10-09T08:30:00Z",
+        "qualifying": "2026-10-10T13:00:00Z",
+        "sprintqualifying": "2026-10-09T12:30:00Z",
+        "sprint": "2026-10-10T09:00:00Z",
+        "feature": "2026-10-11T12:00:00Z"
+      }
+    },
+    {
+      "round": "18",
+      "slug": "americas",
+      "name": "United States Grand Prix",
+      "track": "Circuit of the Americas",
+      "sessions": {
+        "fp1": "2026-10-23T17:30:00Z",
+        "fp2": "2026-10-23T21:00:00Z",
+        "fp3": "2026-10-24T17:30:00Z",
+        "qualifying": "2026-10-24T21:00:00Z",
+        "feature": "2026-10-25T20:00:00Z"
+      }
+    },
+    {
+      "round": "19",
+      "slug": "rodriguez",
+      "name": "Mexico City Grand Prix",
+      "track": "Autódromo Hermanos Rodríguez",
+      "sessions": {
+        "fp1": "2026-10-30T18:30:00Z",
+        "fp2": "2026-10-30T22:00:00Z",
+        "fp3": "2026-10-31T17:30:00Z",
+        "qualifying": "2026-10-31T21:00:00Z",
+        "feature": "2026-11-01T20:00:00Z"
+      }
+    },
+    {
+      "round": "20",
+      "slug": "interlagos",
+      "name": "Brazilian Grand Prix",
+      "track": "Autódromo José Carlos Pace",
+      "sessions": {
+        "fp1": "2026-11-06T15:30:00Z",
+        "fp2": "2026-11-06T19:00:00Z",
+        "fp3": "2026-11-07T14:30:00Z",
+        "qualifying": "2026-11-07T18:00:00Z",
+        "feature": "2026-11-08T17:00:00Z"
+      }
+    },
+    {
+      "round": "21",
+      "slug": "vegas",
+      "name": "Las Vegas Grand Prix",
+      "track": "Las Vegas Strip Street Circuit",
+      "sessions": {
+        "fp1": "2026-11-20T00:30:00Z",
+        "fp2": "2026-11-20T04:00:00Z",
+        "fp3": "2026-11-21T00:30:00Z",
+        "qualifying": "2026-11-21T04:00:00Z",
+        "feature": "2026-11-22T04:00:00Z"
+      }
+    },
+    {
+      "round": "22",
+      "slug": "losail",
+      "name": "Qatar Grand Prix",
+      "track": "Lusail International Circuit",
+      "sessions": {
+        "fp1": "2026-11-27T13:30:00Z",
+        "fp2": "2026-11-27T17:00:00Z",
+        "fp3": "2026-11-28T14:30:00Z",
+        "qualifying": "2026-11-28T18:00:00Z",
+        "feature": "2026-11-29T16:00:00Z"
+      }
+    },
+    {
+      "round": "23",
+      "slug": "yas_marina",
+      "name": "Abu Dhabi Grand Prix",
+      "track": "Yas Marina Circuit",
+      "sessions": {
+        "fp1": "2026-12-04T09:30:00Z",
+        "fp2": "2026-12-04T13:00:00Z",
+        "fp3": "2026-12-05T10:30:00Z",
+        "qualifying": "2026-12-05T14:00:00Z",
+        "feature": "2026-12-06T13:00:00Z"
+      }
+    }
+  ]
+}
