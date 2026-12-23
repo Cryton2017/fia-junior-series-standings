@@ -10,7 +10,7 @@
         "constructorId": "art_grand_prix"
       },
       "Time": {
-        "time": "40:51.600",
+        "time": "40:51.625",
         "group": "NA",
         "groupPosition": "NA"
       },
@@ -170,7 +170,7 @@
         "constructorId": "prema"
       },
       "Time": {
-        "time": "+0.571",
+        "time": "+5.442",
         "group": "NA",
         "groupPosition": "NA"
       },
@@ -218,7 +218,7 @@
         "constructorId": "campos"
       },
       "Time": {
-        "time": "+9,668.000",
+        "time": "+9.668",
         "group": "NA",
         "groupPosition": "NA"
       },
@@ -463,6 +463,22 @@
         "groupPosition": "NA"
       },
       "status": "Collision"
+    },
+    {
+      "position": "DSQ",
+      "Driver": {
+        "givenName": "Matteo",
+        "familyName": "De Palo"
+      },
+      "Constructor": {
+        "constructorId": "trident"
+      },
+      "Time": {
+        "time": "",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Disqualified"
     }
   ]
 }

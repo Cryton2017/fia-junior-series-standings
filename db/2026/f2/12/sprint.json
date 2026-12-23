@@ -298,11 +298,11 @@
         "constructorId": "hitech"
       },
       "Time": {
-        "time": "DNF.000",
+        "time": "",
         "group": "NA",
         "groupPosition": "NA"
       },
-      "status": "Finished"
+      "status": "Retired"
     },
     {
       "position": "20",
@@ -314,11 +314,11 @@
         "constructorId": "campos"
       },
       "Time": {
-        "time": "DNF.000",
+        "time": "",
         "group": "NA",
         "groupPosition": "NA"
       },
-      "status": "Finished"
+      "status": "Retired"
     },
     {
       "position": "NC",

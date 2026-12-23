@@ -9,7 +9,7 @@
         "constructorId": "trident" 
       }, 
       "Time": { 
-        "time": "+35.514" 
+        "time": "" 
       }, 
       "status": "Finished" 
     },
@@ -182,7 +182,7 @@
       }, 
       "status": "Finished" 
     },
-    { "position": "19", 
+    { "position": "15", 
       "Driver": { 
         "givenName": "Laurens", 
         "familyName": "van Hoepen" 
