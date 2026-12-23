@@ -8,7 +8,8 @@
         "familyName": "Fornaroli"
       },
       "Constructor": {
-        "constructorId": "invicta"
+        "constructorId": "invicta",
+        "name": "Invicta Racing"
       },
       "Time": {
         "time": "36:53.100",
@@ -25,7 +26,8 @@
         "familyName": "Montoya"
       },
       "Constructor": {
-        "constructorId": "prema"
+        "constructorId": "prema",
+        "name": "PREMA Racing"
       },
       "Time": {
         "time": "+1.404",
@@ -42,7 +44,8 @@
         "familyName": "Staněk"
       },
       "Constructor": {
-        "constructorId": "invicta"
+        "constructorId": "invicta",
+        "name": "Invicta Racing"
       },
       "Time": {
         "time": "+9.395",
@@ -59,7 +62,8 @@
         "familyName": "Maini"
       },
       "Constructor": {
-        "constructorId": "dams"
+        "constructorId": "dams",
+        "name": "DAMS Lucas Oil"
       },
       "Time": {
         "time": "+11.188",
@@ -76,7 +80,8 @@
         "familyName": "Dürksen"
       },
       "Constructor": {
-        "constructorId": "aix"
+        "constructorId": "aix",
+        "name": "AIX Racing"
       },
       "Time": {
         "time": "+11.866",
@@ -93,7 +98,8 @@
         "familyName": "Crawford"
       },
       "Constructor": {
-        "constructorId": "dams"
+        "constructorId": "dams",
+        "name": "DAMS Lucas Oil"
       },
       "Time": {
         "time": "+11.867",
@@ -110,7 +116,8 @@
         "familyName": "Verschoor"
       },
       "Constructor": {
-        "constructorId": "mp_motorsport"
+        "constructorId": "mp_motorsport",
+        "name": "MP Motorsport"
       },
       "Time": {
         "time": "+13.534",
@@ -127,7 +134,8 @@
         "familyName": "Martins"
       },
       "Constructor": {
-        "constructorId": "art_grand_prix"
+        "constructorId": "art_grand_prix",
+        "name": "ART Grand Prix"
       },
       "Time": {
         "time": "+14.826",
@@ -144,7 +152,8 @@
         "familyName": "Lindblad"
       },
       "Constructor": {
-        "constructorId": "campos"
+        "constructorId": "campos",
+        "name": "Campos Racing"
       },
       "Time": {
         "time": "+14.962",
@@ -161,7 +170,8 @@
         "familyName": "Martí"
       },
       "Constructor": {
-        "constructorId": "campos"
+        "constructorId": "campos",
+        "name": "Campos Racing"
       },
       "Time": {
         "time": "+15.872",
@@ -178,7 +188,8 @@
         "familyName": "Goethe"
       },
       "Constructor": {
-        "constructorId": "mp_motorsport"
+        "constructorId": "mp_motorsport",
+        "name": "MP Motorsport"
       },
       "Time": {
         "time": "+21.745",
@@ -195,7 +206,8 @@
         "familyName": "Browning"
       },
       "Constructor": {
-        "constructorId": "hitech"
+        "constructorId": "hitech",
+        "name": "Hitech"
       },
       "Time": {
         "time": "+22.810",
@@ -212,7 +224,8 @@
         "familyName": "Meguetounif"
       },
       "Constructor": {
-        "constructorId": "trident"
+        "constructorId": "trident",
+        "name": "TRIDENT"
       },
       "Time": {
         "time": "+23.770",
@@ -229,7 +242,8 @@
         "familyName": "Minì"
       },
       "Constructor": {
-        "constructorId": "prema"
+        "constructorId": "prema",
+        "name": "PREMA Racing"
       },
       "Time": {
         "time": "+25.408",
@@ -246,7 +260,8 @@
         "familyName": "Bennett"
       },
       "Constructor": {
-        "constructorId": "van_amersfoort"
+        "constructorId": "van_amersfoort",
+        "name": "Van Amersfoort Racing"
       },
       "Time": {
         "time": "+26.366",
@@ -263,7 +278,8 @@
         "familyName": "Villagómez"
       },
       "Constructor": {
-        "constructorId": "van_amersfoort"
+        "constructorId": "van_amersfoort",
+        "name": "Van Amersfoort Racing"
       },
       "Time": {
         "time": "+29.842",
@@ -280,7 +296,8 @@
         "familyName": "Shields"
       },
       "Constructor": {
-        "constructorId": "aix"
+        "constructorId": "aix",
+        "name": "AIX Racing"
       },
       "Time": {
         "time": "+31.988",
@@ -297,7 +314,8 @@
         "familyName": "Beganovic"
       },
       "Constructor": {
-        "constructorId": "hitech"
+        "constructorId": "hitech",
+        "name": "Hitech"
       },
       "Time": {
         "time": "+33.483",
@@ -314,7 +332,8 @@
         "familyName": "Cordeel"
       },
       "Constructor": {
-        "constructorId": "rodin"
+        "constructorId": "rodin",
+        "name": "Rodin Motorsport"
       },
       "Time": {
         "time": "+34.259",
@@ -331,7 +350,8 @@
         "familyName": "Miyata"
       },
       "Constructor": {
-        "constructorId": "art_grand_prix"
+        "constructorId": "art_grand_prix",
+        "name": "ART Grand Prix"
       },
       "Time": {
         "time": "+40.218",
@@ -348,7 +368,8 @@
         "familyName": "Esterson"
       },
       "Constructor": {
-        "constructorId": "trident"
+        "constructorId": "trident",
+        "name": "TRIDENT"
       },
       "Time": {
         "time": "+46.845",
@@ -365,7 +386,8 @@
         "familyName": "Dunne"
       },
       "Constructor": {
-        "constructorId": "rodin"
+        "constructorId": "rodin",
+        "name": "Rodin Motorsport"
       },
       "Time": {
         "time": "",

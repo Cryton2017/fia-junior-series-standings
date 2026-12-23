@@ -54,14 +54,14 @@ generate_season_rules.py
 Everything follows Jolpica's (Ergast's) shape, so the app reads every series the same way.
 - **Calendar:** `round` (string), `slug` (Jolpica's `circuitId`), `name`, `track`, and `sessions`: session key → ISO time in UTC (`fp1`, `fp2`, `fp3`, `practice`, `qualifying`, `sprintqualifying`, `sprint`, `feature`, and for a round with two of a session, `qualifying1`/`qualifying2`, `feature1`/`feature2` and so on, with no space (decision 9); `python check_data.py` rejects any other name). Old seasons with no session times use `T00:00:00Z`. A future round whose timetable isn't published has `"sessions": {}` and `"dates": { "start", "end" }` (local dates, `YYYY-MM-DD`), and gets its session times once they're out (decision 6).
 - **Standings:** `position`, `points`, `wins`, `Driver` (`driverId`, `givenName`, `familyName`), and `Constructors` (a list) for drivers or `Constructor` for teams. F1 files are Jolpica's own records, with extra fields.
-- **Results:** `position`, `Driver`, `Constructor`, `Time` (`time`, and `group` / `groupPosition` for split junior qualifying, `"NA"` when not split), `status`. A cancelled session is `{ "results": [], "sessionStatus": "Cancelled" }`.
+- **Results:** `position`, `Driver` (`driverId`, `givenName`, `familyName`), `Constructor` (`constructorId`, `name`), `Time` (`time`, and `group` / `groupPosition` for split junior qualifying, `"NA"` when not split), `status`. A cancelled session is `{ "results": [], "sessionStatus": "Cancelled" }`.
 - **Circuits:** `country`, `timezone` (IANA, used for the app's Track Time), `length`, `corners`, `firstGP`, `lapRecords` per series. 30 circuits (Istanbul Park added for 2027; it has no images in `assets/` yet).
 - **Season rules:** `featureLaps`, `featureDistance`, `hasSprint`, `sprintLaps` per circuit and series, made by `generate_season_rules.py` from the results and `circuits.json`.
 
 ### IDs
 - **Circuits:** Jolpica's `circuitId` everywhere: calendars, `circuits.json`, season rules and image names. The app's bundled images use the same IDs.
 - **Teams:** F1 uses Jolpica's `constructorId`. F2 and F3 use the converter's IDs (`campos`, `art_grand_prix`, `invicta`, …), which must match The Pitwall's `TEAM_COLORS`.
-- **Drivers:** F1 uses Jolpica's `driverId` (`norris`, `max_verstappen`). Junior standings use `given-family` slugs (`rafael-camara`); junior results have no `driverId` at all. So the same driver has different IDs as they move up (section 5).
+- **Drivers:** F1 uses Jolpica's `driverId` (`norris`, `max_verstappen`). Junior standings use `given-family` slugs (`rafael-camara`); junior results have the same slugs as that season's standings (decision 15). So the same driver has different IDs as they move up (section 5).
 
 ## 4. Rules for changing the data
 - **Keep released app versions working.** Don't rename or move files or folders, and don't remove or rename fields. Add new files and fields alongside the old ones.
