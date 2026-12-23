@@ -13,7 +13,7 @@ The database behind **The Pitwall** app (repository `MotoTracker`). It's a folde
 
 There is almost no code: one Python script, `generate_season_rules.py`.
 
-**Where things are up to** (22 December 2026): F1 from 1950 to 2026, F2 and F3 for 2026, and the 2027 calendars of all three series are in `db/`. The 2025 F2 CSVs are in `imports/2025/f2/` but haven't been converted, so 2025 F2 isn't in `db/`. The data work in The Pitwall's overhaul (its brief, phase 3) will change this repository: more junior seasons, and one driver ID across series (section 5).
+**Where things are up to** (23 December 2026): F1 from 1950 to 2026, F2 for 2025 and 2026, F3 for 2026, and the 2027 calendars of all three series are in `db/`. Every CSV in `imports/` has been converted (2025 F2 in decision 14). The data work in The Pitwall's overhaul (its brief, phase 3) will change this repository: more junior seasons, and one driver ID across series (section 5).
 
 ## 2. How the three repositories fit together
 
@@ -71,7 +71,7 @@ Everything follows Jolpica's (Ergast's) shape, so the app reads every series the
 
 ## 5. Known issues
 1. **Driver IDs differ between series** and are missing from junior results (section 3). The Pitwall needs one ID per driver for their whole career (its decision 14).
-2. **2025 F2 isn't converted**, and there are no F2 or F3 seasons before 2025.
+2. ~~**2025 F2 isn't converted**~~ (decision 14). There are no F2 seasons before 2025, and no F3 seasons before 2026.
 3. **`season_rules.json` is keyed by circuit**, so a season that visits a circuit twice (2020 Bahrain and Silverstone, Austria in 2020 and 2021) can hold only one set of laps for it.
 4. **`circuits.json` covers 30 circuits**, so most historic F1 circuits have no facts.
 5. **The images in `assets/` aren't used by the app yet**; it bundles its own copies.

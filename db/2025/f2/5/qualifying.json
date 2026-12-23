@@ -1,0 +1,378 @@
+{
+  "results": [
+    {
+      "position": "1",
+      "Driver": {
+        "driverId": "victor-martins",
+        "givenName": "Victor",
+        "familyName": "Martins"
+      },
+      "Constructor": {
+        "constructorId": "art_grand_prix"
+      },
+      "Time": {
+        "time": "1:21.100",
+        "group": "A",
+        "groupPosition": "1"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "2",
+      "Driver": {
+        "driverId": "richard-verschoor",
+        "givenName": "Richard",
+        "familyName": "Verschoor"
+      },
+      "Constructor": {
+        "constructorId": "mp_motorsport"
+      },
+      "Time": {
+        "time": "+0.375",
+        "group": "A",
+        "groupPosition": "2"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "3",
+      "Driver": {
+        "driverId": "arvid-lindblad",
+        "givenName": "Arvid",
+        "familyName": "Lindblad"
+      },
+      "Constructor": {
+        "constructorId": "campos"
+      },
+      "Time": {
+        "time": "+0.398",
+        "group": "A",
+        "groupPosition": "3"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "4",
+      "Driver": {
+        "driverId": "gabriele-mini",
+        "givenName": "Gabriele",
+        "familyName": "Minì"
+      },
+      "Constructor": {
+        "constructorId": "prema"
+      },
+      "Time": {
+        "time": "+0.436",
+        "group": "A",
+        "groupPosition": "4"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "5",
+      "Driver": {
+        "driverId": "kush-maini",
+        "givenName": "Kush",
+        "familyName": "Maini"
+      },
+      "Constructor": {
+        "constructorId": "dams"
+      },
+      "Time": {
+        "time": "+0.533",
+        "group": "A",
+        "groupPosition": "5"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "6",
+      "Driver": {
+        "driverId": "joshua-durksen",
+        "givenName": "Joshua",
+        "familyName": "Dürksen"
+      },
+      "Constructor": {
+        "constructorId": "aix"
+      },
+      "Time": {
+        "time": "+0.645",
+        "group": "A",
+        "groupPosition": "6"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "7",
+      "Driver": {
+        "driverId": "roman-stanek",
+        "givenName": "Roman",
+        "familyName": "Staněk"
+      },
+      "Constructor": {
+        "constructorId": "invicta"
+      },
+      "Time": {
+        "time": "+0.764",
+        "group": "A",
+        "groupPosition": "7"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "8",
+      "Driver": {
+        "driverId": "amaury-cordeel",
+        "givenName": "Amaury",
+        "familyName": "Cordeel"
+      },
+      "Constructor": {
+        "constructorId": "rodin"
+      },
+      "Time": {
+        "time": "+1.076",
+        "group": "A",
+        "groupPosition": "8"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "9",
+      "Driver": {
+        "driverId": "dino-beganovic",
+        "givenName": "Dino",
+        "familyName": "Beganovic"
+      },
+      "Constructor": {
+        "constructorId": "hitech"
+      },
+      "Time": {
+        "time": "+1.154",
+        "group": "A",
+        "groupPosition": "9"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "10",
+      "Driver": {
+        "driverId": "sami-meguetounif",
+        "givenName": "Sami",
+        "familyName": "Meguetounif"
+      },
+      "Constructor": {
+        "constructorId": "trident"
+      },
+      "Time": {
+        "time": "+1.185",
+        "group": "A",
+        "groupPosition": "10"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "11",
+      "Driver": {
+        "driverId": "john-bennett",
+        "givenName": "John",
+        "familyName": "Bennett"
+      },
+      "Constructor": {
+        "constructorId": "van_amersfoort"
+      },
+      "Time": {
+        "time": "+1.842",
+        "group": "A",
+        "groupPosition": "11"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "1",
+      "Driver": {
+        "driverId": "alex-dunne",
+        "givenName": "Alex",
+        "familyName": "Dunne"
+      },
+      "Constructor": {
+        "constructorId": "rodin"
+      },
+      "Time": {
+        "time": "1:21.100",
+        "group": "B",
+        "groupPosition": "1"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "2",
+      "Driver": {
+        "driverId": "leonardo-fornaroli",
+        "givenName": "Leonardo",
+        "familyName": "Fornaroli"
+      },
+      "Constructor": {
+        "constructorId": "invicta"
+      },
+      "Time": {
+        "time": "+0.546",
+        "group": "B",
+        "groupPosition": "2"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "3",
+      "Driver": {
+        "driverId": "sebastian-montoya",
+        "givenName": "Sebastián",
+        "familyName": "Montoya"
+      },
+      "Constructor": {
+        "constructorId": "prema"
+      },
+      "Time": {
+        "time": "+0.598",
+        "group": "B",
+        "groupPosition": "3"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "4",
+      "Driver": {
+        "driverId": "jak-crawford",
+        "givenName": "Jak",
+        "familyName": "Crawford"
+      },
+      "Constructor": {
+        "constructorId": "dams"
+      },
+      "Time": {
+        "time": "+0.617",
+        "group": "B",
+        "groupPosition": "4"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "5",
+      "Driver": {
+        "driverId": "luke-browning",
+        "givenName": "Luke",
+        "familyName": "Browning"
+      },
+      "Constructor": {
+        "constructorId": "hitech"
+      },
+      "Time": {
+        "time": "+0.675",
+        "group": "B",
+        "groupPosition": "5"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "6",
+      "Driver": {
+        "driverId": "ritomo-miyata",
+        "givenName": "Ritomo",
+        "familyName": "Miyata"
+      },
+      "Constructor": {
+        "constructorId": "art_grand_prix"
+      },
+      "Time": {
+        "time": "+1.037",
+        "group": "B",
+        "groupPosition": "6"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "7",
+      "Driver": {
+        "driverId": "oliver-goethe",
+        "givenName": "Oliver",
+        "familyName": "Goethe"
+      },
+      "Constructor": {
+        "constructorId": "mp_motorsport"
+      },
+      "Time": {
+        "time": "+1.203",
+        "group": "B",
+        "groupPosition": "7"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "8",
+      "Driver": {
+        "driverId": "pepe-marti",
+        "givenName": "Pepe",
+        "familyName": "Martí"
+      },
+      "Constructor": {
+        "constructorId": "campos"
+      },
+      "Time": {
+        "time": "+1.312",
+        "group": "B",
+        "groupPosition": "8"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "9",
+      "Driver": {
+        "driverId": "max-esterson",
+        "givenName": "Max",
+        "familyName": "Esterson"
+      },
+      "Constructor": {
+        "constructorId": "trident"
+      },
+      "Time": {
+        "time": "+1.504",
+        "group": "B",
+        "groupPosition": "9"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "10",
+      "Driver": {
+        "driverId": "cian-shields",
+        "givenName": "Cian",
+        "familyName": "Shields"
+      },
+      "Constructor": {
+        "constructorId": "aix"
+      },
+      "Time": {
+        "time": "+3.300",
+        "group": "B",
+        "groupPosition": "10"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "NC",
+      "Driver": {
+        "driverId": "rafael-villagomez",
+        "givenName": "Rafael",
+        "familyName": "Villagómez"
+      },
+      "Constructor": {
+        "constructorId": "van_amersfoort"
+      },
+      "Time": {
+        "time": "",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "No time set"
+    }
+  ]
+}
