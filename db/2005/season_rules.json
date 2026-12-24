@@ -30,7 +30,7 @@
     "f3": { "featureLaps": 27, "featureDistance": "90.099 km", "hasSprint": true, "sprintLaps": 23 }
   },
   "nurburgring": {
-    "f1": { "featureLaps": 59, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 59, "featureDistance": "303.732 km", "hasSprint": false }
   },
   "villeneuve": {
     "f1": { "featureLaps": 70, "featureDistance": "305.270 km", "hasSprint": false },
@@ -38,10 +38,10 @@
     "f3": { "featureLaps": 26, "featureDistance": "113.386 km", "hasSprint": true, "sprintLaps": 21 }
   },
   "indianapolis": {
-    "f1": { "featureLaps": 73, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 73, "featureDistance": "306.016 km", "hasSprint": false }
   },
   "magny_cours": {
-    "f1": { "featureLaps": 70, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 70, "featureDistance": "308.770 km", "hasSprint": false }
   },
   "silverstone": {
     "f1": { "featureLaps": 60, "featureDistance": "353.460 km", "hasSprint": false },
@@ -49,7 +49,7 @@
     "f3": { "featureLaps": 19, "featureDistance": "111.929 km", "hasSprint": true, "sprintLaps": 16 }
   },
   "hockenheimring": {
-    "f1": { "featureLaps": 67, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 67, "featureDistance": "306.458 km", "hasSprint": false }
   },
   "hungaroring": {
     "f1": { "featureLaps": 70, "featureDistance": "306.670 km", "hasSprint": false },

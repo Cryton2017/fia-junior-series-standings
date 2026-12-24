@@ -26,7 +26,7 @@
     "f3": { "featureLaps": 26, "featureDistance": "113.386 km", "hasSprint": true, "sprintLaps": 21 }
   },
   "ricard": {
-    "f1": { "featureLaps": 80, "featureDistance": "467.360 km", "hasSprint": false }
+    "f1": { "featureLaps": 80, "featureDistance": "305.040 km", "hasSprint": false }
   },
   "silverstone": {
     "f1": { "featureLaps": 64, "featureDistance": "377.024 km", "hasSprint": false },
@@ -34,7 +34,7 @@
     "f3": { "featureLaps": 19, "featureDistance": "111.929 km", "hasSprint": true, "sprintLaps": 16 }
   },
   "hockenheimring": {
-    "f1": { "featureLaps": 45, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 45, "featureDistance": "306.090 km", "hasSprint": false }
   },
   "hungaroring": {
     "f1": { "featureLaps": 77, "featureDistance": "337.337 km", "hasSprint": false },

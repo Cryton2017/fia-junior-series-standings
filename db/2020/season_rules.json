@@ -30,7 +30,7 @@
     "f3": { "featureLaps": 19, "featureDistance": "110.067 km", "hasSprint": true, "sprintLaps": 16 }
   },
   "mugello": {
-    "f1": { "featureLaps": 59, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 59, "featureDistance": "309.455 km", "hasSprint": false }
   },
   "sochi": {
     "f1": { "featureLaps": 53, "featureDistance": "309.944 km", "hasSprint": false },
@@ -38,7 +38,7 @@
     "f3": { "featureLaps": 19, "featureDistance": "111.112 km", "hasSprint": true, "sprintLaps": 16 }
   },
   "nurburgring": {
-    "f1": { "featureLaps": 60, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 60, "featureDistance": "308.880 km", "hasSprint": false }
   },
   "portimao": {
     "f1": { "featureLaps": 66, "featureDistance": "307.098 km", "hasSprint": false },

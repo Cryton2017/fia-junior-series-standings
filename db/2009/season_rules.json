@@ -38,7 +38,7 @@
     "f3": { "featureLaps": 19, "featureDistance": "111.929 km", "hasSprint": true, "sprintLaps": 16 }
   },
   "nurburgring": {
-    "f1": { "featureLaps": 60, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 60, "featureDistance": "308.880 km", "hasSprint": false }
   },
   "hungaroring": {
     "f1": { "featureLaps": 70, "featureDistance": "306.670 km", "hasSprint": false },
@@ -46,7 +46,7 @@
     "f3": { "featureLaps": 26, "featureDistance": "113.906 km", "hasSprint": true, "sprintLaps": 21 }
   },
   "valencia": {
-    "f1": { "featureLaps": 57, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 57, "featureDistance": "308.883 km", "hasSprint": false }
   },
   "spa": {
     "f1": { "featureLaps": 44, "featureDistance": "308.176 km", "hasSprint": false },

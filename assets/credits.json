@@ -1,0 +1,269 @@
+{
+  "mapData": "Circuit maps drawn from OpenStreetMap data, © OpenStreetMap contributors (ODbL), except those credited below",
+  "images": {
+    "circuits/layouts/fuji-1976.webp": {
+      "subject": "Fuji Speedway, 1976–1977 layout",
+      "author": "Xander89",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fuji-Historical-1976-1977.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/hockenheimring-1970.webp": {
+      "subject": "Hockenheimring, 1970 layout",
+      "author": "Pitlane02",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_Hockenheimring-1970.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/nurburgring-1951.webp": {
+      "subject": "Nürburgring Nordschleife, 1927 layout",
+      "author": "Pitlane02",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_N%C3%BCrburgring-1927-Nordschleife.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/nurburgring-1967.webp": {
+      "subject": "Nürburgring Nordschleife, 1967 layout",
+      "author": "Pitlane02",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_N%C3%BCrburgring-1967-Nordschleife.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/nurburgring-1984.webp": {
+      "subject": "Nürburgring GP circuit, 1984 layout",
+      "author": "Pitlane02",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_N%C3%BCrburgring-1984-GP.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/nurburgring-1995.webp": {
+      "subject": "Nürburgring GP circuit, 1995 layout",
+      "author": "Pitlane02",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_N%C3%BCrburgring-1995-GP.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/sochi-2014.webp": {
+      "subject": "Sochi Autodrom",
+      "author": "Pitlane02",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_Sochi.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/valencia-2008.webp": {
+      "subject": "Valencia Street Circuit",
+      "author": "AlexJ",
+      "licence": "CC0",
+      "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_Valencia_2008.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "photos/buddh.webp": {
+      "subject": "Buddh International Circuit",
+      "author": "Alok09031995",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Buddh_international_circuit.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/fuji.webp": {
+      "subject": "Fuji Speedway",
+      "author": "Morio",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fuji_Speedway_Dunlop_2023.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/hockenheimring.webp": {
+      "subject": "Hockenheimring",
+      "author": "Carsten Steger",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Hockenheimring_(view_from_the_southwest).jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/indianapolis.webp": {
+      "subject": "Indianapolis Motor Speedway",
+      "author": "tpsdave",
+      "licence": "CC0",
+      "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Indianapolis-motor-speedway-1848561.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/istanbul.webp": {
+      "subject": "Istanbul Park",
+      "author": "Adbar",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Istanbul_Park_aerial.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/magny_cours.webp": {
+      "subject": "Circuit de Nevers Magny-Cours",
+      "author": "TwoWings",
+      "licence": "Public domain",
+      "licenceUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Magny-Cours_(morning_before_the_race).JPG",
+      "changes": "Cropped and resized"
+    },
+    "photos/mugello.webp": {
+      "subject": "Mugello Circuit",
+      "author": "Anna.Massini",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mugello_circuit_gare_in_corso.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/nurburgring.webp": {
+      "subject": "Nürburgring",
+      "author": "Wolkenkratzer",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:N%C3%BCrburgring_111x.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/portimao.webp": {
+      "subject": "Algarve International Circuit",
+      "author": "Tiago J. G. Fernandes",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:12_Horas_de_Portim%C3%A3o_-_2016_(27346518800).jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/ricard.webp": {
+      "subject": "Circuit Paul Ricard",
+      "author": "Rémih",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_Paul-Ricard_@_Pic_de_Bertagne_01.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/sochi.webp": {
+      "subject": "Sochi Autodrom",
+      "author": "Arne Müseler",
+      "licence": "CC BY-SA 3.0 de",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Sochi_adler_aerial_view_2018_21.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/valencia.webp": {
+      "subject": "Valencia Street Circuit",
+      "author": "Nestor Correa Mayo",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bridge_Valencia_Street_Circuit.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/buddh.webp": {
+      "subject": "Delhi",
+      "author": "Kabi1990",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Skyline_at_Rajiv_Chowk.JPG",
+      "changes": "Cropped and resized"
+    },
+    "skylines/fuji.webp": {
+      "subject": "Shizuoka",
+      "author": "Akahito Yamabe",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Higashi-Shizuoka_Panorama_04.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/hockenheimring.webp": {
+      "subject": "Mannheim",
+      "author": "Saxo",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ma-lu.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/indianapolis.webp": {
+      "subject": "Indianapolis",
+      "author": "Jasssmit",
+      "licence": "Public domain",
+      "licenceUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Downtown_indy_from_crown_hill.JPG",
+      "changes": "Cropped and resized"
+    },
+    "skylines/istanbul.webp": {
+      "subject": "Istanbul",
+      "author": "Ben Morlok",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Istanbul_Skyline.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/magny_cours.webp": {
+      "subject": "Nevers",
+      "author": "Florian Pépellin",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Vue_de_Nevers_depuis_le_pont_ferrovaire_en_soir%C3%A9e_(juin_2023).JPG",
+      "changes": "Cropped and resized"
+    },
+    "skylines/mugello.webp": {
+      "subject": "Florence",
+      "author": "John Samuel",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cityscape_of_Florence_05.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/nurburgring.webp": {
+      "subject": "Cologne",
+      "author": "Eckhard Henkel",
+      "licence": "CC BY-SA 3.0 de",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:2013-08-10_06-51-19_Ballonfahrt_%C3%BCber_K%C3%B6ln_EH_0528.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/portimao.webp": {
+      "subject": "Portimão",
+      "author": "Concepcion AMAT ORTA",
+      "licence": "CC BY 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:PORTIMAO_COSTA_MARINA_VISTAS_-_panoramio_-_Concepcion_AMAT_ORTA%E2%80%A6_(6).jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/ricard.webp": {
+      "subject": "Marseille",
+      "author": "Chensiyuan",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:1_marseille_vieux_port_pano.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/sochi.webp": {
+      "subject": "Sochi",
+      "author": "Жанетта Багаджиян",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Morskoi_vokzal_Sochi,_Russia.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/valencia.webp": {
+      "subject": "Valencia",
+      "author": "Pablo Enzo",
+      "licence": "Public domain",
+      "licenceUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Museo_de_las_Ciencias_y_Palau_de_les_Arts.JPG",
+      "changes": "Cropped and resized"
+    },
+    "skylines/yeongam.webp": {
+      "subject": "Mokpo",
+      "author": "Piotrus",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_Mokpo_20130428_112550.jpg",
+      "changes": "Cropped and resized"
+    }
+  }
+}

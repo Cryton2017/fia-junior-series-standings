@@ -221,7 +221,12 @@
     "length": "5.842 km",
     "corners": 15,
     "firstGP": "1971",
-    "lapRecords": { "f1": "1:32.740 (S. Vettel, 2019)" }
+    "lapRecords": { "f1": "1:32.740 (S. Vettel, 2019)", "f2": "1:44.584 (N. de Vries, 2019)", "f3": "1:52.171 (M. Armstrong, 2019)" },
+    "layouts": [
+      { "from": 1971, "to": 1985, "length": "5.809 km", "corners": 14, "lapRecords": { "f1": "1:39.914 (K. Rosberg, 1985)" }, "map": "ricard-1971" },
+      { "from": 1986, "to": 1990, "length": "3.813 km", "corners": 9, "lapRecords": { "f1": "1:08.012 (N. Mansell, 1990)" }, "map": "ricard-1986" },
+      { "from": 2018, "length": "5.842 km", "corners": 15, "lapRecords": { "f1": "1:32.740 (S. Vettel, 2019)", "f2": "1:44.584 (N. de Vries, 2019)", "f3": "1:52.171 (M. Armstrong, 2019)" }, "map": "ricard-2018" }
+    ]
   },
   "sochi": {
     "country": "Russia",
@@ -229,7 +234,10 @@
     "length": "5.848 km",
     "corners": 18,
     "firstGP": "2014",
-    "lapRecords": { "f1": "1:35.761 (L. Hamilton, 2019)" }
+    "lapRecords": { "f1": "1:35.761 (L. Hamilton, 2019)", "f2": "1:50.501 (G. Russell, 2018)", "f3": "1:55.513 (J. Hughes, 2019)" },
+    "layouts": [
+      { "from": 2014, "length": "5.848 km", "corners": 18, "lapRecords": { "f1": "1:35.761 (L. Hamilton, 2019)", "f2": "1:50.501 (G. Russell, 2018)", "f3": "1:55.513 (J. Hughes, 2019)" }, "map": "sochi-2014" }
+    ]
   },
   "portimao": {
     "country": "Portugal",
@@ -237,7 +245,10 @@
     "length": "4.653 km",
     "corners": 15,
     "firstGP": "2020",
-    "lapRecords": { "f1": "1:18.750 (L. Hamilton, 2020)" }
+    "lapRecords": { "f1": "1:18.750 (L. Hamilton, 2020)" },
+    "layouts": [
+      { "from": 2020, "length": "4.653 km", "corners": 15, "lapRecords": { "f1": "1:18.750 (L. Hamilton, 2020)" }, "map": "portimao-2020" }
+    ]
   }
 ,
   "istanbul": {
@@ -246,6 +257,121 @@
     "length": "5.338 km",
     "corners": 14,
     "firstGP": "2005",
-    "lapRecords": { "f1": "1:24.770 (J. P. Montoya, 2005)" }
+    "lapRecords": { "f1": "1:24.770 (J. P. Montoya, 2005)" },
+    "layouts": [
+      { "from": 2005, "length": "5.338 km", "corners": 14, "lapRecords": { "f1": "1:24.770 (J. P. Montoya, 2005)" }, "map": "istanbul-2005" }
+    ]
+  },
+  "nurburgring": {
+    "country": "Germany",
+    "timezone": "Europe/Berlin",
+    "length": "5.148 km",
+    "corners": 15,
+    "firstGP": "1951",
+    "lapRecords": { "f1": "1:28.139 (M. Verstappen, 2020)" },
+    "layouts": [
+      { "from": 1951, "to": 1966, "length": "22.800 km", "corners": 160, "lapRecords": { "f1": "8:24.100 (J. Clark, 1965)" }, "map": "nurburgring-1951" },
+      { "from": 1967, "to": 1969, "length": "22.835 km", "corners": 160, "lapRecords": { "f1": "7:43.800 (J. Ickx, 1969)" }, "map": "nurburgring-1967" },
+      { "from": 1971, "to": 1976, "length": "22.835 km", "corners": 160, "lapRecords": { "f1": "7:06.400 (C. Regazzoni, 1975)" }, "map": "nurburgring-1967" },
+      { "from": 1984, "to": 1985, "length": "4.542 km", "corners": 12, "lapRecords": {}, "map": "nurburgring-1984" },
+      { "from": 1995, "to": 2001, "length": "4.556 km", "corners": 12, "lapRecords": { "f1": "1:18.354 (J. P. Montoya, 2001)" }, "map": "nurburgring-1995" },
+      { "from": 2002, "length": "5.148 km", "corners": 15, "lapRecords": { "f1": "1:28.139 (M. Verstappen, 2020)" }, "map": "nurburgring-2002" }
+    ]
+  },
+  "hockenheimring": {
+    "country": "Germany",
+    "timezone": "Europe/Berlin",
+    "length": "4.574 km",
+    "corners": 17,
+    "firstGP": "1970",
+    "lapRecords": { "f1": "1:13.780 (K. Räikkönen, 2004)" },
+    "layouts": [
+      { "from": 1970, "to": 1981, "length": "6.790 km", "corners": 14, "lapRecords": { "f1": "1:48.490 (A. Jones, 1980)" }, "map": "hockenheimring-1970" },
+      { "from": 1982, "to": 1991, "length": "6.802 km", "corners": 16, "lapRecords": { "f1": "1:43.569 (R. Patrese, 1991)" }, "map": "hockenheimring-1970" },
+      { "from": 1992, "to": 1993, "length": "6.815 km", "corners": 16, "lapRecords": { "f1": "1:41.591 (R. Patrese, 1992)" }, "map": "hockenheimring-1970" },
+      { "from": 1994, "to": 2001, "length": "6.823 km", "corners": 16, "lapRecords": { "f1": "1:41.808 (J. P. Montoya, 2001)" }, "map": "hockenheimring-1970" },
+      { "from": 2002, "length": "4.574 km", "corners": 17, "lapRecords": { "f1": "1:13.780 (K. Räikkönen, 2004)" }, "map": "hockenheimring-2002" }
+    ]
+  },
+  "indianapolis": {
+    "country": "United States",
+    "timezone": "America/Indiana/Indianapolis",
+    "length": "4.192 km",
+    "corners": 13,
+    "firstGP": "1950",
+    "lapRecords": { "f1": "1:10.399 (R. Barrichello, 2004)" },
+    "layouts": [
+      { "from": 1950, "to": 1960, "length": "4.023 km", "corners": 4, "lapRecords": {}, "map": "indianapolis-1950" },
+      { "from": 2000, "to": 2007, "length": "4.192 km", "corners": 13, "lapRecords": { "f1": "1:10.399 (R. Barrichello, 2004)" }, "map": "indianapolis-2000" }
+    ]
+  },
+  "fuji": {
+    "country": "Japan",
+    "timezone": "Asia/Tokyo",
+    "length": "4.563 km",
+    "corners": 16,
+    "firstGP": "1976",
+    "lapRecords": { "f1": "1:18.426 (F. Massa, 2008)" },
+    "layouts": [
+      { "from": 1976, "to": 1977, "length": "4.359 km", "corners": 8, "lapRecords": { "f1": "1:14.300 (J. Scheckter, 1977)" }, "map": "fuji-1976" },
+      { "from": 2007, "length": "4.563 km", "corners": 16, "lapRecords": { "f1": "1:18.426 (F. Massa, 2008)" }, "map": "fuji-2007" }
+    ]
+  },
+  "magny_cours": {
+    "country": "France",
+    "timezone": "Europe/Paris",
+    "length": "4.411 km",
+    "corners": 17,
+    "firstGP": "1991",
+    "lapRecords": { "f1": "1:15.377 (M. Schumacher, 2004)" },
+    "layouts": [
+      { "from": 1991, "to": 1991, "length": "4.271 km", "corners": 17, "lapRecords": { "f1": "1:19.168 (N. Mansell, 1991)" }, "map": "magny_cours-2003" },
+      { "from": 1992, "to": 2002, "length": "4.250 km", "corners": 15, "lapRecords": { "f1": "1:15.045 (D. Coulthard, 2002)" }, "map": "magny_cours-2003" },
+      { "from": 2003, "length": "4.411 km", "corners": 17, "lapRecords": { "f1": "1:15.377 (M. Schumacher, 2004)" }, "map": "magny_cours-2003" }
+    ]
+  },
+  "mugello": {
+    "country": "Italy",
+    "timezone": "Europe/Rome",
+    "length": "5.245 km",
+    "corners": 15,
+    "firstGP": "2020",
+    "lapRecords": { "f1": "1:18.833 (L. Hamilton, 2020)", "f2": "1:33.295 (D. Ticktum, 2020)", "f3": "1:37.127 (L. Zendeli, 2020)" },
+    "layouts": [
+      { "from": 2020, "length": "5.245 km", "corners": 15, "lapRecords": { "f1": "1:18.833 (L. Hamilton, 2020)", "f2": "1:33.295 (D. Ticktum, 2020)", "f3": "1:37.127 (L. Zendeli, 2020)" }, "map": "mugello-2020" }
+    ]
+  },
+  "yeongam": {
+    "country": "South Korea",
+    "timezone": "Asia/Seoul",
+    "length": "5.615 km",
+    "corners": 18,
+    "firstGP": "2010",
+    "lapRecords": { "f1": "1:39.605 (S. Vettel, 2011)" },
+    "layouts": [
+      { "from": 2010, "length": "5.615 km", "corners": 18, "lapRecords": { "f1": "1:39.605 (S. Vettel, 2011)" }, "map": "yeongam-2010" }
+    ]
+  },
+  "buddh": {
+    "country": "India",
+    "timezone": "Asia/Kolkata",
+    "length": "5.125 km",
+    "corners": 16,
+    "firstGP": "2011",
+    "lapRecords": { "f1": "1:27.249 (S. Vettel, 2011)" },
+    "layouts": [
+      { "from": 2011, "length": "5.125 km", "corners": 16, "lapRecords": { "f1": "1:27.249 (S. Vettel, 2011)" }, "map": "buddh-2011" }
+    ]
+  },
+  "valencia": {
+    "country": "Spain",
+    "timezone": "Europe/Madrid",
+    "length": "5.419 km",
+    "corners": 25,
+    "firstGP": "2008",
+    "lapRecords": { "f1": "1:38.683 (T. Glock, 2009)" },
+    "layouts": [
+      { "from": 2008, "length": "5.419 km", "corners": 25, "lapRecords": { "f1": "1:38.683 (T. Glock, 2009)" }, "map": "valencia-2008" }
+    ]
   }
 }

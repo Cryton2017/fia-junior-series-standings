@@ -6,7 +6,7 @@
     "f1": { "featureLaps": 56, "featureDistance": "329.896 km", "hasSprint": false }
   },
   "nurburgring": {
-    "f1": { "featureLaps": 14, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 14, "featureDistance": "319.690 km", "hasSprint": false }
   },
   "red_bull_ring": {
     "f1": { "featureLaps": 29, "featureDistance": "125.222 km", "hasSprint": false }
@@ -39,6 +39,6 @@
     "f1": { "featureLaps": 75, "featureDistance": "319.425 km", "hasSprint": false }
   },
   "ricard": {
-    "f1": { "featureLaps": 54, "featureDistance": "315.468 km", "hasSprint": false }
+    "f1": { "featureLaps": 54, "featureDistance": "313.686 km", "hasSprint": false }
   }
 }

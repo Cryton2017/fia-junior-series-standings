@@ -29,13 +29,13 @@
     "f1": { "featureLaps": 63, "featureDistance": "0.000 km", "hasSprint": false }
   },
   "ricard": {
-    "f1": { "featureLaps": 80, "featureDistance": "467.360 km", "hasSprint": false }
+    "f1": { "featureLaps": 80, "featureDistance": "305.040 km", "hasSprint": false }
   },
   "brands_hatch": {
     "f1": { "featureLaps": 75, "featureDistance": "0.000 km", "hasSprint": false }
   },
   "hockenheimring": {
-    "f1": { "featureLaps": 44, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 44, "featureDistance": "299.288 km", "hasSprint": false }
   },
   "hungaroring": {
     "f1": { "featureLaps": 76, "featureDistance": "332.956 km", "hasSprint": false },

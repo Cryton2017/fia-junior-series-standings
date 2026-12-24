@@ -38,7 +38,7 @@
     "f3": { "featureLaps": 26, "featureDistance": "113.386 km", "hasSprint": true, "sprintLaps": 21 }
   },
   "valencia": {
-    "f1": { "featureLaps": 57, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 57, "featureDistance": "308.883 km", "hasSprint": false }
   },
   "silverstone": {
     "f1": { "featureLaps": 52, "featureDistance": "306.332 km", "hasSprint": false },
@@ -46,7 +46,7 @@
     "f3": { "featureLaps": 19, "featureDistance": "111.929 km", "hasSprint": true, "sprintLaps": 16 }
   },
   "hockenheimring": {
-    "f1": { "featureLaps": 67, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 67, "featureDistance": "306.458 km", "hasSprint": false }
   },
   "hungaroring": {
     "f1": { "featureLaps": 70, "featureDistance": "306.670 km", "hasSprint": false },
@@ -74,7 +74,7 @@
     "f3": { "featureLaps": 19, "featureDistance": "110.333 km", "hasSprint": true, "sprintLaps": 16 }
   },
   "yeongam": {
-    "f1": { "featureLaps": 55, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 55, "featureDistance": "308.825 km", "hasSprint": false }
   },
   "interlagos": {
     "f1": { "featureLaps": 71, "featureDistance": "305.939 km", "hasSprint": false },

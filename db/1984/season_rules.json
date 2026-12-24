@@ -36,7 +36,7 @@
     "f1": { "featureLaps": 71, "featureDistance": "0.000 km", "hasSprint": false }
   },
   "hockenheimring": {
-    "f1": { "featureLaps": 44, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 44, "featureDistance": "299.288 km", "hasSprint": false }
   },
   "red_bull_ring": {
     "f1": { "featureLaps": 51, "featureDistance": "220.218 km", "hasSprint": false },
@@ -54,7 +54,7 @@
     "f3": { "featureLaps": 19, "featureDistance": "110.067 km", "hasSprint": true, "sprintLaps": 16 }
   },
   "nurburgring": {
-    "f1": { "featureLaps": 67, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 67, "featureDistance": "304.314 km", "hasSprint": false }
   },
   "estoril": {
     "f1": { "featureLaps": 70, "featureDistance": "0.000 km", "hasSprint": false }

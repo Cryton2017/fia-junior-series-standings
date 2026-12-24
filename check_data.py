@@ -49,6 +49,16 @@ LAYOUT_ROUND = re.compile(r"^(f1|f2|f3)/\d{4}/\d+$")
 MAP_NAME = re.compile(r"^[a-z0-9_-]+$")
 # Pictures that need no credit: the repo's old defaults.
 UNCREDITED = {"circuits/default.webp", "skylines/default.webp"}
+# The skylines from before credits were kept (decision 18), allowed until each
+# is replaced by a credited one; take a circuit off as its new skyline goes in.
+LEGACY_SKYLINES = {
+    "albert_park", "americas", "bahrain", "baku", "catalunya", "hungaroring",
+    "imola", "interlagos", "jeddah", "losail", "madring", "marina_bay",
+    "miami", "monaco", "monza", "red_bull_ring", "rodriguez", "sepang",
+    "shanghai", "silverstone", "spa", "suzuka", "vegas", "villeneuve",
+    "yas_marina", "zandvoort",
+}
+UNCREDITED |= {f"skylines/{circuit}.webp" for circuit in LEGACY_SKYLINES}
 
 
 def is_real_day(text):

@@ -3,7 +3,7 @@
     "f1": { "featureLaps": 40, "featureDistance": "172.360 km", "hasSprint": false }
   },
   "nurburgring": {
-    "f1": { "featureLaps": 14, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 14, "featureDistance": "319.690 km", "hasSprint": false }
   },
   "red_bull_ring": {
     "f1": { "featureLaps": 54, "featureDistance": "233.172 km", "hasSprint": false }
@@ -21,7 +21,7 @@
     "f1": { "featureLaps": 59, "featureDistance": "0.000 km", "hasSprint": false }
   },
   "fuji": {
-    "f1": { "featureLaps": 73, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 73, "featureDistance": "318.207 km", "hasSprint": false }
   },
   "kyalami": {
     "f1": { "featureLaps": 78, "featureDistance": "0.000 km", "hasSprint": false }
@@ -42,7 +42,7 @@
     "f1": { "featureLaps": 72, "featureDistance": "0.000 km", "hasSprint": false }
   },
   "ricard": {
-    "f1": { "featureLaps": 54, "featureDistance": "315.468 km", "hasSprint": false }
+    "f1": { "featureLaps": 54, "featureDistance": "313.686 km", "hasSprint": false }
   },
   "brands_hatch": {
     "f1": { "featureLaps": 76, "featureDistance": "0.000 km", "hasSprint": false }

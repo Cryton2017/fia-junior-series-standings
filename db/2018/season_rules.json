@@ -48,7 +48,7 @@
     "f3": { "featureLaps": 19, "featureDistance": "111.929 km", "hasSprint": true, "sprintLaps": 16 }
   },
   "hockenheimring": {
-    "f1": { "featureLaps": 67, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 67, "featureDistance": "306.458 km", "hasSprint": false }
   },
   "hungaroring": {
     "f1": { "featureLaps": 70, "featureDistance": "306.670 km", "hasSprint": false },

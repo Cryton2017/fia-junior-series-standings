@@ -6,7 +6,7 @@
     "f1": { "featureLaps": 100, "featureDistance": "333.700 km", "hasSprint": false }
   },
   "indianapolis": {
-    "f1": { "featureLaps": 200, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 200, "featureDistance": "804.600 km", "hasSprint": false }
   },
   "spa": {
     "f1": { "featureLaps": 36, "featureDistance": "252.144 km", "hasSprint": false }
@@ -18,7 +18,7 @@
     "f1": { "featureLaps": 101, "featureDistance": "594.991 km", "hasSprint": false }
   },
   "nurburgring": {
-    "f1": { "featureLaps": 22, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 22, "featureDistance": "501.600 km", "hasSprint": false }
   },
   "monza": {
     "f1": { "featureLaps": 50, "featureDistance": "289.650 km", "hasSprint": false }

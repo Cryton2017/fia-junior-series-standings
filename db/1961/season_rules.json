@@ -15,7 +15,7 @@
     "f1": { "featureLaps": 75, "featureDistance": "0.000 km", "hasSprint": false }
   },
   "nurburgring": {
-    "f1": { "featureLaps": 15, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 15, "featureDistance": "342.000 km", "hasSprint": false }
   },
   "monza": {
     "f1": { "featureLaps": 43, "featureDistance": "249.099 km", "hasSprint": false }
