@@ -74,7 +74,7 @@ Everything follows Jolpica's (Ergast's) shape, so the app reads every series the
 1. ~~**Driver IDs differ between series**~~ (decision 16): `drivers.json` gives each driver one ID.
 2. ~~**2025 F2 isn't converted**~~ (decision 14). There are no F2 seasons before 2025, and no F3 seasons before 2026.
 3. **`season_rules.json` is keyed by circuit**, so a season that visits a circuit twice (2020 Bahrain and Silverstone, Austria in 2020 and 2021) can hold only one set of laps for it.
-4. **`circuits.json` covers 30 circuits**, so most historic F1 circuits have no facts.
+4. **`circuits.json` covers 30 circuits** (29, plus Paul Ricard under both `paul_ricard` and `ricard`, decision 17), so most historic F1 circuits have no facts, and their race distances are 0.000 km. *(planned, 24 December 2026)* Facts for every circuit, with each layout and the years it was used.
 5. **The images in `assets/` aren't used by the app yet**; it bundles its own copies.
 6. **Whitespace differs:** converted junior files use a compact hand style, F1 files are `indent=2`. Harmless, but noisy in diffs.
 

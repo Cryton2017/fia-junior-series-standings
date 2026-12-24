@@ -20,7 +20,7 @@
     "f3": { "featureLaps": 24, "featureDistance": "111.768 km", "hasSprint": true, "sprintLaps": 20 }
   },
   "istanbul": {
-    "f1": { "featureLaps": 58, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 58, "featureDistance": "309.604 km", "hasSprint": false }
   },
   "monaco": {
     "f1": { "featureLaps": 76, "featureDistance": "253.612 km", "hasSprint": false },

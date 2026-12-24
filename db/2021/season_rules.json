@@ -30,7 +30,7 @@
     "f3": { "featureLaps": 19, "featureDistance": "114.057 km", "hasSprint": true, "sprintLaps": 15 }
   },
   "ricard": {
-    "f1": { "featureLaps": 53, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 53, "featureDistance": "309.626 km", "hasSprint": false }
   },
   "red_bull_ring": {
     "f1": { "featureLaps": 71, "featureDistance": "306.578 km", "hasSprint": false },
@@ -68,7 +68,7 @@
     "f3": { "featureLaps": 19, "featureDistance": "111.112 km", "hasSprint": true, "sprintLaps": 16 }
   },
   "istanbul": {
-    "f1": { "featureLaps": 58, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 58, "featureDistance": "309.604 km", "hasSprint": false }
   },
   "americas": {
     "f1": { "featureLaps": 56, "featureDistance": "308.728 km", "hasSprint": false },

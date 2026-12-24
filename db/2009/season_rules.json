@@ -30,7 +30,7 @@
     "f3": { "featureLaps": 27, "featureDistance": "90.099 km", "hasSprint": true, "sprintLaps": 23 }
   },
   "istanbul": {
-    "f1": { "featureLaps": 58, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 58, "featureDistance": "309.604 km", "hasSprint": false }
   },
   "silverstone": {
     "f1": { "featureLaps": 60, "featureDistance": "353.460 km", "hasSprint": false },

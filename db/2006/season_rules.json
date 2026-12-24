@@ -57,7 +57,7 @@
     "f3": { "featureLaps": 26, "featureDistance": "113.906 km", "hasSprint": true, "sprintLaps": 21 }
   },
   "istanbul": {
-    "f1": { "featureLaps": 58, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 58, "featureDistance": "309.604 km", "hasSprint": false }
   },
   "monza": {
     "f1": { "featureLaps": 53, "featureDistance": "307.029 km", "hasSprint": false },

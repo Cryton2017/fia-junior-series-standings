@@ -215,6 +215,14 @@
     "firstGP": "1971",
     "lapRecords": { "f1": "1:32.740 (S. Vettel, 2019)" }
   },
+  "ricard": {
+    "country": "France",
+    "timezone": "Europe/Paris",
+    "length": "5.842 km",
+    "corners": 15,
+    "firstGP": "1971",
+    "lapRecords": { "f1": "1:32.740 (S. Vettel, 2019)" }
+  },
   "sochi": {
     "country": "Russia",
     "timezone": "Europe/Moscow",
