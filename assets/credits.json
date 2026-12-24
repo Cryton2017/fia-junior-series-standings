@@ -481,6 +481,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:Anchor_Crossing,_British_Grand_Prix,_1961_geograph-2741605-by-John-Goldsmith.jpg",
       "changes": "Cropped and resized"
     },
+    "photos/americas.webp": {
+      "subject": "Circuit of the Americas from the tower",
+      "author": "pedrik",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_of_the_Americas,_Austin,_TX_(30066328424).jpg",
+      "changes": "Cropped and resized"
+    },
     "photos/anderstorp.webp": {
       "subject": "Scandinavian Raceway, Anderstorp",
       "author": "Arvid Samuelsson",
@@ -495,6 +503,22 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Avus-Rennen-_Sportwagen_in_der_Nordkurve;_n%C3%A4her_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._013994b.jpeg",
+      "changes": "Cropped and resized"
+    },
+    "photos/bahrain.webp": {
+      "subject": "Bahrain International Circuit",
+      "author": "Sjrake",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bahrain-International-Circuit-curve-19-vip-tower.JPG",
+      "changes": "Cropped and resized"
+    },
+    "photos/baku.webp": {
+      "subject": "Baku Boulevard, beside the seafront straight",
+      "author": "Frokor",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Baku_Bulvar4.JPG",
       "changes": "Cropped and resized"
     },
     "photos/brands_hatch.webp": {
@@ -519,6 +543,14 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Buddh_international_circuit.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/catalunya.webp": {
+      "subject": "Circuit de Barcelona-Catalunya, the main straight",
+      "author": "Ank Kumar",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Barcelona,_Circuit_de_Catalunya_(Ank_kumar)_03.jpg",
       "changes": "Cropped and resized"
     },
     "photos/charade.webp": {
@@ -585,12 +617,36 @@
       "source": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Hockenheimring_(view_from_the_southwest).jpg",
       "changes": "Cropped and resized"
     },
+    "photos/hungaroring.webp": {
+      "subject": "Hungaroring",
+      "author": "VargaA",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hungaroring_2020.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/imola.webp": {
+      "subject": "Imola and its circuit from above",
+      "author": "Marpol",
+      "licence": "Public domain",
+      "licenceUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Autodromo_aerea_poster.jpg",
+      "changes": "Cropped and resized"
+    },
     "photos/indianapolis.webp": {
       "subject": "Indianapolis Motor Speedway",
       "author": "tpsdave",
       "licence": "CC0",
       "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Indianapolis-motor-speedway-1848561.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/interlagos.webp": {
+      "subject": "Interlagos, the pit straight",
+      "author": "Boaventuravinicius",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_de_Interlagos_em_Dezembro_de_2023.jpg",
       "changes": "Cropped and resized"
     },
     "photos/istanbul.webp": {
@@ -649,6 +705,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:Grand_Prix_of_Long_Beach_2009.jpg",
       "changes": "Cropped and resized"
     },
+    "photos/losail.webp": {
+      "subject": "Lusail International Circuit at night",
+      "author": "Trinidade",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Grand_Stand.JPG",
+      "changes": "Cropped and resized"
+    },
     "photos/magny_cours.webp": {
       "subject": "Circuit de Nevers Magny-Cours",
       "author": "TwoWings",
@@ -657,12 +721,44 @@
       "source": "https://commons.wikimedia.org/wiki/File:Magny-Cours_(morning_before_the_race).JPG",
       "changes": "Cropped and resized"
     },
+    "photos/marina_bay.webp": {
+      "subject": "Marina Bay Street Circuit",
+      "author": "Andy Mitchell from Glasgow, UK",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Singapore_F1_Grand_Prix_from_the_Singapore_Flyer_(4448671720).jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/miami.webp": {
+      "subject": "Miami International Autodrome from above",
+      "author": "Gradias",
+      "licence": "CC0",
+      "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuito_Internacional_de_Miami.jnp.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/monaco.webp": {
+      "subject": "Monaco, the circuit by the harbour",
+      "author": "Leandro Neumann Ciuffo",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuito_de_Monte-Carlo_(3530969729).jpg",
+      "changes": "Cropped and resized"
+    },
     "photos/montjuic.webp": {
       "subject": "Racing on the Montjuïc circuit",
       "author": "TintaBCN",
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:1973-III_Trofeo_escuderias_catalanas-Montjuich.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/monza.webp": {
+      "subject": "Monza, the old banking beside the circuit",
+      "author": "crash71100",
+      "licence": "CC0",
+      "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Autodromo_Nazionale_di_Monza,_first_chicane_-_Flickr_-_crash71100.jpg",
       "changes": "Cropped and resized"
     },
     "photos/mosport.webp": {
@@ -697,6 +793,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:12_Horas_de_Portim%C3%A3o_-_2016_(27346518800).jpg",
       "changes": "Cropped and resized"
     },
+    "photos/red_bull_ring.webp": {
+      "subject": "Red Bull Ring from the air",
+      "author": "Vanessa Machelett",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Luftaufnahme_(c)Red_Bull_Ring.jpg",
+      "changes": "Cropped and resized"
+    },
     "photos/reims.webp": {
       "subject": "Reims-Gueux, the old pits and timing tower",
       "author": "Paul.schrepfer",
@@ -713,6 +817,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:Circuit_Paul-Ricard_@_Pic_de_Bertagne_01.jpg",
       "changes": "Cropped and resized"
     },
+    "photos/rodriguez.webp": {
+      "subject": "Autódromo Hermanos Rodríguez",
+      "author": "oxido1180",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Grand-Am_Rolex_Series_Mexico_2008.jpg",
+      "changes": "Cropped and resized"
+    },
     "photos/sebring.webp": {
       "subject": "Sebring International Raceway, the pit building",
       "author": "Chuck Schultz from Anniston, AL, USA, upload by Herrick",
@@ -721,12 +833,52 @@
       "source": "https://commons.wikimedia.org/wiki/File:Sebring_sunrise_448813409.jpg",
       "changes": "Cropped and resized"
     },
+    "photos/sepang.webp": {
+      "subject": "Sepang International Circuit from the air",
+      "author": "CK Tan",
+      "licence": "CC BY 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bird-eye_view_of_Sepang_F1_Circuit_-_panoramio.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/shanghai.webp": {
+      "subject": "Shanghai International Circuit from above",
+      "author": "Ericbenjaming",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:RTT_2018.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/silverstone.webp": {
+      "subject": "Silverstone from the air",
+      "author": "Mike McBey",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Silverstone,_England,_on_Grand_Prix_day_(38713135300).jpg",
+      "changes": "Cropped and resized"
+    },
     "photos/sochi.webp": {
       "subject": "Sochi Autodrom",
       "author": "Arne Müseler",
       "licence": "CC BY-SA 3.0 de",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Sochi_adler_aerial_view_2018_21.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/spa.webp": {
+      "subject": "Spa-Francorchamps",
+      "author": "René Bongard",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_of_Spa_Francorchamps_-_panoramio.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/suzuka.webp": {
+      "subject": "Suzuka Circuit from above",
+      "author": "carloshonda",
+      "licence": "CC BY 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:A%C3%A9reo_do_Circuito_de_Suzuka_e_arredores_-_panoramio_(3).jpg",
       "changes": "Cropped and resized"
     },
     "photos/tremblant.webp": {
@@ -745,12 +897,36 @@
       "source": "https://commons.wikimedia.org/wiki/File:Bridge_Valencia_Street_Circuit.jpg",
       "changes": "Cropped and resized"
     },
+    "photos/villeneuve.webp": {
+      "subject": "Île Notre-Dame and the Circuit Gilles Villeneuve",
+      "author": "Hayden Soloviev",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_Gilles_Villeneuve_in_2026.jpg",
+      "changes": "Cropped and resized"
+    },
     "photos/watkins_glen.webp": {
       "subject": "Watkins Glen International",
       "author": "SmackJam",
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Carneiro_Fassnacht_WGI22.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/yas_marina.webp": {
+      "subject": "Yas Marina Circuit by the marina",
+      "author": "Xiaotong Gao",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:F1_-_panoramio_(1).jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/zandvoort.webp": {
+      "subject": "Circuit Zandvoort from the air",
+      "author": "dronepicr",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_Zandvoort_motorsport_race_track_in_the_Netherlands_(46940292845).jpg",
       "changes": "Cropped and resized"
     },
     "photos/zeltweg.webp": {
@@ -793,6 +969,22 @@
       "source": "https://commons.wikimedia.org/wiki/File:Liverpool_Cathedrals_and_Albert_Dock_warehouse_from_the_air.jpg",
       "changes": "Cropped and resized"
     },
+    "skylines/albert_park.webp": {
+      "subject": "Melbourne from Albert Park Lake",
+      "author": "KeenanPJ",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Albert_Park_Lake_and_Melbourne.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/americas.webp": {
+      "subject": "Austin",
+      "author": "Todd Dwyer",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Looking_South_from_the_Austonian_-_panoramio.jpg",
+      "changes": "Cropped and resized"
+    },
     "skylines/anderstorp.webp": {
       "subject": "Jönköping",
       "author": "Moralist",
@@ -807,6 +999,22 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Berlin_Mitte_Westblick_Neubau_HF.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/bahrain.webp": {
+      "subject": "Manama",
+      "author": "Zairon",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Manama_Manama_Skyline_13.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/baku.webp": {
+      "subject": "Baku",
+      "author": "Okinawa",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:A_view_to_Baku_and_it%27s_Boulevard.JPG",
       "changes": "Cropped and resized"
     },
     "skylines/boavista.webp": {
@@ -839,6 +1047,14 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Skyline_at_Rajiv_Chowk.JPG",
+      "changes": "Cropped and resized"
+    },
+    "skylines/catalunya.webp": {
+      "subject": "Barcelona",
+      "author": "Elemaki",
+      "licence": "CC BY 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Torre_AgBar_y_Sagrada_Familia.jpg",
       "changes": "Cropped and resized"
     },
     "skylines/charade.webp": {
@@ -913,12 +1129,36 @@
       "source": "https://commons.wikimedia.org/wiki/File:Ma-lu.jpg",
       "changes": "Cropped and resized"
     },
+    "skylines/hungaroring.webp": {
+      "subject": "Budapest",
+      "author": "Andrzej Otrębski",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Budapest_Wzgorze_Gellerta_Dunaj_1.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/imola.webp": {
+      "subject": "Bologna",
+      "author": "Roberto Carisi",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bologna_vista_dalla_Torre_dei_Prendiparte.jpg",
+      "changes": "Cropped and resized"
+    },
     "skylines/indianapolis.webp": {
       "subject": "Indianapolis",
       "author": "Jasssmit",
       "licence": "Public domain",
       "licenceUrl": "",
       "source": "https://commons.wikimedia.org/wiki/File:Downtown_indy_from_crown_hill.JPG",
+      "changes": "Cropped and resized"
+    },
+    "skylines/interlagos.webp": {
+      "subject": "São Paulo",
+      "author": "Fernando Stankuns",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bairro_dos_jardins_em_s%C3%A3o_paulo.jpg",
       "changes": "Cropped and resized"
     },
     "skylines/istanbul.webp": {
@@ -943,6 +1183,14 @@
       "licence": "CC BY-SA 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Norte_de_Madrid_desde_Edificio_Espa%C3%B1a_(cropped).jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/jeddah.webp": {
+      "subject": "Jeddah at night",
+      "author": "Wiki.najath",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:JED_MNK.jpg",
       "changes": "Cropped and resized"
     },
     "skylines/jerez.webp": {
@@ -985,12 +1233,52 @@
       "source": "https://commons.wikimedia.org/wiki/File:East_Village_Long_Beach_California.JPG",
       "changes": "Cropped and resized"
     },
+    "skylines/losail.webp": {
+      "subject": "Doha",
+      "author": "Dr Killaser",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Al_Dafna_view.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/madring.webp": {
+      "subject": "Madrid",
+      "author": "Juan Fernando Montoya",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Norte_de_Madrid_desde_Edificio_Espa%C3%B1a_(cropped).jpg",
+      "changes": "Cropped and resized"
+    },
     "skylines/magny_cours.webp": {
       "subject": "Nevers",
       "author": "Florian Pépellin",
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Vue_de_Nevers_depuis_le_pont_ferrovaire_en_soir%C3%A9e_(juin_2023).JPG",
+      "changes": "Cropped and resized"
+    },
+    "skylines/marina_bay.webp": {
+      "subject": "Singapore and Marina Bay",
+      "author": "MardianaAlias",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Central_of_Singapore.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/miami.webp": {
+      "subject": "Miami",
+      "author": "Don Ramey Logan",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Downtown_Miami_Panorama_from_the_Rusty_Pelican_photo_Don_Ramey_Logan.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/monaco.webp": {
+      "subject": "Monaco",
+      "author": "Ondřej Žváček",
+      "licence": "CC BY 2.5",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Monack%C3%BD_p%C5%99%C3%ADstav.jpg",
       "changes": "Cropped and resized"
     },
     "skylines/monsanto.webp": {
@@ -1007,6 +1295,14 @@
       "licence": "CC BY 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Torre_AgBar_y_Sagrada_Familia.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/monza.webp": {
+      "subject": "Monza",
+      "author": "Amstead23",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Monza_vista_duomo.jpg",
       "changes": "Cropped and resized"
     },
     "skylines/mosport.webp": {
@@ -1081,6 +1377,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:PORTIMAO_COSTA_MARINA_VISTAS_-_panoramio_-_Concepcion_AMAT_ORTA%E2%80%A6_(6).jpg",
       "changes": "Cropped and resized"
     },
+    "skylines/red_bull_ring.webp": {
+      "subject": "Graz",
+      "author": "Anna Saini",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:GRAZ,_Bild_2.jpg",
+      "changes": "Cropped and resized"
+    },
     "skylines/reims.webp": {
       "subject": "Reims, with the cathedral at dusk",
       "author": "Camille Morin",
@@ -1105,12 +1409,60 @@
       "source": "https://commons.wikimedia.org/wiki/File:Downtown_Riverside_skyline_from_Mount_Rubidoux,_California.jpg",
       "changes": "Cropped and resized"
     },
+    "skylines/rodriguez.webp": {
+      "subject": "Mexico City",
+      "author": "Alejandro Islas Photograph AC",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ciudad.de.Mexico.City.Distrito.Federal.DF.Paseo.Reforma.Skyline.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/sepang.webp": {
+      "subject": "Kuala Lumpur",
+      "author": "Azreey",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:KL_-_Cityscape_at_dusk.JPG",
+      "changes": "Cropped and resized"
+    },
+    "skylines/shanghai.webp": {
+      "subject": "Shanghai",
+      "author": "shankar s. from Dubai, united arab emirates",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Far_view_of_the_Oriental_Pearl_TV_Tower_(36305049221).jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/silverstone.webp": {
+      "subject": "Oxford",
+      "author": "Lewis Clarke",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Oxford_,_Oxford_Scenery_-_geograph.org.uk_-_4059128.jpg",
+      "changes": "Cropped and resized"
+    },
     "skylines/sochi.webp": {
       "subject": "Sochi",
       "author": "Жанетта Багаджиян",
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Morskoi_vokzal_Sochi,_Russia.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/spa.webp": {
+      "subject": "Liège",
+      "author": "DimiTalen",
+      "licence": "CC0",
+      "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:View_of_central_Li%C3%A8ge_from_the_Coteaux_de_la_Citadelle_viewpoint,_Li%C3%A8ge,_2026.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/suzuka.webp": {
+      "subject": "Suzuka",
+      "author": "carloshonda",
+      "licence": "CC BY 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Suzuka,_%E6%B5%B7%E3%81%AE%E3%81%BF%E3%81%88%E3%82%8B%E5%B2%B8%E5%B2%A1%E5%B1%B1%E7%B7%91%E5%9C%B0,_Kishioka-yama_(Mirante)_-_Panoramio_121635499.jpg",
       "changes": "Cropped and resized"
     },
     "skylines/valencia.webp": {
@@ -1121,6 +1473,22 @@
       "source": "https://commons.wikimedia.org/wiki/File:Museo_de_las_Ciencias_y_Palau_de_les_Arts.JPG",
       "changes": "Cropped and resized"
     },
+    "skylines/vegas.webp": {
+      "subject": "Las Vegas",
+      "author": "Rmvisuals",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:DowntownLasVegas.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/villeneuve.webp": {
+      "subject": "Montreal",
+      "author": "Jiaqian AirplaneFan",
+      "licence": "CC BY 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Montreal_downtown_-_panoramio.jpg",
+      "changes": "Cropped and resized"
+    },
     "skylines/watkins_glen.webp": {
       "subject": "Watkins Glen and Seneca Lake at night",
       "author": "David Zhang",
@@ -1129,12 +1497,28 @@
       "source": "https://commons.wikimedia.org/wiki/File:Seneca_Lake_-_New_York_-_US_-_May_2016.jpg",
       "changes": "Cropped and resized"
     },
+    "skylines/yas_marina.webp": {
+      "subject": "Abu Dhabi",
+      "author": "Wadiia",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Abu_dhabi_skylines_2014.jpg",
+      "changes": "Cropped and resized"
+    },
     "skylines/yeongam.webp": {
       "subject": "Mokpo",
       "author": "Piotrus",
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_Mokpo_20130428_112550.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/zandvoort.webp": {
+      "subject": "Zandvoort",
+      "author": "dronepicr",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Luftbild_von_Zandvoort_in_den_Niederlanden_(47980156117).jpg",
       "changes": "Cropped and resized"
     },
     "skylines/zeltweg.webp": {

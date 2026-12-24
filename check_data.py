@@ -51,13 +51,7 @@ MAP_NAME = re.compile(r"^[a-z0-9_-]+$")
 UNCREDITED = {"circuits/default.webp", "skylines/default.webp"}
 # The skylines from before credits were kept (decision 18), allowed until each
 # is replaced by a credited one; take a circuit off as its new skyline goes in.
-LEGACY_SKYLINES = {
-    "albert_park", "americas", "bahrain", "baku", "catalunya", "hungaroring",
-    "imola", "interlagos", "jeddah", "losail", "madring", "marina_bay",
-    "miami", "monaco", "monza", "red_bull_ring", "rodriguez", "sepang",
-    "shanghai", "silverstone", "spa", "suzuka", "vegas", "villeneuve",
-    "yas_marina", "zandvoort",
-}
+LEGACY_SKYLINES: set = set()  # every one has been replaced (24 December 2026)
 UNCREDITED |= {f"skylines/{circuit}.webp" for circuit in LEGACY_SKYLINES}
 
 
