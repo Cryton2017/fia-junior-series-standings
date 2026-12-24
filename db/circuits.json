@@ -5,7 +5,14 @@
     "length": "5.412 km",
     "corners": 15,
     "firstGP": "2004",
-    "lapRecords": { "f1": "1:31.447 (P. de la Rosa, 2005)", "f2": "1:40.878 (S. Leclerc, 2017)", "f3": "1:47.321 (Z. O'Sullivan, 2022)" }
+    "lapRecords": { "f1": "1:31.447 (P. de la Rosa, 2005)", "f2": "1:40.878 (S. Leclerc, 2017)", "f3": "1:47.321 (Z. O'Sullivan, 2022)" },
+    "layouts": [
+      { "from": 2004, "to": 2004, "length": "5.417 km", "corners": 15, "lapRecords": { "f1": "1:30.252 (M. Schumacher, 2004)" }, "map": "bahrain-2004" },
+      { "from": 2005, "to": 2009, "length": "5.412 km", "corners": 15, "lapRecords": { "f1": "1:31.447 (P. de la Rosa, 2005)" }, "map": "bahrain-2004" },
+      { "from": 2010, "to": 2010, "length": "6.299 km", "corners": 23, "lapRecords": { "f1": "1:58.287 (F. Alonso, 2010)" }, "map": "bahrain-2010" },
+      { "rounds": ["f1/2020/16"], "length": "3.543 km", "corners": 11, "lapRecords": { "f1": "0:55.404 (G. Russell, 2020)" }, "map": "bahrain-2020" },
+      { "from": 2011, "length": "5.412 km", "corners": 15, "lapRecords": { "f1": "1:31.447 (P. de la Rosa, 2005)", "f2": "1:40.878 (S. Leclerc, 2017)", "f3": "1:47.321 (Z. O'Sullivan, 2022)" }, "map": "bahrain-2004" }
+    ]
   },
   "jeddah": {
     "country": "Saudi Arabia",
@@ -13,7 +20,10 @@
     "length": "6.174 km",
     "corners": 27,
     "firstGP": "2021",
-    "lapRecords": { "f1": "1:30.734 (L. Hamilton, 2021)", "f2": "1:42.262 (O. Bearman, 2023)" }
+    "lapRecords": { "f1": "1:30.734 (L. Hamilton, 2021)", "f2": "1:42.262 (O. Bearman, 2023)" },
+    "layouts": [
+      { "from": 2021, "length": "6.174 km", "corners": 27, "lapRecords": { "f1": "1:30.734 (L. Hamilton, 2021)", "f2": "1:42.262 (O. Bearman, 2023)" }, "map": "jeddah-2021" }
+    ]
   },
   "albert_park": {
     "country": "Australia",
@@ -21,7 +31,11 @@
     "length": "5.278 km",
     "corners": 14,
     "firstGP": "1996",
-    "lapRecords": { "f1": "1:19.813 (C. Leclerc, 2024)", "f2": "1:24.634 (I. Hadjar, 2024)", "f3": "1:33.025 (L. Browning, 2024)" }
+    "lapRecords": { "f1": "1:19.813 (C. Leclerc, 2024)", "f2": "1:24.634 (I. Hadjar, 2024)", "f3": "1:33.025 (L. Browning, 2024)" },
+    "layouts": [
+      { "from": 1996, "to": 2019, "length": "5.303 km", "corners": 16, "lapRecords": { "f1": "1:24.125 (M. Schumacher, 2004)" }, "map": "albert_park-1996" },
+      { "from": 2022, "length": "5.278 km", "corners": 14, "lapRecords": { "f1": "1:19.813 (C. Leclerc, 2024)", "f2": "1:24.634 (I. Hadjar, 2024)", "f3": "1:33.025 (L. Browning, 2024)" }, "map": "albert_park-2022" }
+    ]
   },
   "suzuka": {
     "country": "Japan",
@@ -29,7 +43,12 @@
     "length": "5.807 km",
     "corners": 18,
     "firstGP": "1987",
-    "lapRecords": { "f1": "1:30.983 (L. Hamilton, 2019)" }
+    "lapRecords": { "f1": "1:30.965 (A. Antonelli, 2025)" },
+    "layouts": [
+      { "from": 1987, "to": 2001, "length": "5.860 km", "corners": 18, "lapRecords": { "f1": "1:36.944 (R. Schumacher, 2001)" }, "map": "suzuka-2003" },
+      { "from": 2002, "to": 2002, "length": "5.821 km", "corners": 18, "lapRecords": { "f1": "1:36.125 (M. Schumacher, 2002)" }, "map": "suzuka-2003" },
+      { "from": 2003, "length": "5.807 km", "corners": 18, "lapRecords": { "f1": "1:30.965 (A. Antonelli, 2025)" }, "map": "suzuka-2003" }
+    ]
   },
   "shanghai": {
     "country": "China",
@@ -37,7 +56,10 @@
     "length": "5.451 km",
     "corners": 16,
     "firstGP": "2004",
-    "lapRecords": { "f1": "1:32.238 (M. Schumacher, 2004)" }
+    "lapRecords": { "f1": "1:32.238 (M. Schumacher, 2004)" },
+    "layouts": [
+      { "from": 2004, "length": "5.451 km", "corners": 16, "lapRecords": { "f1": "1:32.238 (M. Schumacher, 2004)" }, "map": "shanghai-2004" }
+    ]
   },
   "miami": {
     "country": "United States",
@@ -45,7 +67,10 @@
     "length": "5.412 km",
     "corners": 19,
     "firstGP": "2022",
-    "lapRecords": { "f1": "1:29.708 (M. Verstappen, 2023)" }
+    "lapRecords": { "f1": "1:29.708 (M. Verstappen, 2023)" },
+    "layouts": [
+      { "from": 2022, "length": "5.412 km", "corners": 19, "lapRecords": { "f1": "1:29.708 (M. Verstappen, 2023)" }, "map": "miami-2022" }
+    ]
   },
   "imola": {
     "country": "Italy",
@@ -53,7 +78,12 @@
     "length": "4.909 km",
     "corners": 19,
     "firstGP": "1980",
-    "lapRecords": { "f1": "1:15.484 (L. Hamilton, 2020)", "f2": "1:27.394 (V. Martins, 2023)", "f3": "1:33.129 (G. Minì, 2023)" }
+    "lapRecords": { "f1": "1:15.484 (L. Hamilton, 2020)", "f2": "1:27.394 (V. Martins, 2023)", "f3": "1:33.129 (G. Minì, 2023)" },
+    "layouts": [
+      { "from": 1980, "to": 1994, "length": "5.040 km", "corners": 22, "lapRecords": { "f1": "1:24.335 (D. Hill, 1994)" }, "map": "imola-1980" },
+      { "from": 1995, "to": 2006, "length": "4.959 km", "corners": 22, "lapRecords": { "f1": "1:20.411 (M. Schumacher, 2004)" }, "map": "imola-1995" },
+      { "from": 2008, "length": "4.909 km", "corners": 19, "lapRecords": { "f1": "1:15.484 (L. Hamilton, 2020)", "f2": "1:27.394 (V. Martins, 2023)", "f3": "1:33.129 (G. Minì, 2023)" }, "map": "imola-2008" }
+    ]
   },
   "monaco": {
     "country": "Monaco",
@@ -61,7 +91,17 @@
     "length": "3.337 km",
     "corners": 19,
     "firstGP": "1950",
-    "lapRecords": { "f1": "1:12.909 (L. Hamilton, 2021)", "f2": "1:21.321 (O. Bearman, 2023)" }
+    "lapRecords": { "f1": "1:12.909 (L. Hamilton, 2021)", "f2": "1:21.321 (O. Bearman, 2023)" },
+    "layouts": [
+      { "from": 1950, "to": 1954, "length": "3.180 km", "corners": 14, "lapRecords": {}, "map": "monaco-1955" },
+      { "from": 1955, "to": 1972, "length": "3.145 km", "corners": 13, "lapRecords": { "f1": "1:22.200 (J. Stewart, 1971)" }, "map": "monaco-1955" },
+      { "from": 1973, "to": 1975, "length": "3.278 km", "corners": 17, "lapRecords": { "f1": "1:27.900 (R. Peterson, 1974)" }, "map": "monaco-2015" },
+      { "from": 1976, "to": 1985, "length": "3.312 km", "corners": 20, "lapRecords": { "f1": "1:22.637 (M. Alboreto, 1985)" }, "map": "monaco-2015" },
+      { "from": 1986, "to": 1996, "length": "3.328 km", "corners": 20, "lapRecords": { "f1": "1:21.076 (M. Schumacher, 1994)" }, "map": "monaco-2015" },
+      { "from": 1997, "to": 2002, "length": "3.370 km", "corners": 18, "lapRecords": { "f1": "1:18.023 (R. Barrichello, 2002)" }, "map": "monaco-2015" },
+      { "from": 2003, "to": 2014, "length": "3.340 km", "corners": 19, "lapRecords": { "f1": "1:14.439 (M. Schumacher, 2004)" }, "map": "monaco-2015" },
+      { "from": 2015, "length": "3.337 km", "corners": 19, "lapRecords": { "f1": "1:12.909 (L. Hamilton, 2021)", "f2": "1:21.321 (O. Bearman, 2023)" }, "map": "monaco-2015" }
+    ]
   },
   "villeneuve": {
     "country": "Canada",
@@ -69,7 +109,14 @@
     "length": "4.361 km",
     "corners": 14,
     "firstGP": "1978",
-    "lapRecords": { "f1": "1:13.078 (V. Bottas, 2019)" }
+    "lapRecords": { "f1": "1:13.078 (V. Bottas, 2019)" },
+    "layouts": [
+      { "from": 1978, "to": 1986, "length": "4.410 km", "corners": 19, "lapRecords": { "f1": "1:25.443 (N. Piquet, 1986)" }, "map": "villeneuve-1978" },
+      { "from": 1988, "to": 1993, "length": "4.430 km", "corners": 17, "lapRecords": { "f1": "1:21.500 (M. Schumacher, 1993)" }, "map": "villeneuve-1988" },
+      { "from": 1994, "to": 1995, "length": "4.450 km", "corners": 20, "lapRecords": { "f1": "1:28.927 (M. Schumacher, 1994)" }, "map": "villeneuve-1994" },
+      { "from": 1996, "to": 2001, "length": "4.421 km", "corners": 13, "lapRecords": { "f1": "1:17.205 (R. Schumacher, 2001)" }, "map": "villeneuve-1996" },
+      { "from": 2002, "length": "4.361 km", "corners": 14, "lapRecords": { "f1": "1:13.078 (V. Bottas, 2019)" }, "map": "villeneuve-2002" }
+    ]
   },
   "catalunya": {
     "country": "Spain",
@@ -77,7 +124,16 @@
     "length": "4.657 km",
     "corners": 14,
     "firstGP": "1991",
-    "lapRecords": { "f1": "1:16.330 (M. Verstappen, 2023)", "f2": "1:25.501 (A. Antonelli, 2024)", "f3": "1:31.236 (P. Aron, 2023)" }
+    "lapRecords": { "f1": "1:15.743 (O. Piastri, 2025)", "f2": "1:25.501 (A. Antonelli, 2024)", "f3": "1:31.236 (P. Aron, 2023)" },
+    "layouts": [
+      { "from": 1991, "to": 1993, "length": "4.747 km", "corners": 14, "lapRecords": { "f1": "1:20.989 (M. Schumacher, 1993)" }, "map": "catalunya-1991" },
+      { "from": 1994, "to": 1994, "length": "4.745 km", "corners": 16, "lapRecords": { "f1": "1:25.155 (M. Schumacher, 1994)" }, "map": "catalunya-1991" },
+      { "from": 1995, "to": 2003, "length": "4.730 km", "corners": 13, "lapRecords": { "f1": "1:20.143 (R. Barrichello, 2003)" }, "map": "catalunya-1995" },
+      { "from": 2004, "to": 2006, "length": "4.627 km", "corners": 14, "lapRecords": { "f1": "1:15.641 (G. Fisichella, 2005)" }, "map": "catalunya-2004" },
+      { "from": 2007, "to": 2020, "length": "4.655 km", "corners": 16, "lapRecords": { "f1": "1:18.183 (V. Bottas, 2020)" }, "map": "catalunya-2007" },
+      { "from": 2021, "to": 2022, "length": "4.675 km", "corners": 16, "lapRecords": { "f1": "1:18.149 (M. Verstappen, 2021)" }, "map": "catalunya-2021" },
+      { "from": 2023, "length": "4.657 km", "corners": 14, "lapRecords": { "f1": "1:15.743 (O. Piastri, 2025)", "f2": "1:25.501 (A. Antonelli, 2024)", "f3": "1:31.236 (P. Aron, 2023)" }, "map": "catalunya-2023" }
+    ]
   },
   "red_bull_ring": {
     "country": "Austria",
@@ -85,7 +141,13 @@
     "length": "4.318 km",
     "corners": 10,
     "firstGP": "1970",
-    "lapRecords": { "f1": "1:05.619 (C. Sainz, 2020)", "f2": "1:15.210 (C. Leclerc, 2017)", "f3": "1:20.155 (L. O'Sullivan, 2023)" }
+    "lapRecords": { "f1": "1:05.619 (C. Sainz, 2020)", "f2": "1:15.210 (C. Leclerc, 2017)", "f3": "1:20.155 (L. O'Sullivan, 2023)" },
+    "layouts": [
+      { "from": 1970, "to": 1976, "length": "5.911 km", "corners": 16, "lapRecords": { "f1": "1:35.910 (J. Hunt, 1976)" }, "map": "red_bull_ring-1970" },
+      { "from": 1977, "to": 1987, "length": "5.941 km", "corners": 18, "lapRecords": { "f1": "1:28.318 (N. Mansell, 1987)" }, "map": "red_bull_ring-1977" },
+      { "from": 1997, "to": 2016, "length": "4.326 km", "corners": 9, "lapRecords": { "f1": "1:08.337 (M. Schumacher, 2003)" }, "map": "red_bull_ring-1996" },
+      { "from": 2017, "length": "4.318 km", "corners": 10, "lapRecords": { "f1": "1:05.619 (C. Sainz, 2020)", "f2": "1:15.210 (C. Leclerc, 2017)", "f3": "1:20.155 (L. O'Sullivan, 2023)" }, "map": "red_bull_ring-1996" }
+    ]
   },
   "silverstone": {
     "country": "Great Britain",
@@ -93,7 +155,19 @@
     "length": "5.891 km",
     "corners": 18,
     "firstGP": "1950",
-    "lapRecords": { "f1": "1:27.097 (M. Verstappen, 2020)", "f2": "1:39.993 (J. Doohan, 2022)", "f3": "1:46.046 (Z. O'Sullivan, 2023)" }
+    "lapRecords": { "f1": "1:27.097 (M. Verstappen, 2020)", "f2": "1:39.993 (J. Doohan, 2022)", "f3": "1:46.046 (Z. O'Sullivan, 2023)" },
+    "layouts": [
+      { "from": 1950, "to": 1951, "length": "4.649 km", "lapRecords": { "f1": "1:44.000 (G. Farina, 1951)" }, "map": "silverstone-1950" },
+      { "from": 1952, "to": 1974, "length": "4.711 km", "lapRecords": { "f1": "1:17.500 (R. Peterson, 1973)" }, "map": "silverstone-1952" },
+      { "from": 1975, "to": 1986, "length": "4.718 km", "lapRecords": { "f1": "1:09.886 (A. Prost, 1985)" }, "map": "silverstone-1975" },
+      { "from": 1987, "to": 1990, "length": "4.778 km", "lapRecords": { "f1": "1:09.832 (N. Mansell, 1987)" }, "map": "silverstone-1987" },
+      { "from": 1991, "to": 1993, "length": "5.226 km", "lapRecords": { "f1": "1:22.515 (D. Hill, 1993)" }, "map": "silverstone-1991" },
+      { "from": 1994, "to": 1995, "length": "5.057 km", "lapRecords": { "f1": "1:27.100 (D. Hill, 1994)" }, "map": "silverstone-1994" },
+      { "from": 1996, "to": 1996, "length": "5.072 km", "lapRecords": { "f1": "1:29.288 (J. Villeneuve, 1996)" }, "map": "silverstone-1996" },
+      { "from": 1997, "to": 2009, "length": "5.141 km", "corners": 17, "lapRecords": { "f1": "1:18.739 (M. Schumacher, 2004)" }, "map": "silverstone-1997" },
+      { "from": 2010, "to": 2010, "length": "5.901 km", "corners": 18, "lapRecords": { "f1": "1:30.874 (F. Alonso, 2010)" }, "map": "silverstone-2011" },
+      { "from": 2011, "length": "5.891 km", "corners": 18, "lapRecords": { "f1": "1:27.097 (M. Verstappen, 2020)", "f2": "1:39.993 (J. Doohan, 2022)", "f3": "1:46.046 (Z. O'Sullivan, 2023)" }, "map": "silverstone-2011" }
+    ]
   },
   "hungaroring": {
     "country": "Hungary",
@@ -101,7 +175,12 @@
     "length": "4.381 km",
     "corners": 14,
     "firstGP": "1986",
-    "lapRecords": { "f1": "1:16.627 (L. Hamilton, 2020)", "f2": "1:30.927 (R. Verschoor, 2022)", "f3": "1:35.088 (G. Bortoleto, 2023)" }
+    "lapRecords": { "f1": "1:16.627 (L. Hamilton, 2020)", "f2": "1:30.927 (R. Verschoor, 2022)", "f3": "1:35.088 (G. Bortoleto, 2023)" },
+    "layouts": [
+      { "from": 1986, "to": 1988, "length": "4.014 km", "corners": 16, "lapRecords": { "f1": "1:30.149 (N. Piquet, 1987)" }, "map": "hungaroring-1986" },
+      { "from": 1989, "to": 2002, "length": "3.975 km", "corners": 13, "lapRecords": { "f1": "1:16.207 (M. Schumacher, 2002)" }, "map": "hungaroring-1989" },
+      { "from": 2003, "length": "4.381 km", "corners": 14, "lapRecords": { "f1": "1:16.627 (L. Hamilton, 2020)", "f2": "1:30.927 (R. Verschoor, 2022)", "f3": "1:35.088 (G. Bortoleto, 2023)" }, "map": "hungaroring-2003" }
+    ]
   },
   "spa": {
     "country": "Belgium",
@@ -109,7 +188,15 @@
     "length": "7.004 km",
     "corners": 19,
     "firstGP": "1950",
-    "lapRecords": { "f1": "1:46.286 (V. Bottas, 2018)", "f2": "1:58.740 (J. Daruvala, 2022)", "f3": "2:05.684 (G. Minì, 2023)" }
+    "lapRecords": { "f1": "1:44.701 (S. Pérez, 2024)", "f2": "1:58.740 (J. Daruvala, 2022)", "f3": "2:05.684 (G. Minì, 2023)" },
+    "layouts": [
+      { "from": 1950, "to": 1978, "length": "14.100 km", "corners": 21, "lapRecords": { "f1": "3:27.400 (C. Amon, 1970)" }, "map": "spa-1950" },
+      { "from": 1983, "to": 1993, "length": "6.940 km", "corners": 19, "lapRecords": { "f1": "1:51.095 (A. Prost, 1993)" }, "map": "spa-2007" },
+      { "from": 1994, "to": 1994, "length": "7.001 km", "corners": 19, "lapRecords": { "f1": "1:57.117 (D. Hill, 1994)" }, "map": "spa-2007" },
+      { "from": 1995, "to": 2003, "length": "6.968 km", "corners": 19, "lapRecords": { "f1": "1:47.176 (M. Schumacher, 2002)" }, "map": "spa-2007" },
+      { "from": 2004, "to": 2006, "length": "6.976 km", "corners": 19, "lapRecords": { "f1": "1:45.108 (K. Räikkönen, 2004)" }, "map": "spa-2007" },
+      { "from": 2007, "length": "7.004 km", "corners": 19, "lapRecords": { "f1": "1:44.701 (S. Pérez, 2024)", "f2": "1:58.740 (J. Daruvala, 2022)", "f3": "2:05.684 (G. Minì, 2023)" }, "map": "spa-2007" }
+    ]
   },
   "zandvoort": {
     "country": "Netherlands",
@@ -117,7 +204,13 @@
     "length": "4.259 km",
     "corners": 14,
     "firstGP": "1952",
-    "lapRecords": { "f1": "1:11.097 (L. Hamilton, 2021)", "f2": "1:22.754 (C. Novalak, 2023)" }
+    "lapRecords": { "f1": "1:11.097 (L. Hamilton, 2021)", "f2": "1:22.754 (C. Novalak, 2023)" },
+    "layouts": [
+      { "from": 1952, "to": 1971, "length": "4.193 km", "corners": 19, "lapRecords": { "f1": "1:19.230 (J. Ickx, 1970)" }, "map": "zandvoort-1952" },
+      { "from": 1972, "to": 1979, "length": "4.226 km", "corners": 19, "lapRecords": { "f1": "1:19.438 (G. Villeneuve, 1979)" }, "map": "zandvoort-1973" },
+      { "from": 1980, "to": 1989, "length": "4.252 km", "corners": 19, "lapRecords": { "f1": "1:16.538 (A. Prost, 1985)" }, "map": "zandvoort-1980" },
+      { "from": 2021, "length": "4.259 km", "corners": 14, "lapRecords": { "f1": "1:11.097 (L. Hamilton, 2021)", "f2": "1:22.754 (C. Novalak, 2023)" }, "map": "zandvoort-2021" }
+    ]
   },
   "monza": {
     "country": "Italy",
@@ -125,7 +218,20 @@
     "length": "5.793 km",
     "corners": 11,
     "firstGP": "1950",
-    "lapRecords": { "f1": "1:21.046 (R. Barrichello, 2004)", "f2": "1:33.725 (O. Bearman, 2023)", "f3": "1:38.946 (F. Colapinto, 2023)" }
+    "lapRecords": { "f1": "1:20.901 (L. Norris, 2025)", "f2": "1:33.725 (O. Bearman, 2023)", "f3": "1:38.946 (F. Colapinto, 2023)" },
+    "layouts": [
+      { "from": 1950, "to": 1954, "length": "6.300 km", "corners": 7, "lapRecords": { "f1": "1:56.200 (G. Farina, 1951)" }, "map": "monza-1950" },
+      { "from": 1955, "to": 1956, "length": "10.000 km", "corners": 9, "lapRecords": { "f1": "2:43.600 (P. Hill, 1960)" }, "map": "monza-1955" },
+      { "from": 1957, "to": 1959, "length": "5.750 km", "corners": 7, "lapRecords": { "f1": "1:23.800 (H. Pescarolo, 1971)" }, "map": "monza-1957" },
+      { "from": 1960, "to": 1961, "length": "10.000 km", "corners": 9, "lapRecords": { "f1": "2:43.600 (P. Hill, 1960)" }, "map": "monza-1955" },
+      { "from": 1962, "to": 1971, "length": "5.750 km", "corners": 7, "lapRecords": { "f1": "1:23.800 (H. Pescarolo, 1971)" }, "map": "monza-1957" },
+      { "from": 1972, "to": 1973, "length": "5.775 km", "corners": 11, "lapRecords": { "f1": "1:35.300 (J. Stewart, 1973)" }, "map": "monza-1957" },
+      { "from": 1974, "to": 1975, "length": "5.780 km", "corners": 11, "lapRecords": { "f1": "1:33.100 (C. Regazzoni, 1975)" }, "map": "monza-1957" },
+      { "from": 1976, "to": 1993, "length": "5.800 km", "corners": 14, "lapRecords": { "f1": "1:23.575 (D. Hill, 1993)" }, "map": "monza-2000" },
+      { "from": 1994, "to": 1995, "length": "5.834 km", "corners": 14, "lapRecords": { "f1": "1:25.930 (D. Hill, 1994)" }, "map": "monza-2000" },
+      { "from": 1996, "to": 1999, "length": "5.770 km", "corners": 14, "lapRecords": { "f1": "1:24.808 (M. Häkkinen, 1997)" }, "map": "monza-2000" },
+      { "from": 2000, "length": "5.793 km", "corners": 11, "lapRecords": { "f1": "1:20.901 (L. Norris, 2025)", "f2": "1:33.725 (O. Bearman, 2023)", "f3": "1:38.946 (F. Colapinto, 2023)" }, "map": "monza-2000" }
+    ]
   },
   "baku": {
     "country": "Azerbaijan",
@@ -133,15 +239,26 @@
     "length": "6.003 km",
     "corners": 20,
     "firstGP": "2016",
-    "lapRecords": { "f1": "1:43.009 (C. Leclerc, 2019)", "f2": "1:53.645 (I. Hadjar, 2023)" }
+    "lapRecords": { "f1": "1:43.009 (C. Leclerc, 2019)", "f2": "1:53.645 (I. Hadjar, 2023)" },
+    "layouts": [
+      { "from": 2016, "length": "6.003 km", "corners": 20, "lapRecords": { "f1": "1:43.009 (C. Leclerc, 2019)", "f2": "1:53.645 (I. Hadjar, 2023)" }, "map": "baku-2016" }
+    ]
   },
   "marina_bay": {
     "country": "Singapore",
     "timezone": "Asia/Singapore",
-    "length": "4.940 km",
+    "length": "4.927 km",
     "corners": 19,
     "firstGP": "2008",
-    "lapRecords": { "f1": "1:35.867 (L. Hamilton, 2023)" }
+    "lapRecords": { "f1": "1:33.808 (L. Hamilton, 2025)" },
+    "layouts": [
+      { "from": 2008, "to": 2012, "length": "5.073 km", "corners": 23, "lapRecords": { "f1": "1:45.599 (K. Räikkönen, 2008)" }, "map": "marina_bay-2008" },
+      { "from": 2013, "to": 2014, "length": "5.061 km", "corners": 23, "lapRecords": { "f1": "1:48.574 (S. Vettel, 2013)" }, "map": "marina_bay-2013" },
+      { "from": 2015, "to": 2017, "length": "5.065 km", "corners": 23, "lapRecords": { "f1": "1:45.008 (L. Hamilton, 2017)" }, "map": "marina_bay-2015" },
+      { "from": 2018, "to": 2022, "length": "5.063 km", "corners": 23, "lapRecords": { "f1": "1:41.905 (K. Magnussen, 2018)" }, "map": "marina_bay-2015" },
+      { "from": 2023, "to": 2024, "length": "4.940 km", "corners": 19, "lapRecords": { "f1": "1:34.486 (D. Ricciardo, 2024)" }, "map": "marina_bay-2023" },
+      { "from": 2025, "length": "4.927 km", "corners": 19, "lapRecords": { "f1": "1:33.808 (L. Hamilton, 2025)" }, "map": "marina_bay-2023" }
+    ]
   },
   "americas": {
     "country": "United States",
@@ -149,7 +266,10 @@
     "length": "5.513 km",
     "corners": 20,
     "firstGP": "2012",
-    "lapRecords": { "f1": "1:36.169 (C. Leclerc, 2019)" }
+    "lapRecords": { "f1": "1:36.169 (C. Leclerc, 2019)" },
+    "layouts": [
+      { "from": 2012, "length": "5.513 km", "corners": 20, "lapRecords": { "f1": "1:36.169 (C. Leclerc, 2019)" }, "map": "americas-2012" }
+    ]
   },
   "rodriguez": {
     "country": "Mexico",
@@ -157,7 +277,12 @@
     "length": "4.304 km",
     "corners": 17,
     "firstGP": "1963",
-    "lapRecords": { "f1": "1:17.774 (V. Bottas, 2021)" }
+    "lapRecords": { "f1": "1:17.774 (V. Bottas, 2021)" },
+    "layouts": [
+      { "from": 1963, "to": 1985, "length": "5.000 km", "corners": 14, "lapRecords": { "f1": "1:43.050 (J. Ickx, 1969)" }, "map": "rodriguez-1963" },
+      { "from": 1986, "to": 2014, "length": "4.421 km", "corners": 14, "lapRecords": { "f1": "1:16.788 (N. Mansell, 1991)" }, "map": "rodriguez-1986" },
+      { "from": 2015, "length": "4.304 km", "corners": 17, "lapRecords": { "f1": "1:17.774 (V. Bottas, 2021)" }, "map": "rodriguez-2015" }
+    ]
   },
   "interlagos": {
     "country": "Brazil",
@@ -165,7 +290,14 @@
     "length": "4.309 km",
     "corners": 15,
     "firstGP": "1973",
-    "lapRecords": { "f1": "1:10.540 (V. Bottas, 2018)" }
+    "lapRecords": { "f1": "1:10.540 (V. Bottas, 2018)" },
+    "layouts": [
+      { "from": 1973, "to": 1979, "length": "7.960 km", "corners": 26, "lapRecords": { "f1": "2:28.760 (J. Laffite, 1979)" }, "map": "interlagos-1973" },
+      { "from": 1980, "to": 1989, "length": "7.873 km", "corners": 26, "lapRecords": { "f1": "2:27.311 (R. Arnoux, 1980)" }, "map": "interlagos-1973" },
+      { "from": 1990, "to": 1995, "length": "4.325 km", "corners": 15, "lapRecords": { "f1": "1:18.455 (M. Schumacher, 1994)" }, "map": "interlagos-1990" },
+      { "from": 1996, "to": 1998, "length": "4.292 km", "corners": 15, "lapRecords": { "f1": "1:18.397 (J. Villeneuve, 1997)" }, "map": "interlagos-1990" },
+      { "from": 1999, "length": "4.309 km", "corners": 15, "lapRecords": { "f1": "1:10.540 (V. Bottas, 2018)" }, "map": "interlagos-1990" }
+    ]
   },
   "vegas": {
     "country": "United States",
@@ -173,7 +305,10 @@
     "length": "6.201 km",
     "corners": 17,
     "firstGP": "2023",
-    "lapRecords": { "f1": "1:35.490 (O. Piastri, 2023)" }
+    "lapRecords": { "f1": "1:33.365 (M. Verstappen, 2025)" },
+    "layouts": [
+      { "from": 2023, "length": "6.201 km", "corners": 17, "lapRecords": { "f1": "1:33.365 (M. Verstappen, 2025)" }, "map": "vegas-2023" }
+    ]
   },
   "losail": {
     "country": "Qatar",
@@ -181,7 +316,11 @@
     "length": "5.419 km",
     "corners": 16,
     "firstGP": "2021",
-    "lapRecords": { "f1": "1:24.319 (M. Verstappen, 2023)" }
+    "lapRecords": { "f1": "1:22.384 (L. Norris, 2024)" },
+    "layouts": [
+      { "from": 2004, "to": 2022, "length": "5.380 km", "corners": 16, "lapRecords": { "f1": "1:23.196 (M. Verstappen, 2021)" }, "map": "losail-2023" },
+      { "from": 2023, "length": "5.419 km", "corners": 16, "lapRecords": { "f1": "1:22.384 (L. Norris, 2024)" }, "map": "losail-2023" }
+    ]
   },
   "yas_marina": {
     "country": "United Arab Emirates",
@@ -189,7 +328,11 @@
     "length": "5.281 km",
     "corners": 16,
     "firstGP": "2009",
-    "lapRecords": { "f1": "1:26.103 (M. Verstappen, 2021)", "f2": "1:37.445 (V. Martins, 2023)" }
+    "lapRecords": { "f1": "1:25.637 (K. Magnussen, 2024)", "f2": "1:37.445 (V. Martins, 2023)" },
+    "layouts": [
+      { "from": 2009, "to": 2020, "length": "5.554 km", "corners": 21, "lapRecords": { "f1": "1:39.283 (L. Hamilton, 2019)" }, "map": "yas_marina-2009" },
+      { "from": 2021, "length": "5.281 km", "corners": 16, "lapRecords": { "f1": "1:25.637 (K. Magnussen, 2024)", "f2": "1:37.445 (V. Martins, 2023)" }, "map": "yas_marina-2021" }
+    ]
   },
   "madring": {
     "country": "Spain",
@@ -197,7 +340,10 @@
     "length": "5.474 km",
     "corners": 20,
     "firstGP": "2026",
-    "lapRecords": {}
+    "lapRecords": {},
+    "layouts": [
+      { "from": 2026, "length": "5.474 km", "corners": 20, "lapRecords": {}, "map": "madring-2026" }
+    ]
   },
   "sepang": {
     "country": "Malaysia",
@@ -205,7 +351,10 @@
     "length": "5.543 km",
     "corners": 15,
     "firstGP": "1999",
-    "lapRecords": { "f1": "1:34.080 (S. Vettel, 2017)" }
+    "lapRecords": { "f1": "1:34.080 (S. Vettel, 2017)" },
+    "layouts": [
+      { "from": 1999, "length": "5.543 km", "corners": 15, "lapRecords": { "f1": "1:34.080 (S. Vettel, 2017)" }, "map": "sepang-1999" }
+    ]
   },
   "paul_ricard": {
     "country": "France",
@@ -215,13 +364,29 @@
     "firstGP": "1971",
     "lapRecords": { "f1": "1:32.740 (S. Vettel, 2019)" }
   },
+  "ricard": {
+    "country": "France",
+    "timezone": "Europe/Paris",
+    "length": "5.842 km",
+    "corners": 15,
+    "firstGP": "1971",
+    "lapRecords": { "f1": "1:32.740 (S. Vettel, 2019)", "f2": "1:44.584 (N. de Vries, 2019)", "f3": "1:52.171 (M. Armstrong, 2019)" },
+    "layouts": [
+      { "from": 1971, "to": 1985, "length": "5.809 km", "corners": 14, "lapRecords": { "f1": "1:39.914 (K. Rosberg, 1985)" }, "map": "ricard-1971" },
+      { "from": 1986, "to": 1990, "length": "3.813 km", "corners": 9, "lapRecords": { "f1": "1:08.012 (N. Mansell, 1990)" }, "map": "ricard-1986" },
+      { "from": 2018, "length": "5.842 km", "corners": 15, "lapRecords": { "f1": "1:32.740 (S. Vettel, 2019)", "f2": "1:44.584 (N. de Vries, 2019)", "f3": "1:52.171 (M. Armstrong, 2019)" }, "map": "ricard-2018" }
+    ]
+  },
   "sochi": {
     "country": "Russia",
     "timezone": "Europe/Moscow",
     "length": "5.848 km",
     "corners": 18,
     "firstGP": "2014",
-    "lapRecords": { "f1": "1:35.761 (L. Hamilton, 2019)" }
+    "lapRecords": { "f1": "1:35.761 (L. Hamilton, 2019)", "f2": "1:50.501 (G. Russell, 2018)", "f3": "1:55.513 (J. Hughes, 2019)" },
+    "layouts": [
+      { "from": 2014, "length": "5.848 km", "corners": 18, "lapRecords": { "f1": "1:35.761 (L. Hamilton, 2019)", "f2": "1:50.501 (G. Russell, 2018)", "f3": "1:55.513 (J. Hughes, 2019)" }, "map": "sochi-2014" }
+    ]
   },
   "portimao": {
     "country": "Portugal",
@@ -229,7 +394,10 @@
     "length": "4.653 km",
     "corners": 15,
     "firstGP": "2020",
-    "lapRecords": { "f1": "1:18.750 (L. Hamilton, 2020)" }
+    "lapRecords": { "f1": "1:18.750 (L. Hamilton, 2020)" },
+    "layouts": [
+      { "from": 2020, "length": "4.653 km", "corners": 15, "lapRecords": { "f1": "1:18.750 (L. Hamilton, 2020)" }, "map": "portimao-2020" }
+    ]
   }
 ,
   "istanbul": {
@@ -238,6 +406,571 @@
     "length": "5.338 km",
     "corners": 14,
     "firstGP": "2005",
-    "lapRecords": { "f1": "1:24.770 (J. P. Montoya, 2005)" }
+    "lapRecords": { "f1": "1:24.770 (J. P. Montoya, 2005)" },
+    "layouts": [
+      { "from": 2005, "length": "5.338 km", "corners": 14, "lapRecords": { "f1": "1:24.770 (J. P. Montoya, 2005)" }, "map": "istanbul-2005" }
+    ]
+  },
+  "nurburgring": {
+    "country": "Germany",
+    "timezone": "Europe/Berlin",
+    "length": "5.148 km",
+    "corners": 15,
+    "firstGP": "1951",
+    "lapRecords": { "f1": "1:28.139 (M. Verstappen, 2020)" },
+    "layouts": [
+      { "from": 1951, "to": 1966, "length": "22.800 km", "corners": 160, "lapRecords": { "f1": "8:24.100 (J. Clark, 1965)" }, "map": "nurburgring-1951" },
+      { "from": 1967, "to": 1969, "length": "22.835 km", "corners": 160, "lapRecords": { "f1": "7:43.800 (J. Ickx, 1969)" }, "map": "nurburgring-1967" },
+      { "from": 1971, "to": 1976, "length": "22.835 km", "corners": 160, "lapRecords": { "f1": "7:06.400 (C. Regazzoni, 1975)" }, "map": "nurburgring-1967" },
+      { "from": 1984, "to": 1985, "length": "4.542 km", "corners": 12, "lapRecords": {}, "map": "nurburgring-1984" },
+      { "from": 1995, "to": 2001, "length": "4.556 km", "corners": 12, "lapRecords": { "f1": "1:18.354 (J. P. Montoya, 2001)" }, "map": "nurburgring-1995" },
+      { "from": 2002, "length": "5.148 km", "corners": 15, "lapRecords": { "f1": "1:28.139 (M. Verstappen, 2020)" }, "map": "nurburgring-2002" }
+    ]
+  },
+  "hockenheimring": {
+    "country": "Germany",
+    "timezone": "Europe/Berlin",
+    "length": "4.574 km",
+    "corners": 17,
+    "firstGP": "1970",
+    "lapRecords": { "f1": "1:13.780 (K. Räikkönen, 2004)" },
+    "layouts": [
+      { "from": 1970, "to": 1981, "length": "6.790 km", "corners": 14, "lapRecords": { "f1": "1:48.490 (A. Jones, 1980)" }, "map": "hockenheimring-1970" },
+      { "from": 1982, "to": 1991, "length": "6.802 km", "corners": 16, "lapRecords": { "f1": "1:43.569 (R. Patrese, 1991)" }, "map": "hockenheimring-1970" },
+      { "from": 1992, "to": 1993, "length": "6.815 km", "corners": 16, "lapRecords": { "f1": "1:41.591 (R. Patrese, 1992)" }, "map": "hockenheimring-1970" },
+      { "from": 1994, "to": 2001, "length": "6.823 km", "corners": 16, "lapRecords": { "f1": "1:41.808 (J. P. Montoya, 2001)" }, "map": "hockenheimring-1970" },
+      { "from": 2002, "length": "4.574 km", "corners": 17, "lapRecords": { "f1": "1:13.780 (K. Räikkönen, 2004)" }, "map": "hockenheimring-2002" }
+    ]
+  },
+  "indianapolis": {
+    "country": "United States",
+    "timezone": "America/Indiana/Indianapolis",
+    "length": "4.192 km",
+    "corners": 13,
+    "firstGP": "1950",
+    "lapRecords": { "f1": "1:10.399 (R. Barrichello, 2004)" },
+    "layouts": [
+      { "from": 1950, "to": 1960, "length": "4.023 km", "corners": 4, "lapRecords": {}, "map": "indianapolis-1950" },
+      { "from": 2000, "to": 2007, "length": "4.192 km", "corners": 13, "lapRecords": { "f1": "1:10.399 (R. Barrichello, 2004)" }, "map": "indianapolis-2000" }
+    ]
+  },
+  "fuji": {
+    "country": "Japan",
+    "timezone": "Asia/Tokyo",
+    "length": "4.563 km",
+    "corners": 16,
+    "firstGP": "1976",
+    "lapRecords": { "f1": "1:18.426 (F. Massa, 2008)" },
+    "layouts": [
+      { "from": 1976, "to": 1977, "length": "4.359 km", "corners": 8, "lapRecords": { "f1": "1:14.300 (J. Scheckter, 1977)" }, "map": "fuji-1976" },
+      { "from": 2007, "length": "4.563 km", "corners": 16, "lapRecords": { "f1": "1:18.426 (F. Massa, 2008)" }, "map": "fuji-2007" }
+    ]
+  },
+  "magny_cours": {
+    "country": "France",
+    "timezone": "Europe/Paris",
+    "length": "4.411 km",
+    "corners": 17,
+    "firstGP": "1991",
+    "lapRecords": { "f1": "1:15.377 (M. Schumacher, 2004)" },
+    "layouts": [
+      { "from": 1991, "to": 1991, "length": "4.271 km", "corners": 17, "lapRecords": { "f1": "1:19.168 (N. Mansell, 1991)" }, "map": "magny_cours-2003" },
+      { "from": 1992, "to": 2002, "length": "4.250 km", "corners": 15, "lapRecords": { "f1": "1:15.045 (D. Coulthard, 2002)" }, "map": "magny_cours-2003" },
+      { "from": 2003, "length": "4.411 km", "corners": 17, "lapRecords": { "f1": "1:15.377 (M. Schumacher, 2004)" }, "map": "magny_cours-2003" }
+    ]
+  },
+  "mugello": {
+    "country": "Italy",
+    "timezone": "Europe/Rome",
+    "length": "5.245 km",
+    "corners": 15,
+    "firstGP": "2020",
+    "lapRecords": { "f1": "1:18.833 (L. Hamilton, 2020)", "f2": "1:33.295 (D. Ticktum, 2020)", "f3": "1:37.127 (L. Zendeli, 2020)" },
+    "layouts": [
+      { "from": 2020, "length": "5.245 km", "corners": 15, "lapRecords": { "f1": "1:18.833 (L. Hamilton, 2020)", "f2": "1:33.295 (D. Ticktum, 2020)", "f3": "1:37.127 (L. Zendeli, 2020)" }, "map": "mugello-2020" }
+    ]
+  },
+  "yeongam": {
+    "country": "South Korea",
+    "timezone": "Asia/Seoul",
+    "length": "5.615 km",
+    "corners": 18,
+    "firstGP": "2010",
+    "lapRecords": { "f1": "1:39.605 (S. Vettel, 2011)" },
+    "layouts": [
+      { "from": 2010, "length": "5.615 km", "corners": 18, "lapRecords": { "f1": "1:39.605 (S. Vettel, 2011)" }, "map": "yeongam-2010" }
+    ]
+  },
+  "buddh": {
+    "country": "India",
+    "timezone": "Asia/Kolkata",
+    "length": "5.125 km",
+    "corners": 16,
+    "firstGP": "2011",
+    "lapRecords": { "f1": "1:27.249 (S. Vettel, 2011)" },
+    "layouts": [
+      { "from": 2011, "length": "5.125 km", "corners": 16, "lapRecords": { "f1": "1:27.249 (S. Vettel, 2011)" }, "map": "buddh-2011" }
+    ]
+  },
+  "valencia": {
+    "country": "Spain",
+    "timezone": "Europe/Madrid",
+    "length": "5.419 km",
+    "corners": 25,
+    "firstGP": "2008",
+    "lapRecords": { "f1": "1:38.683 (T. Glock, 2009)" },
+    "layouts": [
+      { "from": 2008, "length": "5.419 km", "corners": 25, "lapRecords": { "f1": "1:38.683 (T. Glock, 2009)" }, "map": "valencia-2008" }
+    ]
+  },
+  "bremgarten": {
+    "country": "Switzerland",
+    "timezone": "Europe/Zurich",
+    "length": "7.280 km",
+    "corners": 13,
+    "firstGP": "1950",
+    "lapRecords": { "f1": "2:39.700 (J. M. Fangio, 1954)" },
+    "layouts": [
+      { "from": 1950, "length": "7.280 km", "corners": 13, "lapRecords": { "f1": "2:39.700 (J. M. Fangio, 1954)" }, "map": "bremgarten-1950" }
+    ]
+  },
+  "reims": {
+    "country": "France",
+    "timezone": "Europe/Paris",
+    "length": "8.302 km",
+    "corners": 7,
+    "firstGP": "1950",
+    "lapRecords": { "f1": "2:11.300 (L. Bandini, 1966)" },
+    "layouts": [
+      { "from": 1950, "to": 1951, "length": "7.826 km", "corners": 8, "lapRecords": { "f1": "2:27.800 (J. M. Fangio, 1951)" }, "map": "reims-1950" },
+      { "from": 1953, "to": 1953, "length": "8.372 km", "corners": 7, "lapRecords": {}, "map": "reims-1953" },
+      { "from": 1954, "length": "8.302 km", "corners": 7, "lapRecords": { "f1": "2:11.300 (L. Bandini, 1966)" }, "map": "reims-1954" }
+    ]
+  },
+  "pedralbes": {
+    "country": "Spain",
+    "timezone": "Europe/Madrid",
+    "length": "6.333 km",
+    "corners": 6,
+    "firstGP": "1951",
+    "lapRecords": { "f1": "2:20.400 (A. Ascari, 1954)" },
+    "layouts": [
+      { "from": 1951, "to": 1951, "length": "6.316 km", "corners": 6, "lapRecords": { "f1": "2:16.930 (J. M. Fangio, 1951)" }, "map": "pedralbes-1951" },
+      { "from": 1954, "length": "6.333 km", "corners": 6, "lapRecords": { "f1": "2:20.400 (A. Ascari, 1954)" }, "map": "pedralbes-1951" }
+    ]
+  },
+  "essarts": {
+    "country": "France",
+    "timezone": "Europe/Paris",
+    "length": "6.542 km",
+    "corners": 12,
+    "firstGP": "1952",
+    "lapRecords": { "f1": "2:11.400 (J. Brabham, 1964)" },
+    "layouts": [
+      { "from": 1952, "to": 1952, "length": "5.100 km", "corners": 10, "lapRecords": {}, "map": "essarts-1957" },
+      { "from": 1957, "length": "6.542 km", "corners": 12, "lapRecords": { "f1": "2:11.400 (J. Brabham, 1964)" }, "map": "essarts-1957" }
+    ]
+  },
+  "galvez": {
+    "country": "Argentina",
+    "timezone": "America/Argentina/Buenos_Aires",
+    "length": "4.259 km",
+    "corners": 19,
+    "firstGP": "1953",
+    "lapRecords": { "f1": "1:27.981 (G. Berger, 1997)" },
+    "layouts": [
+      { "from": 1953, "to": 1960, "length": "3.912 km", "corners": 13, "lapRecords": { "f1": "1:36.100 (S. Moss, 1960)" }, "map": "galvez-1953" },
+      { "from": 1972, "to": 1973, "length": "3.353 km", "corners": 14, "lapRecords": {}, "map": "galvez-1972" },
+      { "from": 1974, "to": 1981, "length": "5.968 km", "corners": 16, "lapRecords": { "f1": "1:45.287 (N. Piquet, 1981)" }, "map": "galvez-1974" },
+      { "from": 1995, "length": "4.259 km", "corners": 19, "lapRecords": { "f1": "1:27.981 (G. Berger, 1997)" }, "map": "galvez-1995" }
+    ]
+  },
+  "aintree": {
+    "country": "United Kingdom",
+    "timezone": "Europe/London",
+    "length": "4.828 km",
+    "corners": 8,
+    "firstGP": "1955",
+    "lapRecords": {},
+    "layouts": [
+      { "from": 1955, "length": "4.828 km", "corners": 8, "lapRecords": {}, "map": "aintree-1955" }
+    ]
+  },
+  "pescara": {
+    "country": "Italy",
+    "timezone": "Europe/Rome",
+    "length": "25.801 km",
+    "firstGP": "1957",
+    "lapRecords": { "f1": "9:44.600 (S. Moss, 1957)" },
+    "layouts": [
+      { "from": 1957, "length": "25.801 km", "lapRecords": { "f1": "9:44.600 (S. Moss, 1957)" }, "map": "pescara-1957" }
+    ]
+  },
+  "boavista": {
+    "country": "Portugal",
+    "timezone": "Europe/Lisbon",
+    "length": "7.406 km",
+    "corners": 19,
+    "firstGP": "1958",
+    "lapRecords": { "f1": "2:27.530 (J. Surtees, 1960)" },
+    "layouts": [
+      { "from": 1958, "length": "7.406 km", "corners": 19, "lapRecords": { "f1": "2:27.530 (J. Surtees, 1960)" }, "map": "boavista-1958" }
+    ]
+  },
+  "ain-diab": {
+    "country": "Morocco",
+    "timezone": "Africa/Casablanca",
+    "length": "7.603 km",
+    "corners": 18,
+    "firstGP": "1958",
+    "lapRecords": { "f1": "2:22.500 (S. Moss, 1958)" },
+    "layouts": [
+      { "from": 1958, "length": "7.603 km", "corners": 18, "lapRecords": { "f1": "2:22.500 (S. Moss, 1958)" }, "map": "ain-diab-1958" }
+    ]
+  },
+  "avus": {
+    "country": "Germany",
+    "timezone": "Europe/Berlin",
+    "length": "8.300 km",
+    "corners": 4,
+    "firstGP": "1959",
+    "lapRecords": { "f1": "2:04.500 (T. Brooks, 1959)" },
+    "layouts": [
+      { "from": 1959, "length": "8.300 km", "corners": 4, "lapRecords": { "f1": "2:04.500 (T. Brooks, 1959)" }, "map": "avus-1959" }
+    ]
+  },
+  "monsanto": {
+    "country": "Portugal",
+    "timezone": "Europe/Lisbon",
+    "length": "5.440 km",
+    "firstGP": "1959",
+    "lapRecords": { "f1": "2:05.070 (S. Moss, 1959)" },
+    "layouts": [
+      { "from": 1959, "length": "5.440 km", "lapRecords": { "f1": "2:05.070 (S. Moss, 1959)" }, "map": "monsanto-1959" }
+    ]
+  },
+  "sebring": {
+    "country": "United States",
+    "timezone": "America/New_York",
+    "length": "8.356 km",
+    "corners": 17,
+    "firstGP": "1959",
+    "lapRecords": {},
+    "layouts": [
+      { "from": 1959, "length": "8.356 km", "corners": 17, "lapRecords": {}, "map": "sebring-1959" }
+    ]
+  },
+  "riverside": {
+    "country": "United States",
+    "timezone": "America/Los_Angeles",
+    "length": "5.230 km",
+    "corners": 9,
+    "firstGP": "1960",
+    "lapRecords": {},
+    "layouts": [
+      { "from": 1960, "length": "5.230 km", "corners": 9, "lapRecords": {}, "map": "riverside-1960" }
+    ]
+  },
+  "watkins_glen": {
+    "country": "United States",
+    "timezone": "America/New_York",
+    "length": "5.435 km",
+    "corners": 11,
+    "firstGP": "1961",
+    "lapRecords": { "f1": "1:34.068 (A. Jones, 1980)" },
+    "layouts": [
+      { "from": 1961, "to": 1970, "length": "3.782 km", "corners": 8, "lapRecords": {}, "map": "watkins_glen-1961" },
+      { "from": 1971, "to": 1974, "length": "5.435 km", "corners": 11, "lapRecords": {}, "map": "watkins_glen-1971" },
+      { "from": 1975, "length": "5.435 km", "corners": 11, "lapRecords": { "f1": "1:34.068 (A. Jones, 1980)" }, "map": "watkins_glen-1971" }
+    ]
+  },
+  "george": {
+    "country": "South Africa",
+    "timezone": "Africa/Johannesburg",
+    "length": "3.920 km",
+    "corners": 9,
+    "firstGP": "1962",
+    "lapRecords": {},
+    "layouts": [
+      { "from": 1962, "length": "3.920 km", "corners": 9, "lapRecords": {}, "map": "george-1962" }
+    ]
+  },
+  "brands_hatch": {
+    "country": "United Kingdom",
+    "timezone": "Europe/London",
+    "length": "4.207 km",
+    "corners": 9,
+    "firstGP": "1964",
+    "lapRecords": { "f1": "1:09.593 (N. Mansell, 1986)" },
+    "layouts": [
+      { "from": 1964, "to": 1974, "length": "4.265 km", "corners": 9, "lapRecords": { "f1": "1:21.100 (N. Lauda, 1974)" }, "map": "brands_hatch-1964" },
+      { "from": 1976, "length": "4.207 km", "corners": 9, "lapRecords": { "f1": "1:09.593 (N. Mansell, 1986)" }, "map": "brands_hatch-1976" }
+    ]
+  },
+  "zeltweg": {
+    "country": "Austria",
+    "timezone": "Europe/Vienna",
+    "length": "3.186 km",
+    "corners": 4,
+    "firstGP": "1964",
+    "lapRecords": { "f1": "1:10.560 (D. Gurney, 1964)" },
+    "layouts": [
+      { "from": 1964, "length": "3.186 km", "corners": 4, "lapRecords": { "f1": "1:10.560 (D. Gurney, 1964)" }, "map": "zeltweg-1964" }
+    ]
+  },
+  "charade": {
+    "country": "France",
+    "timezone": "Europe/Paris",
+    "length": "8.055 km",
+    "corners": 48,
+    "firstGP": "1965",
+    "lapRecords": { "f1": "2:53.900 (C. Amon, 1972)" },
+    "layouts": [
+      { "from": 1965, "length": "8.055 km", "corners": 48, "lapRecords": { "f1": "2:53.900 (C. Amon, 1972)" }, "map": "charade-1965" }
+    ]
+  },
+  "kyalami": {
+    "country": "South Africa",
+    "timezone": "Africa/Johannesburg",
+    "length": "4.261 km",
+    "corners": 13,
+    "firstGP": "1967",
+    "lapRecords": { "f1": "1:17.578 (N. Mansell, 1992)" },
+    "layouts": [
+      { "from": 1967, "to": 1967, "length": "4.094 km", "corners": 9, "lapRecords": {}, "map": "kyalami-1967" },
+      { "from": 1968, "to": 1985, "length": "4.104 km", "corners": 9, "lapRecords": { "f1": "1:08.149 (K. Rosberg, 1985)" }, "map": "kyalami-1967" },
+      { "from": 1992, "length": "4.261 km", "corners": 13, "lapRecords": { "f1": "1:17.578 (N. Mansell, 1992)" }, "map": "kyalami-1992" }
+    ]
+  },
+  "lemans": {
+    "country": "France",
+    "timezone": "Europe/Paris",
+    "length": "4.422 km",
+    "corners": 8,
+    "firstGP": "1967",
+    "lapRecords": {},
+    "layouts": [
+      { "from": 1967, "length": "4.422 km", "corners": 8, "lapRecords": {}, "map": "lemans-1967" }
+    ]
+  },
+  "mosport": {
+    "country": "Canada",
+    "timezone": "America/Toronto",
+    "length": "3.957 km",
+    "corners": 10,
+    "firstGP": "1967",
+    "lapRecords": {},
+    "layouts": [
+      { "from": 1967, "length": "3.957 km", "corners": 10, "lapRecords": {}, "map": "mosport-1967" }
+    ]
+  },
+  "jarama": {
+    "country": "Spain",
+    "timezone": "Europe/Madrid",
+    "length": "3.314 km",
+    "corners": 14,
+    "firstGP": "1968",
+    "lapRecords": {},
+    "layouts": [
+      { "from": 1968, "to": 1979, "length": "3.404 km", "corners": 15, "lapRecords": { "f1": "1:16.440 (G. Villeneuve, 1979)" }, "map": "jarama-1968" },
+      { "from": 1981, "length": "3.314 km", "corners": 14, "lapRecords": {}, "map": "jarama-1981" }
+    ]
+  },
+  "tremblant": {
+    "country": "Canada",
+    "timezone": "America/Toronto",
+    "length": "4.265 km",
+    "corners": 15,
+    "firstGP": "1968",
+    "lapRecords": {},
+    "layouts": [
+      { "from": 1968, "length": "4.265 km", "corners": 15, "lapRecords": {}, "map": "tremblant-1968" }
+    ]
+  },
+  "montjuic": {
+    "country": "Spain",
+    "timezone": "Europe/Madrid",
+    "length": "3.791 km",
+    "corners": 12,
+    "firstGP": "1969",
+    "lapRecords": { "f1": "1:23.800 (R. Peterson, 1973)" },
+    "layouts": [
+      { "from": 1969, "length": "3.791 km", "corners": 12, "lapRecords": { "f1": "1:23.800 (R. Peterson, 1973)" }, "map": "montjuic-1969" }
+    ]
+  },
+  "nivelles": {
+    "country": "Belgium",
+    "timezone": "Europe/Brussels",
+    "length": "3.724 km",
+    "corners": 7,
+    "firstGP": "1972",
+    "lapRecords": { "f1": "1:11.310 (D. Hulme, 1974)" },
+    "layouts": [
+      { "from": 1972, "length": "3.724 km", "corners": 7, "lapRecords": { "f1": "1:11.310 (D. Hulme, 1974)" }, "map": "nivelles-1972" }
+    ]
+  },
+  "zolder": {
+    "country": "Belgium",
+    "timezone": "Europe/Brussels",
+    "length": "4.262 km",
+    "corners": 15,
+    "firstGP": "1973",
+    "lapRecords": { "f1": "1:19.294 (R. Arnoux, 1984)" },
+    "layouts": [
+      { "from": 1973, "to": 1973, "length": "4.220 km", "corners": 14, "lapRecords": {}, "map": "zolder-1973" },
+      { "from": 1975, "length": "4.262 km", "corners": 15, "lapRecords": { "f1": "1:19.294 (R. Arnoux, 1984)" }, "map": "zolder-1975" }
+    ]
+  },
+  "anderstorp": {
+    "country": "Sweden",
+    "timezone": "Europe/Stockholm",
+    "length": "4.031 km",
+    "corners": 8,
+    "firstGP": "1973",
+    "lapRecords": { "f1": "1:24.836 (N. Lauda, 1978)" },
+    "layouts": [
+      { "from": 1973, "to": 1974, "length": "4.025 km", "corners": 8, "lapRecords": { "f1": "1:26.146 (D. Hulme, 1973)" }, "map": "anderstorp-1973" },
+      { "from": 1975, "to": 1977, "length": "4.018 km", "corners": 8, "lapRecords": { "f1": "1:27.607 (M. Andretti, 1977)" }, "map": "anderstorp-1973" },
+      { "from": 1978, "length": "4.031 km", "corners": 8, "lapRecords": { "f1": "1:24.836 (N. Lauda, 1978)" }, "map": "anderstorp-1978" }
+    ]
+  },
+  "dijon": {
+    "country": "France",
+    "timezone": "Europe/Paris",
+    "length": "3.801 km",
+    "corners": 12,
+    "firstGP": "1974",
+    "lapRecords": {},
+    "layouts": [
+      { "from": 1974, "to": 1974, "length": "3.289 km", "corners": 8, "lapRecords": { "f1": "1:00.000 (J. Scheckter, 1974)" }, "map": "dijon-1974" },
+      { "from": 1977, "length": "3.801 km", "corners": 12, "lapRecords": {}, "map": "dijon-1977" }
+    ]
+  },
+  "long_beach": {
+    "country": "United States",
+    "timezone": "America/Los_Angeles",
+    "length": "3.275 km",
+    "corners": 18,
+    "firstGP": "1976",
+    "lapRecords": { "f1": "1:28.330 (N. Lauda, 1983)" },
+    "layouts": [
+      { "from": 1976, "to": 1981, "length": "3.251 km", "corners": 13, "lapRecords": { "f1": "1:19.830 (N. Piquet, 1980)" }, "map": "long_beach-1976" },
+      { "from": 1982, "to": 1982, "length": "3.428 km", "corners": 14, "lapRecords": { "f1": "1:30.831 (N. Lauda, 1982)" }, "map": "long_beach-1983" },
+      { "from": 1983, "length": "3.275 km", "corners": 18, "lapRecords": { "f1": "1:28.330 (N. Lauda, 1983)" }, "map": "long_beach-1983" }
+    ]
+  },
+  "jacarepagua": {
+    "country": "Brazil",
+    "timezone": "America/Sao_Paulo",
+    "length": "5.031 km",
+    "corners": 11,
+    "firstGP": "1978",
+    "lapRecords": { "f1": "1:32.507 (R. Patrese, 1989)" },
+    "layouts": [
+      { "from": 1978, "length": "5.031 km", "corners": 11, "lapRecords": { "f1": "1:32.507 (R. Patrese, 1989)" }, "map": "jacarepagua-1978" }
+    ]
+  },
+  "las_vegas": {
+    "country": "United States",
+    "timezone": "America/Los_Angeles",
+    "length": "3.650 km",
+    "corners": 14,
+    "firstGP": "1981",
+    "lapRecords": { "f1": "1:19.639 (M. Alboreto, 1982)" },
+    "layouts": [
+      { "from": 1981, "length": "3.650 km", "corners": 14, "lapRecords": { "f1": "1:19.639 (M. Alboreto, 1982)" }, "map": "las_vegas-1981" }
+    ]
+  },
+  "detroit": {
+    "country": "United States",
+    "timezone": "America/Detroit",
+    "length": "4.023 km",
+    "corners": 22,
+    "firstGP": "1982",
+    "lapRecords": { "f1": "1:40.464 (A. Senna, 1987)" },
+    "layouts": [
+      { "from": 1982, "to": 1982, "length": "4.168 km", "corners": 24, "lapRecords": { "f1": "1:50.438 (A. Prost, 1982)" }, "map": "detroit-1982" },
+      { "from": 1983, "length": "4.023 km", "corners": 22, "lapRecords": { "f1": "1:40.464 (A. Senna, 1987)" }, "map": "detroit-1983" }
+    ]
+  },
+  "dallas": {
+    "country": "United States",
+    "timezone": "America/Chicago",
+    "length": "3.901 km",
+    "corners": 23,
+    "firstGP": "1984",
+    "lapRecords": { "f1": "1:45.353 (N. Lauda, 1984)" },
+    "layouts": [
+      { "from": 1984, "length": "3.901 km", "corners": 23, "lapRecords": { "f1": "1:45.353 (N. Lauda, 1984)" }, "map": "dallas-1984" }
+    ]
+  },
+  "estoril": {
+    "country": "Portugal",
+    "timezone": "Europe/Lisbon",
+    "length": "4.360 km",
+    "corners": 13,
+    "firstGP": "1984",
+    "lapRecords": { "f1": "1:22.446 (D. Coulthard, 1994)" },
+    "layouts": [
+      { "from": 1984, "to": 1993, "length": "4.349 km", "corners": 11, "lapRecords": { "f1": "1:14.859 (D. Hill, 1993)" }, "map": "estoril-1984" },
+      { "from": 1994, "length": "4.360 km", "corners": 13, "lapRecords": { "f1": "1:22.446 (D. Coulthard, 1994)" }, "map": "estoril-1994" }
+    ]
+  },
+  "adelaide": {
+    "country": "Australia",
+    "timezone": "Australia/Adelaide",
+    "length": "3.780 km",
+    "corners": 16,
+    "firstGP": "1985",
+    "lapRecords": { "f1": "1:15.381 (D. Hill, 1993)" },
+    "layouts": [
+      { "from": 1985, "length": "3.780 km", "corners": 16, "lapRecords": { "f1": "1:15.381 (D. Hill, 1993)" }, "map": "adelaide-1985" }
+    ]
+  },
+  "jerez": {
+    "country": "Spain",
+    "timezone": "Europe/Madrid",
+    "length": "4.428 km",
+    "corners": 15,
+    "firstGP": "1986",
+    "lapRecords": { "f1": "1:23.135 (H. H. Frentzen, 1997)" },
+    "layouts": [
+      { "from": 1986, "to": 1990, "length": "4.218 km", "corners": 16, "lapRecords": { "f1": "1:24.513 (R. Patrese, 1990)" }, "map": "jerez-1986" },
+      { "from": 1994, "length": "4.428 km", "corners": 15, "lapRecords": { "f1": "1:23.135 (H. H. Frentzen, 1997)" }, "map": "jerez-1994" }
+    ]
+  },
+  "phoenix": {
+    "country": "United States",
+    "timezone": "America/Phoenix",
+    "length": "3.721 km",
+    "corners": 15,
+    "firstGP": "1989",
+    "lapRecords": { "f1": "1:21.434 (A. Senna, 1991)" },
+    "layouts": [
+      { "from": 1989, "to": 1990, "length": "3.800 km", "corners": 15, "lapRecords": { "f1": "1:31.050 (G. Berger, 1990)" }, "map": "phoenix-1989" },
+      { "from": 1991, "length": "3.721 km", "corners": 15, "lapRecords": { "f1": "1:21.434 (A. Senna, 1991)" }, "map": "phoenix-1991" }
+    ]
+  },
+  "donington": {
+    "country": "United Kingdom",
+    "timezone": "Europe/London",
+    "length": "4.020 km",
+    "corners": 12,
+    "firstGP": "1993",
+    "lapRecords": {},
+    "layouts": [
+      { "from": 1993, "length": "4.020 km", "corners": 12, "lapRecords": {}, "map": "donington-1993" }
+    ]
+  },
+  "okayama": {
+    "country": "Japan",
+    "timezone": "Asia/Tokyo",
+    "length": "3.703 km",
+    "corners": 13,
+    "firstGP": "1994",
+    "lapRecords": { "f1": "1:14.023 (M. Schumacher, 1994)" },
+    "layouts": [
+      { "from": 1994, "length": "3.703 km", "corners": 13, "lapRecords": { "f1": "1:14.023 (M. Schumacher, 1994)" }, "map": "okayama-1994" }
+    ]
   }
 }

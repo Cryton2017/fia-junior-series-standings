@@ -15,7 +15,7 @@
     "f3": { "featureLaps": 19, "featureDistance": "111.929 km", "hasSprint": true, "sprintLaps": 16 }
   },
   "catalunya": {
-    "f1": { "featureLaps": 66, "featureDistance": "307.362 km", "hasSprint": false },
+    "f1": { "featureLaps": 66, "featureDistance": "307.230 km", "hasSprint": false },
     "f2": { "featureLaps": 37, "featureDistance": "172.309 km", "hasSprint": true, "sprintLaps": 26 },
     "f3": { "featureLaps": 24, "featureDistance": "111.768 km", "hasSprint": true, "sprintLaps": 20 }
   },
@@ -30,7 +30,7 @@
     "f3": { "featureLaps": 19, "featureDistance": "110.067 km", "hasSprint": true, "sprintLaps": 16 }
   },
   "mugello": {
-    "f1": { "featureLaps": 59, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 59, "featureDistance": "309.455 km", "hasSprint": false }
   },
   "sochi": {
     "f1": { "featureLaps": 53, "featureDistance": "309.944 km", "hasSprint": false },
@@ -38,7 +38,7 @@
     "f3": { "featureLaps": 19, "featureDistance": "111.112 km", "hasSprint": true, "sprintLaps": 16 }
   },
   "nurburgring": {
-    "f1": { "featureLaps": 60, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 60, "featureDistance": "308.880 km", "hasSprint": false }
   },
   "portimao": {
     "f1": { "featureLaps": 66, "featureDistance": "307.098 km", "hasSprint": false },
@@ -51,15 +51,15 @@
     "f3": { "featureLaps": 23, "featureDistance": "112.907 km", "hasSprint": true, "sprintLaps": 19 }
   },
   "istanbul": {
-    "f1": { "featureLaps": 58, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 58, "featureDistance": "309.604 km", "hasSprint": false }
   },
   "bahrain": {
-    "f1": { "featureLaps": 87, "featureDistance": "470.844 km", "hasSprint": false },
+    "f1": { "featureLaps": 87, "featureDistance": "308.241 km", "hasSprint": false },
     "f2": { "featureLaps": 32, "featureDistance": "173.184 km", "hasSprint": true, "sprintLaps": 23 },
     "f3": { "featureLaps": 21, "featureDistance": "113.652 km", "hasSprint": true, "sprintLaps": 17 }
   },
   "yas_marina": {
-    "f1": { "featureLaps": 55, "featureDistance": "290.455 km", "hasSprint": false },
+    "f1": { "featureLaps": 55, "featureDistance": "305.470 km", "hasSprint": false },
     "f2": { "featureLaps": 33, "featureDistance": "174.273 km", "hasSprint": true, "sprintLaps": 23 },
     "f3": { "featureLaps": 21, "featureDistance": "110.901 km", "hasSprint": true, "sprintLaps": 18 }
   }

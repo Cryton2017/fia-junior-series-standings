@@ -16,6 +16,14 @@ problems if any of these is wrong. It never changes a file.
 - From 2023 on, every round's circuit is in `circuits.json`, because the app
   takes the track's time zone from there (older circuits aren't there yet).
 - Every results file has a known name, with the same rules as sessions.
+- Each circuit's `layouts` (decision 18), when present: each layout has
+  years (`from`, and `to` unless still in use) or named `rounds`, a length,
+  corners (when known) and a map in `assets/circuits/layouts/`; year ranges don't
+  overlap; and the circuit's own length is its latest layout's, which is
+  what app versions without layouts show.
+- `assets/credits.json` (decision 18): every credit names a picture that
+  exists, with a subject, author, licence and source, and every circuit
+  photo and skyline has a credit.
 """
 
 import glob
@@ -26,6 +34,7 @@ import sys
 from datetime import date, datetime
 
 DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "db")
+ASSETS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets")
 
 # A session name: practice sessions, or a competitive session with an
 # optional 1 or 2 for double-header rounds (decision 9).
@@ -34,6 +43,16 @@ UTC_TIME = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$")
 DAY = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 # The first season whose circuits must all be in circuits.json.
 CIRCUITS_FROM = 2023
+# A round a layout is kept for: series/season/round, such as f1/2020/16.
+LAYOUT_ROUND = re.compile(r"^(f1|f2|f3)/\d{4}/\d+$")
+# A map's name: lower case, digits, _ and -.
+MAP_NAME = re.compile(r"^[a-z0-9_-]+$")
+# Pictures that need no credit: the repo's old defaults.
+UNCREDITED = {"circuits/default.webp", "skylines/default.webp"}
+# The skylines from before credits were kept (decision 18), allowed until each
+# is replaced by a credited one; take a circuit off as its new skyline goes in.
+LEGACY_SKYLINES: set = set()  # every one has been replaced (24 December 2026)
+UNCREDITED |= {f"skylines/{circuit}.webp" for circuit in LEGACY_SKYLINES}
 
 
 def is_real_day(text):
@@ -141,6 +160,90 @@ def check_drivers(drivers, in_data, problems):
                 problems.append(f"{where}: {one!r} isn't in any standings or results file")
 
 
+def check_layouts(circuit_id, circuit, problems):
+    """
+    Checks one circuit's `layouts` (decision 18): the track as it was in
+    each period, so a season shows the track it raced on. A layout used only
+    for some rounds (Bahrain's outer loop in 2020) names them in `rounds`
+    instead of years.
+    """
+    layouts = circuit.get("layouts")
+    if layouts is None:
+        return
+    where = f"circuits.json {circuit_id!r}"
+    if not isinstance(layouts, list) or not layouts:
+        problems.append(f"{where}: layouts must be a non-empty list")
+        return
+    spans = []
+    for index, layout in enumerate(layouts):
+        at = f"{where} layout {index + 1}"
+        if not isinstance(layout, dict):
+            problems.append(f"{at}: isn't an object")
+            continue
+        if not isinstance(layout.get("length"), str) or not re.match(r"^\d+\.\d{3} km$", layout["length"]):
+            problems.append(f"{at}: length must be like '5.891 km'")
+        # Left out when no source gives a count (Pescara), so the app shows a dash.
+        if "corners" in layout and not isinstance(layout["corners"], int):
+            problems.append(f"{at}: corners, when given, must be a number")
+        name = layout.get("map")
+        if not isinstance(name, str) or not MAP_NAME.match(name):
+            problems.append(f"{at}: map must be a file name such as {circuit_id}-1950")
+        elif not os.path.exists(os.path.join(ASSETS, "circuits", "layouts", f"{name}.webp")):
+            problems.append(f"{at}: assets/circuits/layouts/{name}.webp is missing")
+        records = layout.get("lapRecords", {})
+        if not isinstance(records, dict) or not all(k in ("f1", "f2", "f3") for k in records):
+            problems.append(f"{at}: lapRecords must be keyed f1, f2 or f3")
+        rounds = layout.get("rounds")
+        if rounds is not None:
+            if not isinstance(rounds, list) or not all(isinstance(r, str) and LAYOUT_ROUND.match(r) for r in rounds):
+                problems.append(f"{at}: rounds must be like 'f1/2020/16'")
+            continue
+        start, end = layout.get("from"), layout.get("to")
+        if not isinstance(start, int) or (end is not None and (not isinstance(end, int) or end < start)):
+            problems.append(f"{at}: needs a from year, and a to year no earlier, or rounds")
+            continue
+        spans.append((start, end if end is not None else 9999, index + 1))
+    spans.sort()
+    for (_, end, first), (start, _, second) in zip(spans, spans[1:]):
+        if start <= end:
+            problems.append(f"{where}: layouts {first} and {second} overlap")
+    if spans:
+        latest = layouts[spans[-1][2] - 1]
+        if circuit.get("length") != latest.get("length"):
+            problems.append(f"{where}: length must be the latest layout's, {latest.get('length')!r}")
+
+
+def check_credits(problems):
+    """
+    Checks assets/credits.json (decision 18): who made each photo and drawing
+    the repo didn't, under which licence, and where it came from. Every
+    circuit photo and skyline needs one; maps drawn from OpenStreetMap are
+    covered by its one credit, and a map traced from a drawing needs its own.
+    """
+    path = os.path.join(ASSETS, "credits.json")
+    if not os.path.exists(path):
+        return
+    try:
+        with open(path, encoding="utf-8") as f:
+            credits = json.load(f)
+    except (OSError, ValueError) as error:
+        problems.append(f"assets/credits.json: doesn't parse ({error})")
+        return
+    images = credits.get("images", {})
+    for name, credit in images.items():
+        where = f"assets/credits.json {name!r}"
+        if not os.path.exists(os.path.join(ASSETS, name)):
+            problems.append(f"{where}: no such picture")
+        if not isinstance(credit, dict) or not all(
+            isinstance(credit.get(k), str) and credit[k] for k in ("subject", "author", "licence", "source")
+        ):
+            problems.append(f"{where}: needs subject, author, licence and source")
+    for folder in ("photos", "skylines"):
+        for picture in glob.glob(os.path.join(ASSETS, folder, "*.webp")):
+            name = f"{folder}/{os.path.basename(picture)}"
+            if name not in images and name not in UNCREDITED:
+                problems.append(f"assets/{name}: has no credit in assets/credits.json")
+
 def main():
     """Runs every check and exits with 1 if anything is wrong."""
     problems = []
@@ -149,6 +252,11 @@ def main():
     drivers = loaded.get(os.path.join(DB, "drivers.json"))
     if drivers is not None:
         check_drivers(drivers, driver_ids_in_data(loaded), problems)
+    if isinstance(circuits, dict):
+        for circuit_id, circuit in circuits.items():
+            if isinstance(circuit, dict):
+                check_layouts(circuit_id, circuit, problems)
+    check_credits(problems)
 
     for path, data in loaded.items():
         parts = rel(path).split("/")

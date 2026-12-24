@@ -41,10 +41,36 @@ def extract_laps_from_results(file_path):
     
     return "TBC"
 
-def get_circuit_length(circuit_slug, circuits_data):
-    """Extracts numerical circuit length in km from circuits.json."""
+def layout_for(stats, series, year, round_key):
+    """
+    The circuit's layout for one round (decision 18): a layout naming this
+    round in `rounds` first, else the one whose years include the season.
+    None when the circuit has no layouts, or none for that season.
+    """
+    layouts = stats.get("layouts") or []
+    wanted = f"{series}/{year}/{round_key}"
+    for layout in layouts:
+        if wanted in (layout.get("rounds") or []):
+            return layout
+    for layout in layouts:
+        if "rounds" in layout or not isinstance(layout.get("from"), int):
+            continue
+        end = layout.get("to")
+        if layout["from"] <= year and (end is None or year <= end):
+            return layout
+    return None
+
+
+def get_circuit_length(circuit_slug, circuits_data, series=None, year=None, round_key=None):
+    """
+    Extracts numerical circuit length in km from circuits.json: the length of
+    the layout raced that round when the circuit lists its layouts, else the
+    circuit's own (latest) length.
+    """
     try:
         stats = circuits_data.get(circuit_slug, {})
+        if year is not None:
+            stats = layout_for(stats, series, year, round_key) or stats
         length_val = stats.get("length") or stats.get("length_km") or 0
         match = re.search(r"(\d+\.\d+|\d+)", str(length_val))
         if match:
@@ -223,7 +249,7 @@ def generate_historical_rules(db_path="db"):
                     continue
 
                 circuit_slug = circuit_slug.lower()
-                c_length = get_circuit_length(circuit_slug, circuits_data)
+                c_length = get_circuit_length(circuit_slug, circuits_data, series, race_year, r_key)
 
                 # Compute distance to 3 decimal places
                 if feature_laps != "TBC" and c_length is not None:
