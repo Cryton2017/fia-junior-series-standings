@@ -35,6 +35,7 @@ There is almost no code: one Python script, `generate_season_rules.py`.
 ```
 db/
   circuits.json                     circuit facts, keyed by circuit ID
+  drivers.json                      { drivers: { <driver ID>: { givenName, familyName, otherIds } } }   (decision 16)
   <year>/
     season_rules.json               laps and distances: circuit ID → series → rules
     <series>/                       f1, f2 or f3
@@ -61,7 +62,7 @@ Everything follows Jolpica's (Ergast's) shape, so the app reads every series the
 ### IDs
 - **Circuits:** Jolpica's `circuitId` everywhere: calendars, `circuits.json`, season rules and image names. The app's bundled images use the same IDs.
 - **Teams:** F1 uses Jolpica's `constructorId`. F2 and F3 use the converter's IDs (`campos`, `art_grand_prix`, `invicta`, …), which must match The Pitwall's `TEAM_COLORS`.
-- **Drivers:** F1 uses Jolpica's `driverId` (`norris`, `max_verstappen`). Junior standings use `given-family` slugs (`rafael-camara`); junior results have the same slugs as that season's standings (decision 15). So the same driver has different IDs as they move up (section 5).
+- **Drivers:** F1 uses Jolpica's `driverId` (`norris`, `max_verstappen`). Junior standings use `given-family` slugs (`rafael-camara`); junior results have the same slugs as that season's standings (decision 15). Each driver has **one driver ID for their whole career** (decision 16): Jolpica's for anyone who has raced in F1, the converter's slug otherwise, never changed once given. `drivers.json` lists every driver the data knows by more than one ID, with the others in `otherIds`; any ID not in it is its driver's only one. Files already published keep the IDs they were written with.
 
 ## 4. Rules for changing the data
 - **Keep released app versions working.** Don't rename or move files or folders, and don't remove or rename fields. Add new files and fields alongside the old ones.
@@ -70,7 +71,7 @@ Everything follows Jolpica's (Ergast's) shape, so the app reads every series the
 - Check JSON is valid before committing; one broken file breaks that screen for every user.
 
 ## 5. Known issues
-1. **Driver IDs differ between series** and are missing from junior results (section 3). The Pitwall needs one ID per driver for their whole career (its decision 14).
+1. ~~**Driver IDs differ between series**~~ (decision 16): `drivers.json` gives each driver one ID.
 2. ~~**2025 F2 isn't converted**~~ (decision 14). There are no F2 seasons before 2025, and no F3 seasons before 2026.
 3. **`season_rules.json` is keyed by circuit**, so a season that visits a circuit twice (2020 Bahrain and Silverstone, Austria in 2020 and 2021) can hold only one set of laps for it.
 4. **`circuits.json` covers 30 circuits**, so most historic F1 circuits have no facts.

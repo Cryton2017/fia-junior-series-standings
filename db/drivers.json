@@ -1,0 +1,18 @@
+{
+  "drivers": {
+    "arvid_lindblad": {
+      "givenName": "Arvid",
+      "familyName": "Lindblad",
+      "otherIds": [
+        "arvid-lindblad"
+      ]
+    },
+    "rafael_camara": {
+      "givenName": "Rafael",
+      "familyName": "Câmara",
+      "otherIds": [
+        "rafael-camara"
+      ]
+    }
+  }
+}
