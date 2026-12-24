@@ -98,11 +98,57 @@ def check_calendar(path, calendar, circuits, problems):
             problems.append(f"{where}: circuit {race.get('slug')!r} isn't in circuits.json")
 
 
+def driver_ids_in_data(loaded):
+    """Every driverId in the standings and results files."""
+    found = set()
+    for path, data in loaded.items():
+        parts = rel(path).split("/")
+        if len(parts) < 3 or not isinstance(data, dict):
+            continue
+        rows = data.get("standings") or data.get("results") or []
+        if not isinstance(rows, list):
+            continue
+        for row in rows:
+            driver = row.get("Driver") if isinstance(row, dict) else None
+            if isinstance(driver, dict) and driver.get("driverId"):
+                found.add(driver["driverId"])
+    return found
+
+
+def check_drivers(drivers, in_data, problems):
+    """
+    Checks db/drivers.json (decision 16): each driver's one ID, with a name
+    and the other IDs the data uses for them. No ID may belong to two drivers,
+    and each must appear in the data, which catches a mistyped ID.
+    """
+    owner = {}
+    for driver_id, driver in (drivers.get("drivers") or {}).items():
+        where = f"drivers.json {driver_id!r}"
+        if not isinstance(driver, dict):
+            problems.append(f"{where}: isn't an object")
+            continue
+        if not driver.get("givenName") or not driver.get("familyName"):
+            problems.append(f"{where}: needs givenName and familyName")
+        others = driver.get("otherIds", [])
+        if not isinstance(others, list) or not all(isinstance(o, str) and o for o in others):
+            problems.append(f"{where}: otherIds must be a list of IDs")
+            continue
+        for one in [driver_id, *others]:
+            if one in owner:
+                problems.append(f"{where}: {one!r} also belongs to {owner[one]!r}")
+            owner[one] = driver_id
+            if one not in in_data:
+                problems.append(f"{where}: {one!r} isn't in any standings or results file")
+
+
 def main():
     """Runs every check and exits with 1 if anything is wrong."""
     problems = []
     loaded = load_all(problems)
     circuits = loaded.get(os.path.join(DB, "circuits.json"), {})
+    drivers = loaded.get(os.path.join(DB, "drivers.json"))
+    if drivers is not None:
+        check_drivers(drivers, driver_ids_in_data(loaded), problems)
 
     for path, data in loaded.items():
         parts = rel(path).split("/")
