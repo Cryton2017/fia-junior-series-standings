@@ -34,7 +34,7 @@ There is almost no code: one Python script, `generate_season_rules.py`.
 
 ```
 db/
-  circuits.json                     circuit facts, keyed by circuit ID
+  circuits.json                     circuit facts, keyed by circuit ID, with each layout and its years (decision 18)
   drivers.json                      { drivers: { <driver ID>: { givenName, familyName, otherIds } } }   (decision 16)
   <year>/
     season_rules.json               laps and distances: circuit ID → series → rules
@@ -47,7 +47,12 @@ db/
         feature1.json feature2.json qualifying1.json qualifying2.json   (double-header rounds)
         sprintqualifying.json                                  (F1 sprint rounds from 2023, decisions 10 and 11)
 imports/<year>/<series>/[<round>/]<session>.csv   source CSVs for the converter
-assets/circuits/<circuit ID>.webp, assets/skylines/<circuit ID>.webp
+assets/
+  circuits/<circuit ID>.webp        the circuit's latest layout (white line on transparent)
+  circuits/layouts/<map>.webp       each layout's map, named in circuits.json   (decision 18)
+  skylines/<circuit ID>.webp        the city the race is tied to (the app's Calendar)
+  photos/<circuit ID>.webp          the circuit itself (the app's Race details)   (decision 18)
+  credits.json                      who made each photo and traced map, and its licence   (decision 18)
 generate_season_rules.py
 ```
 
@@ -56,8 +61,10 @@ Everything follows Jolpica's (Ergast's) shape, so the app reads every series the
 - **Calendar:** `round` (string), `slug` (Jolpica's `circuitId`), `name`, `track`, and `sessions`: session key → ISO time in UTC (`fp1`, `fp2`, `fp3`, `practice`, `qualifying`, `sprintqualifying`, `sprint`, `feature`, and for a round with two of a session, `qualifying1`/`qualifying2`, `feature1`/`feature2` and so on, with no space (decision 9); `python check_data.py` rejects any other name). Old seasons with no session times use `T00:00:00Z`. A future round whose timetable isn't published has `"sessions": {}` and `"dates": { "start", "end" }` (local dates, `YYYY-MM-DD`), and gets its session times once they're out (decision 6).
 - **Standings:** `position`, `points`, `wins`, `Driver` (`driverId`, `givenName`, `familyName`), and `Constructors` (a list) for drivers or `Constructor` for teams. F1 files are Jolpica's own records, with extra fields.
 - **Results:** `position`, `Driver` (`driverId`, `givenName`, `familyName`), `Constructor` (`constructorId`, `name`), `Time` (`time`, and `group` / `groupPosition` for split junior qualifying, `"NA"` when not split), `status`. A cancelled session is `{ "results": [], "sessionStatus": "Cancelled" }`.
-- **Circuits:** `country`, `timezone` (IANA, used for the app's Track Time), `length`, `corners`, `firstGP`, `lapRecords` per series. 30 circuits (Istanbul Park added for 2027; it has no images in `assets/` yet).
-- **Season rules:** `featureLaps`, `featureDistance`, `hasSprint`, `sprintLaps` per circuit and series, made by `generate_season_rules.py` from the results and `circuits.json`.
+- **Circuits:** `country`, `timezone` (IANA, used for the app's Track Time), `length`, `corners`, `firstGP`, `lapRecords` per series: the circuit as it is now, or as last raced. 31 entries (Paul Ricard twice, decision 17).
+  - **`layouts`** (decision 18, added gradually): the track as it was in each period, so a season shows the track it raced on. Each is `{ "from": 1950, "to": 1951, "length": "4.649 km", "corners": 8, "lapRecords": { "f1": "…" }, "map": "silverstone-1950" }`; `to` is left out while the layout is in use. A layout used only for certain rounds names them instead of years: `"rounds": ["f1/2020/16"]` (Bahrain's outer loop). The circuit's own `length`, `corners` and `lapRecords` stay those of its latest layout, for app versions that don't read layouts.
+- **Credits** (`assets/credits.json`, decision 18): `{ "mapData": "…", "images": { "skylines/monza.webp": { "subject": "Milan", "author": "…", "licence": "CC BY-SA 4.0", "licenceUrl": "…", "source": "<Commons page>", "changes": "cropped and resized" } } }`. `mapData` credits OpenStreetMap for the maps drawn from it.
+- **Season rules:** `featureLaps`, `featureDistance`, `hasSprint`, `sprintLaps` per circuit and series, made by `generate_season_rules.py` from the results and `circuits.json` (distances from the layout raced that round, decision 18).
 
 ### IDs
 - **Circuits:** Jolpica's `circuitId` everywhere: calendars, `circuits.json`, season rules and image names. The app's bundled images use the same IDs.
@@ -67,7 +74,8 @@ Everything follows Jolpica's (Ergast's) shape, so the app reads every series the
 ## 4. Rules for changing the data
 - **Keep released app versions working.** Don't rename or move files or folders, and don't remove or rename fields. Add new files and fields alongside the old ones.
 - Keep Jolpica's shape. A change to it is a change in all three repositories, and needs the user's agreement first.
-- New circuits need an entry in `circuits.json` (with the IANA time zone) and images named by circuit ID, and the app needs its own images for them too (The Pitwall brief, section 7, issue 5).
+- New circuits need an entry in `circuits.json` (with the IANA time zone and its layouts), a map for each layout, and a credited skyline and photo where one can be had. The app reads them from here; it bundles only its defaults (The Pitwall's decision 30).
+- **Every photo and traced map needs a credit** in `assets/credits.json`: a free licence (CC0, CC BY or CC BY-SA, public domain), its author and the page it came from (decision 18). `check_data.py` rejects a photo or skyline without one.
 - Check JSON is valid before committing; one broken file breaks that screen for every user.
 
 ## 5. Known issues
