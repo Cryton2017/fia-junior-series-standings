@@ -1,6 +1,6 @@
 {
   "kyalami": {
-    "f1": { "featureLaps": 72, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 72, "featureDistance": "306.792 km", "hasSprint": false }
   },
   "interlagos": {
     "f1": { "featureLaps": 71, "featureDistance": "305.939 km", "hasSprint": false },
@@ -8,7 +8,7 @@
     "f3": { "featureLaps": 26, "featureDistance": "112.034 km", "hasSprint": true, "sprintLaps": 21 }
   },
   "donington": {
-    "f1": { "featureLaps": 76, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 76, "featureDistance": "305.520 km", "hasSprint": false }
   },
   "imola": {
     "f1": { "featureLaps": 61, "featureDistance": "299.449 km", "hasSprint": false },
@@ -57,7 +57,7 @@
     "f3": { "featureLaps": 19, "featureDistance": "110.067 km", "hasSprint": true, "sprintLaps": 16 }
   },
   "estoril": {
-    "f1": { "featureLaps": 71, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 71, "featureDistance": "308.779 km", "hasSprint": false }
   },
   "suzuka": {
     "f1": { "featureLaps": 53, "featureDistance": "307.771 km", "hasSprint": false },
@@ -65,6 +65,6 @@
     "f3": { "featureLaps": 19, "featureDistance": "110.333 km", "hasSprint": true, "sprintLaps": 16 }
   },
   "adelaide": {
-    "f1": { "featureLaps": 79, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 79, "featureDistance": "298.620 km", "hasSprint": false }
   }
 }

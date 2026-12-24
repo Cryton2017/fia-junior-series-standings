@@ -1,6 +1,6 @@
 {
   "bremgarten": {
-    "f1": { "featureLaps": 62, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 62, "featureDistance": "451.360 km", "hasSprint": false }
   },
   "indianapolis": {
     "f1": { "featureLaps": 200, "featureDistance": "804.600 km", "hasSprint": false }
@@ -9,7 +9,7 @@
     "f1": { "featureLaps": 36, "featureDistance": "252.144 km", "hasSprint": false }
   },
   "essarts": {
-    "f1": { "featureLaps": 77, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 77, "featureDistance": "392.700 km", "hasSprint": false }
   },
   "silverstone": {
     "f1": { "featureLaps": 85, "featureDistance": "500.735 km", "hasSprint": false }

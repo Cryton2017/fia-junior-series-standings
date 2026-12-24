@@ -9,10 +9,10 @@
     "f1": { "featureLaps": 30, "featureDistance": "210.120 km", "hasSprint": false }
   },
   "reims": {
-    "f1": { "featureLaps": 52, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 52, "featureDistance": "431.704 km", "hasSprint": false }
   },
   "aintree": {
-    "f1": { "featureLaps": 75, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 75, "featureDistance": "362.100 km", "hasSprint": false }
   },
   "nurburgring": {
     "f1": { "featureLaps": 15, "featureDistance": "342.000 km", "hasSprint": false }
@@ -21,6 +21,6 @@
     "f1": { "featureLaps": 43, "featureDistance": "249.099 km", "hasSprint": false }
   },
   "watkins_glen": {
-    "f1": { "featureLaps": 100, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 100, "featureDistance": "378.200 km", "hasSprint": false }
   }
 }

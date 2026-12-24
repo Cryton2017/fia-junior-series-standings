@@ -373,5 +373,455 @@
     "layouts": [
       { "from": 2008, "length": "5.419 km", "corners": 25, "lapRecords": { "f1": "1:38.683 (T. Glock, 2009)" }, "map": "valencia-2008" }
     ]
+  },
+  "bremgarten": {
+    "country": "Switzerland",
+    "timezone": "Europe/Zurich",
+    "length": "7.280 km",
+    "corners": 13,
+    "firstGP": "1950",
+    "lapRecords": { "f1": "2:39.700 (J. M. Fangio, 1954)" },
+    "layouts": [
+      { "from": 1950, "length": "7.280 km", "corners": 13, "lapRecords": { "f1": "2:39.700 (J. M. Fangio, 1954)" }, "map": "bremgarten-1950" }
+    ]
+  },
+  "reims": {
+    "country": "France",
+    "timezone": "Europe/Paris",
+    "length": "8.302 km",
+    "corners": 7,
+    "firstGP": "1950",
+    "lapRecords": { "f1": "2:11.300 (L. Bandini, 1966)" },
+    "layouts": [
+      { "from": 1950, "to": 1951, "length": "7.826 km", "corners": 8, "lapRecords": { "f1": "2:27.800 (J. M. Fangio, 1951)" }, "map": "reims-1950" },
+      { "from": 1953, "to": 1953, "length": "8.372 km", "corners": 7, "lapRecords": {}, "map": "reims-1953" },
+      { "from": 1954, "length": "8.302 km", "corners": 7, "lapRecords": { "f1": "2:11.300 (L. Bandini, 1966)" }, "map": "reims-1954" }
+    ]
+  },
+  "pedralbes": {
+    "country": "Spain",
+    "timezone": "Europe/Madrid",
+    "length": "6.333 km",
+    "corners": 6,
+    "firstGP": "1951",
+    "lapRecords": { "f1": "2:20.400 (A. Ascari, 1954)" },
+    "layouts": [
+      { "from": 1951, "to": 1951, "length": "6.316 km", "corners": 6, "lapRecords": { "f1": "2:16.930 (J. M. Fangio, 1951)" }, "map": "pedralbes-1951" },
+      { "from": 1954, "length": "6.333 km", "corners": 6, "lapRecords": { "f1": "2:20.400 (A. Ascari, 1954)" }, "map": "pedralbes-1951" }
+    ]
+  },
+  "essarts": {
+    "country": "France",
+    "timezone": "Europe/Paris",
+    "length": "6.542 km",
+    "corners": 12,
+    "firstGP": "1952",
+    "lapRecords": { "f1": "2:11.400 (J. Brabham, 1964)" },
+    "layouts": [
+      { "from": 1952, "to": 1952, "length": "5.100 km", "corners": 10, "lapRecords": {}, "map": "essarts-1957" },
+      { "from": 1957, "length": "6.542 km", "corners": 12, "lapRecords": { "f1": "2:11.400 (J. Brabham, 1964)" }, "map": "essarts-1957" }
+    ]
+  },
+  "galvez": {
+    "country": "Argentina",
+    "timezone": "America/Argentina/Buenos_Aires",
+    "length": "4.259 km",
+    "corners": 19,
+    "firstGP": "1953",
+    "lapRecords": { "f1": "1:27.981 (G. Berger, 1997)" },
+    "layouts": [
+      { "from": 1953, "to": 1960, "length": "3.912 km", "corners": 13, "lapRecords": { "f1": "1:36.100 (S. Moss, 1960)" }, "map": "galvez-1953" },
+      { "from": 1972, "to": 1973, "length": "3.353 km", "corners": 14, "lapRecords": {}, "map": "galvez-1972" },
+      { "from": 1974, "to": 1981, "length": "5.968 km", "corners": 16, "lapRecords": { "f1": "1:45.287 (N. Piquet, 1981)" }, "map": "galvez-1974" },
+      { "from": 1995, "length": "4.259 km", "corners": 19, "lapRecords": { "f1": "1:27.981 (G. Berger, 1997)" }, "map": "galvez-1995" }
+    ]
+  },
+  "aintree": {
+    "country": "United Kingdom",
+    "timezone": "Europe/London",
+    "length": "4.828 km",
+    "corners": 8,
+    "firstGP": "1955",
+    "lapRecords": {},
+    "layouts": [
+      { "from": 1955, "length": "4.828 km", "corners": 8, "lapRecords": {}, "map": "aintree-1955" }
+    ]
+  },
+  "pescara": {
+    "country": "Italy",
+    "timezone": "Europe/Rome",
+    "length": "25.801 km",
+    "firstGP": "1957",
+    "lapRecords": { "f1": "9:44.600 (S. Moss, 1957)" },
+    "layouts": [
+      { "from": 1957, "length": "25.801 km", "lapRecords": { "f1": "9:44.600 (S. Moss, 1957)" }, "map": "pescara-1957" }
+    ]
+  },
+  "boavista": {
+    "country": "Portugal",
+    "timezone": "Europe/Lisbon",
+    "length": "7.406 km",
+    "corners": 19,
+    "firstGP": "1958",
+    "lapRecords": { "f1": "2:27.530 (J. Surtees, 1960)" },
+    "layouts": [
+      { "from": 1958, "length": "7.406 km", "corners": 19, "lapRecords": { "f1": "2:27.530 (J. Surtees, 1960)" }, "map": "boavista-1958" }
+    ]
+  },
+  "ain-diab": {
+    "country": "Morocco",
+    "timezone": "Africa/Casablanca",
+    "length": "7.603 km",
+    "corners": 18,
+    "firstGP": "1958",
+    "lapRecords": { "f1": "2:22.500 (S. Moss, 1958)" },
+    "layouts": [
+      { "from": 1958, "length": "7.603 km", "corners": 18, "lapRecords": { "f1": "2:22.500 (S. Moss, 1958)" }, "map": "ain-diab-1958" }
+    ]
+  },
+  "avus": {
+    "country": "Germany",
+    "timezone": "Europe/Berlin",
+    "length": "8.300 km",
+    "corners": 4,
+    "firstGP": "1959",
+    "lapRecords": { "f1": "2:04.500 (T. Brooks, 1959)" },
+    "layouts": [
+      { "from": 1959, "length": "8.300 km", "corners": 4, "lapRecords": { "f1": "2:04.500 (T. Brooks, 1959)" }, "map": "avus-1959" }
+    ]
+  },
+  "monsanto": {
+    "country": "Portugal",
+    "timezone": "Europe/Lisbon",
+    "length": "5.440 km",
+    "firstGP": "1959",
+    "lapRecords": { "f1": "2:05.070 (S. Moss, 1959)" },
+    "layouts": [
+      { "from": 1959, "length": "5.440 km", "lapRecords": { "f1": "2:05.070 (S. Moss, 1959)" }, "map": "monsanto-1959" }
+    ]
+  },
+  "sebring": {
+    "country": "United States",
+    "timezone": "America/New_York",
+    "length": "8.356 km",
+    "corners": 17,
+    "firstGP": "1959",
+    "lapRecords": {},
+    "layouts": [
+      { "from": 1959, "length": "8.356 km", "corners": 17, "lapRecords": {}, "map": "sebring-1959" }
+    ]
+  },
+  "riverside": {
+    "country": "United States",
+    "timezone": "America/Los_Angeles",
+    "length": "5.230 km",
+    "corners": 9,
+    "firstGP": "1960",
+    "lapRecords": {},
+    "layouts": [
+      { "from": 1960, "length": "5.230 km", "corners": 9, "lapRecords": {}, "map": "riverside-1960" }
+    ]
+  },
+  "watkins_glen": {
+    "country": "United States",
+    "timezone": "America/New_York",
+    "length": "5.435 km",
+    "corners": 11,
+    "firstGP": "1961",
+    "lapRecords": { "f1": "1:34.068 (A. Jones, 1980)" },
+    "layouts": [
+      { "from": 1961, "to": 1970, "length": "3.782 km", "corners": 8, "lapRecords": {}, "map": "watkins_glen-1961" },
+      { "from": 1971, "to": 1974, "length": "5.435 km", "corners": 11, "lapRecords": {}, "map": "watkins_glen-1971" },
+      { "from": 1975, "length": "5.435 km", "corners": 11, "lapRecords": { "f1": "1:34.068 (A. Jones, 1980)" }, "map": "watkins_glen-1971" }
+    ]
+  },
+  "george": {
+    "country": "South Africa",
+    "timezone": "Africa/Johannesburg",
+    "length": "3.920 km",
+    "corners": 9,
+    "firstGP": "1962",
+    "lapRecords": {},
+    "layouts": [
+      { "from": 1962, "length": "3.920 km", "corners": 9, "lapRecords": {}, "map": "george-1962" }
+    ]
+  },
+  "brands_hatch": {
+    "country": "United Kingdom",
+    "timezone": "Europe/London",
+    "length": "4.207 km",
+    "corners": 9,
+    "firstGP": "1964",
+    "lapRecords": { "f1": "1:09.593 (N. Mansell, 1986)" },
+    "layouts": [
+      { "from": 1964, "to": 1974, "length": "4.265 km", "corners": 9, "lapRecords": { "f1": "1:21.100 (N. Lauda, 1974)" }, "map": "brands_hatch-1964" },
+      { "from": 1976, "length": "4.207 km", "corners": 9, "lapRecords": { "f1": "1:09.593 (N. Mansell, 1986)" }, "map": "brands_hatch-1976" }
+    ]
+  },
+  "zeltweg": {
+    "country": "Austria",
+    "timezone": "Europe/Vienna",
+    "length": "3.186 km",
+    "corners": 4,
+    "firstGP": "1964",
+    "lapRecords": { "f1": "1:10.560 (D. Gurney, 1964)" },
+    "layouts": [
+      { "from": 1964, "length": "3.186 km", "corners": 4, "lapRecords": { "f1": "1:10.560 (D. Gurney, 1964)" }, "map": "zeltweg-1964" }
+    ]
+  },
+  "charade": {
+    "country": "France",
+    "timezone": "Europe/Paris",
+    "length": "8.055 km",
+    "corners": 48,
+    "firstGP": "1965",
+    "lapRecords": { "f1": "2:53.900 (C. Amon, 1972)" },
+    "layouts": [
+      { "from": 1965, "length": "8.055 km", "corners": 48, "lapRecords": { "f1": "2:53.900 (C. Amon, 1972)" }, "map": "charade-1965" }
+    ]
+  },
+  "kyalami": {
+    "country": "South Africa",
+    "timezone": "Africa/Johannesburg",
+    "length": "4.261 km",
+    "corners": 13,
+    "firstGP": "1967",
+    "lapRecords": { "f1": "1:17.578 (N. Mansell, 1992)" },
+    "layouts": [
+      { "from": 1967, "to": 1967, "length": "4.094 km", "corners": 9, "lapRecords": {}, "map": "kyalami-1967" },
+      { "from": 1968, "to": 1985, "length": "4.104 km", "corners": 9, "lapRecords": { "f1": "1:08.149 (K. Rosberg, 1985)" }, "map": "kyalami-1967" },
+      { "from": 1992, "length": "4.261 km", "corners": 13, "lapRecords": { "f1": "1:17.578 (N. Mansell, 1992)" }, "map": "kyalami-1992" }
+    ]
+  },
+  "lemans": {
+    "country": "France",
+    "timezone": "Europe/Paris",
+    "length": "4.422 km",
+    "corners": 8,
+    "firstGP": "1967",
+    "lapRecords": {},
+    "layouts": [
+      { "from": 1967, "length": "4.422 km", "corners": 8, "lapRecords": {}, "map": "lemans-1967" }
+    ]
+  },
+  "mosport": {
+    "country": "Canada",
+    "timezone": "America/Toronto",
+    "length": "3.957 km",
+    "corners": 10,
+    "firstGP": "1967",
+    "lapRecords": {},
+    "layouts": [
+      { "from": 1967, "length": "3.957 km", "corners": 10, "lapRecords": {}, "map": "mosport-1967" }
+    ]
+  },
+  "jarama": {
+    "country": "Spain",
+    "timezone": "Europe/Madrid",
+    "length": "3.314 km",
+    "corners": 14,
+    "firstGP": "1968",
+    "lapRecords": {},
+    "layouts": [
+      { "from": 1968, "to": 1979, "length": "3.404 km", "corners": 15, "lapRecords": { "f1": "1:16.440 (G. Villeneuve, 1979)" }, "map": "jarama-1968" },
+      { "from": 1981, "length": "3.314 km", "corners": 14, "lapRecords": {}, "map": "jarama-1981" }
+    ]
+  },
+  "tremblant": {
+    "country": "Canada",
+    "timezone": "America/Toronto",
+    "length": "4.265 km",
+    "corners": 15,
+    "firstGP": "1968",
+    "lapRecords": {},
+    "layouts": [
+      { "from": 1968, "length": "4.265 km", "corners": 15, "lapRecords": {}, "map": "tremblant-1968" }
+    ]
+  },
+  "montjuic": {
+    "country": "Spain",
+    "timezone": "Europe/Madrid",
+    "length": "3.791 km",
+    "corners": 12,
+    "firstGP": "1969",
+    "lapRecords": { "f1": "1:23.800 (R. Peterson, 1973)" },
+    "layouts": [
+      { "from": 1969, "length": "3.791 km", "corners": 12, "lapRecords": { "f1": "1:23.800 (R. Peterson, 1973)" }, "map": "montjuic-1969" }
+    ]
+  },
+  "nivelles": {
+    "country": "Belgium",
+    "timezone": "Europe/Brussels",
+    "length": "3.724 km",
+    "corners": 7,
+    "firstGP": "1972",
+    "lapRecords": { "f1": "1:11.310 (D. Hulme, 1974)" },
+    "layouts": [
+      { "from": 1972, "length": "3.724 km", "corners": 7, "lapRecords": { "f1": "1:11.310 (D. Hulme, 1974)" }, "map": "nivelles-1972" }
+    ]
+  },
+  "zolder": {
+    "country": "Belgium",
+    "timezone": "Europe/Brussels",
+    "length": "4.262 km",
+    "corners": 15,
+    "firstGP": "1973",
+    "lapRecords": { "f1": "1:19.294 (R. Arnoux, 1984)" },
+    "layouts": [
+      { "from": 1973, "to": 1973, "length": "4.220 km", "corners": 14, "lapRecords": {}, "map": "zolder-1973" },
+      { "from": 1975, "length": "4.262 km", "corners": 15, "lapRecords": { "f1": "1:19.294 (R. Arnoux, 1984)" }, "map": "zolder-1975" }
+    ]
+  },
+  "anderstorp": {
+    "country": "Sweden",
+    "timezone": "Europe/Stockholm",
+    "length": "4.031 km",
+    "corners": 8,
+    "firstGP": "1973",
+    "lapRecords": { "f1": "1:24.836 (N. Lauda, 1978)" },
+    "layouts": [
+      { "from": 1973, "to": 1974, "length": "4.025 km", "corners": 8, "lapRecords": { "f1": "1:26.146 (D. Hulme, 1973)" }, "map": "anderstorp-1973" },
+      { "from": 1975, "to": 1977, "length": "4.018 km", "corners": 8, "lapRecords": { "f1": "1:27.607 (M. Andretti, 1977)" }, "map": "anderstorp-1973" },
+      { "from": 1978, "length": "4.031 km", "corners": 8, "lapRecords": { "f1": "1:24.836 (N. Lauda, 1978)" }, "map": "anderstorp-1978" }
+    ]
+  },
+  "dijon": {
+    "country": "France",
+    "timezone": "Europe/Paris",
+    "length": "3.801 km",
+    "corners": 12,
+    "firstGP": "1974",
+    "lapRecords": {},
+    "layouts": [
+      { "from": 1974, "to": 1974, "length": "3.289 km", "corners": 8, "lapRecords": { "f1": "1:00.000 (J. Scheckter, 1974)" }, "map": "dijon-1974" },
+      { "from": 1977, "length": "3.801 km", "corners": 12, "lapRecords": {}, "map": "dijon-1977" }
+    ]
+  },
+  "long_beach": {
+    "country": "United States",
+    "timezone": "America/Los_Angeles",
+    "length": "3.275 km",
+    "corners": 18,
+    "firstGP": "1976",
+    "lapRecords": { "f1": "1:28.330 (N. Lauda, 1983)" },
+    "layouts": [
+      { "from": 1976, "to": 1981, "length": "3.251 km", "corners": 13, "lapRecords": { "f1": "1:19.830 (N. Piquet, 1980)" }, "map": "long_beach-1976" },
+      { "from": 1982, "to": 1982, "length": "3.428 km", "corners": 14, "lapRecords": { "f1": "1:30.831 (N. Lauda, 1982)" }, "map": "long_beach-1983" },
+      { "from": 1983, "length": "3.275 km", "corners": 18, "lapRecords": { "f1": "1:28.330 (N. Lauda, 1983)" }, "map": "long_beach-1983" }
+    ]
+  },
+  "jacarepagua": {
+    "country": "Brazil",
+    "timezone": "America/Sao_Paulo",
+    "length": "5.031 km",
+    "corners": 11,
+    "firstGP": "1978",
+    "lapRecords": { "f1": "1:32.507 (R. Patrese, 1989)" },
+    "layouts": [
+      { "from": 1978, "length": "5.031 km", "corners": 11, "lapRecords": { "f1": "1:32.507 (R. Patrese, 1989)" }, "map": "jacarepagua-1978" }
+    ]
+  },
+  "las_vegas": {
+    "country": "United States",
+    "timezone": "America/Los_Angeles",
+    "length": "3.650 km",
+    "corners": 14,
+    "firstGP": "1981",
+    "lapRecords": { "f1": "1:19.639 (M. Alboreto, 1982)" },
+    "layouts": [
+      { "from": 1981, "length": "3.650 km", "corners": 14, "lapRecords": { "f1": "1:19.639 (M. Alboreto, 1982)" }, "map": "las_vegas-1981" }
+    ]
+  },
+  "detroit": {
+    "country": "United States",
+    "timezone": "America/Detroit",
+    "length": "4.023 km",
+    "corners": 22,
+    "firstGP": "1982",
+    "lapRecords": { "f1": "1:40.464 (A. Senna, 1987)" },
+    "layouts": [
+      { "from": 1982, "to": 1982, "length": "4.168 km", "corners": 24, "lapRecords": { "f1": "1:50.438 (A. Prost, 1982)" }, "map": "detroit-1982" },
+      { "from": 1983, "length": "4.023 km", "corners": 22, "lapRecords": { "f1": "1:40.464 (A. Senna, 1987)" }, "map": "detroit-1983" }
+    ]
+  },
+  "dallas": {
+    "country": "United States",
+    "timezone": "America/Chicago",
+    "length": "3.901 km",
+    "corners": 23,
+    "firstGP": "1984",
+    "lapRecords": { "f1": "1:45.353 (N. Lauda, 1984)" },
+    "layouts": [
+      { "from": 1984, "length": "3.901 km", "corners": 23, "lapRecords": { "f1": "1:45.353 (N. Lauda, 1984)" }, "map": "dallas-1984" }
+    ]
+  },
+  "estoril": {
+    "country": "Portugal",
+    "timezone": "Europe/Lisbon",
+    "length": "4.360 km",
+    "corners": 13,
+    "firstGP": "1984",
+    "lapRecords": { "f1": "1:22.446 (D. Coulthard, 1994)" },
+    "layouts": [
+      { "from": 1984, "to": 1993, "length": "4.349 km", "corners": 11, "lapRecords": { "f1": "1:14.859 (D. Hill, 1993)" }, "map": "estoril-1984" },
+      { "from": 1994, "length": "4.360 km", "corners": 13, "lapRecords": { "f1": "1:22.446 (D. Coulthard, 1994)" }, "map": "estoril-1994" }
+    ]
+  },
+  "adelaide": {
+    "country": "Australia",
+    "timezone": "Australia/Adelaide",
+    "length": "3.780 km",
+    "corners": 16,
+    "firstGP": "1985",
+    "lapRecords": { "f1": "1:15.381 (D. Hill, 1993)" },
+    "layouts": [
+      { "from": 1985, "length": "3.780 km", "corners": 16, "lapRecords": { "f1": "1:15.381 (D. Hill, 1993)" }, "map": "adelaide-1985" }
+    ]
+  },
+  "jerez": {
+    "country": "Spain",
+    "timezone": "Europe/Madrid",
+    "length": "4.428 km",
+    "corners": 15,
+    "firstGP": "1986",
+    "lapRecords": { "f1": "1:23.135 (H. H. Frentzen, 1997)" },
+    "layouts": [
+      { "from": 1986, "to": 1990, "length": "4.218 km", "corners": 16, "lapRecords": { "f1": "1:24.513 (R. Patrese, 1990)" }, "map": "jerez-1986" },
+      { "from": 1994, "length": "4.428 km", "corners": 15, "lapRecords": { "f1": "1:23.135 (H. H. Frentzen, 1997)" }, "map": "jerez-1994" }
+    ]
+  },
+  "phoenix": {
+    "country": "United States",
+    "timezone": "America/Phoenix",
+    "length": "3.721 km",
+    "corners": 15,
+    "firstGP": "1989",
+    "lapRecords": { "f1": "1:21.434 (A. Senna, 1991)" },
+    "layouts": [
+      { "from": 1989, "to": 1990, "length": "3.800 km", "corners": 15, "lapRecords": { "f1": "1:31.050 (G. Berger, 1990)" }, "map": "phoenix-1989" },
+      { "from": 1991, "length": "3.721 km", "corners": 15, "lapRecords": { "f1": "1:21.434 (A. Senna, 1991)" }, "map": "phoenix-1991" }
+    ]
+  },
+  "donington": {
+    "country": "United Kingdom",
+    "timezone": "Europe/London",
+    "length": "4.020 km",
+    "corners": 12,
+    "firstGP": "1993",
+    "lapRecords": {},
+    "layouts": [
+      { "from": 1993, "length": "4.020 km", "corners": 12, "lapRecords": {}, "map": "donington-1993" }
+    ]
+  },
+  "okayama": {
+    "country": "Japan",
+    "timezone": "Asia/Tokyo",
+    "length": "3.703 km",
+    "corners": 13,
+    "firstGP": "1994",
+    "lapRecords": { "f1": "1:14.023 (M. Schumacher, 1994)" },
+    "layouts": [
+      { "from": 1994, "length": "3.703 km", "corners": 13, "lapRecords": { "f1": "1:14.023 (M. Schumacher, 1994)" }, "map": "okayama-1994" }
+    ]
   }
 }

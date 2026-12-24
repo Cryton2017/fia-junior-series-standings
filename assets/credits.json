@@ -1,6 +1,150 @@
 {
   "mapData": "Circuit maps drawn from OpenStreetMap data, © OpenStreetMap contributors (ODbL), except those credited below",
   "images": {
+    "circuits/layouts/adelaide-1985.webp": {
+      "subject": "Adelaide Street Circuit",
+      "author": "Will Pittenger",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Adelaide_(long_route).svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/ain-diab-1958.webp": {
+      "subject": "Ain-Diab Circuit",
+      "author": "Will Pittenger",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ain-Diab.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/aintree-1955.webp": {
+      "subject": "Aintree Motor Racing Circuit",
+      "author": "Ch1902",
+      "licence": "Public domain",
+      "licenceUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_Aintree.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/anderstorp-1973.webp": {
+      "subject": "Scandinavian Raceway, 1968–1974 layout",
+      "author": "User:Cherkash",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Scandinavian_Raceway_1968%E2%80%931974.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/anderstorp-1978.webp": {
+      "subject": "Scandinavian Raceway, 1978 layout",
+      "author": "User:Cherkash",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Scandinavian_Raceway_1978.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/avus-1959.webp": {
+      "subject": "AVUS",
+      "author": "Rumbin",
+      "licence": "Public domain",
+      "licenceUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_AVUS.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/boavista-1958.webp": {
+      "subject": "Circuito da Boavista, 1958 layout",
+      "author": "Will Pittenger",
+      "licence": "Public domain",
+      "licenceUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Boavista_(Oporto)_1958.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/brands_hatch-1964.webp": {
+      "subject": "Brands Hatch, 1960–1975 layout",
+      "author": "John Chapman",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Brands_Hatch_1960-1975.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/brands_hatch-1976.webp": {
+      "subject": "Brands Hatch, 1976–1987 layout",
+      "author": "John Chapman",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Brands_Hatch_1976-1987.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/bremgarten-1950.webp": {
+      "subject": "Circuit Bremgarten",
+      "author": "Lispir",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_Bremgarten.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/charade-1965.webp": {
+      "subject": "Charade Circuit",
+      "author": "Franck rive",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_Charade_1958_1988.png",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/dallas-1984.webp": {
+      "subject": "Fair Park, 1984 layout",
+      "author": "Xander89",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_Fair_Park_Dallas.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/detroit-1982.webp": {
+      "subject": "Detroit Street Circuit, 1982 layout",
+      "author": "Will Pittenger",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Downtown_Detroit_Street_Circuit_(1982).svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/detroit-1983.webp": {
+      "subject": "Detroit Street Circuit, 1983–1988 layout",
+      "author": "Will Pittenger",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Downtown_Detroit_Street_Circuit.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/dijon-1974.webp": {
+      "subject": "Dijon-Prenois, 1972 layout",
+      "author": "Pitlane02",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_de_Dijon-Prenois-1972.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/essarts-1957.webp": {
+      "subject": "Rouen-Les-Essarts",
+      "author": "Will Pittenger",
+      "licence": "Public domain",
+      "licenceUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Rouen-Les-Essarts.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/estoril-1984.webp": {
+      "subject": "Estoril, 1972 to 1993",
+      "author": "Ilmar Fernandes de Souza Junior",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuito_de_Estoril_1972-1993.png",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/estoril-1994.webp": {
+      "subject": "Estoril, 1994 to 1999",
+      "author": "Ilmar Fernandes de Souza Junior",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_de_Estoril_1994-1999.png",
+      "changes": "Track line traced and redrawn"
+    },
     "circuits/layouts/fuji-1976.webp": {
       "subject": "Fuji Speedway, 1976–1977 layout",
       "author": "Xander89",
@@ -9,12 +153,156 @@
       "source": "https://commons.wikimedia.org/wiki/File:Fuji-Historical-1976-1977.svg",
       "changes": "Track line traced and redrawn"
     },
+    "circuits/layouts/galvez-1953.webp": {
+      "subject": "Autódromo Gálvez, circuit No. 2",
+      "author": "Gustavo Girardelli",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_Oscar_y_Juan_G%C3%A1lvez_Circuito_N%C2%B0_2_(-)_(Hist%C3%B3rico).svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/galvez-1972.webp": {
+      "subject": "Autódromo Gálvez, circuit No. 9",
+      "author": "Gustavo Girardelli",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_Oscar_y_Juan_G%C3%A1lvez_Circuito_N%C2%B0_9.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/galvez-1974.webp": {
+      "subject": "Autódromo Gálvez, circuit No. 15",
+      "author": "Gustavo Girardelli",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_Oscar_y_Juan_G%C3%A1lvez_Circuito_N%C2%B0_15.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/galvez-1995.webp": {
+      "subject": "Autódromo Gálvez, circuit No. 6 with the Senna S",
+      "author": "Gustavo Girardelli",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_Oscar_y_Juan_G%C3%A1lvez_Circuito_N%C2%B0_6_por_Senna.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/george-1962.webp": {
+      "subject": "Prince George Circuit",
+      "author": "Will Pittenger",
+      "licence": "Public domain",
+      "licenceUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Prince_George_Circuit.svg",
+      "changes": "Track line traced and redrawn"
+    },
     "circuits/layouts/hockenheimring-1970.webp": {
       "subject": "Hockenheimring, 1970 layout",
       "author": "Pitlane02",
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Circuit_Hockenheimring-1970.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/jacarepagua-1978.webp": {
+      "subject": "Jacarepaguá circuit",
+      "author": "Will Pittenger",
+      "licence": "Public domain",
+      "licenceUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Jacarepagu%C3%A1.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/jarama-1968.webp": {
+      "subject": "Circuito del Jarama",
+      "author": "Will Pittenger",
+      "licence": "Public domain",
+      "licenceUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuito_Permanente_del_Jarama.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/jarama-1981.webp": {
+      "subject": "Circuito del Jarama, 1980 layout",
+      "author": "AlexJ",
+      "licence": "Public domain",
+      "licenceUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuito_Permanente_del_Jarama_1980.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/jerez-1986.webp": {
+      "subject": "Circuito de Jerez, 1985–1992 layout",
+      "author": "F l a n k e r",
+      "licence": "Public domain",
+      "licenceUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuito_de_Jerez_(1985-1992).svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/kyalami-1967.webp": {
+      "subject": "Kyalami, 1968 layout",
+      "author": "Alexander Jones",
+      "licence": "Public domain",
+      "licenceUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Kyalami_1968layout.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/kyalami-1992.webp": {
+      "subject": "Kyalami, 1992",
+      "author": "Dr Enslin",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kyalami_1992_Layout.png",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/las_vegas-1981.webp": {
+      "subject": "Caesars Palace Grand Prix circuit",
+      "author": "Arz",
+      "licence": "Public domain",
+      "licenceUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_Caesars_Palace.png",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/lemans-1967.webp": {
+      "subject": "Bugatti Circuit",
+      "author": "Will Pittenger",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bugatti_Circuit.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/long_beach-1976.webp": {
+      "subject": "Long Beach street circuit, 1978 to 1981",
+      "author": "JPDurzel",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Long_Beach_1978-1981.png",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/long_beach-1983.webp": {
+      "subject": "Long Beach street circuit, 1983",
+      "author": "Cherkash",
+      "licence": "Public domain",
+      "licenceUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_Long_Beach.png",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/monsanto-1959.webp": {
+      "subject": "Monsanto Park Circuit",
+      "author": "Arz",
+      "licence": "Public domain",
+      "licenceUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_Monsanto.png",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/montjuic-1969.webp": {
+      "subject": "Montjuïc circuit",
+      "author": "Will Pittenger",
+      "licence": "Public domain",
+      "licenceUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Montju%C3%AFc_circuit.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/nivelles-1972.webp": {
+      "subject": "Nivelles-Baulers",
+      "author": "Arz",
+      "licence": "Public domain",
+      "licenceUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_Nivelles-Baulers.png",
       "changes": "Track line traced and redrawn"
     },
     "circuits/layouts/nurburgring-1951.webp": {
@@ -49,6 +337,78 @@
       "source": "https://commons.wikimedia.org/wiki/File:Circuit_N%C3%BCrburgring-1995-GP.svg",
       "changes": "Track line traced and redrawn"
     },
+    "circuits/layouts/pedralbes-1951.webp": {
+      "subject": "Pedralbes Circuit",
+      "author": "Arz",
+      "licence": "Public domain",
+      "licenceUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_Pedralbes.png",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/pescara-1957.webp": {
+      "subject": "Pescara Circuit",
+      "author": "Sayatek",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuito_di_Pescara.png",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/phoenix-1989.webp": {
+      "subject": "Phoenix street circuit, 1989–1990",
+      "author": "Will Pittenger",
+      "licence": "Public domain",
+      "licenceUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Phoenix_Grand_Prix_Route_-_1989,_1990.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/phoenix-1991.webp": {
+      "subject": "Phoenix street circuit, 1991",
+      "author": "Will Pittenger",
+      "licence": "Public domain",
+      "licenceUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Phoenix_Grand_Prix_Route_-_1991.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/reims-1950.webp": {
+      "subject": "Reims-Gueux, 1926–1951 layout",
+      "author": "Phoenix PNX",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Reims-Karta_1926-1951.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/reims-1953.webp": {
+      "subject": "Reims-Gueux, 1953",
+      "author": "© OpenStreetMap contributors, CC-BY-SA 2.0 / MotorOilStains",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit-Reims-1953-(openstreetmap).png",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/reims-1954.webp": {
+      "subject": "Reims-Gueux, 1954 to 1972",
+      "author": "© OpenStreetMap contributors, CC-BY-SA 2.0 / MotorOilStains",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit-Reims-1954-(openstreetmap).png",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/riverside-1960.webp": {
+      "subject": "Riverside International Raceway",
+      "author": "Circuit_Riverside.png : User:Arz derivative work: Completefailure ( talk )",
+      "licence": "Public domain",
+      "licenceUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_Riverside.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/sebring-1959.webp": {
+      "subject": "Sebring, 1952 layout",
+      "author": "Will Pittenger",
+      "licence": "Public domain",
+      "licenceUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Sebring_International_Raceway_-_Historical_(1952).svg",
+      "changes": "Track line traced and redrawn"
+    },
     "circuits/layouts/sochi-2014.webp": {
       "subject": "Sochi Autodrom",
       "author": "Pitlane02",
@@ -65,6 +425,94 @@
       "source": "https://commons.wikimedia.org/wiki/File:Circuit_Valencia_2008.svg",
       "changes": "Track line traced and redrawn"
     },
+    "circuits/layouts/watkins_glen-1961.webp": {
+      "subject": "Watkins Glen, 1960–1970 layout",
+      "author": "Xander89",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Watkins_Glen_International_Track_Map-1960-1970.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/watkins_glen-1971.webp": {
+      "subject": "Watkins Glen, 1971–1980 layout",
+      "author": "Xander89",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Watkins_Glen_International_Track_Map-1970-1980.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/zeltweg-1964.webp": {
+      "subject": "Zeltweg airfield circuit",
+      "author": "Pitlane02",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_Zeltweg.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/zolder-1973.webp": {
+      "subject": "Circuit Zolder, 1973–1974 layout",
+      "author": "Pitlane02",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_Zolder-1973-1974.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/zolder-1975.webp": {
+      "subject": "Circuit Zolder, 1975–1985 layout",
+      "author": "Pitlane02",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_Zolder-1975-1985.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "photos/adelaide.webp": {
+      "subject": "Adelaide Street Circuit",
+      "author": "Yu Chu Chin",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Turns_11_and_12_of_the_Adelaide_Street_Circuit_at_the_2026_Adelaide_Grand_Final_-_01.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/aintree.webp": {
+      "subject": "Aintree Motor Racing Circuit, 1961",
+      "author": "John Goldsmith",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Anchor_Crossing,_British_Grand_Prix,_1961_geograph-2741605-by-John-Goldsmith.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/anderstorp.webp": {
+      "subject": "Scandinavian Raceway, Anderstorp",
+      "author": "Arvid Samuelsson",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2_Rudholm_II.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/avus.webp": {
+      "subject": "AVUS, the banked north curve",
+      "author": "Willy Pragher",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Avus-Rennen-_Sportwagen_in_der_Nordkurve;_n%C3%A4her_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._013994b.jpeg",
+      "changes": "Cropped and resized"
+    },
+    "photos/brands_hatch.webp": {
+      "subject": "Brands Hatch",
+      "author": "TCExplorer",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Brands_Hatch_Indy_circuit_from_above_-_geograph.org.uk_-_7773314.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/bremgarten.webp": {
+      "subject": "Bremgarten Circuit, the old road through the forest",
+      "author": "Travus ( talk )",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tennikurvebremgarp.jpg",
+      "changes": "Cropped and resized"
+    },
     "photos/buddh.webp": {
       "subject": "Buddh International Circuit",
       "author": "Alok09031995",
@@ -73,12 +521,60 @@
       "source": "https://commons.wikimedia.org/wiki/File:Buddh_international_circuit.jpg",
       "changes": "Cropped and resized"
     },
+    "photos/charade.webp": {
+      "subject": "Charade circuit below the Puy de Dôme",
+      "author": "Fabien1309",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_de_Charade_2017-1.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/dallas.webp": {
+      "subject": "Fair Park, Dallas",
+      "author": "Roman Eugeniusz",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dallas.Texas,USA._-_panoramio_(2).jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/dijon.webp": {
+      "subject": "Dijon-Prenois",
+      "author": "No machine-readable author provided. NSX-Racer assumed (based on copyright claims)",
+      "licence": "CC BY 2.5",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Dijon-Prenois1.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/donington.webp": {
+      "subject": "Donington Park",
+      "author": "Steve Fareham",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fun_car_race_picnic_time_at_Donington_-_geograph.org.uk_-_4626644.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/estoril.webp": {
+      "subject": "Autódromo do Estoril, the pits",
+      "author": "Diogo Duarte from Portugal",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:6HorasEstorilLemansCup_DBD_033_copy_(6221310276).jpg",
+      "changes": "Cropped and resized"
+    },
     "photos/fuji.webp": {
       "subject": "Fuji Speedway",
       "author": "Morio",
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Fuji_Speedway_Dunlop_2023.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/galvez.webp": {
+      "subject": "Autódromo Oscar y Juan Gálvez, the entrance",
+      "author": "Banfield",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Autodromo_Buenos_Aires.jpg",
       "changes": "Cropped and resized"
     },
     "photos/hockenheimring.webp": {
@@ -105,12 +601,76 @@
       "source": "https://commons.wikimedia.org/wiki/File:Istanbul_Park_aerial.jpg",
       "changes": "Cropped and resized"
     },
+    "photos/jacarepagua.webp": {
+      "subject": "Jacarepaguá circuit",
+      "author": "Alex Carvalho from Rio de Janeiro, Brasil",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Moto_1000_GP_(6366273003).jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/jarama.webp": {
+      "subject": "Jarama from the air",
+      "author": "CARLOS TEIXIDOR CADENAS",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuito_de_Madrid_Jarama_-_RACE,_o_%22Circuito_del_Jarama%22._Comunidad_de_Madrid._Espa%C3%B1a,_Spain.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/jerez.webp": {
+      "subject": "Circuito de Jerez",
+      "author": "El Pantera",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuito_Jerez_-_20170528_140446.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/kyalami.webp": {
+      "subject": "Kyalami from the air",
+      "author": "Ossewa",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kyalami_air.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/lemans.webp": {
+      "subject": "Le Mans, the pit straight the Bugatti Circuit shares with the 24-hour circuit",
+      "author": "Mike Roberts from London, United Kingdom",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Le_Mans_2007_-_Dunlop_Curve.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/long_beach.webp": {
+      "subject": "The Long Beach street circuit by the harbour",
+      "author": "jennifer chong from long beach, usa",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Grand_Prix_of_Long_Beach_2009.jpg",
+      "changes": "Cropped and resized"
+    },
     "photos/magny_cours.webp": {
       "subject": "Circuit de Nevers Magny-Cours",
       "author": "TwoWings",
       "licence": "Public domain",
       "licenceUrl": "",
       "source": "https://commons.wikimedia.org/wiki/File:Magny-Cours_(morning_before_the_race).JPG",
+      "changes": "Cropped and resized"
+    },
+    "photos/montjuic.webp": {
+      "subject": "Racing on the Montjuïc circuit",
+      "author": "TintaBCN",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:1973-III_Trofeo_escuderias_catalanas-Montjuich.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/mosport.webp": {
+      "subject": "Mosport Park",
+      "author": "TorontoGuy79",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Moss_Corner_Turn_5a_and_5b_at_Canadian_Tire_Motorsport_Park.jpg",
       "changes": "Cropped and resized"
     },
     "photos/mugello.webp": {
@@ -137,12 +697,28 @@
       "source": "https://commons.wikimedia.org/wiki/File:12_Horas_de_Portim%C3%A3o_-_2016_(27346518800).jpg",
       "changes": "Cropped and resized"
     },
+    "photos/reims.webp": {
+      "subject": "Reims-Gueux, the old pits and timing tower",
+      "author": "Paul.schrepfer",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2019-01-24_-_Circuit_de_Reims-Gueux_-_005.jpg",
+      "changes": "Cropped and resized"
+    },
     "photos/ricard.webp": {
       "subject": "Circuit Paul Ricard",
       "author": "Rémih",
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Circuit_Paul-Ricard_@_Pic_de_Bertagne_01.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/sebring.webp": {
+      "subject": "Sebring International Raceway, the pit building",
+      "author": "Chuck Schultz from Anniston, AL, USA, upload by Herrick",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sebring_sunrise_448813409.jpg",
       "changes": "Cropped and resized"
     },
     "photos/sochi.webp": {
@@ -153,12 +729,108 @@
       "source": "https://commons.wikimedia.org/wiki/File:Sochi_adler_aerial_view_2018_21.jpg",
       "changes": "Cropped and resized"
     },
+    "photos/tremblant.webp": {
+      "subject": "Circuit Mont-Tremblant",
+      "author": "John Chapman User:Pyrope",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mont-Tremblant_Control_Tower.JPG",
+      "changes": "Cropped and resized"
+    },
     "photos/valencia.webp": {
       "subject": "Valencia Street Circuit",
       "author": "Nestor Correa Mayo",
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Bridge_Valencia_Street_Circuit.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/watkins_glen.webp": {
+      "subject": "Watkins Glen International",
+      "author": "SmackJam",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Carneiro_Fassnacht_WGI22.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/zeltweg.webp": {
+      "subject": "Zeltweg airfield",
+      "author": "Iswoar",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Zeltweg_Airfield_Fliegerhorst_Hinterstoisser_04.jpg",
+      "changes": "Cropped and resized"
+    },
+    "photos/zolder.webp": {
+      "subject": "Circuit Zolder",
+      "author": "Paul Hermans",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_Zolder_6-11-2008_16-29-31.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/adelaide.webp": {
+      "subject": "Adelaide",
+      "author": "Jamiec1962",
+      "licence": "Public domain",
+      "licenceUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Adelaideskyline2008.JPG",
+      "changes": "Cropped and resized"
+    },
+    "skylines/ain-diab.webp": {
+      "subject": "Casablanca",
+      "author": "Azizonn",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Casablanca_old_m%C3%A9dina_22.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/aintree.webp": {
+      "subject": "Liverpool",
+      "author": "kitmasterbloke",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Liverpool_Cathedrals_and_Albert_Dock_warehouse_from_the_air.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/anderstorp.webp": {
+      "subject": "Jönköping",
+      "author": "Moralist",
+      "licence": "Public domain",
+      "licenceUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:J%C3%B6nk%C3%B6ping,_view.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/avus.webp": {
+      "subject": "Berlin",
+      "author": "Miriam Guterland",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Berlin_Mitte_Westblick_Neubau_HF.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/boavista.webp": {
+      "subject": "Porto",
+      "author": "Asthorone",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Porto_Faro.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/brands_hatch.webp": {
+      "subject": "London",
+      "author": "Rev Stan",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:BlurryLondonSkyline.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/bremgarten.webp": {
+      "subject": "Bern",
+      "author": "Mike Lehmann, Mike Switzerland ( talk ) 08:05, 15 July 2010 (UTC)",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:AltstadtBernJul10.jpg",
       "changes": "Cropped and resized"
     },
     "skylines/buddh.webp": {
@@ -169,12 +841,68 @@
       "source": "https://commons.wikimedia.org/wiki/File:Skyline_at_Rajiv_Chowk.JPG",
       "changes": "Cropped and resized"
     },
+    "skylines/charade.webp": {
+      "subject": "Clermont-Ferrand",
+      "author": "Fabien1309",
+      "licence": "CC BY-SA 2.0 fr",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Clermont_vu_de_Montjuzet.JPG",
+      "changes": "Cropped and resized"
+    },
+    "skylines/detroit.webp": {
+      "subject": "Detroit",
+      "author": "Mikerussell",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:WindsorDetroitfromDetroitRiver.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/dijon.webp": {
+      "subject": "Dijon",
+      "author": "Twibo2",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Toits-dijonnais.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/donington.webp": {
+      "subject": "Nottingham",
+      "author": "Vladimir Korolkov",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nottingham_at_sunset.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/essarts.webp": {
+      "subject": "Rouen",
+      "author": "Herbert Frank from Wien (Vienna), AT",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Rouen_(37903223574).jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/estoril.webp": {
+      "subject": "Lisbon",
+      "author": "Donald Judge from England",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:16.4.14_Lisbon_52_(13906158212).jpg",
+      "changes": "Cropped and resized"
+    },
     "skylines/fuji.webp": {
       "subject": "Shizuoka",
       "author": "Akahito Yamabe",
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Higashi-Shizuoka_Panorama_04.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/galvez.webp": {
+      "subject": "Buenos Aires",
+      "author": "Moemoemoe",
+      "licence": "CC0",
+      "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Buenos_Aires_Wasser.jpg",
       "changes": "Cropped and resized"
     },
     "skylines/hockenheimring.webp": {
@@ -201,12 +929,92 @@
       "source": "https://commons.wikimedia.org/wiki/File:Istanbul_Skyline.jpg",
       "changes": "Cropped and resized"
     },
+    "skylines/jacarepagua.webp": {
+      "subject": "Rio de Janeiro",
+      "author": "Rosino",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:-i---i-_(6106484451).jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/jarama.webp": {
+      "subject": "Madrid",
+      "author": "Juan Fernando Montoya",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Norte_de_Madrid_desde_Edificio_Espa%C3%B1a_(cropped).jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/jerez.webp": {
+      "subject": "Jerez de la Frontera",
+      "author": "Annie and Andrew",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:(Jerez_de_la_Frontera)_DSC_0560_(6271831479)_(cropped).jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/kyalami.webp": {
+      "subject": "Johannesburg",
+      "author": "Andres de Wet",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Joburg_panorama.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/las_vegas.webp": {
+      "subject": "Las Vegas",
+      "author": "Rmvisuals",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:DowntownLasVegas.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/lemans.webp": {
+      "subject": "Le Mans",
+      "author": "Trowa Barton",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Le_Mans_vue_Cath%C3%A9drale.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/long_beach.webp": {
+      "subject": "Long Beach",
+      "author": "Darkest tree",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:East_Village_Long_Beach_California.JPG",
+      "changes": "Cropped and resized"
+    },
     "skylines/magny_cours.webp": {
       "subject": "Nevers",
       "author": "Florian Pépellin",
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Vue_de_Nevers_depuis_le_pont_ferrovaire_en_soir%C3%A9e_(juin_2023).JPG",
+      "changes": "Cropped and resized"
+    },
+    "skylines/monsanto.webp": {
+      "subject": "Lisbon",
+      "author": "Donald Judge from England",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:16.4.14_Lisbon_52_(13906158212).jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/montjuic.webp": {
+      "subject": "Barcelona",
+      "author": "Elemaki",
+      "licence": "CC BY 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Torre_AgBar_y_Sagrada_Familia.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/mosport.webp": {
+      "subject": "Toronto",
+      "author": "Robert Taylor from Stirling, Canada",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:1987_Toronto_skyline.jpg",
       "changes": "Cropped and resized"
     },
     "skylines/mugello.webp": {
@@ -217,12 +1025,52 @@
       "source": "https://commons.wikimedia.org/wiki/File:Cityscape_of_Florence_05.jpg",
       "changes": "Cropped and resized"
     },
+    "skylines/nivelles.webp": {
+      "subject": "Nivelles",
+      "author": "Ligne11",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nivelles2011.JPG",
+      "changes": "Cropped and resized"
+    },
     "skylines/nurburgring.webp": {
       "subject": "Cologne",
       "author": "Eckhard Henkel",
       "licence": "CC BY-SA 3.0 de",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:2013-08-10_06-51-19_Ballonfahrt_%C3%BCber_K%C3%B6ln_EH_0528.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/okayama.webp": {
+      "subject": "Okayama",
+      "author": "pikotyan",
+      "licence": "CC BY 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B2%A1%E5%B1%B1%E5%B8%82%E4%B8%8A%E7%A9%BA_-_panoramio.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/pedralbes.webp": {
+      "subject": "Barcelona",
+      "author": "Elemaki",
+      "licence": "CC BY 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Torre_AgBar_y_Sagrada_Familia.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/pescara.webp": {
+      "subject": "Pescara",
+      "author": "Ra Boe",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Francavilla_al_Mare_15_(RaBoe).jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/phoenix.webp": {
+      "subject": "Phoenix",
+      "author": "Melikamp",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Phoenix_AZ_Downtown_from_airplane_(cropped).jpg",
       "changes": "Cropped and resized"
     },
     "skylines/portimao.webp": {
@@ -233,12 +1081,28 @@
       "source": "https://commons.wikimedia.org/wiki/File:PORTIMAO_COSTA_MARINA_VISTAS_-_panoramio_-_Concepcion_AMAT_ORTA%E2%80%A6_(6).jpg",
       "changes": "Cropped and resized"
     },
+    "skylines/reims.webp": {
+      "subject": "Reims, with the cathedral at dusk",
+      "author": "Camille Morin",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mobeye-%C3%89t%C3%A9DesVilles-Reims-436.jpg",
+      "changes": "Cropped and resized"
+    },
     "skylines/ricard.webp": {
       "subject": "Marseille",
       "author": "Chensiyuan",
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:1_marseille_vieux_port_pano.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/riverside.webp": {
+      "subject": "Riverside",
+      "author": "Z3lvs",
+      "licence": "CC0",
+      "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Downtown_Riverside_skyline_from_Mount_Rubidoux,_California.jpg",
       "changes": "Cropped and resized"
     },
     "skylines/sochi.webp": {
@@ -257,12 +1121,36 @@
       "source": "https://commons.wikimedia.org/wiki/File:Museo_de_las_Ciencias_y_Palau_de_les_Arts.JPG",
       "changes": "Cropped and resized"
     },
+    "skylines/watkins_glen.webp": {
+      "subject": "Watkins Glen and Seneca Lake at night",
+      "author": "David Zhang",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Seneca_Lake_-_New_York_-_US_-_May_2016.jpg",
+      "changes": "Cropped and resized"
+    },
     "skylines/yeongam.webp": {
       "subject": "Mokpo",
       "author": "Piotrus",
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_Mokpo_20130428_112550.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/zeltweg.webp": {
+      "subject": "Graz",
+      "author": "Anna Saini",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:GRAZ,_Bild_2.jpg",
+      "changes": "Cropped and resized"
+    },
+    "skylines/zolder.webp": {
+      "subject": "Hasselt from the air",
+      "author": "Lieven Smits",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hasselt_station_aerial.jpg",
       "changes": "Cropped and resized"
     }
   }

@@ -1,6 +1,6 @@
 {
   "kyalami": {
-    "f1": { "featureLaps": 72, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 72, "featureDistance": "306.792 km", "hasSprint": false }
   },
   "rodriguez": {
     "f1": { "featureLaps": 69, "featureDistance": "296.976 km", "hasSprint": false },
@@ -59,7 +59,7 @@
     "f3": { "featureLaps": 19, "featureDistance": "110.067 km", "hasSprint": true, "sprintLaps": 16 }
   },
   "estoril": {
-    "f1": { "featureLaps": 71, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 71, "featureDistance": "308.779 km", "hasSprint": false }
   },
   "suzuka": {
     "f1": { "featureLaps": 53, "featureDistance": "307.771 km", "hasSprint": false },
@@ -67,6 +67,6 @@
     "f3": { "featureLaps": 19, "featureDistance": "110.333 km", "hasSprint": true, "sprintLaps": 16 }
   },
   "adelaide": {
-    "f1": { "featureLaps": 81, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 81, "featureDistance": "306.180 km", "hasSprint": false }
   }
 }

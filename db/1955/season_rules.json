@@ -1,6 +1,6 @@
 {
   "galvez": {
-    "f1": { "featureLaps": 96, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 96, "featureDistance": "375.552 km", "hasSprint": false }
   },
   "monaco": {
     "f1": { "featureLaps": 100, "featureDistance": "333.700 km", "hasSprint": false }
@@ -15,7 +15,7 @@
     "f1": { "featureLaps": 100, "featureDistance": "425.900 km", "hasSprint": false }
   },
   "aintree": {
-    "f1": { "featureLaps": 90, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 90, "featureDistance": "434.520 km", "hasSprint": false }
   },
   "monza": {
     "f1": { "featureLaps": 50, "featureDistance": "289.650 km", "hasSprint": false }

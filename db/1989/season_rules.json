@@ -1,6 +1,6 @@
 {
   "jacarepagua": {
-    "f1": { "featureLaps": 61, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 61, "featureDistance": "306.891 km", "hasSprint": false }
   },
   "imola": {
     "f1": { "featureLaps": 58, "featureDistance": "284.722 km", "hasSprint": false },
@@ -18,7 +18,7 @@
     "f3": { "featureLaps": 26, "featureDistance": "111.904 km", "hasSprint": true, "sprintLaps": 21 }
   },
   "phoenix": {
-    "f1": { "featureLaps": 75, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 75, "featureDistance": "285.000 km", "hasSprint": false }
   },
   "villeneuve": {
     "f1": { "featureLaps": 69, "featureDistance": "300.909 km", "hasSprint": false },
@@ -52,10 +52,10 @@
     "f3": { "featureLaps": 19, "featureDistance": "110.067 km", "hasSprint": true, "sprintLaps": 16 }
   },
   "estoril": {
-    "f1": { "featureLaps": 71, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 71, "featureDistance": "308.779 km", "hasSprint": false }
   },
   "jerez": {
-    "f1": { "featureLaps": 73, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 73, "featureDistance": "307.914 km", "hasSprint": false }
   },
   "suzuka": {
     "f1": { "featureLaps": 53, "featureDistance": "307.771 km", "hasSprint": false },
@@ -63,6 +63,6 @@
     "f3": { "featureLaps": 19, "featureDistance": "110.333 km", "hasSprint": true, "sprintLaps": 16 }
   },
   "adelaide": {
-    "f1": { "featureLaps": 70, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 70, "featureDistance": "264.600 km", "hasSprint": false }
   }
 }

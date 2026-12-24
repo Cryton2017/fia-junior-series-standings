@@ -1,15 +1,15 @@
 {
   "kyalami": {
-    "f1": { "featureLaps": 79, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 79, "featureDistance": "324.216 km", "hasSprint": false }
   },
   "mosport": {
-    "f1": { "featureLaps": 64, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 64, "featureDistance": "253.248 km", "hasSprint": false }
   },
   "watkins_glen": {
-    "f1": { "featureLaps": 59, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 59, "featureDistance": "320.665 km", "hasSprint": false }
   },
   "montjuic": {
-    "f1": { "featureLaps": 75, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 75, "featureDistance": "284.325 km", "hasSprint": false }
   },
   "monaco": {
     "f1": { "featureLaps": 80, "featureDistance": "266.960 km", "hasSprint": false }

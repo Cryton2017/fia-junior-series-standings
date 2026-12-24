@@ -1,9 +1,9 @@
 {
   "jacarepagua": {
-    "f1": { "featureLaps": 61, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 61, "featureDistance": "306.891 km", "hasSprint": false }
   },
   "estoril": {
-    "f1": { "featureLaps": 67, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 67, "featureDistance": "291.383 km", "hasSprint": false }
   },
   "imola": {
     "f1": { "featureLaps": 60, "featureDistance": "294.540 km", "hasSprint": false },
@@ -21,7 +21,7 @@
     "f3": { "featureLaps": 26, "featureDistance": "113.386 km", "hasSprint": true, "sprintLaps": 21 }
   },
   "detroit": {
-    "f1": { "featureLaps": 63, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 63, "featureDistance": "253.449 km", "hasSprint": false }
   },
   "ricard": {
     "f1": { "featureLaps": 53, "featureDistance": "307.877 km", "hasSprint": false }
@@ -55,12 +55,12 @@
     "f3": { "featureLaps": 16, "featureDistance": "112.064 km", "hasSprint": true, "sprintLaps": 13 }
   },
   "brands_hatch": {
-    "f1": { "featureLaps": 75, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 75, "featureDistance": "315.525 km", "hasSprint": false }
   },
   "kyalami": {
-    "f1": { "featureLaps": 75, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 75, "featureDistance": "307.800 km", "hasSprint": false }
   },
   "adelaide": {
-    "f1": { "featureLaps": 82, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 82, "featureDistance": "309.960 km", "hasSprint": false }
   }
 }

@@ -1,12 +1,12 @@
 {
   "kyalami": {
-    "f1": { "featureLaps": 77, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 77, "featureDistance": "316.008 km", "hasSprint": false }
   },
   "jacarepagua": {
-    "f1": { "featureLaps": 63, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 63, "featureDistance": "316.953 km", "hasSprint": false }
   },
   "long_beach": {
-    "f1": { "featureLaps": 75, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 75, "featureDistance": "257.100 km", "hasSprint": false }
   },
   "imola": {
     "f1": { "featureLaps": 60, "featureDistance": "294.540 km", "hasSprint": false },
@@ -14,7 +14,7 @@
     "f3": { "featureLaps": 23, "featureDistance": "112.907 km", "hasSprint": true, "sprintLaps": 19 }
   },
   "zolder": {
-    "f1": { "featureLaps": 70, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 70, "featureDistance": "298.340 km", "hasSprint": false }
   },
   "monaco": {
     "f1": { "featureLaps": 76, "featureDistance": "253.612 km", "hasSprint": false },
@@ -22,7 +22,7 @@
     "f3": { "featureLaps": 27, "featureDistance": "90.099 km", "hasSprint": true, "sprintLaps": 23 }
   },
   "detroit": {
-    "f1": { "featureLaps": 62, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 62, "featureDistance": "258.416 km", "hasSprint": false }
   },
   "villeneuve": {
     "f1": { "featureLaps": 70, "featureDistance": "305.270 km", "hasSprint": false },
@@ -35,7 +35,7 @@
     "f3": { "featureLaps": 26, "featureDistance": "110.734 km", "hasSprint": true, "sprintLaps": 22 }
   },
   "brands_hatch": {
-    "f1": { "featureLaps": 76, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 76, "featureDistance": "319.732 km", "hasSprint": false }
   },
   "ricard": {
     "f1": { "featureLaps": 54, "featureDistance": "313.686 km", "hasSprint": false }
@@ -49,7 +49,7 @@
     "f3": { "featureLaps": 26, "featureDistance": "112.268 km", "hasSprint": true, "sprintLaps": 21 }
   },
   "dijon": {
-    "f1": { "featureLaps": 80, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 80, "featureDistance": "304.080 km", "hasSprint": false }
   },
   "monza": {
     "f1": { "featureLaps": 52, "featureDistance": "301.236 km", "hasSprint": false },
@@ -57,6 +57,6 @@
     "f3": { "featureLaps": 19, "featureDistance": "110.067 km", "hasSprint": true, "sprintLaps": 16 }
   },
   "las_vegas": {
-    "f1": { "featureLaps": 75, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 75, "featureDistance": "273.750 km", "hasSprint": false }
   }
 }

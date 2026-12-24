@@ -1,12 +1,12 @@
 {
   "jacarepagua": {
-    "f1": { "featureLaps": 61, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 61, "featureDistance": "306.891 km", "hasSprint": false }
   },
   "kyalami": {
-    "f1": { "featureLaps": 75, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 75, "featureDistance": "307.800 km", "hasSprint": false }
   },
   "zolder": {
-    "f1": { "featureLaps": 70, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 70, "featureDistance": "298.340 km", "hasSprint": false }
   },
   "imola": {
     "f1": { "featureLaps": 60, "featureDistance": "294.540 km", "hasSprint": false },
@@ -14,7 +14,7 @@
     "f3": { "featureLaps": 23, "featureDistance": "112.907 km", "hasSprint": true, "sprintLaps": 19 }
   },
   "dijon": {
-    "f1": { "featureLaps": 79, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 79, "featureDistance": "300.279 km", "hasSprint": false }
   },
   "monaco": {
     "f1": { "featureLaps": 31, "featureDistance": "103.447 km", "hasSprint": false },
@@ -27,13 +27,13 @@
     "f3": { "featureLaps": 26, "featureDistance": "113.386 km", "hasSprint": true, "sprintLaps": 21 }
   },
   "detroit": {
-    "f1": { "featureLaps": 63, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 63, "featureDistance": "253.449 km", "hasSprint": false }
   },
   "dallas": {
-    "f1": { "featureLaps": 67, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 67, "featureDistance": "261.367 km", "hasSprint": false }
   },
   "brands_hatch": {
-    "f1": { "featureLaps": 71, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 71, "featureDistance": "298.697 km", "hasSprint": false }
   },
   "hockenheimring": {
     "f1": { "featureLaps": 44, "featureDistance": "299.288 km", "hasSprint": false }
@@ -57,6 +57,6 @@
     "f1": { "featureLaps": 67, "featureDistance": "304.314 km", "hasSprint": false }
   },
   "estoril": {
-    "f1": { "featureLaps": 70, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 70, "featureDistance": "304.430 km", "hasSprint": false }
   }
 }

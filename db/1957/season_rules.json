@@ -1,6 +1,6 @@
 {
   "galvez": {
-    "f1": { "featureLaps": 100, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 100, "featureDistance": "391.200 km", "hasSprint": false }
   },
   "monaco": {
     "f1": { "featureLaps": 105, "featureDistance": "350.385 km", "hasSprint": false }
@@ -9,16 +9,16 @@
     "f1": { "featureLaps": 200, "featureDistance": "804.600 km", "hasSprint": false }
   },
   "essarts": {
-    "f1": { "featureLaps": 77, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 77, "featureDistance": "503.734 km", "hasSprint": false }
   },
   "aintree": {
-    "f1": { "featureLaps": 90, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 90, "featureDistance": "434.520 km", "hasSprint": false }
   },
   "nurburgring": {
     "f1": { "featureLaps": 22, "featureDistance": "501.600 km", "hasSprint": false }
   },
   "pescara": {
-    "f1": { "featureLaps": 18, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 18, "featureDistance": "464.418 km", "hasSprint": false }
   },
   "monza": {
     "f1": { "featureLaps": 87, "featureDistance": "503.991 km", "hasSprint": false }

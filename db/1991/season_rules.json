@@ -1,6 +1,6 @@
 {
   "phoenix": {
-    "f1": { "featureLaps": 81, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 81, "featureDistance": "301.401 km", "hasSprint": false }
   },
   "interlagos": {
     "f1": { "featureLaps": 71, "featureDistance": "305.939 km", "hasSprint": false },
@@ -54,7 +54,7 @@
     "f3": { "featureLaps": 19, "featureDistance": "110.067 km", "hasSprint": true, "sprintLaps": 16 }
   },
   "estoril": {
-    "f1": { "featureLaps": 71, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 71, "featureDistance": "308.779 km", "hasSprint": false }
   },
   "catalunya": {
     "f1": { "featureLaps": 65, "featureDistance": "302.705 km", "hasSprint": false },
@@ -67,6 +67,6 @@
     "f3": { "featureLaps": 19, "featureDistance": "110.333 km", "hasSprint": true, "sprintLaps": 16 }
   },
   "adelaide": {
-    "f1": { "featureLaps": 14, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 14, "featureDistance": "52.920 km", "hasSprint": false }
   }
 }

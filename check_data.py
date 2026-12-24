@@ -18,7 +18,7 @@ problems if any of these is wrong. It never changes a file.
 - Every results file has a known name, with the same rules as sessions.
 - Each circuit's `layouts` (decision 18), when present: each layout has
   years (`from`, and `to` unless still in use) or named `rounds`, a length,
-  corners and a map in `assets/circuits/layouts/`; year ranges don't
+  corners (when known) and a map in `assets/circuits/layouts/`; year ranges don't
   overlap; and the circuit's own length is its latest layout's, which is
   what app versions without layouts show.
 - `assets/credits.json` (decision 18): every credit names a picture that
@@ -188,8 +188,9 @@ def check_layouts(circuit_id, circuit, problems):
             continue
         if not isinstance(layout.get("length"), str) or not re.match(r"^\d+\.\d{3} km$", layout["length"]):
             problems.append(f"{at}: length must be like '5.891 km'")
-        if not isinstance(layout.get("corners"), int):
-            problems.append(f"{at}: corners must be a number")
+        # Left out when no source gives a count (Pescara), so the app shows a dash.
+        if "corners" in layout and not isinstance(layout["corners"], int):
+            problems.append(f"{at}: corners, when given, must be a number")
         name = layout.get("map")
         if not isinstance(name, str) or not MAP_NAME.match(name):
             problems.append(f"{at}: map must be a file name such as {circuit_id}-1950")

@@ -12,21 +12,21 @@
     "f1": { "featureLaps": 32, "featureDistance": "224.128 km", "hasSprint": false }
   },
   "essarts": {
-    "f1": { "featureLaps": 57, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 57, "featureDistance": "372.894 km", "hasSprint": false }
   },
   "brands_hatch": {
-    "f1": { "featureLaps": 80, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 80, "featureDistance": "341.200 km", "hasSprint": false }
   },
   "nurburgring": {
     "f1": { "featureLaps": 15, "featureDistance": "342.000 km", "hasSprint": false }
   },
   "zeltweg": {
-    "f1": { "featureLaps": 105, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 105, "featureDistance": "334.530 km", "hasSprint": false }
   },
   "monza": {
     "f1": { "featureLaps": 78, "featureDistance": "451.854 km", "hasSprint": false }
   },
   "watkins_glen": {
-    "f1": { "featureLaps": 110, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 110, "featureDistance": "416.020 km", "hasSprint": false }
   }
 }

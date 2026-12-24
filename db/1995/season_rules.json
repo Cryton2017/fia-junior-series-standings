@@ -5,7 +5,7 @@
     "f3": { "featureLaps": 26, "featureDistance": "112.034 km", "hasSprint": true, "sprintLaps": 21 }
   },
   "galvez": {
-    "f1": { "featureLaps": 72, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 72, "featureDistance": "306.648 km", "hasSprint": false }
   },
   "imola": {
     "f1": { "featureLaps": 63, "featureDistance": "309.267 km", "hasSprint": false },
@@ -54,13 +54,13 @@
     "f3": { "featureLaps": 19, "featureDistance": "110.067 km", "hasSprint": true, "sprintLaps": 16 }
   },
   "estoril": {
-    "f1": { "featureLaps": 71, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 71, "featureDistance": "309.560 km", "hasSprint": false }
   },
   "nurburgring": {
     "f1": { "featureLaps": 67, "featureDistance": "305.252 km", "hasSprint": false }
   },
   "okayama": {
-    "f1": { "featureLaps": 83, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 83, "featureDistance": "307.349 km", "hasSprint": false }
   },
   "suzuka": {
     "f1": { "featureLaps": 53, "featureDistance": "307.771 km", "hasSprint": false },
@@ -68,6 +68,6 @@
     "f3": { "featureLaps": 19, "featureDistance": "110.333 km", "hasSprint": true, "sprintLaps": 16 }
   },
   "adelaide": {
-    "f1": { "featureLaps": 81, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 81, "featureDistance": "306.180 km", "hasSprint": false }
   }
 }

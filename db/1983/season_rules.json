@@ -1,9 +1,9 @@
 {
   "jacarepagua": {
-    "f1": { "featureLaps": 63, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 63, "featureDistance": "316.953 km", "hasSprint": false }
   },
   "long_beach": {
-    "f1": { "featureLaps": 75, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 75, "featureDistance": "245.625 km", "hasSprint": false }
   },
   "ricard": {
     "f1": { "featureLaps": 54, "featureDistance": "313.686 km", "hasSprint": false }
@@ -24,7 +24,7 @@
     "f3": { "featureLaps": 16, "featureDistance": "112.064 km", "hasSprint": true, "sprintLaps": 13 }
   },
   "detroit": {
-    "f1": { "featureLaps": 60, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 60, "featureDistance": "241.380 km", "hasSprint": false }
   },
   "villeneuve": {
     "f1": { "featureLaps": 70, "featureDistance": "305.270 km", "hasSprint": false },
@@ -55,9 +55,9 @@
     "f3": { "featureLaps": 19, "featureDistance": "110.067 km", "hasSprint": true, "sprintLaps": 16 }
   },
   "brands_hatch": {
-    "f1": { "featureLaps": 76, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 76, "featureDistance": "319.732 km", "hasSprint": false }
   },
   "kyalami": {
-    "f1": { "featureLaps": 77, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 77, "featureDistance": "316.008 km", "hasSprint": false }
   }
 }

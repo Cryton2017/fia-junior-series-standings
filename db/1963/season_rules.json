@@ -3,7 +3,7 @@
     "f1": { "featureLaps": 100, "featureDistance": "333.700 km", "hasSprint": false }
   },
   "george": {
-    "f1": { "featureLaps": 85, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 85, "featureDistance": "333.200 km", "hasSprint": false }
   },
   "spa": {
     "f1": { "featureLaps": 32, "featureDistance": "224.128 km", "hasSprint": false }
@@ -12,7 +12,7 @@
     "f1": { "featureLaps": 80, "featureDistance": "340.720 km", "hasSprint": false }
   },
   "reims": {
-    "f1": { "featureLaps": 53, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 53, "featureDistance": "440.006 km", "hasSprint": false }
   },
   "silverstone": {
     "f1": { "featureLaps": 82, "featureDistance": "483.062 km", "hasSprint": false }
@@ -24,7 +24,7 @@
     "f1": { "featureLaps": 86, "featureDistance": "498.198 km", "hasSprint": false }
   },
   "watkins_glen": {
-    "f1": { "featureLaps": 110, "featureDistance": "0.000 km", "hasSprint": false }
+    "f1": { "featureLaps": 110, "featureDistance": "416.020 km", "hasSprint": false }
   },
   "rodriguez": {
     "f1": { "featureLaps": 65, "featureDistance": "279.760 km", "hasSprint": false }
