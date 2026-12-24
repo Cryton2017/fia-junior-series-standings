@@ -3,7 +3,7 @@
     "f1": { "featureLaps": 100, "featureDistance": "391.200 km", "hasSprint": false }
   },
   "monaco": {
-    "f1": { "featureLaps": 105, "featureDistance": "350.385 km", "hasSprint": false }
+    "f1": { "featureLaps": 105, "featureDistance": "330.225 km", "hasSprint": false }
   },
   "indianapolis": {
     "f1": { "featureLaps": 200, "featureDistance": "804.600 km", "hasSprint": false }
@@ -21,6 +21,6 @@
     "f1": { "featureLaps": 18, "featureDistance": "464.418 km", "hasSprint": false }
   },
   "monza": {
-    "f1": { "featureLaps": 87, "featureDistance": "503.991 km", "hasSprint": false }
+    "f1": { "featureLaps": 87, "featureDistance": "500.250 km", "hasSprint": false }
   }
 }

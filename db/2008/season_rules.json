@@ -1,6 +1,6 @@
 {
   "albert_park": {
-    "f1": { "featureLaps": 58, "featureDistance": "306.124 km", "hasSprint": false },
+    "f1": { "featureLaps": 58, "featureDistance": "307.574 km", "hasSprint": false },
     "f2": { "featureLaps": 33, "featureDistance": "174.174 km", "hasSprint": true, "sprintLaps": 23 },
     "f3": { "featureLaps": 21, "featureDistance": "110.838 km", "hasSprint": true, "sprintLaps": 18 }
   },
@@ -15,7 +15,7 @@
     "f3": { "featureLaps": 21, "featureDistance": "113.652 km", "hasSprint": true, "sprintLaps": 17 }
   },
   "catalunya": {
-    "f1": { "featureLaps": 66, "featureDistance": "307.362 km", "hasSprint": false },
+    "f1": { "featureLaps": 66, "featureDistance": "307.230 km", "hasSprint": false },
     "f2": { "featureLaps": 37, "featureDistance": "172.309 km", "hasSprint": true, "sprintLaps": 26 },
     "f3": { "featureLaps": 24, "featureDistance": "111.768 km", "hasSprint": true, "sprintLaps": 20 }
   },
@@ -23,7 +23,7 @@
     "f1": { "featureLaps": 58, "featureDistance": "309.604 km", "hasSprint": false }
   },
   "monaco": {
-    "f1": { "featureLaps": 76, "featureDistance": "253.612 km", "hasSprint": false },
+    "f1": { "featureLaps": 76, "featureDistance": "253.840 km", "hasSprint": false },
     "f2": { "featureLaps": 42, "featureDistance": "140.154 km", "hasSprint": true, "sprintLaps": 30 },
     "f3": { "featureLaps": 27, "featureDistance": "90.099 km", "hasSprint": true, "sprintLaps": 23 }
   },
@@ -36,7 +36,7 @@
     "f1": { "featureLaps": 70, "featureDistance": "308.770 km", "hasSprint": false }
   },
   "silverstone": {
-    "f1": { "featureLaps": 60, "featureDistance": "353.460 km", "hasSprint": false },
+    "f1": { "featureLaps": 60, "featureDistance": "308.460 km", "hasSprint": false },
     "f2": { "featureLaps": 29, "featureDistance": "170.839 km", "hasSprint": true, "sprintLaps": 21 },
     "f3": { "featureLaps": 19, "featureDistance": "111.929 km", "hasSprint": true, "sprintLaps": 16 }
   },
@@ -62,7 +62,7 @@
     "f3": { "featureLaps": 19, "featureDistance": "110.067 km", "hasSprint": true, "sprintLaps": 16 }
   },
   "marina_bay": {
-    "f1": { "featureLaps": 61, "featureDistance": "301.340 km", "hasSprint": false },
+    "f1": { "featureLaps": 61, "featureDistance": "309.453 km", "hasSprint": false },
     "f2": { "featureLaps": 35, "featureDistance": "172.9 km", "hasSprint": true, "sprintLaps": 25 },
     "f3": { "featureLaps": 23, "featureDistance": "113.62 km", "hasSprint": true, "sprintLaps": 19 }
   },

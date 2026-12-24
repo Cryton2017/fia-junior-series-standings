@@ -6,16 +6,16 @@
     "f1": { "featureLaps": 45, "featureDistance": "305.550 km", "hasSprint": false }
   },
   "red_bull_ring": {
-    "f1": { "featureLaps": 53, "featureDistance": "228.854 km", "hasSprint": false }
+    "f1": { "featureLaps": 53, "featureDistance": "314.873 km", "hasSprint": false }
   },
   "zandvoort": {
-    "f1": { "featureLaps": 72, "featureDistance": "306.648 km", "hasSprint": false }
+    "f1": { "featureLaps": 72, "featureDistance": "306.144 km", "hasSprint": false }
   },
   "monza": {
-    "f1": { "featureLaps": 52, "featureDistance": "301.236 km", "hasSprint": false }
+    "f1": { "featureLaps": 52, "featureDistance": "301.600 km", "hasSprint": false }
   },
   "villeneuve": {
-    "f1": { "featureLaps": 63, "featureDistance": "274.743 km", "hasSprint": false }
+    "f1": { "featureLaps": 63, "featureDistance": "277.830 km", "hasSprint": false }
   },
   "las_vegas": {
     "f1": { "featureLaps": 75, "featureDistance": "273.750 km", "hasSprint": false }
@@ -27,13 +27,13 @@
     "f1": { "featureLaps": 53, "featureDistance": "316.304 km", "hasSprint": false }
   },
   "imola": {
-    "f1": { "featureLaps": 60, "featureDistance": "294.540 km", "hasSprint": false }
+    "f1": { "featureLaps": 60, "featureDistance": "302.400 km", "hasSprint": false }
   },
   "zolder": {
     "f1": { "featureLaps": 54, "featureDistance": "230.148 km", "hasSprint": false }
   },
   "monaco": {
-    "f1": { "featureLaps": 76, "featureDistance": "253.612 km", "hasSprint": false }
+    "f1": { "featureLaps": 76, "featureDistance": "251.712 km", "hasSprint": false }
   },
   "jarama": {
     "f1": { "featureLaps": 80, "featureDistance": "265.120 km", "hasSprint": false }
@@ -42,6 +42,6 @@
     "f1": { "featureLaps": 80, "featureDistance": "304.080 km", "hasSprint": false }
   },
   "silverstone": {
-    "f1": { "featureLaps": 68, "featureDistance": "400.588 km", "hasSprint": false }
+    "f1": { "featureLaps": 68, "featureDistance": "320.824 km", "hasSprint": false }
   }
 }

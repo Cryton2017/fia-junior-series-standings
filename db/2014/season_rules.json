@@ -1,6 +1,6 @@
 {
   "albert_park": {
-    "f1": { "featureLaps": 57, "featureDistance": "300.846 km", "hasSprint": false },
+    "f1": { "featureLaps": 57, "featureDistance": "302.271 km", "hasSprint": false },
     "f2": { "featureLaps": 33, "featureDistance": "174.174 km", "hasSprint": true, "sprintLaps": 23 },
     "f3": { "featureLaps": 21, "featureDistance": "110.838 km", "hasSprint": true, "sprintLaps": 18 }
   },
@@ -20,12 +20,12 @@
     "f3": { "featureLaps": 21, "featureDistance": "114.471 km", "hasSprint": true, "sprintLaps": 17 }
   },
   "catalunya": {
-    "f1": { "featureLaps": 66, "featureDistance": "307.362 km", "hasSprint": false },
+    "f1": { "featureLaps": 66, "featureDistance": "307.230 km", "hasSprint": false },
     "f2": { "featureLaps": 37, "featureDistance": "172.309 km", "hasSprint": true, "sprintLaps": 26 },
     "f3": { "featureLaps": 24, "featureDistance": "111.768 km", "hasSprint": true, "sprintLaps": 20 }
   },
   "monaco": {
-    "f1": { "featureLaps": 78, "featureDistance": "260.286 km", "hasSprint": false },
+    "f1": { "featureLaps": 78, "featureDistance": "260.520 km", "hasSprint": false },
     "f2": { "featureLaps": 42, "featureDistance": "140.154 km", "hasSprint": true, "sprintLaps": 30 },
     "f3": { "featureLaps": 27, "featureDistance": "90.099 km", "hasSprint": true, "sprintLaps": 23 }
   },
@@ -35,7 +35,7 @@
     "f3": { "featureLaps": 26, "featureDistance": "113.386 km", "hasSprint": true, "sprintLaps": 21 }
   },
   "red_bull_ring": {
-    "f1": { "featureLaps": 71, "featureDistance": "306.578 km", "hasSprint": false },
+    "f1": { "featureLaps": 71, "featureDistance": "307.146 km", "hasSprint": false },
     "f2": { "featureLaps": 40, "featureDistance": "172.72 km", "hasSprint": true, "sprintLaps": 28 },
     "f3": { "featureLaps": 26, "featureDistance": "112.268 km", "hasSprint": true, "sprintLaps": 21 }
   },
@@ -63,7 +63,7 @@
     "f3": { "featureLaps": 19, "featureDistance": "110.067 km", "hasSprint": true, "sprintLaps": 16 }
   },
   "marina_bay": {
-    "f1": { "featureLaps": 60, "featureDistance": "296.400 km", "hasSprint": false },
+    "f1": { "featureLaps": 60, "featureDistance": "303.660 km", "hasSprint": false },
     "f2": { "featureLaps": 35, "featureDistance": "172.9 km", "hasSprint": true, "sprintLaps": 25 },
     "f3": { "featureLaps": 23, "featureDistance": "113.62 km", "hasSprint": true, "sprintLaps": 19 }
   },
@@ -88,7 +88,7 @@
     "f3": { "featureLaps": 26, "featureDistance": "112.034 km", "hasSprint": true, "sprintLaps": 21 }
   },
   "yas_marina": {
-    "f1": { "featureLaps": 55, "featureDistance": "290.455 km", "hasSprint": false },
+    "f1": { "featureLaps": 55, "featureDistance": "305.470 km", "hasSprint": false },
     "f2": { "featureLaps": 33, "featureDistance": "174.273 km", "hasSprint": true, "sprintLaps": 23 },
     "f3": { "featureLaps": 21, "featureDistance": "110.901 km", "hasSprint": true, "sprintLaps": 18 }
   }

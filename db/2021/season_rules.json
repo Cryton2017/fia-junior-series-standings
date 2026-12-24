@@ -15,7 +15,7 @@
     "f3": { "featureLaps": 24, "featureDistance": "111.672 km", "hasSprint": true, "sprintLaps": 20 }
   },
   "catalunya": {
-    "f1": { "featureLaps": 66, "featureDistance": "307.362 km", "hasSprint": false },
+    "f1": { "featureLaps": 66, "featureDistance": "308.550 km", "hasSprint": false },
     "f2": { "featureLaps": 37, "featureDistance": "172.309 km", "hasSprint": true, "sprintLaps": 26 },
     "f3": { "featureLaps": 24, "featureDistance": "111.768 km", "hasSprint": true, "sprintLaps": 20 }
   },
@@ -86,7 +86,7 @@
     "f3": { "featureLaps": 26, "featureDistance": "112.034 km", "hasSprint": true, "sprintLaps": 21 }
   },
   "losail": {
-    "f1": { "featureLaps": 57, "featureDistance": "308.883 km", "hasSprint": false },
+    "f1": { "featureLaps": 57, "featureDistance": "306.660 km", "hasSprint": false },
     "f2": { "featureLaps": 32, "featureDistance": "173.408 km", "hasSprint": true, "sprintLaps": 23 },
     "f3": { "featureLaps": 21, "featureDistance": "113.799 km", "hasSprint": true, "sprintLaps": 17 }
   },

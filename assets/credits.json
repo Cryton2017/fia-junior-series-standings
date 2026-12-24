@@ -25,6 +25,14 @@
       "source": "https://commons.wikimedia.org/wiki/File:Circuit_Aintree.svg",
       "changes": "Track line traced and redrawn"
     },
+    "circuits/layouts/albert_park-1996.webp": {
+      "subject": "Albert Park Circuit, 1996–2020 layout",
+      "author": "AlexJ",
+      "licence": "CC0",
+      "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_Albert_Park_1996.svg",
+      "changes": "Track line traced and redrawn"
+    },
     "circuits/layouts/anderstorp-1973.webp": {
       "subject": "Scandinavian Raceway, 1968–1974 layout",
       "author": "User:Cherkash",
@@ -79,6 +87,14 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Circuit_Bremgarten.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/catalunya-1991.webp": {
+      "subject": "Circuit de Barcelona-Catalunya, 1991–1993 layout",
+      "author": "Rumbin",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_Catalunya_1991-1994.svg",
       "changes": "Track line traced and redrawn"
     },
     "circuits/layouts/charade-1965.webp": {
@@ -201,6 +217,38 @@
       "source": "https://commons.wikimedia.org/wiki/File:Circuit_Hockenheimring-1970.svg",
       "changes": "Track line traced and redrawn"
     },
+    "circuits/layouts/hungaroring-1986.webp": {
+      "subject": "Hungaroring, 1986–1988 layout",
+      "author": "A ngelus",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hungaroring_circuit_1986-1988.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/hungaroring-1989.webp": {
+      "subject": "Hungaroring, 1989–2002 layout",
+      "author": "Restu20",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hungaroring_circuit_1989-2002.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/imola-1980.webp": {
+      "subject": "Imola Circuit, 1980–1994 layout",
+      "author": "Alex Jones based on Miljoshi",
+      "licence": "CC BY 2.5",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:GrandPrix_Circuit_San_Marino_1994.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/interlagos-1973.webp": {
+      "subject": "Interlagos, 1940–1979 layout",
+      "author": "Ahnode",
+      "licence": "Public domain",
+      "licenceUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_Interlagos_1977.svg",
+      "changes": "Track line traced and redrawn"
+    },
     "circuits/layouts/jacarepagua-1978.webp": {
       "subject": "Jacarepaguá circuit",
       "author": "Will Pittenger",
@@ -281,6 +329,38 @@
       "source": "https://commons.wikimedia.org/wiki/File:Circuit_Long_Beach.png",
       "changes": "Track line traced and redrawn"
     },
+    "circuits/layouts/marina_bay-2008.webp": {
+      "subject": "Marina Bay Street Circuit, 2008–2012 layout",
+      "author": "Readro",
+      "licence": "CC BY-SA 2.5",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Singapore_street_circuit_2008.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/marina_bay-2013.webp": {
+      "subject": "Marina Bay Street Circuit, 2013–2014 layout",
+      "author": "Sas1998",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Singapore_street_circuit_v3.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/marina_bay-2015.webp": {
+      "subject": "Marina Bay Street Circuit, 2015–2022 layout",
+      "author": "Restu20",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Singapore_Street_Circuit_2015.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/monaco-1955.webp": {
+      "subject": "Circuit de Monaco, 1955–1972 layout",
+      "author": "Harrias",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Monte_Carlo_Formula_1_track_map_(1955-1962).svg",
+      "changes": "Track line traced and redrawn"
+    },
     "circuits/layouts/monsanto-1959.webp": {
       "subject": "Monsanto Park Circuit",
       "author": "Arz",
@@ -295,6 +375,22 @@
       "licence": "Public domain",
       "licenceUrl": "",
       "source": "https://commons.wikimedia.org/wiki/File:Montju%C3%AFc_circuit.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/monza-1950.webp": {
+      "subject": "Monza Circuit, 1948–1954 layout",
+      "author": "Jiří Žemlička",
+      "licence": "Public domain",
+      "licenceUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Monza_1950.png",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/monza-1955.webp": {
+      "subject": "Monza Circuit, combined road and banked oval",
+      "author": "Byggxx",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Autodromo_Nazionale_Monza_10km.svg",
       "changes": "Track line traced and redrawn"
     },
     "circuits/layouts/nivelles-1972.webp": {
@@ -369,6 +465,22 @@
       "source": "https://commons.wikimedia.org/wiki/File:Phoenix_Grand_Prix_Route_-_1991.svg",
       "changes": "Track line traced and redrawn"
     },
+    "circuits/layouts/red_bull_ring-1970.webp": {
+      "subject": "Österreichring, 1969–1976 layout",
+      "author": "Restu20",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%C3%96sterreichring_1969-1976.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/red_bull_ring-1977.webp": {
+      "subject": "Österreichring, 1977–1987 layout",
+      "author": "Restu20",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%C3%96sterreichring_1977-1987.svg",
+      "changes": "Track line traced and redrawn"
+    },
     "circuits/layouts/reims-1950.webp": {
       "subject": "Reims-Gueux, 1926–1951 layout",
       "author": "Phoenix PNX",
@@ -401,12 +513,92 @@
       "source": "https://commons.wikimedia.org/wiki/File:Circuit_Riverside.svg",
       "changes": "Track line traced and redrawn"
     },
+    "circuits/layouts/rodriguez-1963.webp": {
+      "subject": "Autódromo Hermanos Rodríguez, 1959–1985 layout",
+      "author": "Pitlane02",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez_1959-1985.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/rodriguez-1986.webp": {
+      "subject": "Autódromo Hermanos Rodríguez, 1986–2014 layout",
+      "author": "Pitlane02",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez_1986-2014.svg",
+      "changes": "Track line traced and redrawn"
+    },
     "circuits/layouts/sebring-1959.webp": {
       "subject": "Sebring, 1952 layout",
       "author": "Will Pittenger",
       "licence": "Public domain",
       "licenceUrl": "",
       "source": "https://commons.wikimedia.org/wiki/File:Sebring_International_Raceway_-_Historical_(1952).svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/silverstone-1950.webp": {
+      "subject": "Silverstone Circuit, 1949–1951 layout",
+      "author": "Tom McKay",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Silverstone_Circuit_1949_to_1951.png",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/silverstone-1952.webp": {
+      "subject": "Silverstone Circuit, 1952–1974 layout",
+      "author": "Tom McKay",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Silverstone_Circuit_1952_to_1974.png",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/silverstone-1975.webp": {
+      "subject": "Silverstone Circuit, 1975–1986 layout",
+      "author": "Tom McKay",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Silverstone_Circuit_1975_to_1986.png",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/silverstone-1987.webp": {
+      "subject": "Silverstone Circuit, 1987–1988 layout",
+      "author": "Tom McKay",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Silverstone_Circuit_1987_to_1988.png",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/silverstone-1991.webp": {
+      "subject": "Silverstone Circuit, 1991–1993 layout",
+      "author": "Tom McKay",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Silverstone_Circuit_1991_to_1993.png",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/silverstone-1994.webp": {
+      "subject": "Silverstone Circuit, 1994 layout",
+      "author": "Tom McKay",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Silverstone_Circuit_1994.png",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/silverstone-1996.webp": {
+      "subject": "Silverstone Circuit, 1996 layout",
+      "author": "Tom McKay",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Silverstone_Circuit_1996.png",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/silverstone-1997.webp": {
+      "subject": "Silverstone Circuit, 1997–1998 layout",
+      "author": "Tom McKay",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Silverstone_Circuit_1997_to_1998.png",
       "changes": "Track line traced and redrawn"
     },
     "circuits/layouts/sochi-2014.webp": {
@@ -417,12 +609,52 @@
       "source": "https://commons.wikimedia.org/wiki/File:Circuit_Sochi.svg",
       "changes": "Track line traced and redrawn"
     },
+    "circuits/layouts/spa-1950.webp": {
+      "subject": "Circuit de Spa-Francorchamps, 1947–1978 layout",
+      "author": "Valentin JJ",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Spa-Francorchamps_1947_layout.svg",
+      "changes": "Track line traced and redrawn"
+    },
     "circuits/layouts/valencia-2008.webp": {
       "subject": "Valencia Street Circuit",
       "author": "AlexJ",
       "licence": "CC0",
       "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Circuit_Valencia_2008.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/villeneuve-1978.webp": {
+      "subject": "Circuit Gilles Villeneuve, 1978–1986 layout",
+      "author": "Xander89",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gilles_Villeneuve_Circuit_Montreal_(78-86).svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/villeneuve-1988.webp": {
+      "subject": "Circuit Gilles Villeneuve, 1988–1993 layout",
+      "author": "Xander89",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gilles_Villeneuve_Circuit_Montreal_(88-93).svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/villeneuve-1994.webp": {
+      "subject": "Circuit Gilles Villeneuve, 1994–1995 layout",
+      "author": "Xander89",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gilles_Villeneuve_Circuit_Montreal_(94-95).svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/villeneuve-1996.webp": {
+      "subject": "Circuit Gilles Villeneuve, 1996–2001 layout",
+      "author": "Cbuckley",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_Gilles_Villeneuve_(1996-2001).svg",
       "changes": "Track line traced and redrawn"
     },
     "circuits/layouts/watkins_glen-1961.webp": {
@@ -439,6 +671,38 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Watkins_Glen_International_Track_Map-1970-1980.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/yas_marina-2009.webp": {
+      "subject": "Yas Marina Circuit, 2009–2020 layout",
+      "author": "Arz",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_Yas-Island.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/zandvoort-1952.webp": {
+      "subject": "Circuit Zandvoort, 1948–1971 layout",
+      "author": "Pitlane02",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_Park_Zandvoort-1948.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/zandvoort-1973.webp": {
+      "subject": "Circuit Zandvoort, 1972–1979 layout",
+      "author": "Pitlane02",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_Park_Zandvoort-1973.svg",
+      "changes": "Track line traced and redrawn"
+    },
+    "circuits/layouts/zandvoort-1980.webp": {
+      "subject": "Circuit Zandvoort, 1980–1989 layout",
+      "author": "Pitlane02",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_Park_Zandvoort-1980.svg",
       "changes": "Track line traced and redrawn"
     },
     "circuits/layouts/zeltweg-1964.webp": {
