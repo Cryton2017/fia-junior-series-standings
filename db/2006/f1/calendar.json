@@ -6,10 +6,10 @@
       "name": "Bahrain Grand Prix",
       "track": "Bahrain International Circuit",
       "sessions": {
-        "fp1": "2006-03-10T07:30:00Z",
-        "fp2": "2006-03-10T11:30:00Z",
-        "fp3": "2006-03-11T08:30:00Z",
-        "qualifying": "2006-03-11T11:30:00Z",
+        "fp1": "2006-03-10T07:00:00Z",
+        "fp2": "2006-03-10T11:00:00Z",
+        "fp3": "2006-03-11T08:00:00Z",
+        "qualifying": "2006-03-11T11:00:00Z",
         "feature": "2006-03-12T11:30:00Z"
       }
     },
