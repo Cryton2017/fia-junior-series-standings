@@ -6,6 +6,8 @@
       "name": "Australian Grand Prix",
       "track": "Albert Park Grand Prix Circuit",
       "sessions": {
+        "fp1": "1996-03-08T00:00:00Z",
+        "fp2": "1996-03-08T22:00:00Z",
         "qualifying": "1996-03-09T02:00:00Z",
         "feature": "1996-03-10T03:00:00Z"
       }
@@ -16,6 +18,8 @@
       "name": "Brazilian Grand Prix",
       "track": "Autódromo José Carlos Pace",
       "sessions": {
+        "fp1": "1996-03-29T14:00:00Z",
+        "fp2": "1996-03-30T12:00:00Z",
         "qualifying": "1996-03-30T16:00:00Z",
         "feature": "1996-03-31T17:00:00Z"
       }
@@ -26,6 +30,8 @@
       "name": "Argentine Grand Prix",
       "track": "Autódromo Juan y Oscar Gálvez",
       "sessions": {
+        "fp1": "1996-04-05T14:00:00Z",
+        "fp2": "1996-04-06T12:00:00Z",
         "qualifying": "1996-04-06T16:00:00Z",
         "feature": "1996-04-07T17:00:00Z"
       }
@@ -36,6 +42,8 @@
       "name": "European Grand Prix",
       "track": "Nürburgring",
       "sessions": {
+        "fp1": "1996-04-26T09:00:00Z",
+        "fp2": "1996-04-27T07:00:00Z",
         "qualifying": "1996-04-27T11:00:00Z",
         "feature": "1996-04-28T12:00:00Z"
       }
@@ -46,6 +54,8 @@
       "name": "San Marino Grand Prix",
       "track": "Autodromo Enzo e Dino Ferrari",
       "sessions": {
+        "fp1": "1996-05-03T09:00:00Z",
+        "fp2": "1996-05-04T07:00:00Z",
         "qualifying": "1996-05-04T11:00:00Z",
         "feature": "1996-05-05T12:00:00Z"
       }
@@ -56,6 +66,8 @@
       "name": "Monaco Grand Prix",
       "track": "Circuit de Monaco",
       "sessions": {
+        "fp1": "1996-05-16T09:00:00Z",
+        "fp2": "1996-05-18T07:00:00Z",
         "qualifying": "1996-05-18T11:00:00Z",
         "feature": "1996-05-19T12:00:00Z"
       }
@@ -66,6 +78,8 @@
       "name": "Spanish Grand Prix",
       "track": "Circuit de Barcelona-Catalunya",
       "sessions": {
+        "fp1": "1996-05-31T09:00:00Z",
+        "fp2": "1996-06-01T07:00:00Z",
         "qualifying": "1996-06-01T11:00:00Z",
         "feature": "1996-06-02T12:00:00Z"
       }
@@ -76,6 +90,8 @@
       "name": "Canadian Grand Prix",
       "track": "Circuit Gilles Villeneuve",
       "sessions": {
+        "fp1": "1996-06-14T15:00:00Z",
+        "fp2": "1996-06-15T13:00:00Z",
         "qualifying": "1996-06-15T17:00:00Z",
         "feature": "1996-06-16T18:00:00Z"
       }
@@ -86,6 +102,8 @@
       "name": "French Grand Prix",
       "track": "Circuit de Nevers Magny-Cours",
       "sessions": {
+        "fp1": "1996-06-28T09:00:00Z",
+        "fp2": "1996-06-29T07:00:00Z",
         "qualifying": "1996-06-29T11:00:00Z",
         "feature": "1996-06-30T12:00:00Z"
       }
@@ -96,6 +114,8 @@
       "name": "British Grand Prix",
       "track": "Silverstone Circuit",
       "sessions": {
+        "fp1": "1996-07-12T10:00:00Z",
+        "fp2": "1996-07-13T08:00:00Z",
         "qualifying": "1996-07-13T12:00:00Z",
         "feature": "1996-07-14T13:00:00Z"
       }
@@ -106,6 +126,8 @@
       "name": "German Grand Prix",
       "track": "Hockenheimring",
       "sessions": {
+        "fp1": "1996-07-26T09:00:00Z",
+        "fp2": "1996-07-27T07:00:00Z",
         "qualifying": "1996-07-27T11:00:00Z",
         "feature": "1996-07-28T12:00:00Z"
       }
@@ -116,6 +138,8 @@
       "name": "Hungarian Grand Prix",
       "track": "Hungaroring",
       "sessions": {
+        "fp1": "1996-08-09T09:00:00Z",
+        "fp2": "1996-08-10T07:00:00Z",
         "qualifying": "1996-08-10T11:00:00Z",
         "feature": "1996-08-11T12:00:00Z"
       }
@@ -126,6 +150,8 @@
       "name": "Belgian Grand Prix",
       "track": "Circuit de Spa-Francorchamps",
       "sessions": {
+        "fp1": "1996-08-23T09:00:00Z",
+        "fp2": "1996-08-24T07:00:00Z",
         "qualifying": "1996-08-24T11:00:00Z",
         "feature": "1996-08-25T12:00:00Z"
       }
@@ -136,6 +162,8 @@
       "name": "Italian Grand Prix",
       "track": "Autodromo Nazionale di Monza",
       "sessions": {
+        "fp1": "1996-09-06T09:00:00Z",
+        "fp2": "1996-09-07T07:00:00Z",
         "qualifying": "1996-09-07T11:00:00Z",
         "feature": "1996-09-08T12:00:00Z"
       }
@@ -146,6 +174,8 @@
       "name": "Portuguese Grand Prix",
       "track": "Autódromo do Estoril",
       "sessions": {
+        "fp1": "1996-09-20T10:00:00Z",
+        "fp2": "1996-09-21T08:00:00Z",
         "qualifying": "1996-09-21T12:00:00Z",
         "feature": "1996-09-22T13:00:00Z"
       }
@@ -156,6 +186,8 @@
       "name": "Japanese Grand Prix",
       "track": "Suzuka Circuit",
       "sessions": {
+        "fp1": "1996-10-11T02:00:00Z",
+        "fp2": "1996-10-12T00:00:00Z",
         "qualifying": "1996-10-12T04:00:00Z",
         "feature": "1996-10-13T05:00:00Z"
       }

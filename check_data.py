@@ -7,7 +7,7 @@ problems if any of these is wrong. It never changes a file.
 
 - Every JSON file parses.
 - Every calendar session has a known name (decision 9), so The Pitwall can
-  label it and find its results: `fp1` to `fp3`, `practice`, and
+  label it and find its results: `fp1` to `fp4` (four in 2004 and 2005), `practice`, and
   `qualifying`, `sprintqualifying`, `sprint` and `feature`, each optionally
   numbered 1 or 2 for a round with two of them. No spaces.
 - Every session time is UTC (`2027-03-12T11:30:00Z`) or a date alone
@@ -38,7 +38,7 @@ ASSETS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets")
 
 # A session name: practice sessions, or a competitive session with an
 # optional 1 or 2 for double-header rounds (decision 9).
-SESSION_NAME = re.compile(r"^(fp[1-3]|practice|(qualifying|sprintqualifying|sprint|feature)[12]?)$")
+SESSION_NAME = re.compile(r"^(fp[1-4]|practice|(qualifying|sprintqualifying|sprint|feature)[12]?)$")
 UTC_TIME = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$")
 DAY = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 # The first season whose circuits must all be in circuits.json.
