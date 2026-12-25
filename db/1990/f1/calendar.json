@@ -6,7 +6,8 @@
       "name": "United States Grand Prix",
       "track": "Phoenix street circuit",
       "sessions": {
-        "feature": "1990-03-11T00:00:00Z"
+        "qualifying": "1990-03-10T20:00:00Z",
+        "feature": "1990-03-11T21:00:00Z"
       }
     },
     {
@@ -15,7 +16,8 @@
       "name": "Brazilian Grand Prix",
       "track": "Autódromo José Carlos Pace",
       "sessions": {
-        "feature": "1990-03-25T00:00:00Z"
+        "qualifying": "1990-03-24T16:00:00Z",
+        "feature": "1990-03-25T17:00:00Z"
       }
     },
     {
@@ -24,7 +26,8 @@
       "name": "San Marino Grand Prix",
       "track": "Autodromo Enzo e Dino Ferrari",
       "sessions": {
-        "feature": "1990-05-13T00:00:00Z"
+        "qualifying": "1990-05-12T11:00:00Z",
+        "feature": "1990-05-13T12:00:00Z"
       }
     },
     {
@@ -33,7 +36,8 @@
       "name": "Monaco Grand Prix",
       "track": "Circuit de Monaco",
       "sessions": {
-        "feature": "1990-05-27T00:00:00Z"
+        "qualifying": "1990-05-26T11:00:00Z",
+        "feature": "1990-05-27T12:00:00Z"
       }
     },
     {
@@ -42,7 +46,8 @@
       "name": "Canadian Grand Prix",
       "track": "Circuit Gilles Villeneuve",
       "sessions": {
-        "feature": "1990-06-10T00:00:00Z"
+        "qualifying": "1990-06-09T17:00:00Z",
+        "feature": "1990-06-10T18:00:00Z"
       }
     },
     {
@@ -51,7 +56,8 @@
       "name": "Mexican Grand Prix",
       "track": "Autódromo Hermanos Rodríguez",
       "sessions": {
-        "feature": "1990-06-24T00:00:00Z"
+        "qualifying": "1990-06-23T19:00:00Z",
+        "feature": "1990-06-24T20:00:00Z"
       }
     },
     {
@@ -60,7 +66,8 @@
       "name": "French Grand Prix",
       "track": "Circuit Paul Ricard",
       "sessions": {
-        "feature": "1990-07-08T00:00:00Z"
+        "qualifying": "1990-07-07T11:00:00Z",
+        "feature": "1990-07-08T12:00:00Z"
       }
     },
     {
@@ -69,7 +76,8 @@
       "name": "British Grand Prix",
       "track": "Silverstone Circuit",
       "sessions": {
-        "feature": "1990-07-15T00:00:00Z"
+        "qualifying": "1990-07-14T12:00:00Z",
+        "feature": "1990-07-15T13:00:00Z"
       }
     },
     {
@@ -78,7 +86,8 @@
       "name": "German Grand Prix",
       "track": "Hockenheimring",
       "sessions": {
-        "feature": "1990-07-29T00:00:00Z"
+        "qualifying": "1990-07-28T11:00:00Z",
+        "feature": "1990-07-29T12:00:00Z"
       }
     },
     {
@@ -87,7 +96,8 @@
       "name": "Hungarian Grand Prix",
       "track": "Hungaroring",
       "sessions": {
-        "feature": "1990-08-12T00:00:00Z"
+        "qualifying": "1990-08-11T11:00:00Z",
+        "feature": "1990-08-12T12:00:00Z"
       }
     },
     {
@@ -96,7 +106,8 @@
       "name": "Belgian Grand Prix",
       "track": "Circuit de Spa-Francorchamps",
       "sessions": {
-        "feature": "1990-08-26T00:00:00Z"
+        "qualifying": "1990-08-25T11:00:00Z",
+        "feature": "1990-08-26T12:00:00Z"
       }
     },
     {
@@ -105,7 +116,8 @@
       "name": "Italian Grand Prix",
       "track": "Autodromo Nazionale di Monza",
       "sessions": {
-        "feature": "1990-09-09T00:00:00Z"
+        "qualifying": "1990-09-08T11:00:00Z",
+        "feature": "1990-09-09T12:00:00Z"
       }
     },
     {
@@ -114,7 +126,8 @@
       "name": "Portuguese Grand Prix",
       "track": "Autódromo do Estoril",
       "sessions": {
-        "feature": "1990-09-23T00:00:00Z"
+        "qualifying": "1990-09-22T12:00:00Z",
+        "feature": "1990-09-23T13:00:00Z"
       }
     },
     {
@@ -123,7 +136,8 @@
       "name": "Spanish Grand Prix",
       "track": "Circuito de Jerez",
       "sessions": {
-        "feature": "1990-09-30T00:00:00Z"
+        "qualifying": "1990-09-29T11:00:00Z",
+        "feature": "1990-09-30T13:00:00Z"
       }
     },
     {
@@ -132,7 +146,8 @@
       "name": "Japanese Grand Prix",
       "track": "Suzuka Circuit",
       "sessions": {
-        "feature": "1990-10-21T00:00:00Z"
+        "qualifying": "1990-10-20T04:00:00Z",
+        "feature": "1990-10-21T05:00:00Z"
       }
     },
     {
@@ -141,7 +156,8 @@
       "name": "Australian Grand Prix",
       "track": "Adelaide Street Circuit",
       "sessions": {
-        "feature": "1990-11-04T00:00:00Z"
+        "qualifying": "1990-11-03T02:30:00Z",
+        "feature": "1990-11-04T03:30:00Z"
       }
     }
   ]

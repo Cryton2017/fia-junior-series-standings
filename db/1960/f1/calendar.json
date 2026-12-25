@@ -6,7 +6,8 @@
       "name": "Argentine Grand Prix",
       "track": "Autódromo Juan y Oscar Gálvez",
       "sessions": {
-        "feature": "1960-02-07T00:00:00Z"
+        "qualifying": "1960-02-06T16:00:00Z",
+        "feature": "1960-02-07T17:00:00Z"
       }
     },
     {
@@ -15,7 +16,8 @@
       "name": "Monaco Grand Prix",
       "track": "Circuit de Monaco",
       "sessions": {
-        "feature": "1960-05-29T00:00:00Z"
+        "qualifying": "1960-05-28T12:00:00Z",
+        "feature": "1960-05-29T13:00:00Z"
       }
     },
     {
@@ -24,7 +26,7 @@
       "name": "Indianapolis 500",
       "track": "Indianapolis Motor Speedway",
       "sessions": {
-        "feature": "1960-05-30T00:00:00Z"
+        "feature": "1960-05-30T19:00:00Z"
       }
     },
     {
@@ -33,7 +35,8 @@
       "name": "Dutch Grand Prix",
       "track": "Circuit Park Zandvoort",
       "sessions": {
-        "feature": "1960-06-06T00:00:00Z"
+        "qualifying": "1960-06-05T12:00:00Z",
+        "feature": "1960-06-06T13:00:00Z"
       }
     },
     {
@@ -42,7 +45,8 @@
       "name": "Belgian Grand Prix",
       "track": "Circuit de Spa-Francorchamps",
       "sessions": {
-        "feature": "1960-06-19T00:00:00Z"
+        "qualifying": "1960-06-18T12:00:00Z",
+        "feature": "1960-06-19T13:00:00Z"
       }
     },
     {
@@ -51,7 +55,8 @@
       "name": "French Grand Prix",
       "track": "Reims-Gueux",
       "sessions": {
-        "feature": "1960-07-03T00:00:00Z"
+        "qualifying": "1960-07-02T12:00:00Z",
+        "feature": "1960-07-03T13:00:00Z"
       }
     },
     {
@@ -60,7 +65,8 @@
       "name": "British Grand Prix",
       "track": "Silverstone Circuit",
       "sessions": {
-        "feature": "1960-07-16T00:00:00Z"
+        "qualifying": "1960-07-15T12:00:00Z",
+        "feature": "1960-07-16T13:00:00Z"
       }
     },
     {
@@ -69,7 +75,8 @@
       "name": "Portuguese Grand Prix",
       "track": "Circuito da Boavista",
       "sessions": {
-        "feature": "1960-08-14T00:00:00Z"
+        "qualifying": "1960-08-13T12:00:00Z",
+        "feature": "1960-08-14T13:00:00Z"
       }
     },
     {
@@ -78,7 +85,8 @@
       "name": "Italian Grand Prix",
       "track": "Autodromo Nazionale di Monza",
       "sessions": {
-        "feature": "1960-09-04T00:00:00Z"
+        "qualifying": "1960-09-03T12:00:00Z",
+        "feature": "1960-09-04T13:00:00Z"
       }
     },
     {
@@ -87,7 +95,8 @@
       "name": "United States Grand Prix",
       "track": "Riverside International Raceway",
       "sessions": {
-        "feature": "1960-11-20T00:00:00Z"
+        "qualifying": "1960-11-19T21:00:00Z",
+        "feature": "1960-11-20T22:00:00Z"
       }
     }
   ]

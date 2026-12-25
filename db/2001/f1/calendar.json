@@ -6,7 +6,8 @@
       "name": "Australian Grand Prix",
       "track": "Albert Park Grand Prix Circuit",
       "sessions": {
-        "feature": "2001-03-04T00:00:00Z"
+        "qualifying": "2001-03-03T02:00:00Z",
+        "feature": "2001-03-04T03:00:00Z"
       }
     },
     {
@@ -15,7 +16,8 @@
       "name": "Malaysian Grand Prix",
       "track": "Sepang International Circuit",
       "sessions": {
-        "feature": "2001-03-18T00:00:00Z"
+        "qualifying": "2001-03-17T05:00:00Z",
+        "feature": "2001-03-18T06:00:00Z"
       }
     },
     {
@@ -24,7 +26,8 @@
       "name": "Brazilian Grand Prix",
       "track": "Autódromo José Carlos Pace",
       "sessions": {
-        "feature": "2001-04-01T00:00:00Z"
+        "qualifying": "2001-03-31T16:00:00Z",
+        "feature": "2001-04-01T17:00:00Z"
       }
     },
     {
@@ -33,7 +36,8 @@
       "name": "San Marino Grand Prix",
       "track": "Autodromo Enzo e Dino Ferrari",
       "sessions": {
-        "feature": "2001-04-15T00:00:00Z"
+        "qualifying": "2001-04-14T11:00:00Z",
+        "feature": "2001-04-15T12:00:00Z"
       }
     },
     {
@@ -42,7 +46,8 @@
       "name": "Spanish Grand Prix",
       "track": "Circuit de Barcelona-Catalunya",
       "sessions": {
-        "feature": "2001-04-29T00:00:00Z"
+        "qualifying": "2001-04-28T11:00:00Z",
+        "feature": "2001-04-29T12:00:00Z"
       }
     },
     {
@@ -51,7 +56,8 @@
       "name": "Austrian Grand Prix",
       "track": "Red Bull Ring",
       "sessions": {
-        "feature": "2001-05-13T00:00:00Z"
+        "qualifying": "2001-05-12T11:00:00Z",
+        "feature": "2001-05-13T12:00:00Z"
       }
     },
     {
@@ -60,7 +66,8 @@
       "name": "Monaco Grand Prix",
       "track": "Circuit de Monaco",
       "sessions": {
-        "feature": "2001-05-27T00:00:00Z"
+        "qualifying": "2001-05-26T11:00:00Z",
+        "feature": "2001-05-27T12:00:00Z"
       }
     },
     {
@@ -69,7 +76,8 @@
       "name": "Canadian Grand Prix",
       "track": "Circuit Gilles Villeneuve",
       "sessions": {
-        "feature": "2001-06-10T00:00:00Z"
+        "qualifying": "2001-06-09T17:00:00Z",
+        "feature": "2001-06-10T18:00:00Z"
       }
     },
     {
@@ -78,7 +86,8 @@
       "name": "European Grand Prix",
       "track": "Nürburgring",
       "sessions": {
-        "feature": "2001-06-24T00:00:00Z"
+        "qualifying": "2001-06-23T11:00:00Z",
+        "feature": "2001-06-24T12:00:00Z"
       }
     },
     {
@@ -87,7 +96,8 @@
       "name": "French Grand Prix",
       "track": "Circuit de Nevers Magny-Cours",
       "sessions": {
-        "feature": "2001-07-01T00:00:00Z"
+        "qualifying": "2001-06-30T11:00:00Z",
+        "feature": "2001-07-01T12:00:00Z"
       }
     },
     {
@@ -96,7 +106,8 @@
       "name": "British Grand Prix",
       "track": "Silverstone Circuit",
       "sessions": {
-        "feature": "2001-07-15T00:00:00Z"
+        "qualifying": "2001-07-14T12:00:00Z",
+        "feature": "2001-07-15T13:00:00Z"
       }
     },
     {
@@ -105,7 +116,8 @@
       "name": "German Grand Prix",
       "track": "Hockenheimring",
       "sessions": {
-        "feature": "2001-07-29T00:00:00Z"
+        "qualifying": "2001-07-28T11:00:00Z",
+        "feature": "2001-07-29T12:00:00Z"
       }
     },
     {
@@ -114,7 +126,8 @@
       "name": "Hungarian Grand Prix",
       "track": "Hungaroring",
       "sessions": {
-        "feature": "2001-08-19T00:00:00Z"
+        "qualifying": "2001-08-18T11:00:00Z",
+        "feature": "2001-08-19T12:00:00Z"
       }
     },
     {
@@ -123,7 +136,8 @@
       "name": "Belgian Grand Prix",
       "track": "Circuit de Spa-Francorchamps",
       "sessions": {
-        "feature": "2001-09-02T00:00:00Z"
+        "qualifying": "2001-09-01T11:00:00Z",
+        "feature": "2001-09-02T12:00:00Z"
       }
     },
     {
@@ -132,7 +146,8 @@
       "name": "Italian Grand Prix",
       "track": "Autodromo Nazionale di Monza",
       "sessions": {
-        "feature": "2001-09-16T00:00:00Z"
+        "qualifying": "2001-09-15T11:00:00Z",
+        "feature": "2001-09-16T12:00:00Z"
       }
     },
     {
@@ -141,7 +156,8 @@
       "name": "United States Grand Prix",
       "track": "Indianapolis Motor Speedway",
       "sessions": {
-        "feature": "2001-09-30T00:00:00Z"
+        "qualifying": "2001-09-29T18:00:00Z",
+        "feature": "2001-09-30T19:00:00Z"
       }
     },
     {
@@ -150,7 +166,8 @@
       "name": "Japanese Grand Prix",
       "track": "Suzuka Circuit",
       "sessions": {
-        "feature": "2001-10-14T00:00:00Z"
+        "qualifying": "2001-10-13T04:00:00Z",
+        "feature": "2001-10-14T05:00:00Z"
       }
     }
   ]

@@ -6,7 +6,8 @@
       "name": "Monaco Grand Prix",
       "track": "Circuit de Monaco",
       "sessions": {
-        "feature": "1964-05-10T00:00:00Z"
+        "qualifying": "1964-05-09T12:00:00Z",
+        "feature": "1964-05-10T13:00:00Z"
       }
     },
     {
@@ -15,7 +16,8 @@
       "name": "Dutch Grand Prix",
       "track": "Circuit Park Zandvoort",
       "sessions": {
-        "feature": "1964-05-24T00:00:00Z"
+        "qualifying": "1964-05-23T12:00:00Z",
+        "feature": "1964-05-24T13:00:00Z"
       }
     },
     {
@@ -24,7 +26,8 @@
       "name": "Belgian Grand Prix",
       "track": "Circuit de Spa-Francorchamps",
       "sessions": {
-        "feature": "1964-06-14T00:00:00Z"
+        "qualifying": "1964-06-13T12:00:00Z",
+        "feature": "1964-06-14T13:00:00Z"
       }
     },
     {
@@ -33,7 +36,8 @@
       "name": "French Grand Prix",
       "track": "Rouen-Les-Essarts",
       "sessions": {
-        "feature": "1964-06-28T00:00:00Z"
+        "qualifying": "1964-06-27T12:00:00Z",
+        "feature": "1964-06-28T13:00:00Z"
       }
     },
     {
@@ -42,7 +46,8 @@
       "name": "British Grand Prix",
       "track": "Brands Hatch",
       "sessions": {
-        "feature": "1964-07-11T00:00:00Z"
+        "qualifying": "1964-07-10T12:00:00Z",
+        "feature": "1964-07-11T13:00:00Z"
       }
     },
     {
@@ -51,7 +56,8 @@
       "name": "German Grand Prix",
       "track": "Nürburgring",
       "sessions": {
-        "feature": "1964-08-02T00:00:00Z"
+        "qualifying": "1964-08-01T12:00:00Z",
+        "feature": "1964-08-02T13:00:00Z"
       }
     },
     {
@@ -60,7 +66,8 @@
       "name": "Austrian Grand Prix",
       "track": "Zeltweg",
       "sessions": {
-        "feature": "1964-08-23T00:00:00Z"
+        "qualifying": "1964-08-22T12:00:00Z",
+        "feature": "1964-08-23T13:00:00Z"
       }
     },
     {
@@ -69,7 +76,8 @@
       "name": "Italian Grand Prix",
       "track": "Autodromo Nazionale di Monza",
       "sessions": {
-        "feature": "1964-09-06T00:00:00Z"
+        "qualifying": "1964-09-05T12:00:00Z",
+        "feature": "1964-09-06T13:00:00Z"
       }
     },
     {
@@ -78,7 +86,8 @@
       "name": "United States Grand Prix",
       "track": "Watkins Glen",
       "sessions": {
-        "feature": "1964-10-04T00:00:00Z"
+        "qualifying": "1964-10-03T17:00:00Z",
+        "feature": "1964-10-04T18:00:00Z"
       }
     },
     {
@@ -87,7 +96,8 @@
       "name": "Mexican Grand Prix",
       "track": "Autódromo Hermanos Rodríguez",
       "sessions": {
-        "feature": "1964-10-25T00:00:00Z"
+        "qualifying": "1964-10-24T19:00:00Z",
+        "feature": "1964-10-25T20:00:00Z"
       }
     }
   ]

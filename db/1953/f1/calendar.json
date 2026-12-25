@@ -6,7 +6,8 @@
       "name": "Argentine Grand Prix",
       "track": "Autódromo Juan y Oscar Gálvez",
       "sessions": {
-        "feature": "1953-01-18T00:00:00Z"
+        "qualifying": "1953-01-17T16:00:00Z",
+        "feature": "1953-01-18T17:00:00Z"
       }
     },
     {
@@ -15,7 +16,7 @@
       "name": "Indianapolis 500",
       "track": "Indianapolis Motor Speedway",
       "sessions": {
-        "feature": "1953-05-30T00:00:00Z"
+        "feature": "1953-05-30T19:00:00Z"
       }
     },
     {
@@ -24,7 +25,8 @@
       "name": "Dutch Grand Prix",
       "track": "Circuit Park Zandvoort",
       "sessions": {
-        "feature": "1953-06-07T00:00:00Z"
+        "qualifying": "1953-06-06T12:00:00Z",
+        "feature": "1953-06-07T13:00:00Z"
       }
     },
     {
@@ -33,7 +35,8 @@
       "name": "Belgian Grand Prix",
       "track": "Circuit de Spa-Francorchamps",
       "sessions": {
-        "feature": "1953-06-21T00:00:00Z"
+        "qualifying": "1953-06-20T12:00:00Z",
+        "feature": "1953-06-21T13:00:00Z"
       }
     },
     {
@@ -42,7 +45,8 @@
       "name": "French Grand Prix",
       "track": "Reims-Gueux",
       "sessions": {
-        "feature": "1953-07-05T00:00:00Z"
+        "qualifying": "1953-07-04T12:00:00Z",
+        "feature": "1953-07-05T13:00:00Z"
       }
     },
     {
@@ -51,7 +55,8 @@
       "name": "British Grand Prix",
       "track": "Silverstone Circuit",
       "sessions": {
-        "feature": "1953-07-18T00:00:00Z"
+        "qualifying": "1953-07-17T12:00:00Z",
+        "feature": "1953-07-18T13:00:00Z"
       }
     },
     {
@@ -60,7 +65,8 @@
       "name": "German Grand Prix",
       "track": "Nürburgring",
       "sessions": {
-        "feature": "1953-08-02T00:00:00Z"
+        "qualifying": "1953-08-01T12:00:00Z",
+        "feature": "1953-08-02T13:00:00Z"
       }
     },
     {
@@ -69,7 +75,8 @@
       "name": "Swiss Grand Prix",
       "track": "Circuit Bremgarten",
       "sessions": {
-        "feature": "1953-08-23T00:00:00Z"
+        "qualifying": "1953-08-22T12:00:00Z",
+        "feature": "1953-08-23T13:00:00Z"
       }
     },
     {
@@ -78,7 +85,8 @@
       "name": "Italian Grand Prix",
       "track": "Autodromo Nazionale di Monza",
       "sessions": {
-        "feature": "1953-09-13T00:00:00Z"
+        "qualifying": "1953-09-12T12:00:00Z",
+        "feature": "1953-09-13T13:00:00Z"
       }
     }
   ]

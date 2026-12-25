@@ -6,7 +6,8 @@
       "name": "South African Grand Prix",
       "track": "Kyalami",
       "sessions": {
-        "feature": "1968-01-01T00:00:00Z"
+        "qualifying": "1967-12-31T11:00:00Z",
+        "feature": "1968-01-01T12:00:00Z"
       }
     },
     {
@@ -15,7 +16,8 @@
       "name": "Spanish Grand Prix",
       "track": "Jarama",
       "sessions": {
-        "feature": "1968-05-12T00:00:00Z"
+        "qualifying": "1968-05-11T12:00:00Z",
+        "feature": "1968-05-12T13:00:00Z"
       }
     },
     {
@@ -24,7 +26,8 @@
       "name": "Monaco Grand Prix",
       "track": "Circuit de Monaco",
       "sessions": {
-        "feature": "1968-05-26T00:00:00Z"
+        "qualifying": "1968-05-25T12:00:00Z",
+        "feature": "1968-05-26T13:00:00Z"
       }
     },
     {
@@ -33,7 +36,8 @@
       "name": "Belgian Grand Prix",
       "track": "Circuit de Spa-Francorchamps",
       "sessions": {
-        "feature": "1968-06-09T00:00:00Z"
+        "qualifying": "1968-06-08T12:00:00Z",
+        "feature": "1968-06-09T13:00:00Z"
       }
     },
     {
@@ -42,7 +46,8 @@
       "name": "Dutch Grand Prix",
       "track": "Circuit Park Zandvoort",
       "sessions": {
-        "feature": "1968-06-23T00:00:00Z"
+        "qualifying": "1968-06-22T12:00:00Z",
+        "feature": "1968-06-23T13:00:00Z"
       }
     },
     {
@@ -51,7 +56,8 @@
       "name": "French Grand Prix",
       "track": "Rouen-Les-Essarts",
       "sessions": {
-        "feature": "1968-07-07T00:00:00Z"
+        "qualifying": "1968-07-06T12:00:00Z",
+        "feature": "1968-07-07T13:00:00Z"
       }
     },
     {
@@ -60,7 +66,8 @@
       "name": "British Grand Prix",
       "track": "Brands Hatch",
       "sessions": {
-        "feature": "1968-07-20T00:00:00Z"
+        "qualifying": "1968-07-19T12:00:00Z",
+        "feature": "1968-07-20T13:00:00Z"
       }
     },
     {
@@ -69,7 +76,8 @@
       "name": "German Grand Prix",
       "track": "Nürburgring",
       "sessions": {
-        "feature": "1968-08-04T00:00:00Z"
+        "qualifying": "1968-08-03T12:00:00Z",
+        "feature": "1968-08-04T13:00:00Z"
       }
     },
     {
@@ -78,7 +86,8 @@
       "name": "Italian Grand Prix",
       "track": "Autodromo Nazionale di Monza",
       "sessions": {
-        "feature": "1968-09-08T00:00:00Z"
+        "qualifying": "1968-09-07T11:00:00Z",
+        "feature": "1968-09-08T12:00:00Z"
       }
     },
     {
@@ -87,7 +96,8 @@
       "name": "Canadian Grand Prix",
       "track": "Circuit Mont-Tremblant",
       "sessions": {
-        "feature": "1968-09-22T00:00:00Z"
+        "qualifying": "1968-09-21T17:00:00Z",
+        "feature": "1968-09-22T18:00:00Z"
       }
     },
     {
@@ -96,7 +106,8 @@
       "name": "United States Grand Prix",
       "track": "Watkins Glen",
       "sessions": {
-        "feature": "1968-10-06T00:00:00Z"
+        "qualifying": "1968-10-05T17:00:00Z",
+        "feature": "1968-10-06T18:00:00Z"
       }
     },
     {
@@ -105,7 +116,8 @@
       "name": "Mexican Grand Prix",
       "track": "Autódromo Hermanos Rodríguez",
       "sessions": {
-        "feature": "1968-11-03T00:00:00Z"
+        "qualifying": "1968-11-02T19:00:00Z",
+        "feature": "1968-11-03T20:00:00Z"
       }
     }
   ]

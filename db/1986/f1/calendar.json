@@ -6,7 +6,8 @@
       "name": "Brazilian Grand Prix",
       "track": "Autódromo Internacional Nelson Piquet",
       "sessions": {
-        "feature": "1986-03-23T00:00:00Z"
+        "qualifying": "1986-03-22T16:00:00Z",
+        "feature": "1986-03-23T17:00:00Z"
       }
     },
     {
@@ -15,7 +16,8 @@
       "name": "Spanish Grand Prix",
       "track": "Circuito de Jerez",
       "sessions": {
-        "feature": "1986-04-13T00:00:00Z"
+        "qualifying": "1986-04-12T11:00:00Z",
+        "feature": "1986-04-13T12:00:00Z"
       }
     },
     {
@@ -24,7 +26,8 @@
       "name": "San Marino Grand Prix",
       "track": "Autodromo Enzo e Dino Ferrari",
       "sessions": {
-        "feature": "1986-04-27T00:00:00Z"
+        "qualifying": "1986-04-26T11:00:00Z",
+        "feature": "1986-04-27T12:00:00Z"
       }
     },
     {
@@ -33,7 +36,8 @@
       "name": "Monaco Grand Prix",
       "track": "Circuit de Monaco",
       "sessions": {
-        "feature": "1986-05-11T00:00:00Z"
+        "qualifying": "1986-05-10T11:00:00Z",
+        "feature": "1986-05-11T12:00:00Z"
       }
     },
     {
@@ -42,7 +46,8 @@
       "name": "Belgian Grand Prix",
       "track": "Circuit de Spa-Francorchamps",
       "sessions": {
-        "feature": "1986-05-25T00:00:00Z"
+        "qualifying": "1986-05-24T11:00:00Z",
+        "feature": "1986-05-25T12:00:00Z"
       }
     },
     {
@@ -51,7 +56,8 @@
       "name": "Canadian Grand Prix",
       "track": "Circuit Gilles Villeneuve",
       "sessions": {
-        "feature": "1986-06-15T00:00:00Z"
+        "qualifying": "1986-06-14T17:00:00Z",
+        "feature": "1986-06-15T18:00:00Z"
       }
     },
     {
@@ -60,7 +66,8 @@
       "name": "Detroit Grand Prix",
       "track": "Detroit Street Circuit",
       "sessions": {
-        "feature": "1986-06-22T00:00:00Z"
+        "qualifying": "1986-06-21T17:00:00Z",
+        "feature": "1986-06-22T18:00:00Z"
       }
     },
     {
@@ -69,7 +76,8 @@
       "name": "French Grand Prix",
       "track": "Circuit Paul Ricard",
       "sessions": {
-        "feature": "1986-07-06T00:00:00Z"
+        "qualifying": "1986-07-05T11:00:00Z",
+        "feature": "1986-07-06T12:00:00Z"
       }
     },
     {
@@ -78,7 +86,8 @@
       "name": "British Grand Prix",
       "track": "Brands Hatch",
       "sessions": {
-        "feature": "1986-07-13T00:00:00Z"
+        "qualifying": "1986-07-12T12:00:00Z",
+        "feature": "1986-07-13T13:00:00Z"
       }
     },
     {
@@ -87,7 +96,8 @@
       "name": "German Grand Prix",
       "track": "Hockenheimring",
       "sessions": {
-        "feature": "1986-07-27T00:00:00Z"
+        "qualifying": "1986-07-26T11:00:00Z",
+        "feature": "1986-07-27T12:00:00Z"
       }
     },
     {
@@ -96,7 +106,8 @@
       "name": "Hungarian Grand Prix",
       "track": "Hungaroring",
       "sessions": {
-        "feature": "1986-08-10T00:00:00Z"
+        "qualifying": "1986-08-09T11:00:00Z",
+        "feature": "1986-08-10T12:00:00Z"
       }
     },
     {
@@ -105,7 +116,8 @@
       "name": "Austrian Grand Prix",
       "track": "Red Bull Ring",
       "sessions": {
-        "feature": "1986-08-17T00:00:00Z"
+        "qualifying": "1986-08-16T11:00:00Z",
+        "feature": "1986-08-17T12:00:00Z"
       }
     },
     {
@@ -114,7 +126,8 @@
       "name": "Italian Grand Prix",
       "track": "Autodromo Nazionale di Monza",
       "sessions": {
-        "feature": "1986-09-07T00:00:00Z"
+        "qualifying": "1986-09-06T11:00:00Z",
+        "feature": "1986-09-07T12:00:00Z"
       }
     },
     {
@@ -123,7 +136,8 @@
       "name": "Portuguese Grand Prix",
       "track": "Autódromo do Estoril",
       "sessions": {
-        "feature": "1986-09-21T00:00:00Z"
+        "qualifying": "1986-09-20T12:00:00Z",
+        "feature": "1986-09-21T13:00:00Z"
       }
     },
     {
@@ -132,7 +146,8 @@
       "name": "Mexican Grand Prix",
       "track": "Autódromo Hermanos Rodríguez",
       "sessions": {
-        "feature": "1986-10-12T00:00:00Z"
+        "qualifying": "1986-10-11T19:00:00Z",
+        "feature": "1986-10-12T20:00:00Z"
       }
     },
     {
@@ -141,7 +156,8 @@
       "name": "Australian Grand Prix",
       "track": "Adelaide Street Circuit",
       "sessions": {
-        "feature": "1986-10-26T00:00:00Z"
+        "qualifying": "1986-10-25T02:30:00Z",
+        "feature": "1986-10-26T03:30:00Z"
       }
     }
   ]
