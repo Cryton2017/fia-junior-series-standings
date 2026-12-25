@@ -273,5 +273,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/lauda.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/lauda.webp",
+    "author": "Hans van Dijk for Anefo / neg. stroken, 1945-1989, 2.24.01.05, item number 932-2315",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lauda_at_1982_Dutch_Grand_Prix.jpg"
   }
 }

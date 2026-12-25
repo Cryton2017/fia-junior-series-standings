@@ -299,5 +299,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/perez.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/perez.webp",
+    "author": "Grahampurse",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2021_US_GP_driver_parade_(cropped2).jpg"
   }
 }

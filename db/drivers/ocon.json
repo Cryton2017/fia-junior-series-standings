@@ -219,5 +219,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/ocon.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/ocon.webp",
+    "author": "Rrtb505050",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Esteban_Ocon_2024_Suzuka_(cropped).jpg"
   }
 }

@@ -140,5 +140,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/victor-martins.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/victor-martins.webp",
+    "author": "KVYTICAL",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Victor_Martins_Austria_2022.jpg"
   }
 }

@@ -363,5 +363,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/raikkonen.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/raikkonen.webp",
+    "author": "XaviYuahanda",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:F12019_Schloss_Gabelhofen_(22)_(cropped).jpg"
   }
 }

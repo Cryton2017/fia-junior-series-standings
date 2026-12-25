@@ -223,5 +223,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/gasly.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/gasly.webp",
+    "author": "Marc Alvarado",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_Formula_One_tests_Barcelona,_Gasly_(47200027932).jpg"
   }
 }

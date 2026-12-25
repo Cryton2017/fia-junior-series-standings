@@ -2221,6 +2221,86 @@
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Jacques_Villeneuve_August_2011.jpg",
       "changes": "Cropped to the face"
+    },
+    "drivers/bearman.webp": {
+      "subject": "Oliver Bearman",
+      "author": "Liauzh",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Haas_-_Oliver_Bearman_-_Thursday_(cropped02).jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/gasly.webp": {
+      "subject": "Pierre Gasly",
+      "author": "Marc Alvarado",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2019_Formula_One_tests_Barcelona,_Gasly_(47200027932).jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/lauda.webp": {
+      "subject": "Niki Lauda",
+      "author": "Hans van Dijk for Anefo / neg. stroken, 1945-1989, 2.24.01.05, item number 932-2315",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lauda_at_1982_Dutch_Grand_Prix.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/ocon.webp": {
+      "subject": "Esteban Ocon",
+      "author": "Rrtb505050",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Esteban_Ocon_2024_Suzuka_(cropped).jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/pepe-marti.webp": {
+      "subject": "Pepe Martí",
+      "author": "Mitchea99",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pepe_Marti_London_2026.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/perez.webp": {
+      "subject": "Sergio Pérez",
+      "author": "Grahampurse",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2021_US_GP_driver_parade_(cropped2).jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/raikkonen.webp": {
+      "subject": "Kimi Räikkönen",
+      "author": "XaviYuahanda",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:F12019_Schloss_Gabelhofen_(22)_(cropped).jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/russell.webp": {
+      "subject": "George Russell",
+      "author": "Raph_PH",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:KingsLeonSilverstne040724_(28_of_112)_(53838006028)_(cropped).jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/tsunoda.webp": {
+      "subject": "Yuki Tsunoda",
+      "author": "Yu Chu Chin",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Yuki_Tsunoda_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8096).jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/victor-martins.webp": {
+      "subject": "Victor Martins",
+      "author": "KVYTICAL",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Victor_Martins_Austria_2022.jpg",
+      "changes": "Cropped to the face"
     }
   }
 }

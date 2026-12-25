@@ -214,5 +214,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/russell.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/russell.webp",
+    "author": "Raph_PH",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:KingsLeonSilverstne040724_(28_of_112)_(53838006028)_(cropped).jpg"
   }
 }

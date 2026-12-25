@@ -173,5 +173,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/bearman.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/bearman.webp",
+    "author": "Liauzh",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Haas_-_Oliver_Bearman_-_Thursday_(cropped02).jpg"
   }
 }
