@@ -23,7 +23,7 @@
       "points": "220",
       "wins": "1",
       "Constructor": {
-        "name": "Rodin Motorsport",
+        "name": "Carlin",
         "constructorId": "rodin"
       }
     },
@@ -32,7 +32,7 @@
       "points": "214",
       "wins": "3",
       "Constructor": {
-        "name": "DAMS Lucas Oil",
+        "name": "DAMS",
         "constructorId": "dams"
       }
     },
@@ -41,7 +41,7 @@
       "points": "176",
       "wins": "3",
       "Constructor": {
-        "name": "Invicta Racing",
+        "name": "Invicta Virtuosi Racing",
         "constructorId": "invicta"
       }
     },
@@ -68,7 +68,7 @@
       "points": "112",
       "wins": "2",
       "Constructor": {
-        "name": "Hitech",
+        "name": "Hitech Pulse-Eight",
         "constructorId": "hitech"
       }
     },
@@ -86,7 +86,7 @@
       "points": "43",
       "wins": "1",
       "Constructor": {
-        "name": "TRIDENT",
+        "name": "Trident",
         "constructorId": "trident"
       }
     },
@@ -95,7 +95,7 @@
       "points": "0",
       "wins": "0",
       "Constructor": {
-        "name": "AIX Racing",
+        "name": "PHM Racing by Charouz",
         "constructorId": "aix"
       }
     }

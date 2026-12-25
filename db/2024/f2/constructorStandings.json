@@ -32,7 +32,7 @@
       "points": "202",
       "wins": "1",
       "Constructor": {
-        "name": "Hitech",
+        "name": "Hitech Pulse-Eight",
         "constructorId": "hitech"
       }
     },
@@ -86,7 +86,7 @@
       "points": "105",
       "wins": "2",
       "Constructor": {
-        "name": "TRIDENT",
+        "name": "Trident",
         "constructorId": "trident"
       }
     },

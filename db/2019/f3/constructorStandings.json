@@ -1,0 +1,94 @@
+{
+  "standings": [
+    {
+      "position": "1",
+      "points": "527",
+      "wins": "8",
+      "Constructor": {
+        "name": "Prema Racing",
+        "constructorId": "prema"
+      }
+    },
+    {
+      "position": "2",
+      "points": "223",
+      "wins": "4",
+      "Constructor": {
+        "name": "Hitech Grand Prix",
+        "constructorId": "hitech"
+      }
+    },
+    {
+      "position": "3",
+      "points": "174",
+      "wins": "1",
+      "Constructor": {
+        "name": "ART Grand Prix",
+        "constructorId": "art_grand_prix"
+      }
+    },
+    {
+      "position": "4",
+      "points": "134",
+      "wins": "1",
+      "Constructor": {
+        "name": "Trident",
+        "constructorId": "trident"
+      }
+    },
+    {
+      "position": "5",
+      "points": "100",
+      "wins": "1",
+      "Constructor": {
+        "name": "HWA Racelab",
+        "constructorId": "hwa"
+      }
+    },
+    {
+      "position": "6",
+      "points": "77",
+      "wins": "0",
+      "Constructor": {
+        "name": "MP Motorsport",
+        "constructorId": "mp_motorsport"
+      }
+    },
+    {
+      "position": "7",
+      "points": "67",
+      "wins": "1",
+      "Constructor": {
+        "name": "Jenzer Motorsport",
+        "constructorId": "jenzer"
+      }
+    },
+    {
+      "position": "8",
+      "points": "15",
+      "wins": "0",
+      "Constructor": {
+        "name": "Sauber Junior Team by Charouz",
+        "constructorId": "aix"
+      }
+    },
+    {
+      "position": "9",
+      "points": "14",
+      "wins": "0",
+      "Constructor": {
+        "name": "Carlin Buzz Racing",
+        "constructorId": "rodin"
+      }
+    },
+    {
+      "position": "10",
+      "points": "5",
+      "wins": "0",
+      "Constructor": {
+        "name": "Campos Racing",
+        "constructorId": "campos"
+      }
+    }
+  ]
+}

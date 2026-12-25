@@ -7,14 +7,14 @@ The database behind **The Pitwall** app (repository `MotoTracker`). It's a folde
 - **Formula 1, every season from 1950 to 2026:** calendars, driver standings, constructor standings (from 1958, when the championship began), race results, qualifying (from 1994 from Jolpica, and for every earlier round but the Indianapolis 500s from Wikipedia, decision 19), sprints (from 2021) and sprint qualifying (from 2023, decision 10). 2026 was added from Jolpica once it finished (22 December 2026). The app reads the current F1 season from Jolpica first, and this repository is its fallback.
 - **Formula 1, 2027 calendar:** 24 rounds with their dates, and the published sprint, qualifying and race times. Practice and sprint qualifying times are only known for Bahrain so far (decision 7).
 - **Formula 2 and Formula 3, 2026:** calendars, standings and every session's results, made from CSVs with the converter.
-- **Formula 2, 2023 to 2025, and Formula 3, 2023 to 2025:** the same. 2025 F2 came from CSVs (decision 14); the rest from the official websites' own data, as the Internet Archive kept it, checked against Wikipedia and the FIA's final classifications (decision 23).
+- **Formula 2, 2017 to 2025, and Formula 3, 2019 to 2025:** the same, from each series' first season (GP2 and GP3 aren't included). 2025 F2 came from CSVs (decision 14); the rest from the official websites' own data, as the Internet Archive kept it, checked against Wikipedia and the FIA's final classifications (decisions 23 and 25).
 - **Formula 2 and Formula 3, 2027 calendars:** rounds and dates from the FIA's announcement of 5 October 2026 (14 F2 rounds, 10 F3), without session times until the FIA publishes them (decision 6).
 - **Circuit facts** (`db/circuits.json`) and each season's **laps and distances** (`db/<year>/season_rules.json`).
 - **The CSVs** the junior data was made from (`imports/`), and circuit maps and skylines (`assets/`).
 
 There is almost no code: one Python script, `generate_season_rules.py`.
 
-**Where things are up to** (25 December 2026): F1 from 1950 to 2026, F2 and F3 from 2023 to 2026 (decision 23), and the 2027 calendars of all three series are in `db/`. Every CSV in `imports/` has been converted (2025 F2 in decision 14). The data work in The Pitwall's overhaul (its brief, phase 3) will change this repository: more junior seasons, and one driver ID across series (section 5).
+**Where things are up to** (25 December 2026): F1 from 1950 to 2026, F2 from 2017 and F3 from 2019 to 2026 (decisions 23 and 25), and the 2027 calendars of all three series are in `db/`. Every CSV in `imports/` has been converted (2025 F2 in decision 14). The data work in The Pitwall's overhaul (its brief, phase 3) will change this repository: more junior seasons, and one driver ID across series (section 5).
 
 ## 2. How the three repositories fit together
 
@@ -45,6 +45,7 @@ db/
       constructorStandings.json     { standings: [...] }   (F1 from 1958)
       <round>/
         feature.json  qualifying.json  sprint.json          { results: [...] }
+        sprint2.json                                           (junior rounds with two sprints, 2021, decision 25)
         feature1.json feature2.json qualifying1.json qualifying2.json   (double-header rounds)
         sprintqualifying.json                                  (F1 sprint rounds from 2023, decisions 10 and 11)
 imports/<year>/<series>/[<round>/]<session>.csv   source CSVs for the converter
@@ -81,7 +82,7 @@ Everything follows Jolpica's (Ergast's) shape, so the app reads every series the
 
 ## 5. Known issues
 1. ~~**Driver IDs differ between series**~~ (decision 16): `drivers.json` gives each driver one ID.
-2. ~~**2025 F2 isn't converted**~~ (decision 14). ~~There are no F2 seasons before 2025, and no F3 seasons before 2026~~: F2 and F3 go back to 2023 (decision 23).
+2. ~~**2025 F2 isn't converted**~~ (decision 14). ~~There are no F2 seasons before 2025, and no F3 seasons before 2026~~: F2 goes back to 2017 and F3 to 2019 (decisions 23 and 25).
 3. **`season_rules.json` is keyed by circuit**, so a season that visits a circuit twice (2020 Bahrain and Silverstone, Austria in 2020 and 2021) can hold only one set of laps for it.
 4. ~~**`circuits.json` covers 40 circuits** (39, plus Paul Ricard under both `paul_ricard` and `ricard`, decision 17), so most historic F1 circuits have no facts, and their race distances are 0.000 km.~~ *Fixed* (25 December 2026): every circuit F1 has raced on has facts (79 entries), with each layout, the years it was used, its length, corners, F1 lap record and map, and every round's race distance comes from the layout raced that year. The 2026-era circuits' maps are redrawn from OpenStreetMap, with credited photos and skylines, and their older layouts are in too (Monza's banking, the old 14 km Spa, the earlier Silverstones, Monacos and Interlagos). A few old layouts with no drawing to trace share the nearest one's map (Monaco 1950 and 1973 to 1996, Monza 1972 to 1975, Catalunya 1994).
 5. **The images in `assets/` aren't used by the app yet**; it bundles its own copies.

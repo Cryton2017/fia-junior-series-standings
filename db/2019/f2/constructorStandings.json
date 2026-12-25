@@ -1,0 +1,94 @@
+{
+  "standings": [
+    {
+      "position": "1",
+      "points": "418",
+      "wins": "6",
+      "Constructor": {
+        "name": "DAMS",
+        "constructorId": "dams"
+      }
+    },
+    {
+      "position": "2",
+      "points": "347",
+      "wins": "4",
+      "Constructor": {
+        "name": "UNI-Virtuosi",
+        "constructorId": "invicta"
+      }
+    },
+    {
+      "position": "3",
+      "points": "277",
+      "wins": "4",
+      "Constructor": {
+        "name": "ART Grand Prix",
+        "constructorId": "art_grand_prix"
+      }
+    },
+    {
+      "position": "4",
+      "points": "236",
+      "wins": "2",
+      "Constructor": {
+        "name": "Carlin",
+        "constructorId": "rodin"
+      }
+    },
+    {
+      "position": "5",
+      "points": "189",
+      "wins": "3",
+      "Constructor": {
+        "name": "Campos Racing",
+        "constructorId": "campos"
+      }
+    },
+    {
+      "position": "6",
+      "points": "110",
+      "wins": "0",
+      "Constructor": {
+        "name": "Sauber Junior Team by Charouz",
+        "constructorId": "aix"
+      }
+    },
+    {
+      "position": "7",
+      "points": "96",
+      "wins": "0",
+      "Constructor": {
+        "name": "MP Motorsport",
+        "constructorId": "mp_motorsport"
+      }
+    },
+    {
+      "position": "8",
+      "points": "77",
+      "wins": "2",
+      "Constructor": {
+        "name": "BWT Arden",
+        "constructorId": "arden"
+      }
+    },
+    {
+      "position": "9",
+      "points": "68",
+      "wins": "1",
+      "Constructor": {
+        "name": "PREMA Racing",
+        "constructorId": "prema"
+      }
+    },
+    {
+      "position": "10",
+      "points": "23",
+      "wins": "0",
+      "Constructor": {
+        "name": "Trident",
+        "constructorId": "trident"
+      }
+    }
+  ]
+}

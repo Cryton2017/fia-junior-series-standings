@@ -1,0 +1,94 @@
+{
+  "standings": [
+    {
+      "position": "1",
+      "points": "383",
+      "wins": "1",
+      "Constructor": {
+        "name": "Carlin",
+        "constructorId": "rodin"
+      }
+    },
+    {
+      "position": "2",
+      "points": "350",
+      "wins": "8",
+      "Constructor": {
+        "name": "ART Grand Prix",
+        "constructorId": "art_grand_prix"
+      }
+    },
+    {
+      "position": "3",
+      "points": "303",
+      "wins": "5",
+      "Constructor": {
+        "name": "DAMS",
+        "constructorId": "dams"
+      }
+    },
+    {
+      "position": "4",
+      "points": "234",
+      "wins": "4",
+      "Constructor": {
+        "name": "Russian Time",
+        "constructorId": "invicta"
+      }
+    },
+    {
+      "position": "5",
+      "points": "231",
+      "wins": "3",
+      "Constructor": {
+        "name": "PERTAMINA PREMA Theodore Racing",
+        "constructorId": "prema"
+      }
+    },
+    {
+      "position": "6",
+      "points": "215",
+      "wins": "2",
+      "Constructor": {
+        "name": "Charouz Racing System",
+        "constructorId": "aix"
+      }
+    },
+    {
+      "position": "7",
+      "points": "132",
+      "wins": "0",
+      "Constructor": {
+        "name": "Campos Vexatec Racing",
+        "constructorId": "campos"
+      }
+    },
+    {
+      "position": "8",
+      "points": "61",
+      "wins": "0",
+      "Constructor": {
+        "name": "MP Motorsport",
+        "constructorId": "mp_motorsport"
+      }
+    },
+    {
+      "position": "9",
+      "points": "58",
+      "wins": "1",
+      "Constructor": {
+        "name": "BWT Arden",
+        "constructorId": "arden"
+      }
+    },
+    {
+      "position": "10",
+      "points": "37",
+      "wins": "0",
+      "Constructor": {
+        "name": "Trident",
+        "constructorId": "trident"
+      }
+    }
+  ]
+}

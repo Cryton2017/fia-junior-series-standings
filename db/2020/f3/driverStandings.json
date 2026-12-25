@@ -1,0 +1,568 @@
+{
+  "standings": [
+    {
+      "position": "1",
+      "points": "164",
+      "wins": "2",
+      "Driver": {
+        "driverId": "piastri",
+        "givenName": "Oscar",
+        "familyName": "Piastri"
+      },
+      "Constructors": [
+        {
+          "name": "PREMA Racing",
+          "constructorId": "prema"
+        }
+      ]
+    },
+    {
+      "position": "2",
+      "points": "161",
+      "wins": "2",
+      "Driver": {
+        "driverId": "theo-pourchaire",
+        "givenName": "Théo",
+        "familyName": "Pourchaire"
+      },
+      "Constructors": [
+        {
+          "name": "ART Grand Prix",
+          "constructorId": "art_grand_prix"
+        }
+      ]
+    },
+    {
+      "position": "3",
+      "points": "160",
+      "wins": "2",
+      "Driver": {
+        "driverId": "sargeant",
+        "givenName": "Logan",
+        "familyName": "Sargeant"
+      },
+      "Constructors": [
+        {
+          "name": "PREMA Racing",
+          "constructorId": "prema"
+        }
+      ]
+    },
+    {
+      "position": "4",
+      "points": "146.5",
+      "wins": "3",
+      "Driver": {
+        "driverId": "frederik-vesti",
+        "givenName": "Frederik",
+        "familyName": "Vesti"
+      },
+      "Constructors": [
+        {
+          "name": "PREMA Racing",
+          "constructorId": "prema"
+        }
+      ]
+    },
+    {
+      "position": "5",
+      "points": "143",
+      "wins": "3",
+      "Driver": {
+        "driverId": "lawson",
+        "givenName": "Liam",
+        "familyName": "Lawson"
+      },
+      "Constructors": [
+        {
+          "name": "Hitech Grand Prix",
+          "constructorId": "hitech"
+        }
+      ]
+    },
+    {
+      "position": "6",
+      "points": "139.5",
+      "wins": "2",
+      "Driver": {
+        "driverId": "david-beckmann",
+        "givenName": "David",
+        "familyName": "Beckmann"
+      },
+      "Constructors": [
+        {
+          "name": "Trident",
+          "constructorId": "trident"
+        }
+      ]
+    },
+    {
+      "position": "7",
+      "points": "111.5",
+      "wins": "2",
+      "Driver": {
+        "driverId": "jake-hughes",
+        "givenName": "Jake",
+        "familyName": "Hughes"
+      },
+      "Constructors": [
+        {
+          "name": "HWA Racelab",
+          "constructorId": "hwa"
+        }
+      ]
+    },
+    {
+      "position": "8",
+      "points": "104",
+      "wins": "1",
+      "Driver": {
+        "driverId": "lirim-zendeli",
+        "givenName": "Lirim",
+        "familyName": "Zendeli"
+      },
+      "Constructors": [
+        {
+          "name": "Trident",
+          "constructorId": "trident"
+        }
+      ]
+    },
+    {
+      "position": "9",
+      "points": "69",
+      "wins": "0",
+      "Driver": {
+        "driverId": "richard-verschoor",
+        "givenName": "Richard",
+        "familyName": "Verschoor"
+      },
+      "Constructors": [
+        {
+          "name": "MP Motorsport",
+          "constructorId": "mp_motorsport"
+        }
+      ]
+    },
+    {
+      "position": "10",
+      "points": "64",
+      "wins": "0",
+      "Driver": {
+        "driverId": "alex-peroni",
+        "givenName": "Alex",
+        "familyName": "Peroni"
+      },
+      "Constructors": [
+        {
+          "name": "Campos Racing",
+          "constructorId": "campos"
+        }
+      ]
+    },
+    {
+      "position": "11",
+      "points": "59",
+      "wins": "0",
+      "Driver": {
+        "driverId": "alexander-smolyar",
+        "givenName": "Alexander",
+        "familyName": "Smolyar"
+      },
+      "Constructors": [
+        {
+          "name": "ART Grand Prix",
+          "constructorId": "art_grand_prix"
+        }
+      ]
+    },
+    {
+      "position": "12",
+      "points": "45",
+      "wins": "0",
+      "Driver": {
+        "driverId": "clement-novalak",
+        "givenName": "Clément",
+        "familyName": "Novalak"
+      },
+      "Constructors": [
+        {
+          "name": "Carlin Buzz Racing",
+          "constructorId": "rodin"
+        }
+      ]
+    },
+    {
+      "position": "13",
+      "points": "40",
+      "wins": "1",
+      "Driver": {
+        "driverId": "bent-viscaal",
+        "givenName": "Bent",
+        "familyName": "Viscaal"
+      },
+      "Constructors": [
+        {
+          "name": "MP Motorsport",
+          "constructorId": "mp_motorsport"
+        }
+      ]
+    },
+    {
+      "position": "14",
+      "points": "31",
+      "wins": "0",
+      "Driver": {
+        "driverId": "sebastian-fernandez",
+        "givenName": "Sebastián",
+        "familyName": "Fernández"
+      },
+      "Constructors": [
+        {
+          "name": "ART Grand Prix",
+          "constructorId": "art_grand_prix"
+        }
+      ]
+    },
+    {
+      "position": "15",
+      "points": "27",
+      "wins": "0",
+      "Driver": {
+        "driverId": "enzo-fittipaldi",
+        "givenName": "Enzo",
+        "familyName": "Fittipaldi"
+      },
+      "Constructors": [
+        {
+          "name": "HWA Racelab",
+          "constructorId": "hwa"
+        }
+      ]
+    },
+    {
+      "position": "16",
+      "points": "18",
+      "wins": "0",
+      "Driver": {
+        "driverId": "olli-caldwell",
+        "givenName": "Olli",
+        "familyName": "Caldwell"
+      },
+      "Constructors": [
+        {
+          "name": "Trident",
+          "constructorId": "trident"
+        }
+      ]
+    },
+    {
+      "position": "17",
+      "points": "14",
+      "wins": "0",
+      "Driver": {
+        "driverId": "dennis-hauger",
+        "givenName": "Dennis",
+        "familyName": "Hauger"
+      },
+      "Constructors": [
+        {
+          "name": "Hitech Grand Prix",
+          "constructorId": "hitech"
+        }
+      ]
+    },
+    {
+      "position": "18",
+      "points": "11",
+      "wins": "0",
+      "Driver": {
+        "driverId": "matteo-nannini",
+        "givenName": "Matteo",
+        "familyName": "Nannini"
+      },
+      "Constructors": [
+        {
+          "name": "Jenzer Motorsport",
+          "constructorId": "jenzer"
+        }
+      ]
+    },
+    {
+      "position": "19",
+      "points": "5",
+      "wins": "0",
+      "Driver": {
+        "driverId": "pierre-louis-chovet",
+        "givenName": "Pierre-Louis",
+        "familyName": "Chovet"
+      },
+      "Constructors": [
+        {
+          "name": "Hitech Grand Prix",
+          "constructorId": "hitech"
+        }
+      ]
+    },
+    {
+      "position": "20",
+      "points": "5",
+      "wins": "0",
+      "Driver": {
+        "driverId": "max-fewtrell",
+        "givenName": "Max",
+        "familyName": "Fewtrell"
+      },
+      "Constructors": [
+        {
+          "name": "Hitech Grand Prix",
+          "constructorId": "hitech"
+        }
+      ]
+    },
+    {
+      "position": "21",
+      "points": "3",
+      "wins": "0",
+      "Driver": {
+        "driverId": "roman-stanek",
+        "givenName": "Roman",
+        "familyName": "Staněk"
+      },
+      "Constructors": [
+        {
+          "name": "Charouz Racing System",
+          "constructorId": "aix"
+        }
+      ]
+    },
+    {
+      "position": "22",
+      "points": "1",
+      "wins": "0",
+      "Driver": {
+        "driverId": "ben-barnicoat",
+        "givenName": "Ben",
+        "familyName": "Barnicoat"
+      },
+      "Constructors": [
+        {
+          "name": "Carlin Buzz Racing",
+          "constructorId": "rodin"
+        }
+      ]
+    },
+    {
+      "position": "23",
+      "points": "1",
+      "wins": "0",
+      "Driver": {
+        "driverId": "michael-belov",
+        "givenName": "Michael",
+        "familyName": "Belov"
+      },
+      "Constructors": [
+        {
+          "name": "Charouz Racing System",
+          "constructorId": "aix"
+        }
+      ]
+    },
+    {
+      "position": "24",
+      "points": "1",
+      "wins": "0",
+      "Driver": {
+        "driverId": "igor-fraga",
+        "givenName": "Igor",
+        "familyName": "Fraga"
+      },
+      "Constructors": [
+        {
+          "name": "Charouz Racing System",
+          "constructorId": "aix"
+        }
+      ]
+    },
+    {
+      "position": "25",
+      "points": "0",
+      "wins": "0",
+      "Driver": {
+        "driverId": "cameron-das",
+        "givenName": "Cameron",
+        "familyName": "Das"
+      },
+      "Constructors": [
+        {
+          "name": "Carlin Buzz Racing",
+          "constructorId": "rodin"
+        }
+      ]
+    },
+    {
+      "position": "26",
+      "points": "0",
+      "wins": "0",
+      "Driver": {
+        "driverId": "doohan",
+        "givenName": "Jack",
+        "familyName": "Doohan"
+      },
+      "Constructors": [
+        {
+          "name": "HWA Racelab",
+          "constructorId": "hwa"
+        }
+      ]
+    },
+    {
+      "position": "27",
+      "points": "0",
+      "wins": "0",
+      "Driver": {
+        "driverId": "lukas-dunner",
+        "givenName": "Lukas",
+        "familyName": "Dunner"
+      },
+      "Constructors": [
+        {
+          "name": "MP Motorsport",
+          "constructorId": "mp_motorsport"
+        }
+      ]
+    },
+    {
+      "position": "28",
+      "points": "0",
+      "wins": "0",
+      "Driver": {
+        "driverId": "david-schumacher",
+        "givenName": "David",
+        "familyName": "Schumacher"
+      },
+      "Constructors": [
+        {
+          "name": "Charouz Racing System",
+          "constructorId": "aix"
+        },
+        {
+          "name": "Carlin Buzz Racing",
+          "constructorId": "rodin"
+        }
+      ]
+    },
+    {
+      "position": "29",
+      "points": "0",
+      "wins": "0",
+      "Driver": {
+        "driverId": "sophia-floersch",
+        "givenName": "Sophia",
+        "familyName": "Floersch"
+      },
+      "Constructors": [
+        {
+          "name": "Campos Racing",
+          "constructorId": "campos"
+        }
+      ]
+    },
+    {
+      "position": "30",
+      "points": "0",
+      "wins": "0",
+      "Driver": {
+        "driverId": "federico-malvestiti",
+        "givenName": "Federico",
+        "familyName": "Malvestiti"
+      },
+      "Constructors": [
+        {
+          "name": "Jenzer Motorsport",
+          "constructorId": "jenzer"
+        }
+      ]
+    },
+    {
+      "position": "31",
+      "points": "0",
+      "wins": "0",
+      "Driver": {
+        "driverId": "calan-williams",
+        "givenName": "Calan",
+        "familyName": "Williams"
+      },
+      "Constructors": [
+        {
+          "name": "Jenzer Motorsport",
+          "constructorId": "jenzer"
+        }
+      ]
+    },
+    {
+      "position": "32",
+      "points": "0",
+      "wins": "0",
+      "Driver": {
+        "driverId": "enaam-ahmed",
+        "givenName": "Enaam",
+        "familyName": "Ahmed"
+      },
+      "Constructors": [
+        {
+          "name": "Carlin Buzz Racing",
+          "constructorId": "rodin"
+        }
+      ]
+    },
+    {
+      "position": "33",
+      "points": "0",
+      "wins": "0",
+      "Driver": {
+        "driverId": "leonardo-pulcini",
+        "givenName": "Leonardo",
+        "familyName": "Pulcini"
+      },
+      "Constructors": [
+        {
+          "name": "Carlin Buzz Racing",
+          "constructorId": "rodin"
+        }
+      ]
+    },
+    {
+      "position": "34",
+      "points": "0",
+      "wins": "0",
+      "Driver": {
+        "driverId": "alessio-deledda",
+        "givenName": "Alessio",
+        "familyName": "Deledda"
+      },
+      "Constructors": [
+        {
+          "name": "Campos Racing",
+          "constructorId": "campos"
+        }
+      ]
+    },
+    {
+      "position": "35",
+      "points": "0",
+      "wins": "0",
+      "Driver": {
+        "driverId": "andreas-estner",
+        "givenName": "Andreas",
+        "familyName": "Estner"
+      },
+      "Constructors": [
+        {
+          "name": "Campos Racing",
+          "constructorId": "campos"
+        }
+      ]
+    }
+  ]
+}

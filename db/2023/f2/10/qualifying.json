@@ -99,7 +99,7 @@
       },
       "Constructor": {
         "constructorId": "dams",
-        "name": "DAMS Lucas Oil"
+        "name": "DAMS"
       },
       "Time": {
         "time": "+0.414",
@@ -297,7 +297,7 @@
       },
       "Constructor": {
         "constructorId": "dams",
-        "name": "DAMS Lucas Oil"
+        "name": "DAMS"
       },
       "Time": {
         "time": "+1.124",

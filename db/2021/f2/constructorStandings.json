@@ -1,0 +1,103 @@
+{
+  "standings": [
+    {
+      "position": "1",
+      "points": "444.5",
+      "wins": "8",
+      "Constructor": {
+        "name": "PREMA Racing",
+        "constructorId": "prema"
+      }
+    },
+    {
+      "position": "2",
+      "points": "288",
+      "wins": "4",
+      "Constructor": {
+        "name": "UNI-Virtuosi",
+        "constructorId": "invicta"
+      }
+    },
+    {
+      "position": "3",
+      "points": "272.5",
+      "wins": "4",
+      "Constructor": {
+        "name": "Carlin Racing",
+        "constructorId": "rodin"
+      }
+    },
+    {
+      "position": "4",
+      "points": "223",
+      "wins": "3",
+      "Constructor": {
+        "name": "Hitech Grand Prix",
+        "constructorId": "hitech"
+      }
+    },
+    {
+      "position": "5",
+      "points": "190",
+      "wins": "2",
+      "Constructor": {
+        "name": "ART Grand Prix",
+        "constructorId": "art_grand_prix"
+      }
+    },
+    {
+      "position": "6",
+      "points": "75",
+      "wins": "1",
+      "Constructor": {
+        "name": "MP Motorsport",
+        "constructorId": "mp_motorsport"
+      }
+    },
+    {
+      "position": "7",
+      "points": "66.5",
+      "wins": "0",
+      "Constructor": {
+        "name": "Campos Racing",
+        "constructorId": "campos"
+      }
+    },
+    {
+      "position": "8",
+      "points": "65",
+      "wins": "1",
+      "Constructor": {
+        "name": "DAMS",
+        "constructorId": "dams"
+      }
+    },
+    {
+      "position": "9",
+      "points": "35",
+      "wins": "0",
+      "Constructor": {
+        "name": "Trident",
+        "constructorId": "trident"
+      }
+    },
+    {
+      "position": "10",
+      "points": "28",
+      "wins": "0",
+      "Constructor": {
+        "name": "Charouz Racing System",
+        "constructorId": "aix"
+      }
+    },
+    {
+      "position": "11",
+      "points": "9",
+      "wins": "0",
+      "Constructor": {
+        "name": "HWA Racelab",
+        "constructorId": "hwa"
+      }
+    }
+  ]
+}

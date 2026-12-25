@@ -1,0 +1,94 @@
+{
+  "races": [
+    {
+      "round": "1",
+      "slug": "catalunya",
+      "name": "Spanish Grand Prix",
+      "track": "Circuit de Barcelona-Catalunya",
+      "sessions": {
+        "practice": "2021-05-07T08:05:00Z",
+        "qualifying": "2021-05-07T11:35:00Z",
+        "sprint1": "2021-05-08T08:35:00Z",
+        "sprint2": "2021-05-08T14:45:00Z",
+        "feature": "2021-05-09T10:05:00Z"
+      }
+    },
+    {
+      "round": "2",
+      "slug": "ricard",
+      "name": "French Grand Prix",
+      "track": "Circuit Paul Ricard",
+      "sessions": {
+        "practice": "2021-06-18T08:05:00Z",
+        "qualifying": "2021-06-18T11:50:00Z",
+        "sprint1": "2021-06-19T08:10:00Z",
+        "sprint2": "2021-06-19T14:40:00Z",
+        "feature": "2021-06-20T09:40:00Z"
+      }
+    },
+    {
+      "round": "3",
+      "slug": "red_bull_ring",
+      "name": "Austrian Grand Prix",
+      "track": "Red Bull Ring",
+      "sessions": {
+        "practice": "2021-07-02T07:30:00Z",
+        "qualifying": "2021-07-02T11:50:00Z",
+        "sprint1": "2021-07-03T08:35:00Z",
+        "sprint2": "2021-07-03T15:45:00Z",
+        "feature": "2021-07-04T09:05:00Z"
+      }
+    },
+    {
+      "round": "4",
+      "slug": "hungaroring",
+      "name": "Hungarian Grand Prix",
+      "track": "Hungaroring",
+      "sessions": {
+        "practice": "2021-07-30T08:05:00Z",
+        "qualifying": "2021-07-30T11:50:00Z",
+        "sprint1": "2021-07-31T08:35:00Z",
+        "sprint2": "2021-07-31T16:05:00Z",
+        "feature": "2021-08-01T08:45:00Z"
+      }
+    },
+    {
+      "round": "5",
+      "slug": "spa",
+      "name": "Belgian Grand Prix",
+      "track": "Circuit de Spa-Francorchamps",
+      "sessions": {
+        "practice": "2021-08-27T08:05:00Z",
+        "qualifying": "2021-08-27T11:55:00Z",
+        "sprint1": "2021-08-28T08:55:00Z",
+        "sprint2": "2021-08-28T16:50:00Z",
+        "feature": "2021-08-29T08:40:00Z"
+      }
+    },
+    {
+      "round": "6",
+      "slug": "zandvoort",
+      "name": "Dutch Grand Prix",
+      "track": "Circuit Park Zandvoort",
+      "sessions": {
+        "practice": "2021-09-03T08:05:00Z",
+        "qualifying": "2021-09-03T11:50:00Z",
+        "sprint1": "2021-09-04T08:35:00Z",
+        "sprint2": "2021-09-04T16:15:00Z",
+        "feature": "2021-09-05T08:45:00Z"
+      }
+    },
+    {
+      "round": "7",
+      "slug": "sochi",
+      "name": "Russian Grand Prix",
+      "track": "Sochi Autodrom",
+      "sessions": {
+        "practice": "2021-09-24T05:55:00Z",
+        "qualifying": "2021-09-24T10:00:00Z",
+        "sprint1": "2021-09-24T14:25:00Z",
+        "feature": "2021-09-26T06:55:00Z"
+      }
+    }
+  ]
+}

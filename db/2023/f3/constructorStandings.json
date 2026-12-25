@@ -14,7 +14,7 @@
       "points": "308",
       "wins": "3",
       "Constructor": {
-        "name": "TRIDENT",
+        "name": "Trident",
         "constructorId": "trident"
       }
     },
@@ -41,7 +41,7 @@
       "points": "170",
       "wins": "2",
       "Constructor": {
-        "name": "Hitech TGR",
+        "name": "Hitech Pulse-Eight",
         "constructorId": "hitech"
       }
     },
@@ -77,7 +77,7 @@
       "points": "6",
       "wins": "0",
       "Constructor": {
-        "name": "AIX Racing",
+        "name": "PHM Racing by Charouz",
         "constructorId": "aix"
       }
     },
@@ -86,7 +86,7 @@
       "points": "2",
       "wins": "0",
       "Constructor": {
-        "name": "Rodin Motorsport",
+        "name": "Carlin",
         "constructorId": "rodin"
       }
     }
