@@ -4,7 +4,7 @@
 
 The database behind **The Pitwall** app (repository `MotoTracker`). It's a folder of JSON files that the app reads straight from this repository's `main` branch through `raw.githubusercontent.com`, so GitHub is the server and the files are the API. It holds:
 
-- **Formula 1, every season from 1950 to 2026:** calendars, driver standings, constructor standings (from 1958, when the championship began), race results, qualifying (from 1994), sprints (from 2021) and sprint qualifying (from 2023, decision 10). 2026 was added from Jolpica once it finished (22 December 2026). The app reads the current F1 season from Jolpica first, and this repository is its fallback.
+- **Formula 1, every season from 1950 to 2026:** calendars, driver standings, constructor standings (from 1958, when the championship began), race results, qualifying (from 1994 from Jolpica, and for every earlier round but the Indianapolis 500s from Wikipedia, decision 19), sprints (from 2021) and sprint qualifying (from 2023, decision 10). 2026 was added from Jolpica once it finished (22 December 2026). The app reads the current F1 season from Jolpica first, and this repository is its fallback.
 - **Formula 1, 2027 calendar:** 24 rounds with their dates, and the published sprint, qualifying and race times. Practice and sprint qualifying times are only known for Bahrain so far (decision 7).
 - **Formula 2 and Formula 3, 2026:** calendars, standings and every session's results, made from CSVs with the converter.
 - **Formula 2 and Formula 3, 2027 calendars:** rounds and dates from the FIA's announcement of 5 October 2026 (14 F2 rounds, 10 F3), without session times until the FIA publishes them (decision 6).

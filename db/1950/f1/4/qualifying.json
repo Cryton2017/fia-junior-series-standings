@@ -1,0 +1,346 @@
+{
+  "results": [
+    {
+      "number": "14",
+      "position": "1",
+      "Driver": {
+        "driverId": "fangio",
+        "url": "http://en.wikipedia.org/wiki/Juan_Manuel_Fangio",
+        "givenName": "Juan",
+        "familyName": "Fangio",
+        "dateOfBirth": "1911-06-24",
+        "nationality": "Argentine"
+      },
+      "Constructor": {
+        "constructorId": "alfa",
+        "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_in_Formula_One",
+        "name": "Alfa Romeo",
+        "nationality": "Swiss"
+      },
+      "Q1": "2:42.1"
+    },
+    {
+      "number": "16",
+      "position": "2",
+      "Driver": {
+        "driverId": "farina",
+        "url": "http://en.wikipedia.org/wiki/Nino_Farina",
+        "givenName": "Nino",
+        "familyName": "Farina",
+        "dateOfBirth": "1906-10-30",
+        "nationality": "Italian"
+      },
+      "Constructor": {
+        "constructorId": "alfa",
+        "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_in_Formula_One",
+        "name": "Alfa Romeo",
+        "nationality": "Swiss"
+      },
+      "Q1": "2:42.8"
+    },
+    {
+      "number": "12",
+      "position": "3",
+      "Driver": {
+        "driverId": "fagioli",
+        "url": "http://en.wikipedia.org/wiki/Luigi_Fagioli",
+        "givenName": "Luigi",
+        "familyName": "Fagioli",
+        "dateOfBirth": "1898-06-09",
+        "nationality": "Italian"
+      },
+      "Constructor": {
+        "constructorId": "alfa",
+        "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_in_Formula_One",
+        "name": "Alfa Romeo",
+        "nationality": "Swiss"
+      },
+      "Q1": "2:45.2"
+    },
+    {
+      "number": "22",
+      "position": "4",
+      "Driver": {
+        "driverId": "villoresi",
+        "url": "http://en.wikipedia.org/wiki/Luigi_Villoresi",
+        "givenName": "Luigi",
+        "familyName": "Villoresi",
+        "dateOfBirth": "1909-05-16",
+        "nationality": "Italian"
+      },
+      "Constructor": {
+        "constructorId": "ferrari",
+        "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+        "name": "Ferrari",
+        "nationality": "Italian"
+      },
+      "Q1": "2:46.1"
+    },
+    {
+      "number": "18",
+      "position": "5",
+      "Driver": {
+        "driverId": "ascari",
+        "url": "http://en.wikipedia.org/wiki/Alberto_Ascari",
+        "givenName": "Alberto",
+        "familyName": "Ascari",
+        "dateOfBirth": "1918-07-13",
+        "nationality": "Italian"
+      },
+      "Constructor": {
+        "constructorId": "ferrari",
+        "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+        "name": "Ferrari",
+        "nationality": "Italian"
+      },
+      "Q1": "2:46.8"
+    },
+    {
+      "number": "42",
+      "position": "6",
+      "Driver": {
+        "driverId": "etancelin",
+        "url": "http://en.wikipedia.org/wiki/Philippe_%C3%89tancelin",
+        "givenName": "Philippe",
+        "familyName": "Étancelin",
+        "dateOfBirth": "1896-12-28",
+        "nationality": "French"
+      },
+      "Constructor": {
+        "constructorId": "lago",
+        "url": "https://en.wikipedia.org/wiki/Talbot-Lago",
+        "name": "Talbot-Lago",
+        "nationality": "French"
+      },
+      "Q1": "2:51.1"
+    },
+    {
+      "number": "6",
+      "position": "7",
+      "Driver": {
+        "driverId": "cabantous",
+        "url": "http://en.wikipedia.org/wiki/Yves_Giraud_Cabantous",
+        "givenName": "Yves",
+        "familyName": "Cabantous",
+        "dateOfBirth": "1904-10-08",
+        "nationality": "French"
+      },
+      "Constructor": {
+        "constructorId": "lago",
+        "url": "https://en.wikipedia.org/wiki/Talbot-Lago",
+        "name": "Talbot-Lago",
+        "nationality": "French"
+      },
+      "Q1": "2:52.7"
+    },
+    {
+      "number": "30",
+      "position": "8",
+      "Driver": {
+        "driverId": "bira",
+        "url": "http://en.wikipedia.org/wiki/Prince_Bira",
+        "givenName": "Prince",
+        "familyName": "Bira",
+        "dateOfBirth": "1914-07-15",
+        "nationality": "Thai"
+      },
+      "Constructor": {
+        "constructorId": "maserati",
+        "url": "https://en.wikipedia.org/wiki/Maserati",
+        "name": "Maserati",
+        "nationality": "Italian"
+      },
+      "Q1": "2:53.2"
+    },
+    {
+      "number": "8",
+      "position": "9",
+      "Driver": {
+        "driverId": "martin",
+        "url": "http://en.wikipedia.org/wiki/Eug%C3%A8ne_Martin",
+        "givenName": "Eugène",
+        "familyName": "Martin",
+        "dateOfBirth": "1915-03-24",
+        "nationality": "French"
+      },
+      "Constructor": {
+        "constructorId": "lago",
+        "url": "https://en.wikipedia.org/wiki/Talbot-Lago",
+        "name": "Talbot-Lago",
+        "nationality": "French"
+      },
+      "Q1": "2:53.7"
+    },
+    {
+      "number": "10",
+      "position": "10",
+      "Driver": {
+        "driverId": "rosier",
+        "url": "http://en.wikipedia.org/wiki/Louis_Rosier",
+        "givenName": "Louis",
+        "familyName": "Rosier",
+        "dateOfBirth": "1905-11-05",
+        "nationality": "French"
+      },
+      "Constructor": {
+        "constructorId": "lago",
+        "url": "https://en.wikipedia.org/wiki/Talbot-Lago",
+        "name": "Talbot-Lago",
+        "nationality": "French"
+      },
+      "Q1": "2:54.0"
+    },
+    {
+      "number": "32",
+      "position": "11",
+      "Driver": {
+        "driverId": "graffenried",
+        "url": "http://en.wikipedia.org/wiki/Toulo_de_Graffenried",
+        "givenName": "Toulo",
+        "familyName": "de Graffenried",
+        "dateOfBirth": "1914-05-18",
+        "nationality": "Swiss"
+      },
+      "Constructor": {
+        "constructorId": "maserati",
+        "url": "https://en.wikipedia.org/wiki/Maserati",
+        "name": "Maserati",
+        "nationality": "Italian"
+      },
+      "Q1": "2:54.2"
+    },
+    {
+      "number": "34",
+      "position": "12",
+      "Driver": {
+        "driverId": "bonetto",
+        "url": "http://en.wikipedia.org/wiki/Felice_Bonetto",
+        "givenName": "Felice",
+        "familyName": "Bonetto",
+        "dateOfBirth": "1903-06-09",
+        "nationality": "Italian"
+      },
+      "Constructor": {
+        "constructorId": "maserati",
+        "url": "https://en.wikipedia.org/wiki/Maserati",
+        "name": "Maserati",
+        "nationality": "Italian"
+      },
+      "Q1": "2:54.6"
+    },
+    {
+      "number": "20",
+      "position": "13",
+      "Driver": {
+        "driverId": "sommer",
+        "url": "http://en.wikipedia.org/wiki/Raymond_Sommer",
+        "givenName": "Raymond",
+        "familyName": "Sommer",
+        "dateOfBirth": "1906-08-31",
+        "nationality": "French"
+      },
+      "Constructor": {
+        "constructorId": "ferrari",
+        "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+        "name": "Ferrari",
+        "nationality": "Italian"
+      },
+      "Q1": "2:54.6"
+    },
+    {
+      "number": "4",
+      "position": "14",
+      "Driver": {
+        "driverId": "claes",
+        "url": "http://en.wikipedia.org/wiki/Johnny_Claes",
+        "givenName": "Johnny",
+        "familyName": "Claes",
+        "dateOfBirth": "1916-08-11",
+        "nationality": "Belgian"
+      },
+      "Constructor": {
+        "constructorId": "lago",
+        "url": "https://en.wikipedia.org/wiki/Talbot-Lago",
+        "name": "Talbot-Lago",
+        "nationality": "French"
+      },
+      "Q1": "2:59.0"
+    },
+    {
+      "number": "2",
+      "position": "15",
+      "Driver": {
+        "driverId": "pagani",
+        "url": "http://en.wikipedia.org/wiki/Nello_Pagani",
+        "givenName": "Nello",
+        "familyName": "Pagani",
+        "dateOfBirth": "1911-10-11",
+        "nationality": "Italian"
+      },
+      "Constructor": {
+        "constructorId": "maserati",
+        "url": "https://en.wikipedia.org/wiki/Maserati",
+        "name": "Maserati",
+        "nationality": "Italian"
+      },
+      "Q1": "3:06.8"
+    },
+    {
+      "number": "26",
+      "position": "16",
+      "Driver": {
+        "driverId": "chiron",
+        "url": "http://en.wikipedia.org/wiki/Louis_Chiron",
+        "givenName": "Louis",
+        "familyName": "Chiron",
+        "dateOfBirth": "1899-08-03",
+        "nationality": "Monegasque"
+      },
+      "Constructor": {
+        "constructorId": "maserati",
+        "url": "https://en.wikipedia.org/wiki/Maserati",
+        "name": "Maserati",
+        "nationality": "Italian"
+      },
+      "Q1": "3:06.8"
+    },
+    {
+      "number": "40",
+      "position": "17",
+      "Driver": {
+        "driverId": "branca",
+        "url": "http://en.wikipedia.org/wiki/Toni_Branca",
+        "givenName": "Toni",
+        "familyName": "Branca",
+        "dateOfBirth": "1916-09-15",
+        "nationality": "Swiss"
+      },
+      "Constructor": {
+        "constructorId": "maserati",
+        "url": "https://en.wikipedia.org/wiki/Maserati",
+        "name": "Maserati",
+        "nationality": "Italian"
+      },
+      "Q1": "3:10.0"
+    },
+    {
+      "number": "44",
+      "position": "18",
+      "Driver": {
+        "driverId": "schell",
+        "url": "http://en.wikipedia.org/wiki/Harry_Schell",
+        "givenName": "Harry",
+        "familyName": "Schell",
+        "dateOfBirth": "1921-06-29",
+        "nationality": "American"
+      },
+      "Constructor": {
+        "constructorId": "lago",
+        "url": "https://en.wikipedia.org/wiki/Talbot-Lago",
+        "name": "Talbot-Lago",
+        "nationality": "French"
+      },
+      "Q1": "3:11.5"
+    }
+  ]
+}
