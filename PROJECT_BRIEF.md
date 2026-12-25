@@ -4,7 +4,7 @@
 
 The database behind **The Pitwall** app (repository `MotoTracker`). It's a folder of JSON files that the app reads straight from this repository's `main` branch through `raw.githubusercontent.com`, so GitHub is the server and the files are the API. It holds:
 
-- **Formula 1, every season from 1950 to 2026:** calendars, driver standings, constructor standings (from 1958, when the championship began), race results, qualifying (from 1994 from Jolpica, and for every earlier round but the Indianapolis 500s from Wikipedia, decision 19), sprints (from 2021), sprint qualifying (from 2023, decision 10) and practice (from 2006, from formula1.com, decision 26). 2026 was added from Jolpica once it finished (22 December 2026). The app reads the current F1 season from Jolpica first, and this repository is its fallback.
+- **Formula 1, every season from 1950 to 2026:** calendars, driver standings, constructor standings (from 1958, when the championship began), race results, qualifying (from 1994 from Jolpica, and for every earlier round but the Indianapolis 500s from Wikipedia, decision 19), sprints (from 2021), sprint qualifying (from 2023, decision 10) and practice (from 1994, from formula1.com, with estimated session times to 2005, decision 26). 2026 was added from Jolpica once it finished (22 December 2026). The app reads the current F1 season from Jolpica first, and this repository is its fallback.
 - **Formula 1, 2027 calendar:** 24 rounds with their dates, and the published sprint, qualifying and race times. Practice and sprint qualifying times are only known for Bahrain so far (decision 7).
 - **Formula 2 and Formula 3, 2026:** calendars, standings and every session's results, made from CSVs with the converter.
 - **Formula 2, 2017 to 2025, and Formula 3, 2019 to 2025:** the same, from each series' first season (GP2 and GP3 aren't included). 2025 F2 came from CSVs (decision 14); the rest from the official websites' own data, as the Internet Archive kept it, checked against Wikipedia and the FIA's final classifications (decisions 23 and 25), with every round's practice (decision 26).
@@ -46,7 +46,7 @@ db/
       <round>/
         feature.json  qualifying.json  sprint.json          { results: [...] }
         sprint2.json                                           (junior rounds with two sprints, 2021, decision 25)
-        fp1.json fp2.json fp3.json  practice.json          (practice: F1 from 2006, F2 and F3 from their first seasons, decision 26)
+        fp1.json … fp4.json  practice.json                 (practice: F1 from 1994, F2 and F3 from their first seasons, decision 26)
         feature1.json feature2.json qualifying1.json qualifying2.json   (double-header rounds)
         sprintqualifying.json                                  (F1 sprint rounds from 2023, decisions 10 and 11)
 imports/<year>/<series>/[<round>/]<session>.csv   source CSVs for the converter
