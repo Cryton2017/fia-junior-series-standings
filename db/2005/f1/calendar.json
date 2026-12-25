@@ -7,7 +7,7 @@
       "track": "Albert Park Grand Prix Circuit",
       "sessions": {
         "qualifying": "2005-03-05T02:00:00Z",
-        "feature": "2005-03-06T14:00:00Z"
+        "feature": "2005-03-06T03:00:00Z"
       }
     },
     {
@@ -17,7 +17,7 @@
       "track": "Sepang International Circuit",
       "sessions": {
         "qualifying": "2005-03-19T05:00:00Z",
-        "feature": "2005-03-20T15:00:00Z"
+        "feature": "2005-03-20T07:00:00Z"
       }
     },
     {
@@ -27,7 +27,7 @@
       "track": "Bahrain International Circuit",
       "sessions": {
         "qualifying": "2005-04-02T10:00:00Z",
-        "feature": "2005-04-03T14:30:00Z"
+        "feature": "2005-04-03T11:30:00Z"
       }
     },
     {
@@ -37,7 +37,7 @@
       "track": "Autodromo Enzo e Dino Ferrari",
       "sessions": {
         "qualifying": "2005-04-23T11:00:00Z",
-        "feature": "2005-04-24T14:00:00Z"
+        "feature": "2005-04-24T12:00:00Z"
       }
     },
     {
@@ -47,7 +47,7 @@
       "track": "Circuit de Barcelona-Catalunya",
       "sessions": {
         "qualifying": "2005-05-07T11:00:00Z",
-        "feature": "2005-05-08T14:00:00Z"
+        "feature": "2005-05-08T12:00:00Z"
       }
     },
     {
@@ -57,7 +57,7 @@
       "track": "Circuit de Monaco",
       "sessions": {
         "qualifying": "2005-05-21T11:00:00Z",
-        "feature": "2005-05-22T14:00:00Z"
+        "feature": "2005-05-22T12:00:00Z"
       }
     },
     {
@@ -67,7 +67,7 @@
       "track": "Nürburgring",
       "sessions": {
         "qualifying": "2005-05-28T11:00:00Z",
-        "feature": "2005-05-29T14:00:00Z"
+        "feature": "2005-05-29T12:00:00Z"
       }
     },
     {
@@ -77,7 +77,7 @@
       "track": "Circuit Gilles Villeneuve",
       "sessions": {
         "qualifying": "2005-06-11T17:00:00Z",
-        "feature": "2005-06-12T13:00:00Z"
+        "feature": "2005-06-12T17:00:00Z"
       }
     },
     {
@@ -87,7 +87,7 @@
       "track": "Indianapolis Motor Speedway",
       "sessions": {
         "qualifying": "2005-06-18T18:00:00Z",
-        "feature": "2005-06-19T14:00:00Z"
+        "feature": "2005-06-19T19:00:00Z"
       }
     },
     {
@@ -97,7 +97,7 @@
       "track": "Circuit de Nevers Magny-Cours",
       "sessions": {
         "qualifying": "2005-07-02T11:00:00Z",
-        "feature": "2005-07-03T14:00:00Z"
+        "feature": "2005-07-03T12:00:00Z"
       }
     },
     {
@@ -107,7 +107,7 @@
       "track": "Silverstone Circuit",
       "sessions": {
         "qualifying": "2005-07-09T12:00:00Z",
-        "feature": "2005-07-10T14:00:00Z"
+        "feature": "2005-07-10T13:00:00Z"
       }
     },
     {
@@ -117,7 +117,7 @@
       "track": "Hockenheimring",
       "sessions": {
         "qualifying": "2005-07-23T11:00:00Z",
-        "feature": "2005-07-24T14:00:00Z"
+        "feature": "2005-07-24T12:00:00Z"
       }
     },
     {
@@ -127,7 +127,7 @@
       "track": "Hungaroring",
       "sessions": {
         "qualifying": "2005-07-30T11:00:00Z",
-        "feature": "2005-07-31T14:00:00Z"
+        "feature": "2005-07-31T12:00:00Z"
       }
     },
     {
@@ -137,7 +137,7 @@
       "track": "Istanbul Park",
       "sessions": {
         "qualifying": "2005-08-20T10:00:00Z",
-        "feature": "2005-08-21T15:00:00Z"
+        "feature": "2005-08-21T12:00:00Z"
       }
     },
     {
@@ -147,7 +147,7 @@
       "track": "Autodromo Nazionale di Monza",
       "sessions": {
         "qualifying": "2005-09-03T11:00:00Z",
-        "feature": "2005-09-04T14:00:00Z"
+        "feature": "2005-09-04T12:00:00Z"
       }
     },
     {
@@ -157,7 +157,7 @@
       "track": "Circuit de Spa-Francorchamps",
       "sessions": {
         "qualifying": "2005-09-10T11:00:00Z",
-        "feature": "2005-09-11T14:00:00Z"
+        "feature": "2005-09-11T12:00:00Z"
       }
     },
     {
@@ -167,7 +167,7 @@
       "track": "Autódromo José Carlos Pace",
       "sessions": {
         "qualifying": "2005-09-24T16:00:00Z",
-        "feature": "2005-09-25T14:00:00Z"
+        "feature": "2005-09-25T17:00:00Z"
       }
     },
     {
@@ -177,7 +177,7 @@
       "track": "Suzuka Circuit",
       "sessions": {
         "qualifying": "2005-10-08T04:00:00Z",
-        "feature": "2005-10-09T14:00:00Z"
+        "feature": "2005-10-09T05:00:00Z"
       }
     },
     {
@@ -187,7 +187,7 @@
       "track": "Shanghai International Circuit",
       "sessions": {
         "qualifying": "2005-10-15T05:00:00Z",
-        "feature": "2005-10-16T14:00:00Z"
+        "feature": "2005-10-16T06:00:00Z"
       }
     }
   ]
