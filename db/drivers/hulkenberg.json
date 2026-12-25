@@ -299,5 +299,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/hulkenberg.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/hulkenberg.webp",
+    "author": "Original: Marc Alvarado / Derivative work: Danyele",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_Formula_One_tests_Barcelona,_Hulkenberg_(40287128313)_(headshot).jpg"
   }
 }

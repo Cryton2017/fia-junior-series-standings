@@ -217,5 +217,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/clark.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/clark.webp",
+    "author": "Unknown photographer, Anefo (Nationaal Archief)",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jim_Clark_1965.jpg"
   }
 }

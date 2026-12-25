@@ -177,5 +177,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/hunt.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/hunt.webp",
+    "author": "Uploader's father, digitized and altered by Mr.choppers",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:J._Hunt_in_1977_(cropped).jpg"
   }
 }

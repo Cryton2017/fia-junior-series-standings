@@ -226,5 +226,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/leclerc.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/leclerc.webp",
+    "author": "Steffen Prößdorf",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3978_by_Stepro_(cropped2).jpg"
   }
 }

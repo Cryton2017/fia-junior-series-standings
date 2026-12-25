@@ -193,5 +193,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/fangio.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/fangio.webp",
+    "author": "Unknown author",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Juan_Manuel_Fangio_(circa_1952).jpg"
   }
 }

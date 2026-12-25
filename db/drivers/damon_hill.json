@@ -187,5 +187,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/damon_hill.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/damon_hill.webp",
+    "author": "Yu Chu Chin",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Damon_Hill_at_the_Atlassian_Williams_Racing_Fan_Zone_of_2026_(028A8250).jpg"
   }
 }

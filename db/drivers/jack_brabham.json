@@ -325,5 +325,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/jack_brabham.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/jack_brabham.webp",
+    "author": "Lothar Spurzem",
+    "licence": "CC BY-SA 2.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:BrabhamJack1966B.jpg"
   }
 }

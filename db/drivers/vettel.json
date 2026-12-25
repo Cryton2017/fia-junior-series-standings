@@ -319,5 +319,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/vettel.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/vettel.webp",
+    "author": "Morio",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sebastian_Vettel_2011_Sebastian_Vettel_in_Yokohama.jpg"
   }
 }

@@ -255,5 +255,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/sainz.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/sainz.webp",
+    "author": "XaviYuahanda",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Formel12021-SchlossGabelhofen(15)_(cropped).jpg"
   }
 }

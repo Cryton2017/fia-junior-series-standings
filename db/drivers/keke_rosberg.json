@@ -211,5 +211,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/keke_rosberg.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/keke_rosberg.webp",
+    "author": "Hans van Dijk for Anefo",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Anefo_932-2378_Keke_Rosberg,_Zandvoort,_03-07-1982.jpg"
   }
 }

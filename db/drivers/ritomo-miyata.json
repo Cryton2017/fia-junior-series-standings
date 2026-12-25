@@ -107,5 +107,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/ritomo-miyata.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/ritomo-miyata.webp",
+    "author": "BanHada2434",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ritomo_Miyata_6_Hours_of_Monza_2023.jpg"
   }
 }

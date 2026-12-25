@@ -235,5 +235,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/hakkinen.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/hakkinen.webp",
+    "author": "Yu Chu Chin",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mika_H%C3%A4kkinen_at_the_2026_Adelaide_Motorsport_Festival_(028A7498).jpg"
   }
 }

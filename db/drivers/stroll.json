@@ -219,5 +219,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/stroll.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/stroll.webp",
+    "author": "Lukas Raich",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2022_Lance_Stroll_(cropped_2).jpg"
   }
 }

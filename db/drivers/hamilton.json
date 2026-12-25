@@ -379,5 +379,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/hamilton.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/hamilton.webp",
+    "author": "Picture by Lauren Hurley / No 10 Downing Street",
+    "licence": "OGL 3",
+    "source": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_(54566928382)_(cropped).jpg"
   }
 }

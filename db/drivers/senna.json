@@ -237,5 +237,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/senna.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/senna.webp",
+    "author": "Instituto Ayrton Senna",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ayrton_Senna_9_-_Cropped.jpg"
   }
 }

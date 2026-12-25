@@ -291,5 +291,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/mario_andretti.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/mario_andretti.webp",
+    "author": "United Autosports",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mario_Andretti_Goodwood_Festival_of_Speed_2021_(cropped).jpg"
   }
 }

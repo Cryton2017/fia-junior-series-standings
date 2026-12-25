@@ -69,5 +69,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/nico-varrone.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/nico-varrone.webp",
+    "author": "KVYTICAL",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nico_Varrone_in_2023.jpg"
   }
 }

@@ -295,5 +295,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/piquet.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/piquet.webp",
+    "author": "Agência Brasília",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cerimonia_de_entrega_da_medalha_Bras%C3%ADlia_60_anos_-_16.jpg"
   }
 }

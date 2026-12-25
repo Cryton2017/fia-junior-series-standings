@@ -101,5 +101,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/nikita-bedrin.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/nikita-bedrin.webp",
+    "author": "Maceekim",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nikita_Bedrin_Spa_2025.png"
   }
 }

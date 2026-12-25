@@ -347,5 +347,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/button.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/button.webp",
+    "author": "Engyles",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_British_Grand_Prix_-_Jenson_Button_(08).jpg"
   }
 }

@@ -277,5 +277,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/surtees.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/surtees.webp",
+    "author": "Supermac1961 from CHAFFORD HUNDRED, England",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:John_Surtees_at_Goodwood_Revival_2011_(cropped).jpg"
   }
 }

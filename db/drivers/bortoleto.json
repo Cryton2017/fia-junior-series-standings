@@ -135,5 +135,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/bortoleto.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/bortoleto.webp",
+    "author": "Lito Cavalcanti",
+    "licence": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:G._Bortoleto_17_Sep_2024.png"
   }
 }

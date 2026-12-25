@@ -130,5 +130,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/laurens-van-hoepen.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/laurens-van-hoepen.webp",
+    "author": "Yu Chu Chin",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Laurens_van_Hoepen_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8345)_cropped.jpg"
   }
 }

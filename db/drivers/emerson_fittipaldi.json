@@ -246,5 +246,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/emerson_fittipaldi.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/emerson_fittipaldi.webp",
+    "author": "Palácio do Planalto",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Emerson_Fittipaldi_in_2020_(cropped).JPG"
   }
 }

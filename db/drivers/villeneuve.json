@@ -235,5 +235,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/villeneuve.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/villeneuve.webp",
+    "author": "Rhonda Liberman",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jacques_Villeneuve_August_2011.jpg"
   }
 }

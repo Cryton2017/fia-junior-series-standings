@@ -114,5 +114,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/alex-dunne.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/alex-dunne.webp",
+    "author": "Madball12345",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alex_dunne_zandvoort_2025_(cropped2).jpg"
   }
 }

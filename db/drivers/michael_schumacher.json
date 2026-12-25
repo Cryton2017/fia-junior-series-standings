@@ -367,5 +367,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/michael_schumacher.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/michael_schumacher.webp",
+    "author": "Original: Aécio Neves – Wellington Pedro/Imprensa MG / Derivative work: F1fans, FMSky",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Michael_Schumacher,_September_2005.jpg"
   }
 }

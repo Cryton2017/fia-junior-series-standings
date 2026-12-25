@@ -235,5 +235,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/rosberg.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/rosberg.webp",
+    "author": "Sven Mandel",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nico_Rosberg_2016.jpg"
   }
 }

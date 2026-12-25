@@ -165,5 +165,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/ascari.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/ascari.webp",
+    "author": "El Gráfico",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Alberto_Ascari_-_El_Gr%C3%A1fico_1587.jpg"
   }
 }

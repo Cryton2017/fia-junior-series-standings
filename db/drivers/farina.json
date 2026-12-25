@@ -157,5 +157,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/farina.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/farina.webp",
+    "author": "Unknown author",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:NinoFarina.jpg"
   }
 }

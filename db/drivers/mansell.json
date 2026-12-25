@@ -299,5 +299,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/mansell.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/mansell.webp",
+    "author": "Stuart Seeger",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:NigelMansell.jpg"
   }
 }

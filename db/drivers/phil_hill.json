@@ -185,5 +185,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/phil_hill.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/phil_hill.webp",
+    "author": "Stuart Seeger from College Station, Texas, USA",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Phil_Hill_1991_USA_(cropped).jpg"
   }
 }

@@ -173,5 +173,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/rindt.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/rindt.webp",
+    "author": "Joost Evers, Anefo (Nationaal Archief)",
+    "licence": "CC BY-SA 3.0 nl",
+    "source": "https://commons.wikimedia.org/wiki/File:Rindt_at_1970_Dutch_Grand_Prix_(2C).jpg"
   }
 }

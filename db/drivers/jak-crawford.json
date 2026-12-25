@@ -140,5 +140,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/jak-crawford.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/jak-crawford.webp",
+    "author": "Parkasity",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jak_Crawford_2026.png"
   }
 }

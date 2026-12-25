@@ -225,5 +225,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/jones.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/jones.webp",
+    "author": "Anefo (Nationaal Archief); derivative work by Danyele",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alan_Jones_1980_(cropped).jpg"
   }
 }

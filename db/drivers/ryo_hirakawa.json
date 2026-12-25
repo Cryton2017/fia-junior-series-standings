@@ -75,5 +75,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/ryo_hirakawa.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/ryo_hirakawa.webp",
+    "author": "Morio",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ryo_Hirakawa_2024_WEC_Fuji_1.jpg"
   }
 }
