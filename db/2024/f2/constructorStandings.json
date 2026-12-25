@@ -1,0 +1,103 @@
+{
+  "standings": [
+    {
+      "position": "1",
+      "points": "288.5",
+      "wins": "3",
+      "Constructor": {
+        "name": "Invicta Racing",
+        "constructorId": "invicta"
+      }
+    },
+    {
+      "position": "2",
+      "points": "254",
+      "wins": "5",
+      "Constructor": {
+        "name": "Campos Racing",
+        "constructorId": "campos"
+      }
+    },
+    {
+      "position": "3",
+      "points": "220.5",
+      "wins": "2",
+      "Constructor": {
+        "name": "MP Motorsport",
+        "constructorId": "mp_motorsport"
+      }
+    },
+    {
+      "position": "4",
+      "points": "202",
+      "wins": "1",
+      "Constructor": {
+        "name": "Hitech",
+        "constructorId": "hitech"
+      }
+    },
+    {
+      "position": "5",
+      "points": "194",
+      "wins": "5",
+      "Constructor": {
+        "name": "PREMA Racing",
+        "constructorId": "prema"
+      }
+    },
+    {
+      "position": "6",
+      "points": "178",
+      "wins": "1",
+      "Constructor": {
+        "name": "DAMS Lucas Oil",
+        "constructorId": "dams"
+      }
+    },
+    {
+      "position": "7",
+      "points": "173",
+      "wins": "3",
+      "Constructor": {
+        "name": "ART Grand Prix",
+        "constructorId": "art_grand_prix"
+      }
+    },
+    {
+      "position": "8",
+      "points": "171",
+      "wins": "2",
+      "Constructor": {
+        "name": "Rodin Motorsport",
+        "constructorId": "rodin"
+      }
+    },
+    {
+      "position": "9",
+      "points": "105",
+      "wins": "3",
+      "Constructor": {
+        "name": "AIX Racing",
+        "constructorId": "aix"
+      }
+    },
+    {
+      "position": "10",
+      "points": "105",
+      "wins": "2",
+      "Constructor": {
+        "name": "TRIDENT",
+        "constructorId": "trident"
+      }
+    },
+    {
+      "position": "11",
+      "points": "78",
+      "wins": "1",
+      "Constructor": {
+        "name": "Van Amersfoort Racing",
+        "constructorId": "van_amersfoort"
+      }
+    }
+  ]
+}

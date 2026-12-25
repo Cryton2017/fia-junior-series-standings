@@ -1,0 +1,94 @@
+{
+  "standings": [
+    {
+      "position": "1",
+      "points": "352",
+      "wins": "7",
+      "Constructor": {
+        "name": "PREMA Racing",
+        "constructorId": "prema"
+      }
+    },
+    {
+      "position": "2",
+      "points": "281",
+      "wins": "2",
+      "Constructor": {
+        "name": "TRIDENT",
+        "constructorId": "trident"
+      }
+    },
+    {
+      "position": "3",
+      "points": "245",
+      "wins": "3",
+      "Constructor": {
+        "name": "ART Grand Prix",
+        "constructorId": "art_grand_prix"
+      }
+    },
+    {
+      "position": "4",
+      "points": "179",
+      "wins": "2",
+      "Constructor": {
+        "name": "Campos Racing",
+        "constructorId": "campos"
+      }
+    },
+    {
+      "position": "5",
+      "points": "166",
+      "wins": "3",
+      "Constructor": {
+        "name": "Hitech TGR",
+        "constructorId": "hitech"
+      }
+    },
+    {
+      "position": "6",
+      "points": "137",
+      "wins": "1",
+      "Constructor": {
+        "name": "MP Motorsport",
+        "constructorId": "mp_motorsport"
+      }
+    },
+    {
+      "position": "7",
+      "points": "91",
+      "wins": "0",
+      "Constructor": {
+        "name": "Van Amersfoort Racing",
+        "constructorId": "van_amersfoort"
+      }
+    },
+    {
+      "position": "8",
+      "points": "85",
+      "wins": "1",
+      "Constructor": {
+        "name": "Rodin Motorsport",
+        "constructorId": "rodin"
+      }
+    },
+    {
+      "position": "9",
+      "points": "35",
+      "wins": "1",
+      "Constructor": {
+        "name": "AIX Racing",
+        "constructorId": "aix"
+      }
+    },
+    {
+      "position": "10",
+      "points": "29",
+      "wins": "0",
+      "Constructor": {
+        "name": "Jenzer Motorsport",
+        "constructorId": "jenzer"
+      }
+    }
+  ]
+}
