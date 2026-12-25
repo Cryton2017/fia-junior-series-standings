@@ -1,0 +1,100 @@
+{
+  "races": [
+    {
+      "round": "1",
+      "slug": "catalunya",
+      "name": "Spanish Grand Prix",
+      "track": "Circuit de Barcelona-Catalunya",
+      "sessions": {
+        "practice": "2019-05-10T07:15:00Z",
+        "qualifying": "2019-05-10T15:50:00Z",
+        "feature": "2019-05-11T08:15:00Z",
+        "sprint": "2019-05-12T08:15:00Z"
+      }
+    },
+    {
+      "round": "2",
+      "slug": "ricard",
+      "name": "French Grand Prix",
+      "track": "Circuit Paul Ricard",
+      "sessions": {
+        "practice": "2019-06-21T07:25:00Z",
+        "qualifying": "2019-06-21T15:50:00Z",
+        "feature": "2019-06-22T08:30:00Z",
+        "sprint": "2019-06-23T07:55:00Z"
+      }
+    },
+    {
+      "round": "3",
+      "slug": "red_bull_ring",
+      "name": "Austrian Grand Prix",
+      "track": "Red Bull Ring",
+      "sessions": {
+        "practice": "2019-06-28T07:35:00Z",
+        "qualifying": "2019-06-28T15:50:00Z",
+        "feature": "2019-06-29T08:25:00Z",
+        "sprint": "2019-06-30T07:35:00Z"
+      }
+    },
+    {
+      "round": "4",
+      "slug": "silverstone",
+      "name": "British Grand Prix",
+      "track": "Silverstone Circuit",
+      "sessions": {
+        "practice": "2019-07-12T07:35:00Z",
+        "qualifying": "2019-07-12T15:50:00Z",
+        "feature": "2019-07-13T08:25:00Z",
+        "sprint": "2019-07-14T07:35:00Z"
+      }
+    },
+    {
+      "round": "5",
+      "slug": "hungaroring",
+      "name": "Hungarian Grand Prix",
+      "track": "Hungaroring",
+      "sessions": {
+        "practice": "2019-08-02T07:35:00Z",
+        "qualifying": "2019-08-03T07:00:00Z",
+        "feature": "2019-08-03T14:45:00Z",
+        "sprint": "2019-08-04T08:00:00Z"
+      }
+    },
+    {
+      "round": "6",
+      "slug": "spa",
+      "name": "Belgian Grand Prix",
+      "track": "Circuit de Spa-Francorchamps",
+      "sessions": {
+        "practice": "2019-08-30T07:35:00Z",
+        "qualifying": "2019-08-30T15:50:00Z",
+        "feature": "2019-08-31T08:35:00Z",
+        "sprint": "2019-09-01T09:00:00Z"
+      }
+    },
+    {
+      "round": "7",
+      "slug": "monza",
+      "name": "Italian Grand Prix",
+      "track": "Autodromo Nazionale Monza",
+      "sessions": {
+        "practice": "2019-09-06T07:35:00Z",
+        "qualifying": "2019-09-06T15:50:00Z",
+        "feature": "2019-09-07T08:30:00Z",
+        "sprint": "2019-09-08T07:30:00Z"
+      }
+    },
+    {
+      "round": "8",
+      "slug": "sochi",
+      "name": "Russian Grand Prix",
+      "track": "Sochi Autodrom",
+      "sessions": {
+        "practice": "2019-09-27T05:20:00Z",
+        "qualifying": "2019-09-27T10:00:00Z",
+        "feature": "2019-09-28T07:15:00Z",
+        "sprint": "2019-09-29T06:55:00Z"
+      }
+    }
+  ]
+}

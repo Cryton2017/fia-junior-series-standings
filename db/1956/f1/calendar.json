@@ -6,7 +6,8 @@
       "name": "Argentine Grand Prix",
       "track": "Autódromo Juan y Oscar Gálvez",
       "sessions": {
-        "feature": "1956-01-22T00:00:00Z"
+        "qualifying": "1956-01-21T16:00:00Z",
+        "feature": "1956-01-22T17:00:00Z"
       }
     },
     {
@@ -15,7 +16,8 @@
       "name": "Monaco Grand Prix",
       "track": "Circuit de Monaco",
       "sessions": {
-        "feature": "1956-05-13T00:00:00Z"
+        "qualifying": "1956-05-12T12:00:00Z",
+        "feature": "1956-05-13T13:00:00Z"
       }
     },
     {
@@ -24,7 +26,7 @@
       "name": "Indianapolis 500",
       "track": "Indianapolis Motor Speedway",
       "sessions": {
-        "feature": "1956-05-30T00:00:00Z"
+        "feature": "1956-05-30T19:00:00Z"
       }
     },
     {
@@ -33,7 +35,8 @@
       "name": "Belgian Grand Prix",
       "track": "Circuit de Spa-Francorchamps",
       "sessions": {
-        "feature": "1956-06-03T00:00:00Z"
+        "qualifying": "1956-06-02T12:00:00Z",
+        "feature": "1956-06-03T13:00:00Z"
       }
     },
     {
@@ -42,7 +45,8 @@
       "name": "French Grand Prix",
       "track": "Reims-Gueux",
       "sessions": {
-        "feature": "1956-07-01T00:00:00Z"
+        "qualifying": "1956-06-30T12:00:00Z",
+        "feature": "1956-07-01T13:00:00Z"
       }
     },
     {
@@ -51,7 +55,8 @@
       "name": "British Grand Prix",
       "track": "Silverstone Circuit",
       "sessions": {
-        "feature": "1956-07-14T00:00:00Z"
+        "qualifying": "1956-07-13T12:00:00Z",
+        "feature": "1956-07-14T13:00:00Z"
       }
     },
     {
@@ -60,7 +65,8 @@
       "name": "German Grand Prix",
       "track": "Nürburgring",
       "sessions": {
-        "feature": "1956-08-05T00:00:00Z"
+        "qualifying": "1956-08-04T12:00:00Z",
+        "feature": "1956-08-05T13:00:00Z"
       }
     },
     {
@@ -69,7 +75,8 @@
       "name": "Italian Grand Prix",
       "track": "Autodromo Nazionale di Monza",
       "sessions": {
-        "feature": "1956-09-02T00:00:00Z"
+        "qualifying": "1956-09-01T12:00:00Z",
+        "feature": "1956-09-02T13:00:00Z"
       }
     }
   ]

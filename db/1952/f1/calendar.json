@@ -6,7 +6,8 @@
       "name": "Swiss Grand Prix",
       "track": "Circuit Bremgarten",
       "sessions": {
-        "feature": "1952-05-18T00:00:00Z"
+        "qualifying": "1952-05-17T12:00:00Z",
+        "feature": "1952-05-18T13:00:00Z"
       }
     },
     {
@@ -15,7 +16,7 @@
       "name": "Indianapolis 500",
       "track": "Indianapolis Motor Speedway",
       "sessions": {
-        "feature": "1952-05-30T00:00:00Z"
+        "feature": "1952-05-30T19:00:00Z"
       }
     },
     {
@@ -24,7 +25,8 @@
       "name": "Belgian Grand Prix",
       "track": "Circuit de Spa-Francorchamps",
       "sessions": {
-        "feature": "1952-06-22T00:00:00Z"
+        "qualifying": "1952-06-21T12:00:00Z",
+        "feature": "1952-06-22T13:00:00Z"
       }
     },
     {
@@ -33,7 +35,8 @@
       "name": "French Grand Prix",
       "track": "Rouen-Les-Essarts",
       "sessions": {
-        "feature": "1952-07-06T00:00:00Z"
+        "qualifying": "1952-07-05T12:00:00Z",
+        "feature": "1952-07-06T13:00:00Z"
       }
     },
     {
@@ -42,7 +45,8 @@
       "name": "British Grand Prix",
       "track": "Silverstone Circuit",
       "sessions": {
-        "feature": "1952-07-19T00:00:00Z"
+        "qualifying": "1952-07-18T12:00:00Z",
+        "feature": "1952-07-19T13:00:00Z"
       }
     },
     {
@@ -51,7 +55,8 @@
       "name": "German Grand Prix",
       "track": "Nürburgring",
       "sessions": {
-        "feature": "1952-08-03T00:00:00Z"
+        "qualifying": "1952-08-02T12:00:00Z",
+        "feature": "1952-08-03T13:00:00Z"
       }
     },
     {
@@ -60,7 +65,8 @@
       "name": "Dutch Grand Prix",
       "track": "Circuit Park Zandvoort",
       "sessions": {
-        "feature": "1952-08-17T00:00:00Z"
+        "qualifying": "1952-08-16T12:00:00Z",
+        "feature": "1952-08-17T13:00:00Z"
       }
     },
     {
@@ -69,7 +75,8 @@
       "name": "Italian Grand Prix",
       "track": "Autodromo Nazionale di Monza",
       "sessions": {
-        "feature": "1952-09-07T00:00:00Z"
+        "qualifying": "1952-09-06T12:00:00Z",
+        "feature": "1952-09-07T13:00:00Z"
       }
     }
   ]

@@ -126,10 +126,10 @@
             "name": "Italian Grand Prix",
             "track": "Autodromo Nazionale Monza",
             "sessions": {
-                "practice": "2025-09-05",
-                "qualifying": "2025-09-05",
-                "sprint": "2025-09-06",
-                "feature": "2025-09-07"
+                "practice": "2025-09-05T09:00:00Z",
+                "qualifying": "2025-09-05T13:55:00Z",
+                "sprint": "2025-09-06T12:15:00Z",
+                "feature": "2025-09-07T07:45:00Z"
             }
         },
         {

@@ -1,0 +1,94 @@
+{
+  "standings": [
+    {
+      "position": "1",
+      "points": "470.5",
+      "wins": "7",
+      "Constructor": {
+        "name": "PREMA Racing",
+        "constructorId": "prema"
+      }
+    },
+    {
+      "position": "2",
+      "points": "261.5",
+      "wins": "3",
+      "Constructor": {
+        "name": "Trident",
+        "constructorId": "trident"
+      }
+    },
+    {
+      "position": "3",
+      "points": "251",
+      "wins": "2",
+      "Constructor": {
+        "name": "ART Grand Prix",
+        "constructorId": "art_grand_prix"
+      }
+    },
+    {
+      "position": "4",
+      "points": "167",
+      "wins": "3",
+      "Constructor": {
+        "name": "Hitech Grand Prix",
+        "constructorId": "hitech"
+      }
+    },
+    {
+      "position": "5",
+      "points": "138.5",
+      "wins": "2",
+      "Constructor": {
+        "name": "HWA Racelab",
+        "constructorId": "hwa"
+      }
+    },
+    {
+      "position": "6",
+      "points": "109",
+      "wins": "1",
+      "Constructor": {
+        "name": "MP Motorsport",
+        "constructorId": "mp_motorsport"
+      }
+    },
+    {
+      "position": "7",
+      "points": "64",
+      "wins": "0",
+      "Constructor": {
+        "name": "Campos Racing",
+        "constructorId": "campos"
+      }
+    },
+    {
+      "position": "8",
+      "points": "46",
+      "wins": "0",
+      "Constructor": {
+        "name": "Carlin Buzz Racing",
+        "constructorId": "rodin"
+      }
+    },
+    {
+      "position": "9",
+      "points": "11",
+      "wins": "0",
+      "Constructor": {
+        "name": "Jenzer Motorsport",
+        "constructorId": "jenzer"
+      }
+    },
+    {
+      "position": "10",
+      "points": "5",
+      "wins": "0",
+      "Constructor": {
+        "name": "Charouz Racing System",
+        "constructorId": "aix"
+      }
+    }
+  ]
+}

@@ -6,7 +6,8 @@
       "name": "South African Grand Prix",
       "track": "Prince George Circuit",
       "sessions": {
-        "feature": "1965-01-01T00:00:00Z"
+        "qualifying": "1964-12-31T11:00:00Z",
+        "feature": "1965-01-01T12:00:00Z"
       }
     },
     {
@@ -15,7 +16,8 @@
       "name": "Monaco Grand Prix",
       "track": "Circuit de Monaco",
       "sessions": {
-        "feature": "1965-05-30T00:00:00Z"
+        "qualifying": "1965-05-29T12:00:00Z",
+        "feature": "1965-05-30T13:00:00Z"
       }
     },
     {
@@ -24,7 +26,8 @@
       "name": "Belgian Grand Prix",
       "track": "Circuit de Spa-Francorchamps",
       "sessions": {
-        "feature": "1965-06-13T00:00:00Z"
+        "qualifying": "1965-06-12T12:00:00Z",
+        "feature": "1965-06-13T13:00:00Z"
       }
     },
     {
@@ -33,7 +36,8 @@
       "name": "French Grand Prix",
       "track": "Charade Circuit",
       "sessions": {
-        "feature": "1965-06-27T00:00:00Z"
+        "qualifying": "1965-06-26T12:00:00Z",
+        "feature": "1965-06-27T13:00:00Z"
       }
     },
     {
@@ -42,7 +46,8 @@
       "name": "British Grand Prix",
       "track": "Silverstone Circuit",
       "sessions": {
-        "feature": "1965-07-10T00:00:00Z"
+        "qualifying": "1965-07-09T12:00:00Z",
+        "feature": "1965-07-10T13:00:00Z"
       }
     },
     {
@@ -51,7 +56,8 @@
       "name": "Dutch Grand Prix",
       "track": "Circuit Park Zandvoort",
       "sessions": {
-        "feature": "1965-07-18T00:00:00Z"
+        "qualifying": "1965-07-17T12:00:00Z",
+        "feature": "1965-07-18T13:00:00Z"
       }
     },
     {
@@ -60,7 +66,8 @@
       "name": "German Grand Prix",
       "track": "Nürburgring",
       "sessions": {
-        "feature": "1965-08-01T00:00:00Z"
+        "qualifying": "1965-07-31T12:00:00Z",
+        "feature": "1965-08-01T13:00:00Z"
       }
     },
     {
@@ -69,7 +76,8 @@
       "name": "Italian Grand Prix",
       "track": "Autodromo Nazionale di Monza",
       "sessions": {
-        "feature": "1965-09-12T00:00:00Z"
+        "qualifying": "1965-09-11T12:00:00Z",
+        "feature": "1965-09-12T13:00:00Z"
       }
     },
     {
@@ -78,7 +86,8 @@
       "name": "United States Grand Prix",
       "track": "Watkins Glen",
       "sessions": {
-        "feature": "1965-10-03T00:00:00Z"
+        "qualifying": "1965-10-02T17:00:00Z",
+        "feature": "1965-10-03T18:00:00Z"
       }
     },
     {
@@ -87,7 +96,8 @@
       "name": "Mexican Grand Prix",
       "track": "Autódromo Hermanos Rodríguez",
       "sessions": {
-        "feature": "1965-10-24T00:00:00Z"
+        "qualifying": "1965-10-23T19:00:00Z",
+        "feature": "1965-10-24T20:00:00Z"
       }
     }
   ]

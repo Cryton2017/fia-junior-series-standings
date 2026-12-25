@@ -1,0 +1,112 @@
+{
+  "races": [
+    {
+      "round": "1",
+      "slug": "red_bull_ring",
+      "name": "Austrian Grand Prix",
+      "track": "Red Bull Ring",
+      "sessions": {
+        "practice": "2020-07-03T07:35:00Z",
+        "qualifying": "2020-07-03T12:05:00Z",
+        "feature": "2020-07-04T08:25:00Z",
+        "sprint": "2020-07-05T07:45:00Z"
+      }
+    },
+    {
+      "round": "2",
+      "slug": "red_bull_ring",
+      "name": "Austrian Grand Prix",
+      "track": "Red Bull Ring",
+      "sessions": {
+        "practice": "2020-07-10T07:35:00Z",
+        "qualifying": "2020-07-10T12:05:00Z",
+        "feature": "2020-07-11T08:25:00Z",
+        "sprint": "2020-07-12T07:45:00Z"
+      }
+    },
+    {
+      "round": "3",
+      "slug": "hungaroring",
+      "name": "Hungarian Grand Prix",
+      "track": "Hungaroring",
+      "sessions": {
+        "practice": "2020-07-17T07:35:00Z",
+        "qualifying": "2020-07-17T17:05:00Z",
+        "feature": "2020-07-18T08:25:00Z",
+        "sprint": "2020-07-19T07:45:00Z"
+      }
+    },
+    {
+      "round": "4",
+      "slug": "silverstone",
+      "name": "British Grand Prix",
+      "track": "Silverstone Circuit",
+      "sessions": {
+        "practice": "2020-07-31T08:35:00Z",
+        "qualifying": "2020-07-31T13:05:00Z",
+        "feature": "2020-08-01T08:25:00Z",
+        "sprint": "2020-08-02T07:45:00Z"
+      }
+    },
+    {
+      "round": "5",
+      "slug": "silverstone",
+      "name": "British Grand Prix",
+      "track": "Silverstone Circuit",
+      "sessions": {
+        "practice": "2020-08-07T08:35:00Z",
+        "qualifying": "2020-08-07T13:05:00Z",
+        "feature": "2020-08-08T08:25:00Z",
+        "sprint": "2020-08-09T07:45:00Z"
+      }
+    },
+    {
+      "round": "6",
+      "slug": "catalunya",
+      "name": "Spanish Grand Prix",
+      "track": "Circuit de Barcelona-Catalunya",
+      "sessions": {
+        "practice": "2020-08-14T07:35:00Z",
+        "qualifying": "2020-08-14T12:05:00Z",
+        "feature": "2020-08-15T08:25:00Z",
+        "sprint": "2020-08-16T07:45:00Z"
+      }
+    },
+    {
+      "round": "7",
+      "slug": "spa",
+      "name": "Belgian Grand Prix",
+      "track": "Circuit de Spa-Francorchamps",
+      "sessions": {
+        "practice": "2020-08-28T07:35:00Z",
+        "qualifying": "2020-08-28T12:05:00Z",
+        "feature": "2020-08-29T08:25:00Z",
+        "sprint": "2020-08-30T07:45:00Z"
+      }
+    },
+    {
+      "round": "8",
+      "slug": "monza",
+      "name": "Italian Grand Prix",
+      "track": "Autodromo Nazionale Monza",
+      "sessions": {
+        "practice": "2020-09-04T07:35:00Z",
+        "qualifying": "2020-09-04T12:05:00Z",
+        "feature": "2020-09-05T08:25:00Z",
+        "sprint": "2020-09-06T07:45:00Z"
+      }
+    },
+    {
+      "round": "9",
+      "slug": "mugello",
+      "name": "Tuscan Grand Prix",
+      "track": "Autodromo Internazionale del Mugello",
+      "sessions": {
+        "practice": "2020-09-11T07:35:00Z",
+        "qualifying": "2020-09-11T12:05:00Z",
+        "feature": "2020-09-12T08:25:00Z",
+        "sprint": "2020-09-13T08:30:00Z"
+      }
+    }
+  ]
+}

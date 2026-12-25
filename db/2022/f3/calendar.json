@@ -1,0 +1,112 @@
+{
+  "races": [
+    {
+      "round": "1",
+      "slug": "bahrain",
+      "name": "Bahrain Grand Prix",
+      "track": "Bahrain International Circuit",
+      "sessions": {
+        "practice": "2022-03-18T08:25:00Z",
+        "qualifying": "2022-03-18T13:30:00Z",
+        "sprint": "2022-03-19T09:45:00Z",
+        "feature": "2022-03-20T08:45:00Z"
+      }
+    },
+    {
+      "round": "2",
+      "slug": "imola",
+      "name": "Emilia Romagna Grand Prix",
+      "track": "Autodromo Enzo e Dino Ferrari",
+      "sessions": {
+        "practice": "2022-04-22T07:55:00Z",
+        "qualifying": "2022-04-22T13:55:00Z",
+        "sprint": "2022-04-23T08:35:00Z",
+        "feature": "2022-04-24T06:50:00Z"
+      }
+    },
+    {
+      "round": "3",
+      "slug": "catalunya",
+      "name": "Spanish Grand Prix",
+      "track": "Circuit de Barcelona-Catalunya",
+      "sessions": {
+        "practice": "2022-05-20T07:30:00Z",
+        "qualifying": "2022-05-20T13:30:00Z",
+        "sprint": "2022-05-21T09:00:00Z",
+        "feature": "2022-05-22T08:05:00Z"
+      }
+    },
+    {
+      "round": "4",
+      "slug": "silverstone",
+      "name": "British Grand Prix",
+      "track": "Silverstone Circuit",
+      "sessions": {
+        "practice": "2022-07-01T08:35:00Z",
+        "qualifying": "2022-07-01T14:00:00Z",
+        "sprint": "2022-07-02T08:55:00Z",
+        "feature": "2022-07-03T07:35:00Z"
+      }
+    },
+    {
+      "round": "5",
+      "slug": "red_bull_ring",
+      "name": "Austrian Grand Prix",
+      "track": "Red Bull Ring",
+      "sessions": {
+        "practice": "2022-07-08T07:55:00Z",
+        "qualifying": "2022-07-08T13:00:00Z",
+        "sprint": "2022-07-09T08:35:00Z",
+        "feature": "2022-07-10T06:35:00Z"
+      }
+    },
+    {
+      "round": "6",
+      "slug": "hungaroring",
+      "name": "Hungarian Grand Prix",
+      "track": "Hungaroring",
+      "sessions": {
+        "practice": "2022-07-29T07:30:00Z",
+        "qualifying": "2022-07-29T13:30:00Z",
+        "sprint": "2022-07-30T09:00:00Z",
+        "feature": "2022-07-31T08:05:00Z"
+      }
+    },
+    {
+      "round": "7",
+      "slug": "spa",
+      "name": "Belgian Grand Prix",
+      "track": "Circuit de Spa-Francorchamps",
+      "sessions": {
+        "practice": "2022-08-26T08:25:00Z",
+        "qualifying": "2022-08-26T13:30:00Z",
+        "sprint": "2022-08-27T08:35:00Z",
+        "feature": "2022-08-28T06:50:00Z"
+      }
+    },
+    {
+      "round": "8",
+      "slug": "zandvoort",
+      "name": "Dutch Grand Prix",
+      "track": "Circuit Park Zandvoort",
+      "sessions": {
+        "practice": "2022-09-02T06:55:00Z",
+        "qualifying": "2022-09-02T12:00:00Z",
+        "sprint": "2022-09-03T08:25:00Z",
+        "feature": "2022-09-04T06:45:00Z"
+      }
+    },
+    {
+      "round": "9",
+      "slug": "monza",
+      "name": "Italian Grand Prix",
+      "track": "Autodromo Nazionale Monza",
+      "sessions": {
+        "practice": "2022-09-09T07:15:00Z",
+        "qualifying": "2022-09-09T13:30:00Z",
+        "sprint": "2022-09-10T08:35:00Z",
+        "feature": "2022-09-11T06:35:00Z"
+      }
+    }
+  ]
+}

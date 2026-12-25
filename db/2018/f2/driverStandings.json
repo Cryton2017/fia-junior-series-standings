@@ -1,0 +1,392 @@
+{
+  "standings": [
+    {
+      "position": "1",
+      "points": "287",
+      "wins": "7",
+      "Driver": {
+        "driverId": "russell",
+        "givenName": "George",
+        "familyName": "Russell"
+      },
+      "Constructors": [
+        {
+          "name": "ART Grand Prix",
+          "constructorId": "art_grand_prix"
+        }
+      ]
+    },
+    {
+      "position": "2",
+      "points": "219",
+      "wins": "1",
+      "Driver": {
+        "driverId": "norris",
+        "givenName": "Lando",
+        "familyName": "Norris"
+      },
+      "Constructors": [
+        {
+          "name": "Carlin",
+          "constructorId": "rodin"
+        }
+      ]
+    },
+    {
+      "position": "3",
+      "points": "212",
+      "wins": "4",
+      "Driver": {
+        "driverId": "albon",
+        "givenName": "Alexander",
+        "familyName": "Albon"
+      },
+      "Constructors": [
+        {
+          "name": "DAMS",
+          "constructorId": "dams"
+        }
+      ]
+    },
+    {
+      "position": "4",
+      "points": "202",
+      "wins": "3",
+      "Driver": {
+        "driverId": "de_vries",
+        "givenName": "Nyck",
+        "familyName": "de Vries"
+      },
+      "Constructors": [
+        {
+          "name": "PERTAMINA PREMA Theodore Racing",
+          "constructorId": "prema"
+        }
+      ]
+    },
+    {
+      "position": "5",
+      "points": "186",
+      "wins": "3",
+      "Driver": {
+        "driverId": "artem-markelov",
+        "givenName": "Artem",
+        "familyName": "Markelov"
+      },
+      "Constructors": [
+        {
+          "name": "Russian Time",
+          "constructorId": "invicta"
+        }
+      ]
+    },
+    {
+      "position": "6",
+      "points": "164",
+      "wins": "0",
+      "Driver": {
+        "driverId": "sergio-sette-camara",
+        "givenName": "Sérgio",
+        "familyName": "Sette Câmara"
+      },
+      "Constructors": [
+        {
+          "name": "Carlin",
+          "constructorId": "rodin"
+        }
+      ]
+    },
+    {
+      "position": "7",
+      "points": "141",
+      "wins": "2",
+      "Driver": {
+        "driverId": "antonio-fuoco",
+        "givenName": "Antonio",
+        "familyName": "Fuoco"
+      },
+      "Constructors": [
+        {
+          "name": "Charouz Racing System",
+          "constructorId": "aix"
+        }
+      ]
+    },
+    {
+      "position": "8",
+      "points": "111",
+      "wins": "0",
+      "Driver": {
+        "driverId": "luca-ghiotto",
+        "givenName": "Luca",
+        "familyName": "Ghiotto"
+      },
+      "Constructors": [
+        {
+          "name": "Campos Vexatec Racing",
+          "constructorId": "campos"
+        }
+      ]
+    },
+    {
+      "position": "9",
+      "points": "91",
+      "wins": "1",
+      "Driver": {
+        "driverId": "latifi",
+        "givenName": "Nicholas",
+        "familyName": "Latifi"
+      },
+      "Constructors": [
+        {
+          "name": "DAMS",
+          "constructorId": "dams"
+        }
+      ]
+    },
+    {
+      "position": "10",
+      "points": "74",
+      "wins": "0",
+      "Driver": {
+        "driverId": "louis-deletraz",
+        "givenName": "Louis",
+        "familyName": "Delétraz"
+      },
+      "Constructors": [
+        {
+          "name": "Charouz Racing System",
+          "constructorId": "aix"
+        }
+      ]
+    },
+    {
+      "position": "11",
+      "points": "63",
+      "wins": "1",
+      "Driver": {
+        "driverId": "aitken",
+        "givenName": "Jack",
+        "familyName": "Aitken"
+      },
+      "Constructors": [
+        {
+          "name": "ART Grand Prix",
+          "constructorId": "art_grand_prix"
+        }
+      ]
+    },
+    {
+      "position": "12",
+      "points": "61",
+      "wins": "0",
+      "Driver": {
+        "driverId": "merhi",
+        "givenName": "Roberto",
+        "familyName": "Merhi"
+      },
+      "Constructors": [
+        {
+          "name": "MP Motorsport",
+          "constructorId": "mp_motorsport"
+        },
+        {
+          "name": "Campos Vexatec Racing",
+          "constructorId": "campos"
+        }
+      ]
+    },
+    {
+      "position": "13",
+      "points": "48",
+      "wins": "1",
+      "Driver": {
+        "driverId": "tadasuke-makino",
+        "givenName": "Tadasuke",
+        "familyName": "Makino"
+      },
+      "Constructors": [
+        {
+          "name": "Russian Time",
+          "constructorId": "invicta"
+        }
+      ]
+    },
+    {
+      "position": "14",
+      "points": "41",
+      "wins": "1",
+      "Driver": {
+        "driverId": "maximilian-gunther",
+        "givenName": "Maximilian",
+        "familyName": "Günther"
+      },
+      "Constructors": [
+        {
+          "name": "BWT Arden",
+          "constructorId": "arden"
+        }
+      ]
+    },
+    {
+      "position": "15",
+      "points": "29",
+      "wins": "0",
+      "Driver": {
+        "driverId": "sean-gelael",
+        "givenName": "Sean",
+        "familyName": "Gelael"
+      },
+      "Constructors": [
+        {
+          "name": "PERTAMINA PREMA Theodore Racing",
+          "constructorId": "prema"
+        }
+      ]
+    },
+    {
+      "position": "16",
+      "points": "24",
+      "wins": "0",
+      "Driver": {
+        "driverId": "arjun-maini",
+        "givenName": "Arjun",
+        "familyName": "Maini"
+      },
+      "Constructors": [
+        {
+          "name": "Trident",
+          "constructorId": "trident"
+        }
+      ]
+    },
+    {
+      "position": "17",
+      "points": "17",
+      "wins": "0",
+      "Driver": {
+        "driverId": "ralph-boschung",
+        "givenName": "Ralph",
+        "familyName": "Boschung"
+      },
+      "Constructors": [
+        {
+          "name": "MP Motorsport",
+          "constructorId": "mp_motorsport"
+        }
+      ]
+    },
+    {
+      "position": "18",
+      "points": "17",
+      "wins": "0",
+      "Driver": {
+        "driverId": "nirei-fukuzumi",
+        "givenName": "Nirei",
+        "familyName": "Fukuzumi"
+      },
+      "Constructors": [
+        {
+          "name": "BWT Arden",
+          "constructorId": "arden"
+        }
+      ]
+    },
+    {
+      "position": "19",
+      "points": "7",
+      "wins": "0",
+      "Driver": {
+        "driverId": "santino-ferrucci",
+        "givenName": "Santino",
+        "familyName": "Ferrucci"
+      },
+      "Constructors": [
+        {
+          "name": "Trident",
+          "constructorId": "trident"
+        }
+      ]
+    },
+    {
+      "position": "20",
+      "points": "6",
+      "wins": "0",
+      "Driver": {
+        "driverId": "alessio-lorandi",
+        "givenName": "Alessio",
+        "familyName": "Lorandi"
+      },
+      "Constructors": [
+        {
+          "name": "Trident",
+          "constructorId": "trident"
+        }
+      ]
+    },
+    {
+      "position": "21",
+      "points": "3",
+      "wins": "0",
+      "Driver": {
+        "driverId": "dorian-boccolacci",
+        "givenName": "Dorian",
+        "familyName": "Boccolacci"
+      },
+      "Constructors": [
+        {
+          "name": "MP Motorsport",
+          "constructorId": "mp_motorsport"
+        }
+      ]
+    },
+    {
+      "position": "22",
+      "points": "1",
+      "wins": "0",
+      "Driver": {
+        "driverId": "roy-nissany",
+        "givenName": "Roy",
+        "familyName": "Nissany"
+      },
+      "Constructors": [
+        {
+          "name": "Campos Vexatec Racing",
+          "constructorId": "campos"
+        }
+      ]
+    },
+    {
+      "position": "23",
+      "points": "0",
+      "wins": "0",
+      "Driver": {
+        "driverId": "dan-ticktum",
+        "givenName": "Dan",
+        "familyName": "Ticktum"
+      },
+      "Constructors": [
+        {
+          "name": "BWT Arden",
+          "constructorId": "arden"
+        }
+      ]
+    },
+    {
+      "position": "24",
+      "points": "0",
+      "wins": "0",
+      "Driver": {
+        "driverId": "niko-kari",
+        "givenName": "Niko",
+        "familyName": "Kari"
+      },
+      "Constructors": [
+        {
+          "name": "MP Motorsport",
+          "constructorId": "mp_motorsport"
+        }
+      ]
+    }
+  ]
+}

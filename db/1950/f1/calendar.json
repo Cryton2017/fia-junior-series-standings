@@ -6,7 +6,8 @@
       "name": "British Grand Prix",
       "track": "Silverstone Circuit",
       "sessions": {
-        "feature": "1950-05-13T00:00:00Z"
+        "qualifying": "1950-05-12T12:00:00Z",
+        "feature": "1950-05-13T13:00:00Z"
       }
     },
     {
@@ -15,7 +16,8 @@
       "name": "Monaco Grand Prix",
       "track": "Circuit de Monaco",
       "sessions": {
-        "feature": "1950-05-21T00:00:00Z"
+        "qualifying": "1950-05-20T12:00:00Z",
+        "feature": "1950-05-21T13:00:00Z"
       }
     },
     {
@@ -24,7 +26,8 @@
       "name": "Indianapolis 500",
       "track": "Indianapolis Motor Speedway",
       "sessions": {
-        "feature": "1950-05-30T00:00:00Z"
+        "qualifying": "1950-05-29T18:00:00Z",
+        "feature": "1950-05-30T19:00:00Z"
       }
     },
     {
@@ -33,7 +36,8 @@
       "name": "Swiss Grand Prix",
       "track": "Circuit Bremgarten",
       "sessions": {
-        "feature": "1950-06-04T00:00:00Z"
+        "qualifying": "1950-06-03T12:00:00Z",
+        "feature": "1950-06-04T13:00:00Z"
       }
     },
     {
@@ -42,7 +46,8 @@
       "name": "Belgian Grand Prix",
       "track": "Circuit de Spa-Francorchamps",
       "sessions": {
-        "feature": "1950-06-18T00:00:00Z"
+        "qualifying": "1950-06-17T12:00:00Z",
+        "feature": "1950-06-18T13:00:00Z"
       }
     },
     {
@@ -51,7 +56,8 @@
       "name": "French Grand Prix",
       "track": "Reims-Gueux",
       "sessions": {
-        "feature": "1950-07-02T00:00:00Z"
+        "qualifying": "1950-07-01T12:00:00Z",
+        "feature": "1950-07-02T13:00:00Z"
       }
     },
     {
@@ -60,7 +66,8 @@
       "name": "Italian Grand Prix",
       "track": "Autodromo Nazionale di Monza",
       "sessions": {
-        "feature": "1950-09-03T00:00:00Z"
+        "qualifying": "1950-09-02T12:00:00Z",
+        "feature": "1950-09-03T13:00:00Z"
       }
     }
   ]

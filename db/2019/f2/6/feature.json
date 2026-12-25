@@ -1,0 +1,364 @@
+{
+  "results": [
+    {
+      "position": "1",
+      "Driver": {
+        "driverId": "nobuharu-matsushita",
+        "givenName": "Nobuharu",
+        "familyName": "Matsushita"
+      },
+      "Constructor": {
+        "constructorId": "rodin",
+        "name": "Carlin"
+      },
+      "Time": {
+        "time": "53:32.606",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "2",
+      "Driver": {
+        "driverId": "luca-ghiotto",
+        "givenName": "Luca",
+        "familyName": "Ghiotto"
+      },
+      "Constructor": {
+        "constructorId": "invicta",
+        "name": "UNI-Virtuosi"
+      },
+      "Time": {
+        "time": "+2.963",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "3",
+      "Driver": {
+        "driverId": "de_vries",
+        "givenName": "Nyck",
+        "familyName": "de Vries"
+      },
+      "Constructor": {
+        "constructorId": "art_grand_prix",
+        "name": "ART Grand Prix"
+      },
+      "Time": {
+        "time": "+10.428",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "4",
+      "Driver": {
+        "driverId": "anthoine-hubert",
+        "givenName": "Anthoine",
+        "familyName": "Hubert"
+      },
+      "Constructor": {
+        "constructorId": "arden",
+        "name": "BWT Arden"
+      },
+      "Time": {
+        "time": "+10.786",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "5",
+      "Driver": {
+        "driverId": "sergio-sette-camara",
+        "givenName": "Sérgio",
+        "familyName": "Sette Câmara"
+      },
+      "Constructor": {
+        "constructorId": "dams",
+        "name": "DAMS"
+      },
+      "Time": {
+        "time": "+12.720",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "6",
+      "Driver": {
+        "driverId": "guanyu-zhou",
+        "givenName": "Guanyu",
+        "familyName": "Zhou"
+      },
+      "Constructor": {
+        "constructorId": "invicta",
+        "name": "UNI-Virtuosi"
+      },
+      "Time": {
+        "time": "+15.514",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "7",
+      "Driver": {
+        "driverId": "louis-deletraz",
+        "givenName": "Louis",
+        "familyName": "Delétraz"
+      },
+      "Constructor": {
+        "constructorId": "rodin",
+        "name": "Carlin"
+      },
+      "Time": {
+        "time": "+16.541",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "8",
+      "Driver": {
+        "driverId": "jordan-king",
+        "givenName": "Jordan",
+        "familyName": "King"
+      },
+      "Constructor": {
+        "constructorId": "mp_motorsport",
+        "name": "MP Motorsport"
+      },
+      "Time": {
+        "time": "+22.321",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "9",
+      "Driver": {
+        "driverId": "latifi",
+        "givenName": "Nicholas",
+        "familyName": "Latifi"
+      },
+      "Constructor": {
+        "constructorId": "dams",
+        "name": "DAMS"
+      },
+      "Time": {
+        "time": "+23.184",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "10",
+      "Driver": {
+        "driverId": "aitken",
+        "givenName": "Jack",
+        "familyName": "Aitken"
+      },
+      "Constructor": {
+        "constructorId": "campos",
+        "name": "Campos Racing"
+      },
+      "Time": {
+        "time": "+32.919",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "11",
+      "Driver": {
+        "driverId": "juan-manuel-correa",
+        "givenName": "Juan Manuel",
+        "familyName": "Correa"
+      },
+      "Constructor": {
+        "constructorId": "aix",
+        "name": "Sauber Junior Team by Charouz"
+      },
+      "Time": {
+        "time": "+35.892",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "12",
+      "Driver": {
+        "driverId": "mazepin",
+        "givenName": "Nikita",
+        "familyName": "Mazepin"
+      },
+      "Constructor": {
+        "constructorId": "art_grand_prix",
+        "name": "ART Grand Prix"
+      },
+      "Time": {
+        "time": "+35.988",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "13",
+      "Driver": {
+        "driverId": "giuliano-alesi",
+        "givenName": "Giuliano",
+        "familyName": "Alesi"
+      },
+      "Constructor": {
+        "constructorId": "trident",
+        "name": "Trident"
+      },
+      "Time": {
+        "time": "+39.890",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "14",
+      "Driver": {
+        "driverId": "callum-ilott",
+        "givenName": "Callum",
+        "familyName": "Ilott"
+      },
+      "Constructor": {
+        "constructorId": "aix",
+        "name": "Sauber Junior Team by Charouz"
+      },
+      "Time": {
+        "time": "+46.138",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "15",
+      "Driver": {
+        "driverId": "ryan-tveter",
+        "givenName": "Ryan",
+        "familyName": "Tveter"
+      },
+      "Constructor": {
+        "constructorId": "trident",
+        "name": "Trident"
+      },
+      "Time": {
+        "time": "+70.057",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "16",
+      "Driver": {
+        "driverId": "sean-gelael",
+        "givenName": "Sean",
+        "familyName": "Gelael"
+      },
+      "Constructor": {
+        "constructorId": "prema",
+        "name": "PREMA Racing"
+      },
+      "Time": {
+        "time": "+75.742",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "17",
+      "Driver": {
+        "driverId": "tatiana-calderon",
+        "givenName": "Tatiana",
+        "familyName": "Calderón"
+      },
+      "Constructor": {
+        "constructorId": "arden",
+        "name": "BWT Arden"
+      },
+      "Time": {
+        "time": "+76.586",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "18",
+      "Driver": {
+        "driverId": "mick_schumacher",
+        "givenName": "Mick",
+        "familyName": "Schumacher"
+      },
+      "Constructor": {
+        "constructorId": "prema",
+        "name": "PREMA Racing"
+      },
+      "Time": {
+        "time": "+1 LAP",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "19",
+      "Driver": {
+        "driverId": "patricio-o-ward",
+        "givenName": "Patricio",
+        "familyName": "O'Ward"
+      },
+      "Constructor": {
+        "constructorId": "mp_motorsport",
+        "name": "MP Motorsport"
+      },
+      "Time": {
+        "time": "+1 LAP",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished"
+    },
+    {
+      "position": "DSQ",
+      "Driver": {
+        "driverId": "arjun-maini",
+        "givenName": "Arjun",
+        "familyName": "Maini"
+      },
+      "Constructor": {
+        "constructorId": "campos",
+        "name": "Campos Racing"
+      },
+      "Time": {
+        "time": "",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Disqualified"
+    }
+  ]
+}

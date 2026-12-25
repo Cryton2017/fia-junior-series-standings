@@ -1,0 +1,147 @@
+{
+  "races": [
+    {
+      "round": "1",
+      "slug": "bahrain",
+      "name": "Bahrain Grand Prix",
+      "track": "Bahrain International Circuit",
+      "sessions": {
+        "practice": "2019-03-29T08:30:00Z",
+        "qualifying": "2019-03-29T13:50:00Z",
+        "feature": "2019-03-30T10:10:00Z",
+        "sprint": "2019-03-31T11:15:00Z"
+      }
+    },
+    {
+      "round": "2",
+      "slug": "baku",
+      "name": "Azerbaijan Grand Prix",
+      "track": "Baku City Circuit",
+      "sessions": {
+        "practice": "2019-04-26T07:00:00Z",
+        "qualifying": "2019-04-26T11:00:00Z",
+        "feature": "2019-04-27T08:00:00Z",
+        "sprint": "2019-04-28T09:10:00Z"
+      }
+    },
+    {
+      "round": "3",
+      "slug": "catalunya",
+      "name": "Spanish Grand Prix",
+      "track": "Circuit de Barcelona-Catalunya",
+      "sessions": {
+        "practice": "2019-05-10T11:00:00Z",
+        "qualifying": "2019-05-10T14:55:00Z",
+        "feature": "2019-05-11T14:40:00Z",
+        "sprint": "2019-05-12T09:30:00Z"
+      }
+    },
+    {
+      "round": "4",
+      "slug": "monaco",
+      "name": "Monaco Grand Prix",
+      "track": "Circuit de Monaco",
+      "sessions": {
+        "practice": "2019-05-23T07:15:00Z",
+        "qualifying": "2019-05-23T11:20:00Z",
+        "feature": "2019-05-24T09:30:00Z",
+        "sprint": "2019-05-25T15:15:00Z"
+      }
+    },
+    {
+      "round": "5",
+      "slug": "ricard",
+      "name": "French Grand Prix",
+      "track": "Circuit Paul Ricard",
+      "sessions": {
+        "practice": "2019-06-21T10:55:00Z",
+        "qualifying": "2019-06-21T14:55:00Z",
+        "feature": "2019-06-22T14:45:00Z",
+        "sprint": "2019-06-23T09:25:00Z"
+      }
+    },
+    {
+      "round": "6",
+      "slug": "red_bull_ring",
+      "name": "Austrian Grand Prix",
+      "track": "Red Bull Ring",
+      "sessions": {
+        "practice": "2019-06-28T11:00:00Z",
+        "qualifying": "2019-06-28T14:55:00Z",
+        "feature": "2019-06-29T14:45:00Z",
+        "sprint": "2019-06-30T09:00:00Z"
+      }
+    },
+    {
+      "round": "7",
+      "slug": "silverstone",
+      "name": "British Grand Prix",
+      "track": "Silverstone Circuit",
+      "sessions": {
+        "practice": "2019-07-12T10:55:00Z",
+        "qualifying": "2019-07-12T14:55:00Z",
+        "feature": "2019-07-13T14:45:00Z",
+        "sprint": "2019-07-14T09:00:00Z"
+      }
+    },
+    {
+      "round": "8",
+      "slug": "hungaroring",
+      "name": "Hungarian Grand Prix",
+      "track": "Hungaroring",
+      "sessions": {
+        "practice": "2019-08-02T11:00:00Z",
+        "qualifying": "2019-08-02T14:55:00Z",
+        "feature": "2019-08-03T08:10:00Z",
+        "sprint": "2019-08-04T09:25:00Z"
+      }
+    },
+    {
+      "round": "9",
+      "slug": "spa",
+      "name": "Belgian Grand Prix",
+      "track": "Circuit de Spa-Francorchamps",
+      "sessions": {
+        "practice": "2019-08-30T11:00:00Z",
+        "qualifying": "2019-08-30T14:55:00Z",
+        "feature": "2019-08-31T14:45:00Z"
+      }
+    },
+    {
+      "round": "10",
+      "slug": "monza",
+      "name": "Italian Grand Prix",
+      "track": "Autodromo Nazionale Monza",
+      "sessions": {
+        "practice": "2019-09-06T11:00:00Z",
+        "qualifying": "2019-09-06T14:55:00Z",
+        "feature": "2019-09-07T14:45:00Z",
+        "sprint": "2019-09-08T08:50:00Z"
+      }
+    },
+    {
+      "round": "11",
+      "slug": "sochi",
+      "name": "Russian Grand Prix",
+      "track": "Sochi Autodrom",
+      "sessions": {
+        "practice": "2019-09-27T06:30:00Z",
+        "qualifying": "2019-09-27T14:00:00Z",
+        "feature": "2019-09-28T13:45:00Z",
+        "sprint": "2019-09-29T08:20:00Z"
+      }
+    },
+    {
+      "round": "12",
+      "slug": "yas_marina",
+      "name": "Abu Dhabi Grand Prix",
+      "track": "Yas Marina Circuit",
+      "sessions": {
+        "practice": "2019-11-29T07:30:00Z",
+        "qualifying": "2019-11-29T15:00:00Z",
+        "feature": "2019-11-30T14:45:00Z",
+        "sprint": "2019-12-01T09:30:00Z"
+      }
+    }
+  ]
+}

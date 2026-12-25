@@ -6,7 +6,8 @@
       "name": "Argentine Grand Prix",
       "track": "Autódromo Juan y Oscar Gálvez",
       "sessions": {
-        "feature": "1973-01-28T00:00:00Z"
+        "qualifying": "1973-01-27T16:00:00Z",
+        "feature": "1973-01-28T17:00:00Z"
       }
     },
     {
@@ -15,7 +16,8 @@
       "name": "Brazilian Grand Prix",
       "track": "Autódromo José Carlos Pace",
       "sessions": {
-        "feature": "1973-02-11T00:00:00Z"
+        "qualifying": "1973-02-10T16:00:00Z",
+        "feature": "1973-02-11T17:00:00Z"
       }
     },
     {
@@ -24,7 +26,8 @@
       "name": "South African Grand Prix",
       "track": "Kyalami",
       "sessions": {
-        "feature": "1973-03-03T00:00:00Z"
+        "qualifying": "1973-03-02T11:00:00Z",
+        "feature": "1973-03-03T12:00:00Z"
       }
     },
     {
@@ -33,7 +36,8 @@
       "name": "Spanish Grand Prix",
       "track": "Montjuïc",
       "sessions": {
-        "feature": "1973-04-29T00:00:00Z"
+        "qualifying": "1973-04-28T12:00:00Z",
+        "feature": "1973-04-29T13:00:00Z"
       }
     },
     {
@@ -42,7 +46,8 @@
       "name": "Belgian Grand Prix",
       "track": "Zolder",
       "sessions": {
-        "feature": "1973-05-20T00:00:00Z"
+        "qualifying": "1973-05-19T12:00:00Z",
+        "feature": "1973-05-20T13:00:00Z"
       }
     },
     {
@@ -51,7 +56,8 @@
       "name": "Monaco Grand Prix",
       "track": "Circuit de Monaco",
       "sessions": {
-        "feature": "1973-06-03T00:00:00Z"
+        "qualifying": "1973-06-02T12:00:00Z",
+        "feature": "1973-06-03T13:00:00Z"
       }
     },
     {
@@ -60,7 +66,8 @@
       "name": "Swedish Grand Prix",
       "track": "Scandinavian Raceway",
       "sessions": {
-        "feature": "1973-06-17T00:00:00Z"
+        "qualifying": "1973-06-16T12:00:00Z",
+        "feature": "1973-06-17T13:00:00Z"
       }
     },
     {
@@ -69,7 +76,8 @@
       "name": "French Grand Prix",
       "track": "Circuit Paul Ricard",
       "sessions": {
-        "feature": "1973-07-01T00:00:00Z"
+        "qualifying": "1973-06-30T12:00:00Z",
+        "feature": "1973-07-01T13:00:00Z"
       }
     },
     {
@@ -78,7 +86,8 @@
       "name": "British Grand Prix",
       "track": "Silverstone Circuit",
       "sessions": {
-        "feature": "1973-07-14T00:00:00Z"
+        "qualifying": "1973-07-13T12:00:00Z",
+        "feature": "1973-07-14T13:00:00Z"
       }
     },
     {
@@ -87,7 +96,8 @@
       "name": "Dutch Grand Prix",
       "track": "Circuit Park Zandvoort",
       "sessions": {
-        "feature": "1973-07-29T00:00:00Z"
+        "qualifying": "1973-07-28T12:00:00Z",
+        "feature": "1973-07-29T13:00:00Z"
       }
     },
     {
@@ -96,7 +106,8 @@
       "name": "German Grand Prix",
       "track": "Nürburgring",
       "sessions": {
-        "feature": "1973-08-05T00:00:00Z"
+        "qualifying": "1973-08-04T12:00:00Z",
+        "feature": "1973-08-05T13:00:00Z"
       }
     },
     {
@@ -105,7 +116,8 @@
       "name": "Austrian Grand Prix",
       "track": "Red Bull Ring",
       "sessions": {
-        "feature": "1973-08-19T00:00:00Z"
+        "qualifying": "1973-08-18T12:00:00Z",
+        "feature": "1973-08-19T13:00:00Z"
       }
     },
     {
@@ -114,7 +126,8 @@
       "name": "Italian Grand Prix",
       "track": "Autodromo Nazionale di Monza",
       "sessions": {
-        "feature": "1973-09-09T00:00:00Z"
+        "qualifying": "1973-09-08T11:00:00Z",
+        "feature": "1973-09-09T12:00:00Z"
       }
     },
     {
@@ -123,7 +136,8 @@
       "name": "Canadian Grand Prix",
       "track": "Mosport International Raceway",
       "sessions": {
-        "feature": "1973-09-23T00:00:00Z"
+        "qualifying": "1973-09-22T17:00:00Z",
+        "feature": "1973-09-23T18:00:00Z"
       }
     },
     {
@@ -132,7 +146,8 @@
       "name": "United States Grand Prix",
       "track": "Watkins Glen",
       "sessions": {
-        "feature": "1973-10-07T00:00:00Z"
+        "qualifying": "1973-10-06T17:00:00Z",
+        "feature": "1973-10-07T18:00:00Z"
       }
     }
   ]

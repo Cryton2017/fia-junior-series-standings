@@ -6,7 +6,8 @@
       "name": "Swiss Grand Prix",
       "track": "Circuit Bremgarten",
       "sessions": {
-        "feature": "1951-05-27T00:00:00Z"
+        "qualifying": "1951-05-26T12:00:00Z",
+        "feature": "1951-05-27T13:00:00Z"
       }
     },
     {
@@ -15,7 +16,7 @@
       "name": "Indianapolis 500",
       "track": "Indianapolis Motor Speedway",
       "sessions": {
-        "feature": "1951-05-30T00:00:00Z"
+        "feature": "1951-05-30T19:00:00Z"
       }
     },
     {
@@ -24,7 +25,8 @@
       "name": "Belgian Grand Prix",
       "track": "Circuit de Spa-Francorchamps",
       "sessions": {
-        "feature": "1951-06-17T00:00:00Z"
+        "qualifying": "1951-06-16T12:00:00Z",
+        "feature": "1951-06-17T13:00:00Z"
       }
     },
     {
@@ -33,7 +35,8 @@
       "name": "French Grand Prix",
       "track": "Reims-Gueux",
       "sessions": {
-        "feature": "1951-07-01T00:00:00Z"
+        "qualifying": "1951-06-30T12:00:00Z",
+        "feature": "1951-07-01T13:00:00Z"
       }
     },
     {
@@ -42,7 +45,8 @@
       "name": "British Grand Prix",
       "track": "Silverstone Circuit",
       "sessions": {
-        "feature": "1951-07-14T00:00:00Z"
+        "qualifying": "1951-07-13T12:00:00Z",
+        "feature": "1951-07-14T13:00:00Z"
       }
     },
     {
@@ -51,7 +55,8 @@
       "name": "German Grand Prix",
       "track": "Nürburgring",
       "sessions": {
-        "feature": "1951-07-29T00:00:00Z"
+        "qualifying": "1951-07-28T12:00:00Z",
+        "feature": "1951-07-29T13:00:00Z"
       }
     },
     {
@@ -60,7 +65,8 @@
       "name": "Italian Grand Prix",
       "track": "Autodromo Nazionale di Monza",
       "sessions": {
-        "feature": "1951-09-16T00:00:00Z"
+        "qualifying": "1951-09-15T12:00:00Z",
+        "feature": "1951-09-16T13:00:00Z"
       }
     },
     {
@@ -69,7 +75,8 @@
       "name": "Spanish Grand Prix",
       "track": "Circuit de Pedralbes",
       "sessions": {
-        "feature": "1951-10-28T00:00:00Z"
+        "qualifying": "1951-10-27T12:00:00Z",
+        "feature": "1951-10-28T13:00:00Z"
       }
     }
   ]

@@ -1,0 +1,103 @@
+{
+  "standings": [
+    {
+      "position": "1",
+      "points": "392",
+      "wins": "6",
+      "Constructor": {
+        "name": "PREMA Racing",
+        "constructorId": "prema"
+      }
+    },
+    {
+      "position": "2",
+      "points": "352.5",
+      "wins": "4",
+      "Constructor": {
+        "name": "UNI-Virtuosi",
+        "constructorId": "invicta"
+      }
+    },
+    {
+      "position": "3",
+      "points": "272",
+      "wins": "4",
+      "Constructor": {
+        "name": "Carlin",
+        "constructorId": "rodin"
+      }
+    },
+    {
+      "position": "4",
+      "points": "270",
+      "wins": "3",
+      "Constructor": {
+        "name": "Hitech Grand Prix",
+        "constructorId": "hitech"
+      }
+    },
+    {
+      "position": "5",
+      "points": "201",
+      "wins": "2",
+      "Constructor": {
+        "name": "ART Grand Prix",
+        "constructorId": "art_grand_prix"
+      }
+    },
+    {
+      "position": "6",
+      "points": "167",
+      "wins": "4",
+      "Constructor": {
+        "name": "MP Motorsport",
+        "constructorId": "mp_motorsport"
+      }
+    },
+    {
+      "position": "7",
+      "points": "137",
+      "wins": "0",
+      "Constructor": {
+        "name": "Charouz Racing System",
+        "constructorId": "aix"
+      }
+    },
+    {
+      "position": "8",
+      "points": "115.5",
+      "wins": "1",
+      "Constructor": {
+        "name": "DAMS",
+        "constructorId": "dams"
+      }
+    },
+    {
+      "position": "9",
+      "points": "48",
+      "wins": "0",
+      "Constructor": {
+        "name": "Campos Racing",
+        "constructorId": "campos"
+      }
+    },
+    {
+      "position": "10",
+      "points": "13",
+      "wins": "0",
+      "Constructor": {
+        "name": "BWT HWA Racelab",
+        "constructorId": "hwa"
+      }
+    },
+    {
+      "position": "11",
+      "points": "6",
+      "wins": "0",
+      "Constructor": {
+        "name": "Trident",
+        "constructorId": "trident"
+      }
+    }
+  ]
+}
