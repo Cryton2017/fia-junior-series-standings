@@ -265,5 +265,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/herbert.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/herbert.webp",
+    "author": "Phil Guest",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Johnny_Herbert_at_Goodwood_2014_002.jpg"
   }
 }

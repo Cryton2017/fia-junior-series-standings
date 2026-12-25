@@ -116,5 +116,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/mazepin.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/mazepin.webp",
+    "author": "Somanyhorsesru журнал",
+    "licence": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mazepin_2019.jpg"
   }
 }

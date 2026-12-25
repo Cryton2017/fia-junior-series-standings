@@ -257,5 +257,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/arnoux.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/arnoux.webp",
+    "author": "Peter Moricz",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rene_Arnoux_WSR2008_HU.png"
   }
 }

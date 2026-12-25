@@ -102,5 +102,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/nobuharu-matsushita.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/nobuharu-matsushita.webp",
+    "author": "Hpdexrr",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nobuharu_Matsushita_2015.jpg"
   }
 }

@@ -70,5 +70,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/oliver-rowland.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/oliver-rowland.webp",
+    "author": "Steffen Prößdorf",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2024-05-11_Motorsport,_ABB_FIA_Formula_E_World_Championship,_Berlin_E-Prix_2024_STP_2978_by_Stepro_(Oliver_Rowland).jpg"
   }
 }

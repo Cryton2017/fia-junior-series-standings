@@ -141,5 +141,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/maldonado.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/maldonado.webp",
+    "author": "Morio",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pastor_Maldonado_2015_Malaysia.jpg"
   }
 }

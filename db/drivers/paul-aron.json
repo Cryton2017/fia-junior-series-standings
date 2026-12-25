@@ -109,5 +109,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/paul-aron.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/paul-aron.webp",
+    "author": "F1xesc",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Paul-Aron-F2-2024.jpg"
   }
 }

@@ -125,5 +125,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/felipe-drugovich.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/felipe-drugovich.webp",
+    "author": "Lito Cavalcanti",
+    "licence": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Fala,_Drugovich_(interview)_01.jpg"
   }
 }

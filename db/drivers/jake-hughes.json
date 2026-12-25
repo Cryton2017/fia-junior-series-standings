@@ -157,5 +157,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/jake-hughes.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/jake-hughes.webp",
+    "author": "DriverDatabase1",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hughes_Silverstone_2026.jpg"
   }
 }

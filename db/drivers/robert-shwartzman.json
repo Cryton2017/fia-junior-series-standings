@@ -109,5 +109,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/robert-shwartzman.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/robert-shwartzman.webp",
+    "author": "smtfhw from UK",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ROBERT_SHWARTZMAN_013_(41185106000).jpg"
   }
 }

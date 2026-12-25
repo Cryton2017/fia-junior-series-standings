@@ -192,5 +192,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/angelis.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/angelis.webp",
+    "author": "Hans van Dijk for Anefo",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Anefo_932-2371_Elio_de_Angelis_03.07.1982.jpg"
   }
 }

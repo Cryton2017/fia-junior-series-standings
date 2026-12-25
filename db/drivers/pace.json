@@ -164,5 +164,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/pace.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/pace.webp",
+    "author": "UnknownUnknown",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Carlos_Pace,_sem_data.tif"
   }
 }

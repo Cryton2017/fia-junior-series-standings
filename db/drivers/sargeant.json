@@ -187,5 +187,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/sargeant.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/sargeant.webp",
+    "author": "JazzyJoeyD",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Logan_Sargeant_NYC_(cropped).jpg"
   }
 }

@@ -301,5 +301,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/massa.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/massa.webp",
+    "author": "Michel Temer - Fotos livres, com o crédito.",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Felipe_Massa_in_2018_(cropped).jpg"
   }
 }

@@ -70,5 +70,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/norman-nato.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/norman-nato.webp",
+    "author": "United Autosports",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Norman_Nato_2019_Monza_4_Hours_podium.jpg"
   }
 }

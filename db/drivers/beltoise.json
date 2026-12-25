@@ -200,5 +200,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/beltoise.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/beltoise.webp",
+    "author": "Raimund Kommer",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jean_Pierre_Beltoise_1969_N%C3%BCrburgring.jpg"
   }
 }

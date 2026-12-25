@@ -164,5 +164,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/taruffi.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/taruffi.webp",
+    "author": "Indeciso42 at the Italian Wikipedia project.",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Piero_Taruffi.jpg"
   }
 }

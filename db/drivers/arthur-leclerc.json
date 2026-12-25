@@ -109,5 +109,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/arthur-leclerc.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/arthur-leclerc.webp",
+    "author": "KVYTICAL",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arthur_Leclerc_Austria_2022.jpg"
   }
 }

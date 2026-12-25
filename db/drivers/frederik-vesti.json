@@ -125,5 +125,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/frederik-vesti.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/frederik-vesti.webp",
+    "author": "Asalover2004",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Frederik_Vesti_-_Singapore_Adidas_Orchard_Ignition_(A)_(cropped).jpg"
   }
 }

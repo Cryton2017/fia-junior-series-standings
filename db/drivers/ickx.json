@@ -285,5 +285,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/ickx.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/ickx.webp",
+    "author": "Matti Blume",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mille_Miglia_2018_press_conference,_Le_Grand-Saconnex_(1X7A9592).jpg"
   }
 }

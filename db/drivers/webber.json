@@ -253,5 +253,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/webber.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/webber.webp",
+    "author": "Yu Chu Chin",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mark_Webber_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8717)_cropped.jpg"
   }
 }

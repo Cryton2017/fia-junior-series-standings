@@ -272,5 +272,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/moss.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/moss.webp",
+    "author": "AngMoKio",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stirling_Moss_2014_2_amk.jpg"
   }
 }

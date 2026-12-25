@@ -237,5 +237,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/ralf_schumacher.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/ralf_schumacher.webp",
+    "author": "9EkieraM1",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ralf_Schumacher,_2016.png"
   }
 }

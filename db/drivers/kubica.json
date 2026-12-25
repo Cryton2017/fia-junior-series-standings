@@ -173,5 +173,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/kubica.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/kubica.webp",
+    "author": "bonebeast",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Robert_Kubica_at_Monza_2023.jpg"
   }
 }

@@ -301,5 +301,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/coulthard.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/coulthard.webp",
+    "author": "Yu Chu Chin",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:David_Coulthard_at_the_2025_Adelaide_Grand_Final_Parade_-_12.jpg"
   }
 }

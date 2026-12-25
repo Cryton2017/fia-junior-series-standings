@@ -273,5 +273,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/alesi.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/alesi.webp",
+    "author": "Matti Blume",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jean_Alesi,_GIMS_2019,_Le_Grand-Saconnex_(GIMS0047).jpg"
   }
 }

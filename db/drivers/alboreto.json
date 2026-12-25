@@ -292,5 +292,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/alboreto.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/alboreto.webp",
+    "author": "Mauritz Antin",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Michele_Alboreto_at_the_Hungarian_Formula_One_Grand_Prix_in_Budapest_in_1988_(JOKAMAA2H-2).tif"
   }
 }

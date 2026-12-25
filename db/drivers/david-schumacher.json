@@ -122,5 +122,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/david-schumacher.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/david-schumacher.webp",
+    "author": "KVYTICAL",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:DavidSchumacher2023.jpg"
   }
 }

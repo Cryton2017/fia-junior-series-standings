@@ -192,5 +192,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/parsons.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/parsons.webp",
+    "author": "Unknown author",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Johnnie_Parsons_1947.jpg"
   }
 }

@@ -184,5 +184,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/ginther.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/ginther.webp",
+    "author": "Los Angeles Times",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Richie_Ginther_and_Roger_Penske,_1964_(cropped).jpg"
   }
 }

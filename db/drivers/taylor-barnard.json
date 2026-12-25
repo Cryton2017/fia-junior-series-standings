@@ -93,5 +93,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/taylor-barnard.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/taylor-barnard.webp",
+    "author": "Steffen Prößdorf",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2024-05-12_Motorsport,_ABB_FIA_Formula_E_World_Championship,_Berlin_E-Prix_2024_STP_3190_by_Stepro.jpg"
   }
 }

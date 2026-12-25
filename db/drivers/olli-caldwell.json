@@ -125,5 +125,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/olli-caldwell.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/olli-caldwell.webp",
+    "author": "KVYTICAL",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Olli_Caldwell_in_2023.jpg"
   }
 }

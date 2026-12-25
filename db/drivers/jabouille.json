@@ -160,5 +160,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/jabouille.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/jabouille.webp",
+    "author": "Thesupermat",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2012_-_Photocall_-_Jean-Pierre_Jabouille_-_010.jpg"
   }
 }

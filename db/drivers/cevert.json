@@ -128,5 +128,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/cevert.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/cevert.webp",
+    "author": "Raimund Kommer",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Francois_Cevert_1973.jpg"
   }
 }

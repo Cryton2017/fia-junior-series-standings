@@ -164,5 +164,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/latifi.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/latifi.webp",
+    "author": "TIB1245L",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nicholas_Latifi_at_Singapore_in_2022_(cropped).jpg"
   }
 }

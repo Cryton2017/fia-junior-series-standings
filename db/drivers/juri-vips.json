@@ -125,5 +125,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/juri-vips.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/juri-vips.webp",
+    "author": "KVYTICAL",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Juri_Vips_Austria_2022.jpg"
   }
 }

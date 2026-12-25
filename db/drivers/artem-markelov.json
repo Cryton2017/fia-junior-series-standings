@@ -122,5 +122,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/artem-markelov.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/artem-markelov.webp",
+    "author": "Lutz H",
+    "licence": "CC BY 2.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:Artem_Markelov.JPG"
   }
 }

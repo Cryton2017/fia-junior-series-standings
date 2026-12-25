@@ -168,5 +168,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/trips.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/trips.webp",
+    "author": "Spin2Win at English Wikipedia",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Wolfgang_von_Trips_in_1957.JPG"
   }
 }

@@ -96,5 +96,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/nilsson.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/nilsson.webp",
+    "author": "Lothar Spurzem",
+    "licence": "CC BY-SA 2.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:1976-07-10_Gunnar_Nilsson_im_BMW_CSL.jpg"
   }
 }

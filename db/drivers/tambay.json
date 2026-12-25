@@ -212,5 +212,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/tambay.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/tambay.webp",
+    "author": "Original: Boer, Cees de (1918-1985) / Derivative work: Danyele / RX-Guru",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zandvoort_circuit_De_striptekenaar_Graton_in_de_pits,_NL-HlmNHA_54005237_-_Patrick_Tambay_(cropped).JPG"
   }
 }

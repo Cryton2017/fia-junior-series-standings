@@ -86,5 +86,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/antonio-fuoco.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/antonio-fuoco.webp",
+    "author": "Morio",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Antonio_Fuoco_2024_WEC_Fuji.jpg"
   }
 }

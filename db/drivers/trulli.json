@@ -309,5 +309,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/trulli.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/trulli.webp",
+    "author": "Morio",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jarno_Trulli_2010_Malaysia.jpg"
   }
 }

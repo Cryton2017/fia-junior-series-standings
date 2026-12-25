@@ -96,5 +96,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/fagioli.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/fagioli.webp",
+    "author": "Agence de presse Meurisse",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Luigi_Fagioli_in_his_Maserati_at_the_1932_Targa_Florio_(cropped).jpg"
   }
 }

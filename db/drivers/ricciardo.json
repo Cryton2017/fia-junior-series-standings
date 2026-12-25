@@ -285,5 +285,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/ricciardo.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/ricciardo.webp",
+    "author": "DaHuzyBru",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Daniel_Ricciardo_January_2024.jpg"
   }
 }

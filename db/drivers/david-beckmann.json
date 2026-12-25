@@ -133,5 +133,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/david-beckmann.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/david-beckmann.webp",
+    "author": "Steffen Prößdorf",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2023-04-22_Motorsport,_ABB_FIA_Formula_E_World_Championship,_Berlin_E-Prix_2023_1DX_1009_by_Stepro.jpg"
   }
 }

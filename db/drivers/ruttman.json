@@ -160,5 +160,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/ruttman.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/ruttman.webp",
+    "author": "Unknown author",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Troy_Ruttman_1951.jpg"
   }
 }

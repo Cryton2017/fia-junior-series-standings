@@ -164,5 +164,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/scarfiotti.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/scarfiotti.webp",
+    "author": "Raimund Kommer",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ludivico_Scarfiotti_1966_N%C3%BCrburgring.jpg"
   }
 }

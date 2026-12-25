@@ -285,5 +285,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/berger.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/berger.webp",
+    "author": "StuSeeger",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gerhard_Berger_1991USA.jpg"
   }
 }

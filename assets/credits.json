@@ -2301,6 +2301,754 @@
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Victor_Martins_Austria_2022.jpg",
       "changes": "Cropped to the face"
+    },
+    "drivers/aitken.webp": {
+      "subject": "Jack Aitken",
+      "author": "Steffen Prößdorf",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2024-04-27_Motorsport,_DTM,_Oschersleben_STP_2025_(cropped).jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/alboreto.webp": {
+      "subject": "Michele Alboreto",
+      "author": "Mauritz Antin",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Michele_Alboreto_at_the_Hungarian_Formula_One_Grand_Prix_in_Budapest_in_1988_(JOKAMAA2H-2).tif",
+      "changes": "Cropped to the face"
+    },
+    "drivers/alesi.webp": {
+      "subject": "Jean Alesi",
+      "author": "Matti Blume",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jean_Alesi,_GIMS_2019,_Le_Grand-Saconnex_(GIMS0047).jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/alexander-smolyar.webp": {
+      "subject": "Alexander Smolyar",
+      "author": "KVYTICAL",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Alex_Smolyar_Austria_2022.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/angelis.webp": {
+      "subject": "Elio de Angelis",
+      "author": "Hans van Dijk for Anefo",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Anefo_932-2371_Elio_de_Angelis_03.07.1982.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/antonio-fuoco.webp": {
+      "subject": "Antonio Fuoco",
+      "author": "Morio",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Antonio_Fuoco_2024_WEC_Fuji.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/arnoux.webp": {
+      "subject": "René Arnoux",
+      "author": "Peter Moricz",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Rene_Arnoux_WSR2008_HU.png",
+      "changes": "Cropped to the face"
+    },
+    "drivers/artem-markelov.webp": {
+      "subject": "Artem Markelov",
+      "author": "Lutz H",
+      "licence": "CC BY 2.0 de",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/de",
+      "source": "https://commons.wikimedia.org/wiki/File:Artem_Markelov.JPG",
+      "changes": "Cropped to the face"
+    },
+    "drivers/arthur-leclerc.webp": {
+      "subject": "Arthur Leclerc",
+      "author": "KVYTICAL",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Arthur_Leclerc_Austria_2022.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/ayumu-iwasa.webp": {
+      "subject": "Ayumu Iwasa",
+      "author": "KVYTICAL",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ayumu_Iwasa_Austria_2022.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/bandini.webp": {
+      "subject": "Lorenzo Bandini",
+      "author": "Lothar Spurzem",
+      "licence": "CC BY-SA 2.0 de",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/de",
+      "source": "https://commons.wikimedia.org/wiki/File:Bandini1966cropped.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/barrichello.webp": {
+      "subject": "Rubens Barrichello",
+      "author": "Bahia Notícias from Salvador, Brasil",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Stock_Car_2013_Etapa_Bahia_Fotos_Max_Ag_Haack_Bahia_Noticias_(7)_(8756442927)_(cropped).jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/beltoise.webp": {
+      "subject": "Jean-Pierre Beltoise",
+      "author": "Raimund Kommer",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jean_Pierre_Beltoise_1969_N%C3%BCrburgring.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/berger.webp": {
+      "subject": "Gerhard Berger",
+      "author": "StuSeeger",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gerhard_Berger_1991USA.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/bonnier.webp": {
+      "subject": "Jo Bonnier",
+      "author": "Lothar Spurzem",
+      "licence": "CC BY-SA 2.0 de",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/de",
+      "source": "https://commons.wikimedia.org/wiki/File:BonnierJo196608.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/brambilla.webp": {
+      "subject": "Vittorio Brambilla",
+      "author": "Gillfoto",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Vittorio_Brambilla.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/caio-collet.webp": {
+      "subject": "Caio Collet",
+      "author": "Lito Cavalcanti on YouTube",
+      "licence": "CC BY 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Caio_Collet,_interview.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/callum-ilott.webp": {
+      "subject": "Callum Ilott",
+      "author": "Morio",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Callum_Ilott_2024_WEC_Fuji.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/cevert.webp": {
+      "subject": "François Cevert",
+      "author": "Raimund Kommer",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Francois_Cevert_1973.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/christian-lundgaard.webp": {
+      "subject": "Christian Lundgaard",
+      "author": "Zach Catanzareti Photo",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Christian_lundgaard_IndyCar_2021.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/clement-novalak.webp": {
+      "subject": "Clément Novalak",
+      "author": "KVYTICAL",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cl%C3%A9ment_Novalak_Austria_2022.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/coulthard.webp": {
+      "subject": "David Coulthard",
+      "author": "Yu Chu Chin",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:David_Coulthard_at_the_2025_Adelaide_Grand_Final_Parade_-_12.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/dan-ticktum.webp": {
+      "subject": "Dan Ticktum",
+      "author": "Brunapickler",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dan_Ticktum_em_Macau_2018.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/david-beckmann.webp": {
+      "subject": "David Beckmann",
+      "author": "Steffen Prößdorf",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2023-04-22_Motorsport,_ABB_FIA_Formula_E_World_Championship,_Berlin_E-Prix_2023_1DX_1009_by_Stepro.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/david-schumacher.webp": {
+      "subject": "David Schumacher",
+      "author": "KVYTICAL",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:DavidSchumacher2023.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/de_vries.webp": {
+      "subject": "Nyck de Vries",
+      "author": "Morio",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nyck_de_Vries_2024_WEC_Fuji.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/dennis-hauger.webp": {
+      "subject": "Dennis Hauger",
+      "author": "KVYTICAL",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dennis_Hauger_Austria_2022.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/depailler.webp": {
+      "subject": "Patrick Depailler",
+      "author": "Harald Bischoff",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:PatrickDepailler-ar.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/fagioli.webp": {
+      "subject": "Luigi Fagioli",
+      "author": "Agence de presse Meurisse",
+      "licence": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Luigi_Fagioli_in_his_Maserati_at_the_1932_Targa_Florio_(cropped).jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/felipe-drugovich.webp": {
+      "subject": "Felipe Drugovich",
+      "author": "Lito Cavalcanti",
+      "licence": "CC BY 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2023_Fala,_Drugovich_(interview)_01.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/fisichella.webp": {
+      "subject": "Giancarlo Fisichella",
+      "author": "Morio",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Giancarlo_Fisichella_2012_WEC_Fuji.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/frederik-vesti.webp": {
+      "subject": "Frederik Vesti",
+      "author": "Asalover2004",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Frederik_Vesti_-_Singapore_Adidas_Orchard_Ignition_(A)_(cropped).jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/frentzen.webp": {
+      "subject": "Heinz-Harald Frentzen",
+      "author": "Frent1ah.jpg: The original uploader was Ger1axg at German Wikipedia. derivative work: Canis dirus",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Heinz-Harald_Frentzen_a.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/gethin.webp": {
+      "subject": "Peter Gethin",
+      "author": "Fotograaf Onbekend / Anefo, [onbekend]",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Peter_Gethin,_Bestanddeelnr_924-6614.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/ginther.webp": {
+      "subject": "Richie Ginther",
+      "author": "Los Angeles Times",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Richie_Ginther_and_Roger_Penske,_1964_(cropped).jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/gonzalez.webp": {
+      "subject": "José Froilán González",
+      "author": "Unknown author",
+      "licence": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Froil%C3%A1n_Gonz%C3%A1lez_1950.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/hanks.webp": {
+      "subject": "Sam Hanks",
+      "author": "Los Angeles Daily News",
+      "licence": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Sam_Hanks_1942_RESTORED.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/herbert.webp": {
+      "subject": "Johnny Herbert",
+      "author": "Phil Guest",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Johnny_Herbert_at_Goodwood_2014_002.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/ickx.webp": {
+      "subject": "Jacky Ickx",
+      "author": "Matti Blume",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mille_Miglia_2018_press_conference,_Le_Grand-Saconnex_(1X7A9592).jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/ireland.webp": {
+      "subject": "Innes Ireland",
+      "author": "Raimund Kommer",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Innes_Ireland_1968.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/jabouille.webp": {
+      "subject": "Jean-Pierre Jabouille",
+      "author": "Thesupermat",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2012_-_Photocall_-_Jean-Pierre_Jabouille_-_010.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/jake-hughes.webp": {
+      "subject": "Jake Hughes",
+      "author": "DriverDatabase1",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hughes_Silverstone_2026.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/jehan-daruvala.webp": {
+      "subject": "Jehan Daruvala",
+      "author": "KVYTICAL",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jehan_Daruvala_Austria_2022.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/juri-vips.webp": {
+      "subject": "Jüri Vips",
+      "author": "KVYTICAL",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Juri_Vips_Austria_2022.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/kovalainen.webp": {
+      "subject": "Heikki Kovalainen",
+      "author": "Morio",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Heikki_Kovalainen_2010_Malaysia.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/kubica.webp": {
+      "subject": "Robert Kubica",
+      "author": "bonebeast",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Robert_Kubica_at_Monza_2023.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/laffite.webp": {
+      "subject": "Jacques Laffite",
+      "author": "Thesupermat",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jacques_Laffite_2015.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/latifi.webp": {
+      "subject": "Nicholas Latifi",
+      "author": "TIB1245L",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nicholas_Latifi_at_Singapore_in_2022_(cropped).jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/luca-ghiotto.webp": {
+      "subject": "Luca Ghiotto",
+      "author": "Nikkei919",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lucaghiottoitaliangp.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/maldonado.webp": {
+      "subject": "Pastor Maldonado",
+      "author": "Morio",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pastor_Maldonado_2015_Malaysia.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/marcus-armstrong.webp": {
+      "subject": "Marcus Armstrong",
+      "author": "KVYTICAL",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Marcus_Armstrong_Austria_2022.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/mass.webp": {
+      "subject": "Jochen Mass",
+      "author": "Hans van Dijk for Anefo / neg. stroken, 1945-1989, 2.24.01.05, item number 932-2376",
+      "licence": "CC BY-SA 3.0 nl",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl",
+      "source": "https://commons.wikimedia.org/wiki/File:Mass_at_1982_Dutch_Grand_Prix.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/massa.webp": {
+      "subject": "Felipe Massa",
+      "author": "Michel Temer - Fotos livres, com o crédito.",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Felipe_Massa_in_2018_(cropped).jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/maximilian-gunther.webp": {
+      "subject": "Maximilian Günther",
+      "author": "Steffen Prößdorf",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2023-04-23_Motorsport,_ABB_FIA_Formula_E_World_Championship,_Berlin_E-Prix_2023_1DX_1761_by_Stepro.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/mazepin.webp": {
+      "subject": "Nikita Mazepin",
+      "author": "Somanyhorsesru журнал",
+      "licence": "CC BY 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mazepin_2019.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/mclaren.webp": {
+      "subject": "Bruce McLaren",
+      "author": "Lothar Spurzem",
+      "licence": "CC BY-SA 2.0 de",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/de",
+      "source": "https://commons.wikimedia.org/wiki/File:McLarenBruce.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/mick_schumacher.webp": {
+      "subject": "Mick Schumacher",
+      "author": "Sven Mandel",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mick_Schumacher_in_2022.JPG",
+      "changes": "Cropped to the face"
+    },
+    "drivers/montoya.webp": {
+      "subject": "Juan Pablo Montoya",
+      "author": "Zach Catanzareti Photo",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Juan_Pablo_Montoya_at_2021_Indianapolis_500_(51222252077)_(cropped).jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/moss.webp": {
+      "subject": "Stirling Moss",
+      "author": "AngMoKio",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Stirling_Moss_2014_2_amk.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/musso.webp": {
+      "subject": "Luigi Musso",
+      "author": "Spin2Win at English Wikipedia",
+      "licence": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Luigi_Musso.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/nilsson.webp": {
+      "subject": "Gunnar Nilsson",
+      "author": "Lothar Spurzem",
+      "licence": "CC BY-SA 2.0 de",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/de",
+      "source": "https://commons.wikimedia.org/wiki/File:1976-07-10_Gunnar_Nilsson_im_BMW_CSL.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/nobuharu-matsushita.webp": {
+      "subject": "Nobuharu Matsushita",
+      "author": "Hpdexrr",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nobuharu_Matsushita_2015.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/norman-nato.webp": {
+      "subject": "Norman Nato",
+      "author": "United Autosports",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Norman_Nato_2019_Monza_4_Hours_podium.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/oliver-rowland.webp": {
+      "subject": "Oliver Rowland",
+      "author": "Steffen Prößdorf",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2024-05-11_Motorsport,_ABB_FIA_Formula_E_World_Championship,_Berlin_E-Prix_2024_STP_2978_by_Stepro_(Oliver_Rowland).jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/olli-caldwell.webp": {
+      "subject": "Olli Caldwell",
+      "author": "KVYTICAL",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Olli_Caldwell_in_2023.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/pace.webp": {
+      "subject": "Carlos Pace",
+      "author": "UnknownUnknown",
+      "licence": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Carlos_Pace,_sem_data.tif",
+      "changes": "Cropped to the face"
+    },
+    "drivers/panis.webp": {
+      "subject": "Olivier Panis",
+      "author": "Rick Dikeman",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Olivier_Panis_2002.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/parsons.webp": {
+      "subject": "Johnnie Parsons",
+      "author": "Unknown author",
+      "licence": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Johnnie_Parsons_1947.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/patrese.webp": {
+      "subject": "Riccardo Patrese",
+      "author": "Hans van Dijk for Anefo",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Patrese_at_1982_Dutch_Grand_Prix.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/paul-aron.webp": {
+      "subject": "Paul Aron",
+      "author": "F1xesc",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Paul-Aron-F2-2024.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/peterson.webp": {
+      "subject": "Ronnie Peterson",
+      "author": "Raimund Kommer",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ronnie_Peterson_1971_Hockenheim.JPG",
+      "changes": "Cropped to the face"
+    },
+    "drivers/pironi.webp": {
+      "subject": "Didier Pironi",
+      "author": "Hans van Dijk for Anefo NL-HaNA, ANEFO / neg. stroken, 1945-1989, 2.24.01.05, item number 932-2373",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Didier_Pironi_1982.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/ralf_schumacher.webp": {
+      "subject": "Ralf Schumacher",
+      "author": "9EkieraM1",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ralf_Schumacher,_2016.png",
+      "changes": "Cropped to the face"
+    },
+    "drivers/regazzoni.webp": {
+      "subject": "Clay Regazzoni",
+      "author": "Nationaal Archief, Den Haag, Rijksfotoarchief: Fotocollectie Algemeen Nederlands Fotopersbureau (ANEFO), 1945-1989 - negatiefstroken zwart/wit, nummer toegang 2.24.01.05, bestanddeelnummer 924-6609",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Anefo_924-6609_Clay_Reggazoni,_Catherine_Blaton,_Jacky_Ickx_Zandvoort_18_06_1971_-_Cropped.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/reutemann.webp": {
+      "subject": "Carlos Reutemann",
+      "author": "Unknown author",
+      "licence": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Reutemann_1981.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/ricciardo.webp": {
+      "subject": "Daniel Ricciardo",
+      "author": "DaHuzyBru",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Daniel_Ricciardo_January_2024.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/robert-shwartzman.webp": {
+      "subject": "Robert Shwartzman",
+      "author": "smtfhw from UK",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:ROBERT_SHWARTZMAN_013_(41185106000).jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/rodriguez.webp": {
+      "subject": "Pedro Rodríguez",
+      "author": "Raimund Kommer",
+      "licence": "CC BY 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pedro_Rodr%C3%ADguez_1968_N%C3%BCrburgring-1.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/ruttman.webp": {
+      "subject": "Troy Ruttman",
+      "author": "Unknown author",
+      "licence": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Troy_Ruttman_1951.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/sargeant.webp": {
+      "subject": "Logan Sargeant",
+      "author": "JazzyJoeyD",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Logan_Sargeant_NYC_(cropped).jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/scarfiotti.webp": {
+      "subject": "Ludovico Scarfiotti",
+      "author": "Raimund Kommer",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ludivico_Scarfiotti_1966_N%C3%BCrburgring.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/sergio-sette-camara.webp": {
+      "subject": "Sérgio Sette Câmara",
+      "author": "Steffen Prößdorf",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2024-05-12_Motorsport,_ABB_FIA_Formula_E_World_Championship,_Berlin_E-Prix_2024_STP_3181_by_Stepro_(S%C3%A9rgio_Sette_C%C3%A2mara).jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/siffert.webp": {
+      "subject": "Jo Siffert",
+      "author": "Lothar Spurzem",
+      "licence": "CC BY-SA 2.0 de",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/de",
+      "source": "https://commons.wikimedia.org/wiki/File:Siffert,_Joseph_1968.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/tadasuke-makino.webp": {
+      "subject": "Tadasuke Makino",
+      "author": "Morio",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tadasuke_Makino_2024_SF_Motegi.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/tambay.webp": {
+      "subject": "Patrick Tambay",
+      "author": "Original: Boer, Cees de (1918-1985) / Derivative work: Danyele / RX-Guru",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Zandvoort_circuit_De_striptekenaar_Graton_in_de_pits,_NL-HlmNHA_54005237_-_Patrick_Tambay_(cropped).JPG",
+      "changes": "Cropped to the face"
+    },
+    "drivers/taruffi.webp": {
+      "subject": "Piero Taruffi",
+      "author": "Indeciso42 at the Italian Wikipedia project.",
+      "licence": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Piero_Taruffi.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/taylor-barnard.webp": {
+      "subject": "Taylor Barnard",
+      "author": "Steffen Prößdorf",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2024-05-12_Motorsport,_ABB_FIA_Formula_E_World_Championship,_Berlin_E-Prix_2024_STP_3190_by_Stepro.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/trintignant.webp": {
+      "subject": "Maurice Trintignant",
+      "author": "El Gráfico",
+      "licence": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Maurice_Trintignant_-_El_Gr%C3%A1fico_1801.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/trips.webp": {
+      "subject": "Wolfgang von Trips",
+      "author": "Spin2Win at English Wikipedia",
+      "licence": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Wolfgang_von_Trips_in_1957.JPG",
+      "changes": "Cropped to the face"
+    },
+    "drivers/trulli.webp": {
+      "subject": "Jarno Trulli",
+      "author": "Morio",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jarno_Trulli_2010_Malaysia.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/vukovich.webp": {
+      "subject": "Bill Vukovich",
+      "author": "Unknown author",
+      "licence": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Bill_Vukovich_1951.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/watson.webp": {
+      "subject": "John Watson",
+      "author": "Chris Bloom from Durban, South Africa",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:John_Watson_(2346102684).jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/webber.webp": {
+      "subject": "Mark Webber",
+      "author": "Yu Chu Chin",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mark_Webber_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8717)_cropped.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/zane-maloney.webp": {
+      "subject": "Zane Maloney",
+      "author": "KVYTICAL",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Zane_Maloney_Austria_2022.jpg",
+      "changes": "Cropped to the face"
+    },
+    "drivers/zhou.webp": {
+      "subject": "Guanyu Zhou",
+      "author": "Dorian Schuster (XaviYuahanda)",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Zhou_Guanyu_at_the_2022_Austrian_Grand_Prix.jpg",
+      "changes": "Cropped to the face"
     }
   }
 }

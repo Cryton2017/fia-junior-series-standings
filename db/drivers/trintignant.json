@@ -334,5 +334,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/trintignant.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/trintignant.webp",
+    "author": "El Gráfico",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Maurice_Trintignant_-_El_Gr%C3%A1fico_1801.jpg"
   }
 }

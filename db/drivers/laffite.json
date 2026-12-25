@@ -269,5 +269,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/laffite.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/laffite.webp",
+    "author": "Thesupermat",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jacques_Laffite_2015.jpg"
   }
 }

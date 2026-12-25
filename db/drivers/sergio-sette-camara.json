@@ -102,5 +102,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/sergio-sette-camara.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/sergio-sette-camara.webp",
+    "author": "Steffen Prößdorf",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2024-05-12_Motorsport,_ABB_FIA_Formula_E_World_Championship,_Berlin_E-Prix_2024_STP_3181_by_Stepro_(S%C3%A9rgio_Sette_C%C3%A2mara).jpg"
   }
 }

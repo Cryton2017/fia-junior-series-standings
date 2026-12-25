@@ -216,5 +216,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/peterson.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/peterson.webp",
+    "author": "Raimund Kommer",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ronnie_Peterson_1971_Hockenheim.JPG"
   }
 }

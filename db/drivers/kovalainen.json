@@ -173,5 +173,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/kovalainen.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/kovalainen.webp",
+    "author": "Morio",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Heikki_Kovalainen_2010_Malaysia.jpg"
   }
 }

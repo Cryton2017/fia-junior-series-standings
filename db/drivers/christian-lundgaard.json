@@ -125,5 +125,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/christian-lundgaard.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/christian-lundgaard.webp",
+    "author": "Zach Catanzareti Photo",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Christian_lundgaard_IndyCar_2021.jpg"
   }
 }

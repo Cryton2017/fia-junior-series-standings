@@ -337,5 +337,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/patrese.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/patrese.webp",
+    "author": "Hans van Dijk for Anefo",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Patrese_at_1982_Dutch_Grand_Prix.jpg"
   }
 }

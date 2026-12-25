@@ -176,5 +176,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/hanks.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/hanks.webp",
+    "author": "Los Angeles Daily News",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Sam_Hanks_1942_RESTORED.jpg"
   }
 }

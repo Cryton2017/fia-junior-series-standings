@@ -144,5 +144,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/pironi.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/pironi.webp",
+    "author": "Hans van Dijk for Anefo NL-HaNA, ANEFO / neg. stroken, 1945-1989, 2.24.01.05, item number 932-2373",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Didier_Pironi_1982.jpg"
   }
 }

@@ -289,5 +289,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/fisichella.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/fisichella.webp",
+    "author": "Morio",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Giancarlo_Fisichella_2012_WEC_Fuji.jpg"
   }
 }

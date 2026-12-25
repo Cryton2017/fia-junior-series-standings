@@ -216,5 +216,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/rodriguez.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/rodriguez.webp",
+    "author": "Raimund Kommer",
+    "licence": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pedro_Rodr%C3%ADguez_1968_N%C3%BCrburgring-1.jpg"
   }
 }

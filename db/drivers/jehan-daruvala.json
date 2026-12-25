@@ -141,5 +141,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/jehan-daruvala.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/jehan-daruvala.webp",
+    "author": "KVYTICAL",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jehan_Daruvala_Austria_2022.jpg"
   }
 }

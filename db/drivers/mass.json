@@ -212,5 +212,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/mass.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/mass.webp",
+    "author": "Hans van Dijk for Anefo / neg. stroken, 1945-1989, 2.24.01.05, item number 932-2376",
+    "licence": "CC BY-SA 3.0 nl",
+    "source": "https://commons.wikimedia.org/wiki/File:Mass_at_1982_Dutch_Grand_Prix.jpg"
   }
 }

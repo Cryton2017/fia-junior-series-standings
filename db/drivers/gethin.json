@@ -148,5 +148,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/gethin.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/gethin.webp",
+    "author": "Fotograaf Onbekend / Anefo, [onbekend]",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Peter_Gethin,_Bestanddeelnr_924-6614.jpg"
   }
 }

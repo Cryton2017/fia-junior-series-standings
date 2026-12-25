@@ -164,5 +164,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/zhou.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/zhou.webp",
+    "author": "Dorian Schuster (XaviYuahanda)",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zhou_Guanyu_at_the_2022_Austrian_Grand_Prix.jpg"
   }
 }

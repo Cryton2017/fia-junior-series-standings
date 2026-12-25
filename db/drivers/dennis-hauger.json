@@ -140,5 +140,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/dennis-hauger.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/dennis-hauger.webp",
+    "author": "KVYTICAL",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dennis_Hauger_Austria_2022.jpg"
   }
 }

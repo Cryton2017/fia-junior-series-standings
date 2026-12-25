@@ -261,5 +261,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/watson.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/watson.webp",
+    "author": "Chris Bloom from Durban, South Africa",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:John_Watson_(2346102684).jpg"
   }
 }

@@ -160,5 +160,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/musso.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/musso.webp",
+    "author": "Spin2Win at English Wikipedia",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Luigi_Musso.jpg"
   }
 }

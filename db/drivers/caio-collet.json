@@ -102,5 +102,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/caio-collet.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/caio-collet.webp",
+    "author": "Lito Cavalcanti on YouTube",
+    "licence": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Caio_Collet,_interview.jpg"
   }
 }

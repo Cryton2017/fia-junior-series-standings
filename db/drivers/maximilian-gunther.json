@@ -70,5 +70,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/maximilian-gunther.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/maximilian-gunther.webp",
+    "author": "Steffen Prößdorf",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2023-04-23_Motorsport,_ABB_FIA_Formula_E_World_Championship,_Berlin_E-Prix_2023_1DX_1761_by_Stepro.jpg"
   }
 }

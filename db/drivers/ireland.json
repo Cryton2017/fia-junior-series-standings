@@ -200,5 +200,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/ireland.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/ireland.webp",
+    "author": "Raimund Kommer",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Innes_Ireland_1968.jpg"
   }
 }

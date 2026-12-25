@@ -70,5 +70,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/tadasuke-makino.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/tadasuke-makino.webp",
+    "author": "Morio",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tadasuke_Makino_2024_SF_Motegi.jpg"
   }
 }

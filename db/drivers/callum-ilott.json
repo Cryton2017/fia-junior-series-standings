@@ -102,5 +102,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/callum-ilott.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/callum-ilott.webp",
+    "author": "Morio",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Callum_Ilott_2024_WEC_Fuji.jpg"
   }
 }

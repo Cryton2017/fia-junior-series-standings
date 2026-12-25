@@ -102,5 +102,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/dan-ticktum.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/dan-ticktum.webp",
+    "author": "Brunapickler",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dan_Ticktum_em_Macau_2018.jpg"
   }
 }

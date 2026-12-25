@@ -365,5 +365,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/barrichello.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/barrichello.webp",
+    "author": "Bahia Notícias from Salvador, Brasil",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stock_Car_2013_Etapa_Bahia_Fotos_Max_Ag_Haack_Bahia_Noticias_(7)_(8756442927)_(cropped).jpg"
   }
 }

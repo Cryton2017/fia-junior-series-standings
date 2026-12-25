@@ -229,5 +229,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/frentzen.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/frentzen.webp",
+    "author": "Frent1ah.jpg: The original uploader was Ger1axg at German Wikipedia. derivative work: Canis dirus",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Heinz-Harald_Frentzen_a.jpg"
   }
 }

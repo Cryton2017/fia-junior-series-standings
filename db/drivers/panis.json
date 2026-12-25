@@ -221,5 +221,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/panis.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/panis.webp",
+    "author": "Rick Dikeman",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Olivier_Panis_2002.jpg"
   }
 }

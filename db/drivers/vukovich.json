@@ -144,5 +144,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/vukovich.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/vukovich.webp",
+    "author": "Unknown author",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Bill_Vukovich_1951.jpg"
   }
 }

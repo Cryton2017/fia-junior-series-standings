@@ -141,5 +141,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/clement-novalak.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/clement-novalak.webp",
+    "author": "KVYTICAL",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cl%C3%A9ment_Novalak_Austria_2022.jpg"
   }
 }

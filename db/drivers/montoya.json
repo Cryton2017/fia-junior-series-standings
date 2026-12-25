@@ -156,5 +156,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/montoya.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/montoya.webp",
+    "author": "Zach Catanzareti Photo",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Juan_Pablo_Montoya_at_2021_Indianapolis_500_(51222252077)_(cropped).jpg"
   }
 }

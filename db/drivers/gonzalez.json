@@ -216,5 +216,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/gonzalez.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/gonzalez.webp",
+    "author": "Unknown author",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Froil%C3%A1n_Gonz%C3%A1lez_1950.jpg"
   }
 }

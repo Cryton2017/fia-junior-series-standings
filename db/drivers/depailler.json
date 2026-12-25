@@ -192,5 +192,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/depailler.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/depailler.webp",
+    "author": "Harald Bischoff",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:PatrickDepailler-ar.jpg"
   }
 }

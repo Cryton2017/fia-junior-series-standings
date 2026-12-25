@@ -176,5 +176,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/brambilla.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/brambilla.webp",
+    "author": "Gillfoto",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vittorio_Brambilla.jpg"
   }
 }

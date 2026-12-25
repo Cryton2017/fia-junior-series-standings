@@ -152,5 +152,11 @@
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/de_vries.json"
       }
     ]
+  },
+  "photo": {
+    "file": "drivers/de_vries.webp",
+    "author": "Morio",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nyck_de_Vries_2024_WEC_Fuji.jpg"
   }
 }
