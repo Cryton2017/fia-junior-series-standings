@@ -59,6 +59,7 @@
     "nationality": "Swedish",
     "birthplace": "Helsingborg",
     "birthCountry": "Sweden",
+    "bio": "Won the 1977 Belgian Grand Prix in the rain for Lotus. Illness kept him from racing in 1978, and he died that October.",
     "sources": [
       {
         "facts": [
@@ -81,10 +82,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Gunnar_Nilsson"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/nilsson.json"
       }
     ]
   }

@@ -113,6 +113,7 @@
     "nationality": "French",
     "birthplace": "Avignon",
     "birthCountry": "France",
+    "bio": "Finished third in FIA F3 with Trident in 2021 without winning a race. Took his first win in F2, for Trident in 2023.",
     "sources": [
       {
         "facts": [
@@ -126,10 +127,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Clément_Novalak"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/clement-novalak.json"
       }
     ]
   }

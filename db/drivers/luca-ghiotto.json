@@ -106,6 +106,7 @@
     "nationality": "Italian",
     "birthplace": "Arzignano",
     "birthCountry": "Italy",
+    "bio": "Raced four full seasons of F2, finishing third with UNI-Virtuosi in 2019. Won six races in the series.",
     "sources": [
       {
         "facts": [
@@ -119,10 +120,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Luca_Ghiotto"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/luca-ghiotto.json"
       }
     ]
   }

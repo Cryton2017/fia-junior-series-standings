@@ -302,6 +302,7 @@
     "nationality": "Italian",
     "birthplace": "Padua",
     "birthCountry": "Italy",
+    "bio": "Won at Monaco in 1982 for Brabham and was runner-up to Nigel Mansell at Williams in 1992. The first driver to start 200 Grands Prix, he raced in F1 for 17 seasons.",
     "sources": [
       {
         "facts": [
@@ -322,10 +323,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Riccardo_Patrese"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/patrese.json"
       }
     ]
   }

@@ -202,6 +202,7 @@
     "nationality": "German",
     "birthplace": "Hürth",
     "birthCountry": "Germany",
+    "bio": "Michael Schumacher's younger brother, he made his debut with Jordan in 1997. Won six races for Williams, the first at Imola in 2001, and spent his last three seasons with Toyota.",
     "sources": [
       {
         "facts": [
@@ -222,10 +223,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Ralf_Schumacher"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/ralf_schumacher.json"
       }
     ]
   }

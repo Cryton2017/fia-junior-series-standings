@@ -94,6 +94,7 @@
     "nationality": "Russian",
     "birthplace": "Moscow",
     "birthCountry": "Russia",
+    "bio": "Was runner-up in the first season of F2, in 2017, with Russian Time, winning five races. Raced in the series until 2020.",
     "sources": [
       {
         "facts": [
@@ -107,10 +108,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Artem_Markelov"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/artem-markelov.json"
       }
     ]
   }

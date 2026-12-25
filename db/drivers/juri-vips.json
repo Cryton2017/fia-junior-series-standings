@@ -97,6 +97,7 @@
     "nationality": "Estonian",
     "birthplace": "Tallinn",
     "birthCountry": "Estonia",
+    "bio": "Finished fourth in the first FIA F3 season, in 2019, with Hitech. Won three F2 races for the team in 2021 and 2022.",
     "sources": [
       {
         "facts": [
@@ -110,10 +111,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jüri_Vips"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/juri-vips.json"
       }
     ]
   }

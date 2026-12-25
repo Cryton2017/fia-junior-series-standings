@@ -65,6 +65,7 @@
     "nationality": "British",
     "birthplace": "Norwich",
     "birthCountry": "United Kingdom",
+    "bio": "Won a race in each of his two seasons, with Jenzer in FIA F3 in 2023 and AIX Racing in F2 in 2024. Then moved to Formula E.",
     "sources": [
       {
         "facts": [
@@ -78,10 +79,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Taylor_Barnard"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/taylor-barnard.json"
       }
     ]
   }

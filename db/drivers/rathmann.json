@@ -171,6 +171,7 @@
     "nationality": "American",
     "birthplace": "Valparaiso",
     "birthCountry": "United States",
+    "bio": "Won the 1960 Indianapolis 500 after a race-long duel with Rodger Ward, a race fans and historians later voted the greatest 500 of all.",
     "sources": [
       {
         "facts": [
@@ -193,10 +194,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jim_Rathmann"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/rathmann.json"
       }
     ]
   }

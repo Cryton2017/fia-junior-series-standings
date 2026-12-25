@@ -81,6 +81,7 @@
     "nationality": "Dutch",
     "birthplace": "Albergen",
     "birthCountry": "Netherlands",
+    "bio": "Won a FIA F3 race for MP Motorsport in 2020, then raced a season of F2 with Trident.",
     "sources": [
       {
         "facts": [
@@ -94,10 +95,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bent_Viscaal"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/bent-viscaal.json"
       }
     ]
   }

@@ -74,6 +74,7 @@
     "nationality": "Russian",
     "birthplace": "Yuzhno-Sakhalinsk",
     "birthCountry": "Russia",
+    "bio": "Raced three seasons of FIA F3, with ART Grand Prix and MP Motorsport, winning three races.",
     "sources": [
       {
         "facts": [
@@ -87,10 +88,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Alexander_Smolyar"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/alexander-smolyar.json"
       }
     ]
   }

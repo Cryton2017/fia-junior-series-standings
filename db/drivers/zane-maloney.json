@@ -97,6 +97,7 @@
     "nationality": "Barbadian",
     "birthplace": "Bridgetown",
     "birthCountry": "Barbados",
+    "bio": "Was runner-up in FIA F3 in 2022 with Trident. Finished fourth in F2 with Rodin Motorsport in 2024, winning twice.",
     "sources": [
       {
         "facts": [
@@ -110,10 +111,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Zane_Maloney"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/zane-maloney.json"
       }
     ]
   }

@@ -113,6 +113,7 @@
     "nationality": "French",
     "birthplace": "Grasse",
     "birthCountry": "France",
+    "bio": "Runner-up in FIA F3 in 2020, he moved up to F2 with ART Grand Prix and finished second in 2022. Won the title with the team in 2023.",
     "sources": [
       {
         "facts": [
@@ -126,10 +127,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Théo_Pourchaire"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/theo-pourchaire.json"
       }
     ]
   }

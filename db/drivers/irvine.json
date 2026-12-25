@@ -186,6 +186,7 @@
     "nationality": "British",
     "birthplace": "Newtownards",
     "birthCountry": "United Kingdom",
+    "bio": "Spent four seasons as Michael Schumacher's team-mate at Ferrari. When Schumacher broke his leg in 1999, Irvine led the team's title challenge, winning four races and finishing two points behind Mika Häkkinen. Ended his career with Jaguar.",
     "sources": [
       {
         "facts": [
@@ -206,10 +207,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Eddie_Irvine"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/irvine.json"
       }
     ]
   }

@@ -139,6 +139,7 @@
     "nationality": "Italian",
     "birthplace": "Monza",
     "birthCountry": "Italy",
+    "bio": "Won the rain-shortened 1975 Austrian Grand Prix for March, crashing just after taking the chequered flag. Also drove for Surtees and Alfa Romeo.",
     "sources": [
       {
         "facts": [
@@ -161,10 +162,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Vittorio_Brambilla"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/brambilla.json"
       }
     ]
   }

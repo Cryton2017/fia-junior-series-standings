@@ -138,6 +138,7 @@
     "nationality": "Polish",
     "birthplace": "Kraków",
     "birthCountry": "Poland",
+    "bio": "Won the 2008 Canadian Grand Prix for BMW Sauber, a year after a huge crash at the same circuit. Serious injuries in a rally crash in 2011 kept him out of F1 until 2019, when he returned with Williams.",
     "sources": [
       {
         "facts": [
@@ -158,10 +159,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Robert_Kubica"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/kubica.json"
       }
     ]
   }

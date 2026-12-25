@@ -250,6 +250,7 @@
     "nationality": "Australian",
     "birthplace": "Perth",
     "birthCountry": "Australia",
+    "bio": "Won three races in his first season at Red Bull in 2014, the first in Canada, and seven for the team in all. Gave McLaren its first win in nine years at Monza in 2021, and ended his F1 career with RB in 2024.",
     "sources": [
       {
         "facts": [
@@ -270,10 +271,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Daniel_Ricciardo"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/ricciardo.json"
       }
     ]
   }

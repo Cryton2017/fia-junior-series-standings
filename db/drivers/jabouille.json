@@ -123,6 +123,7 @@
     "nationality": "French",
     "birthplace": "5th arrondissement of Paris",
     "birthCountry": "France",
+    "bio": "Developed and raced Renault's turbocharged car, and gave it its first win at the 1979 French Grand Prix, the first by a turbo engine. Won again in Austria in 1980 before breaking his legs in Canada that year.",
     "sources": [
       {
         "facts": [
@@ -145,10 +146,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jean-Pierre_Jabouille"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/jabouille.json"
       }
     ]
   }

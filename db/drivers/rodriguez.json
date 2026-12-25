@@ -179,6 +179,7 @@
     "nationality": "Mexican",
     "birthplace": "Mexico City",
     "birthCountry": "Mexico",
+    "bio": "Won the 1967 South African Grand Prix for Cooper and the 1970 Belgian Grand Prix for BRM, and was one of the leading sports car drivers of his time. He was killed in a sports car race at the Norisring in 1971.",
     "sources": [
       {
         "facts": [
@@ -201,10 +202,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Pedro_Rodríguez_(racing_driver)"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/rodriguez.json"
       }
     ]
   }

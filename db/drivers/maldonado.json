@@ -106,6 +106,7 @@
     "nationality": "Venezuelan",
     "birthplace": "Maracay",
     "birthCountry": "Venezuela",
+    "bio": "Won the 2012 Spanish Grand Prix for Williams, the team's first win in eight years. Raced in F1 from 2011 to 2015, the last two seasons with Lotus.",
     "sources": [
       {
         "facts": [
@@ -126,10 +127,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Pastor_Maldonado"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/maldonado.json"
       }
     ]
   }

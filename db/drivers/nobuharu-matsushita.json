@@ -74,6 +74,7 @@
     "nationality": "Japanese",
     "birthplace": "Saitama",
     "birthCountry": "Japan",
+    "bio": "Won races in each of his three F2 seasons, with ART Grand Prix, Carlin and MP Motorsport. Raced mainly in Japan afterwards.",
     "sources": [
       {
         "facts": [
@@ -87,10 +88,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Nobuharu_Matsushita"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/nobuharu-matsushita.json"
       }
     ]
   }

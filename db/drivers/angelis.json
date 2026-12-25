@@ -155,6 +155,7 @@
     "nationality": "Italian",
     "birthplace": "Rome",
     "birthCountry": "Italy",
+    "bio": "Spent six seasons at Lotus, winning the 1982 Austrian Grand Prix by five hundredths of a second and the 1985 San Marino race. Moved to Brabham in 1986 and was killed in a testing crash at Paul Ricard.",
     "sources": [
       {
         "facts": [
@@ -177,10 +178,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Elio_de_Angelis"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/angelis.json"
       }
     ]
   }

@@ -91,6 +91,7 @@
     "nationality": "French",
     "birthplace": "13th arrondissement of Paris",
     "birthCountry": "France",
+    "bio": "Was Jackie Stewart's team-mate at Tyrrell and won the 1971 United States Grand Prix. Was killed in qualifying at the same circuit, Watkins Glen, in 1973, the race that was to have been Stewart's last.",
     "sources": [
       {
         "facts": [
@@ -113,10 +114,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/François_Cevert"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/cevert.json"
       }
     ]
   }

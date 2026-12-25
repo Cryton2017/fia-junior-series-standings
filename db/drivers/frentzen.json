@@ -194,6 +194,7 @@
     "nationality": "German",
     "birthplace": "Mönchengladbach",
     "birthCountry": "Germany",
+    "bio": "Joined Williams in 1997, winning at Imola and finishing second in the championship. Won twice for Jordan in 1999 and was in the title fight until late in the year, ending third.",
     "sources": [
       {
         "facts": [
@@ -214,10 +215,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Heinz-Harald_Frentzen"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/frentzen.json"
       }
     ]
   }

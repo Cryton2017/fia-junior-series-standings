@@ -203,6 +203,7 @@
     "nationality": "Swiss",
     "birthplace": "Lugano",
     "birthCountry": "Switzerland",
+    "bio": "Won the Italian Grand Prix for Ferrari in his first season, 1970, and missed the 1974 title by three points. Gave Williams its first win, at Silverstone in 1979. A crash at Long Beach in 1980 ended his racing career.",
     "sources": [
       {
         "facts": [
@@ -225,10 +226,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Clay_Regazzoni"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/regazzoni.json"
       }
     ]
   }

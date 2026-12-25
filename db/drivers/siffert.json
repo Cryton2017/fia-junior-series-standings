@@ -207,6 +207,7 @@
     "nationality": "Swiss",
     "birthplace": "Fribourg",
     "birthCountry": "Switzerland",
+    "bio": "Won the 1968 British Grand Prix in Rob Walker's Lotus and the 1971 Austrian Grand Prix for BRM. Was killed later in 1971 in a non-championship race at Brands Hatch.",
     "sources": [
       {
         "facts": [
@@ -225,6 +226,20 @@
         ],
         "name": "Wikidata",
         "url": "https://www.wikidata.org/wiki/Q171531"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jo_Siffert"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/siffert.json"
       }
     ]
   }

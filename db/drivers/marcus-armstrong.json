@@ -97,6 +97,7 @@
     "nationality": "New Zealander",
     "birthplace": "Christchurch",
     "birthCountry": "New Zealand",
+    "bio": "Was runner-up in the first FIA F3 season, in 2019, with PREMA Racing. Won four races over three F2 seasons, then moved to IndyCar in 2023.",
     "sources": [
       {
         "facts": [
@@ -110,10 +111,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Marcus_Armstrong"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/marcus-armstrong.json"
       }
     ]
   }

@@ -43,6 +43,7 @@
     "nationality": "French",
     "birthplace": "7th arrondissement of Lyon",
     "birthCountry": "France",
+    "bio": "Won two F2 races in his first season, 2019, with BWT Arden, at Monaco and in France. Was killed in a crash during the F2 feature race at Spa that August.",
     "sources": [
       {
         "facts": [
@@ -58,10 +59,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Anthoine_Hubert"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/anthoine-hubert.json"
       }
     ]
   }

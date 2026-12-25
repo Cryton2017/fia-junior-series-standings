@@ -42,6 +42,7 @@
     "nationality": "Italian",
     "birthplace": "Legnano",
     "birthCountry": "Italy",
+    "bio": "Won a race in his only FIA F3 season, 2021, with Campos Racing.",
     "sources": [
       {
         "facts": [
@@ -55,10 +56,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Lorenzo_Colombo_(racing_driver)"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/lorenzo-colombo.json"
       }
     ]
   }

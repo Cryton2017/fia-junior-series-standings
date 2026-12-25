@@ -81,6 +81,7 @@
     "nationality": "Russian",
     "birthplace": "Tel Aviv",
     "birthCountry": "Israel",
+    "bio": "Won the first FIA F3 title, in 2019, with PREMA Racing. Stayed with the team in F2, finishing fourth in 2020 and runner-up in 2021.",
     "sources": [
       {
         "facts": [
@@ -94,10 +95,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "nationality"
+          "nationality",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Robert_Shwartzman"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/robert-shwartzman.json"
       }
     ]
   }

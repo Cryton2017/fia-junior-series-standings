@@ -226,6 +226,7 @@
     "nationality": "British",
     "birthplace": "Belfast",
     "birthCountry": "United Kingdom",
+    "bio": "Gave Penske its only F1 win, in Austria in 1976. Won four more for McLaren, finishing third in 1982, and took the 1983 Long Beach race from 22nd on the grid.",
     "sources": [
       {
         "facts": [
@@ -246,10 +247,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/John_Watson_(racing_driver)"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/watson.json"
       }
     ]
   }

@@ -138,6 +138,7 @@
     "nationality": "Swiss",
     "birthplace": "Monthey",
     "birthCountry": "Switzerland",
+    "bio": "Raced in F2 in seven seasons from 2017, mostly with Campos Racing, and took his only win in 2023.",
     "sources": [
       {
         "facts": [
@@ -151,10 +152,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Ralph_Boschung"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/ralph-boschung.json"
       }
     ]
   }

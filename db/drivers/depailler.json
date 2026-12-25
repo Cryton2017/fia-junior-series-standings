@@ -155,6 +155,7 @@
     "nationality": "French",
     "birthplace": "Clermont-Ferrand",
     "birthCountry": "France",
+    "bio": "Raced mostly for Tyrrell, including its six-wheeled car, and won for the team at Monaco in 1978. Won again for Ligier in Spain in 1979, and was killed testing for Alfa Romeo at Hockenheim in 1980.",
     "sources": [
       {
         "facts": [
@@ -177,10 +178,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Patrick_Depailler"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/depailler.json"
       }
     ]
   }

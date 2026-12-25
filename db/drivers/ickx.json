@@ -250,6 +250,7 @@
     "nationality": "Belgian",
     "birthplace": "Brussels",
     "birthCountry": "Belgium",
+    "bio": "Runner-up in the world championship in 1969 with Brabham and in 1970 with Ferrari, winning eight Grands Prix in all. Also won the Le Mans 24 Hours six times.",
     "sources": [
       {
         "facts": [
@@ -270,10 +271,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jacky_Ickx"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/ickx.json"
       }
     ]
   }

@@ -223,6 +223,7 @@
     "nationality": "American",
     "birthplace": "Port Jefferson",
     "birthCountry": "United States",
+    "bio": "Won Porsche's only Grand Prix as a constructor in 1962 and gave Brabham its first win two years later. In 1967 he won the Belgian Grand Prix in an Eagle built by his own team, and the Le Mans 24 Hours.",
     "sources": [
       {
         "facts": [
@@ -245,10 +246,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Dan_Gurney"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/gurney.json"
       }
     ]
   }

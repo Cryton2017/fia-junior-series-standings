@@ -131,6 +131,7 @@
     "nationality": "British",
     "birthplace": "Dukinfield",
     "birthCountry": "United Kingdom",
+    "bio": "Shared Vanwall's win at the 1957 British Grand Prix with Stirling Moss, the first world championship victory for a British car, and won three more races for the team in 1958. Finished runner-up with Ferrari in 1959.",
     "sources": [
       {
         "facts": [
@@ -153,10 +154,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Tony_Brooks_(racing_driver)"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/brooks.json"
       }
     ]
   }

@@ -81,6 +81,7 @@
     "nationality": "Japanese",
     "birthplace": "Osaka",
     "birthCountry": "Japan",
+    "bio": "Won a race in his only FIA F3 season, 2021, then moved to F2 with DAMS. Won five races over two seasons there, finishing fourth in 2023.",
     "sources": [
       {
         "facts": [
@@ -94,10 +95,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Ayumu_Iwasa"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/ayumu-iwasa.json"
       }
     ]
   }

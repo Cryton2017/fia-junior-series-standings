@@ -175,6 +175,7 @@
     "nationality": "German",
     "birthplace": "Dorfen",
     "birthCountry": "Germany",
+    "bio": "Won the 1975 Spanish Grand Prix for McLaren, a race stopped early after a crash and given half points. Partnered James Hunt in his 1976 title season, and later won the Le Mans 24 Hours in 1989.",
     "sources": [
       {
         "facts": [
@@ -197,10 +198,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jochen_Mass"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/mass.json"
       }
     ]
   }

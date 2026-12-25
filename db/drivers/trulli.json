@@ -274,6 +274,7 @@
     "nationality": "Italian",
     "birthplace": "Pescara",
     "birthCountry": "Italy",
+    "bio": "Won the 2004 Monaco Grand Prix from pole for Renault, then spent five seasons at Toyota. Ended his F1 career with two seasons at the new Lotus team, in 2010 and 2011.",
     "sources": [
       {
         "facts": [
@@ -294,10 +295,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jarno_Trulli"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/trulli.json"
       }
     ]
   }

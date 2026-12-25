@@ -129,6 +129,7 @@
     "nationality": "Brazilian",
     "birthplace": "Miami",
     "birthCountry": "United States",
+    "bio": "A grandson of Emerson Fittipaldi, he raced four seasons of F2, winning for Carlin in 2023 and Van Amersfoort Racing in 2024.",
     "sources": [
       {
         "facts": [
@@ -142,10 +143,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Enzo_Fittipaldi"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/enzo-fittipaldi.json"
       }
     ]
   }

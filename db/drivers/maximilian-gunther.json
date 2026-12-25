@@ -42,6 +42,7 @@
     "nationality": "German",
     "birthplace": "Oberstdorf",
     "birthCountry": "Germany",
+    "bio": "Won an F2 race for BWT Arden in 2018, then made his name in Formula E.",
     "sources": [
       {
         "facts": [
@@ -55,10 +56,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Maximilian_Günther"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/maximilian-gunther.json"
       }
     ]
   }

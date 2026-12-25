@@ -42,6 +42,7 @@
     "nationality": "Japanese",
     "birthplace": "Osaka",
     "birthCountry": "Japan",
+    "bio": "Won an F2 race for Russian Time in 2018, then returned to race in Japan.",
     "sources": [
       {
         "facts": [
@@ -55,10 +56,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Tadasuke_Makino"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/tadasuke-makino.json"
       }
     ]
   }

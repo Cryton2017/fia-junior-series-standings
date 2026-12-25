@@ -123,6 +123,7 @@
     "nationality": "American",
     "birthplace": "Mooreland",
     "birthCountry": "United States",
+    "bio": "Won the 1952 Indianapolis 500 at 22, the youngest winner of the race. In 1958 he became the first Indianapolis regular of the era to start a European round of the championship, the French Grand Prix, in a Maserati.",
     "sources": [
       {
         "facts": [
@@ -145,10 +146,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Troy_Ruttman"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/ruttman.json"
       }
     ]
   }

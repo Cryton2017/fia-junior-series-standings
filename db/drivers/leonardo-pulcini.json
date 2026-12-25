@@ -58,6 +58,7 @@
     "nationality": "Italian",
     "birthplace": "Rome",
     "birthCountry": "Italy",
+    "bio": "Won a race in the first FIA F3 season, in 2019, with Hitech, and finished eighth.",
     "sources": [
       {
         "facts": [
@@ -71,10 +72,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Leonardo_Pulcini"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/leonardo-pulcini.json"
       }
     ]
   }

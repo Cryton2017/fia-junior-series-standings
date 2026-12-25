@@ -230,6 +230,7 @@
     "nationality": "British",
     "birthplace": "Brentwood",
     "birthCountry": "United Kingdom",
+    "bio": "Overcame serious leg injuries from a 1988 crash to start his F1 career with Benetton in 1989. Won the British and Italian Grands Prix for Benetton in 1995, and gave Stewart its only win, at the Nürburgring in 1999.",
     "sources": [
       {
         "facts": [
@@ -250,10 +251,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Johnny_Herbert"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/herbert.json"
       }
     ]
   }

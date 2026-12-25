@@ -307,6 +307,7 @@
     "nationality": "Swedish",
     "birthplace": "Stockholm",
     "birthCountry": "Sweden",
+    "bio": "Gave BRM its first world championship win, at Zandvoort in 1959. Raced in F1 for 16 seasons, the later ones in his own privately run cars.",
     "sources": [
       {
         "facts": [
@@ -329,10 +330,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jo_Bonnier"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/bonnier.json"
       }
     ]
   }

@@ -123,6 +123,7 @@
     "nationality": "Italian",
     "birthplace": "Rome",
     "birthCountry": "Italy",
+    "bio": "Shared the 1956 Argentine Grand Prix win with Juan Manuel Fangio, who took over his Ferrari, and was third in 1957. Was killed in the 1958 French Grand Prix at Reims.",
     "sources": [
       {
         "facts": [
@@ -145,10 +146,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Luigi_Musso"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/musso.json"
       }
     ]
   }

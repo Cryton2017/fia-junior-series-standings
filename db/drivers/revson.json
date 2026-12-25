@@ -111,6 +111,7 @@
     "nationality": "American",
     "birthplace": "New York City",
     "birthCountry": "United States",
+    "bio": "Won the 1973 British and Canadian Grands Prix for McLaren. Moved to Shadow for 1974 and was killed in testing before the South African Grand Prix.",
     "sources": [
       {
         "facts": [
@@ -133,10 +134,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Peter_Revson"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/revson.json"
       }
     ]
   }

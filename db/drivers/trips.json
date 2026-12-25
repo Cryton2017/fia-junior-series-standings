@@ -131,6 +131,7 @@
     "nationality": "German",
     "birthplace": "Cologne",
     "birthCountry": "Germany",
+    "bio": "Won the Dutch and British Grands Prix for Ferrari in 1961 and led the championship going into Monza, where he was killed in a crash that also killed spectators. Team-mate Phil Hill won the title by a point.",
     "sources": [
       {
         "facts": [
@@ -153,10 +154,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Wolfgang_von_Trips"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/trips.json"
       }
     ]
   }

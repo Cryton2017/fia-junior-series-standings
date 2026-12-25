@@ -234,6 +234,7 @@
     "nationality": "French",
     "birthplace": "Paris",
     "birthCountry": "France",
+    "bio": "Gave Ligier its first win, in Sweden in 1977, and won five more for the team, finishing fourth three years running. His F1 career ended with a crash at the start of the 1986 British Grand Prix.",
     "sources": [
       {
         "facts": [
@@ -254,10 +255,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jacques_Laffite"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/laffite.json"
       }
     ]
   }

@@ -143,6 +143,7 @@
     "nationality": "Italian",
     "birthplace": "Al Marj",
     "birthCountry": "Libya",
+    "bio": "Won the 1964 Austrian Grand Prix for Ferrari, his only championship win, and helped the team to that year's constructors' title. Was killed after a crash in the 1967 Monaco Grand Prix.",
     "sources": [
       {
         "facts": [
@@ -165,10 +166,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Lorenzo_Bandini"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/bandini.json"
       }
     ]
   }

@@ -235,6 +235,7 @@
     "nationality": "British",
     "birthplace": "West Kensington",
     "birthCountry": "United Kingdom",
+    "bio": "Finished runner-up in the world championship four years running, from 1955 to 1958, and third in each of the next three, without ever taking the title. Won 16 Grands Prix for Mercedes, Maserati, Vanwall, and Rob Walker's privately entered Cooper and Lotus. A crash at Goodwood in 1962 ended his top-level career.",
     "sources": [
       {
         "facts": [
@@ -257,10 +258,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Stirling_Moss"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/moss.json"
       }
     ]
   }

@@ -127,6 +127,7 @@
     "nationality": "Canadian",
     "birthplace": "Saint-Jean-sur-Richelieu",
     "birthCountry": "Canada",
+    "bio": "Joined Ferrari late in 1977 and won his first race at his home Grand Prix in Montreal the next year. Finished runner-up to team-mate Jody Scheckter in 1979, and was killed in qualifying for the 1982 Belgian Grand Prix. The Montreal circuit now carries his name.",
     "sources": [
       {
         "facts": [
@@ -149,10 +150,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Gilles_Villeneuve"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/gilles_villeneuve.json"
       }
     ]
   }

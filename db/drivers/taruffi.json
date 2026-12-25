@@ -127,6 +127,7 @@
     "nationality": "Italian",
     "birthplace": "Albano Laziale",
     "birthCountry": "Italy",
+    "bio": "Won the 1952 Swiss Grand Prix for Ferrari and finished third that year. Won the last Mille Miglia, in 1957, and retired straight afterwards.",
     "sources": [
       {
         "facts": [
@@ -149,10 +150,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Piero_Taruffi"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/taruffi.json"
       }
     ]
   }

@@ -330,6 +330,7 @@
     "nationality": "Brazilian",
     "birthplace": "São Paulo",
     "birthCountry": "Brazil",
+    "bio": "Raced in F1 for 19 seasons, starting with Jordan in 1993. Won nine races as Michael Schumacher's team-mate at Ferrari, finishing runner-up in 2002 and 2004, and two more with Brawn in 2009. Ended his F1 career with Williams in 2011.",
     "sources": [
       {
         "facts": [
@@ -350,10 +351,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Rubens_Barrichello"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/barrichello.json"
       }
     ]
   }

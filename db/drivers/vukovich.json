@@ -107,6 +107,7 @@
     "nationality": "American",
     "birthplace": "Fresno",
     "birthCountry": "United States",
+    "bio": "Won the Indianapolis 500 in 1953 and 1954, when it counted towards the world championship. Was killed while leading the 1955 race.",
     "sources": [
       {
         "facts": [
@@ -129,10 +130,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bill_Vukovich"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/vukovich.json"
       }
     ]
   }

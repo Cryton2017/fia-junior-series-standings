@@ -58,6 +58,7 @@
     "nationality": "Italian",
     "birthplace": "Cariati",
     "birthCountry": "Italy",
+    "bio": "Won three F2 races, for PREMA Racing in 2017 and Charouz in 2018. Later became a Ferrari sports car driver and won the Le Mans 24 Hours in 2024.",
     "sources": [
       {
         "facts": [
@@ -71,10 +72,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Antonio_Fuoco"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/antonio-fuoco.json"
       }
     ]
   }

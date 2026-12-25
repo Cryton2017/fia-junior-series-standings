@@ -163,6 +163,7 @@
     "nationality": "French",
     "birthplace": "Paris",
     "birthCountry": "France",
+    "bio": "Raced mostly for Matra and BRM, and won the rain-soaked 1972 Monaco Grand Prix for BRM, the team's last victory.",
     "sources": [
       {
         "facts": [
@@ -185,10 +186,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jean-Pierre_Beltoise"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/beltoise.json"
       }
     ]
   }

@@ -129,6 +129,7 @@
     "nationality": "British",
     "birthplace": "Birmingham",
     "birthCountry": "United Kingdom",
+    "bio": "Won three FIA F3 races for HWA Racelab in 2019 and 2020. Later raced in F2 and then in Formula E.",
     "sources": [
       {
         "facts": [
@@ -142,10 +143,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jake_Hughes"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/jake-hughes.json"
       }
     ]
   }

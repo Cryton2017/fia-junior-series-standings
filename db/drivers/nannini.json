@@ -106,6 +106,7 @@
     "nationality": "Italian",
     "birthplace": "Siena",
     "birthCountry": "Italy",
+    "bio": "Won the 1989 Japanese Grand Prix for Benetton after Ayrton Senna was disqualified. A helicopter accident late in 1990 ended his F1 career; he later raced touring cars.",
     "sources": [
       {
         "facts": [
@@ -126,10 +127,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Alessandro_Nannini"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/nannini.json"
       }
     ]
   }

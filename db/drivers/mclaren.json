@@ -247,6 +247,7 @@
     "nationality": "New Zealander",
     "birthplace": "Auckland",
     "birthCountry": "New Zealand",
+    "bio": "Became the youngest Grand Prix winner at the time with Cooper in 1959, and finished runner-up the next year. Founded his own team in 1966 and won the 1968 Belgian Grand Prix in one of its cars, the team's first victory.",
     "sources": [
       {
         "facts": [
@@ -269,10 +270,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bruce_McLaren"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/mclaren.json"
       }
     ]
   }

@@ -129,6 +129,7 @@
     "nationality": "Canadian",
     "birthplace": "Toronto",
     "birthCountry": "Canada",
+    "bio": "Was runner-up in F2 in 2019 with DAMS. Raced three seasons in F1 for Williams, from 2020 to 2022.",
     "sources": [
       {
         "facts": [
@@ -149,10 +150,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Nicholas_Latifi"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/latifi.json"
       }
     ]
   }

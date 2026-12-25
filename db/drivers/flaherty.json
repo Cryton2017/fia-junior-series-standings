@@ -91,6 +91,7 @@
     "nationality": "American",
     "birthplace": "Glendale",
     "birthCountry": "United States",
+    "bio": "Won the Indianapolis 500 in 1956, when it counted towards the world championship.",
     "sources": [
       {
         "facts": [
@@ -113,10 +114,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Pat_Flaherty_(racing_driver)"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/flaherty.json"
       }
     ]
   }

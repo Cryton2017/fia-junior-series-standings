@@ -163,6 +163,7 @@
     "nationality": "British",
     "birthplace": "Mytholmroyd",
     "birthCountry": "United Kingdom",
+    "bio": "Gave Team Lotus its first world championship win, at Watkins Glen in 1961, but was dropped by the team soon afterwards.",
     "sources": [
       {
         "facts": [
@@ -185,10 +186,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Innes_Ireland"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/ireland.json"
       }
     ]
   }

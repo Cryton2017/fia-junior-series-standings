@@ -81,6 +81,7 @@
     "nationality": "Estonian",
     "birthplace": "Tallinn",
     "birthCountry": "Estonia",
+    "bio": "Finished third in FIA F3 with PREMA Racing in 2023, and third again in F2 with Hitech in 2024.",
     "sources": [
       {
         "facts": [
@@ -94,10 +95,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Paul_Aron"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/paul-aron.json"
       }
     ]
   }

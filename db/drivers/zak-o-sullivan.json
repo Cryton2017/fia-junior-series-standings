@@ -81,6 +81,7 @@
     "nationality": "British",
     "birthplace": "Cheltenham",
     "birthCountry": "United Kingdom",
+    "bio": "Was runner-up in FIA F3 in 2023 with PREMA Racing. Moved up to F2 with ART Grand Prix in 2024 and won two races.",
     "sources": [
       {
         "facts": [
@@ -94,10 +95,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Zak_O'Sullivan"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/zak-o-sullivan.json"
       }
     ]
   }

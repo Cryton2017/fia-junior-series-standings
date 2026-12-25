@@ -299,6 +299,7 @@
     "nationality": "French",
     "birthplace": "Sainte-Cécile-les-Vignes",
     "birthCountry": "France",
+    "bio": "Won the Monaco Grand Prix twice, for Ferrari in 1955 and in Rob Walker's Cooper in 1958, and also won the Le Mans 24 Hours in 1954. Raced in the world championship for 15 seasons.",
     "sources": [
       {
         "facts": [
@@ -317,6 +318,20 @@
         ],
         "name": "Wikidata",
         "url": "https://www.wikidata.org/wiki/Q171438"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurice_Trintignant"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/trintignant.json"
       }
     ]
   }

@@ -97,6 +97,7 @@
     "nationality": "German",
     "birthplace": "Vufflens-le-Château",
     "birthCountry": "Switzerland",
+    "bio": "Michael Schumacher's son, he won the F2 title with PREMA Racing in 2020. Raced two seasons in F1 with Haas, scoring his first points in 2022.",
     "sources": [
       {
         "facts": [
@@ -117,10 +118,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Mick_Schumacher"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/mick_schumacher.json"
       }
     ]
   }

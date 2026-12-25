@@ -111,6 +111,7 @@
     "nationality": "British",
     "birthplace": "Ewell",
     "birthCountry": "United Kingdom",
+    "bio": "Won the 1971 Italian Grand Prix for BRM by one hundredth of a second, the closest finish of the time; it stood as the fastest Grand Prix win for more than 30 years. It was his only win.",
     "sources": [
       {
         "facts": [
@@ -133,10 +134,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Peter_Gethin"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/gethin.json"
       }
     ]
   }

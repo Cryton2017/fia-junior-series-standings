@@ -254,6 +254,7 @@
     "nationality": "Italian",
     "birthplace": "Rome",
     "birthCountry": "Italy",
+    "bio": "Won the chaotic 2003 Brazilian Grand Prix for Jordan, awarded to him days after the race, then two more for Renault in 2005 and 2006. In 2009 he took pole and second place for Force India at Spa, then finished the season with Ferrari.",
     "sources": [
       {
         "facts": [
@@ -274,10 +275,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Giancarlo_Fisichella"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/fisichella.json"
       }
     ]
   }

@@ -113,6 +113,7 @@
     "nationality": "Norwegian",
     "birthplace": "Oslo",
     "birthCountry": "Norway",
+    "bio": "Won the FIA F3 title with PREMA Racing in 2021. Spent three seasons in F2 with PREMA and MP Motorsport, winning five races.",
     "sources": [
       {
         "facts": [
@@ -123,6 +124,20 @@
         ],
         "name": "Wikidata",
         "url": "https://www.wikidata.org/wiki/Q72714072"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dennis_Hauger"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/dennis-hauger.json"
       }
     ]
   }

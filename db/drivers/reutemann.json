@@ -207,6 +207,7 @@
     "nationality": "Argentine",
     "birthplace": "Santa Fe",
     "birthCountry": "Argentina",
+    "bio": "Took his first win with Brabham in 1974 and went on to win for Ferrari and Williams too. Lost the 1981 title to Nelson Piquet by a single point, and retired two races into 1982.",
     "sources": [
       {
         "facts": [
@@ -229,10 +230,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Carlos_Reutemann"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/reutemann.json"
       }
     ]
   }

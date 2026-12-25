@@ -175,6 +175,7 @@
     "nationality": "French",
     "birthplace": "14th arrondissement of Paris",
     "birthCountry": "France",
+    "bio": "Joined Ferrari in 1982 in place of his friend Gilles Villeneuve and won the German Grand Prix that year. Won again at Imola in 1983, and later drove for Renault and Lola.",
     "sources": [
       {
         "facts": [
@@ -197,10 +198,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Patrick_Tambay"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/tambay.json"
       }
     ]
   }

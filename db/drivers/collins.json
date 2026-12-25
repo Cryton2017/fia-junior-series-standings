@@ -139,6 +139,7 @@
     "nationality": "British",
     "birthplace": "Kidderminster",
     "birthCountry": "United Kingdom",
+    "bio": "Won two races for Ferrari in 1956 and gave his car to team-mate Juan Manuel Fangio at Monza, handing him the title. Won the 1958 British Grand Prix and was killed at the Nürburgring two weeks later.",
     "sources": [
       {
         "facts": [
@@ -161,10 +162,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Peter_Collins_(racing_driver)"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/collins.json"
       }
     ]
   }

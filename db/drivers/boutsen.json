@@ -202,6 +202,7 @@
     "nationality": "Belgian",
     "birthplace": "Brussels",
     "birthCountry": "Belgium",
+    "bio": "Took his three wins with Williams, the first in the rain in Canada in 1989 and the last from pole in Hungary in 1990. Raced in F1 for eleven seasons.",
     "sources": [
       {
         "facts": [
@@ -222,10 +223,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Thierry_Boutsen"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/boutsen.json"
       }
     ]
   }

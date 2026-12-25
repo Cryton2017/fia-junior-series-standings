@@ -218,6 +218,7 @@
     "nationality": "Australian",
     "birthplace": "Queanbeyan",
     "birthCountry": "Australia",
+    "bio": "Scored points on his debut for Minardi at his home race in 2002. Won nine races for Red Bull, the first in Germany in 2009, and was in the title fight in 2010 before finishing third.",
     "sources": [
       {
         "facts": [
@@ -238,10 +239,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Mark_Webber_(racing_driver)"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/webber.json"
       }
     ]
   }

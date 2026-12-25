@@ -179,6 +179,7 @@
     "nationality": "Swedish",
     "birthplace": "Örebro",
     "birthCountry": "Sweden",
+    "bio": "Was runner-up in 1971 with March without winning a race, then won ten Grands Prix for Lotus and March. Runner-up again in 1978 as Mario Andretti's team-mate at Lotus, he died after a start-line crash at Monza that September.",
     "sources": [
       {
         "facts": [
@@ -201,10 +202,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Ronnie_Peterson"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/peterson.json"
       }
     ]
   }

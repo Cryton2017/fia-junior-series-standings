@@ -266,6 +266,7 @@
     "nationality": "British",
     "birthplace": "Twynholm",
     "birthCountry": "United Kingdom",
+    "bio": "Stepped into the Williams team in 1994 and won his first Grand Prix in Portugal in 1995. Spent nine seasons at McLaren, finishing runner-up to Michael Schumacher in 2001, then helped establish Red Bull, giving the team its first podium at Monaco in 2006.",
     "sources": [
       {
         "facts": [
@@ -286,10 +287,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/David_Coulthard"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/coulthard.json"
       }
     ]
   }

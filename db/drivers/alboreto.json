@@ -255,6 +255,7 @@
     "nationality": "Italian",
     "birthplace": "Milan",
     "birthCountry": "Italy",
+    "bio": "Won twice for Tyrrell, the second in Detroit in 1983, the team's last victory, then joined Ferrari and finished runner-up to Alain Prost in 1985. Later won the Le Mans 24 Hours in 1997.",
     "sources": [
       {
         "facts": [
@@ -277,10 +278,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Michele_Alboreto"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/alboreto.json"
       }
     ]
   }

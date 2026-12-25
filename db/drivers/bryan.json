@@ -155,6 +155,7 @@
     "nationality": "American",
     "birthplace": "Phoenix",
     "birthCountry": "United States",
+    "bio": "Won the Indianapolis 500 in 1958, when it counted towards the world championship, and was a three-time American national champion.",
     "sources": [
       {
         "facts": [
@@ -177,10 +178,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jimmy_Bryan"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/bryan.json"
       }
     ]
   }

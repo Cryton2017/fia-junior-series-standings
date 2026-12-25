@@ -222,6 +222,7 @@
     "nationality": "French",
     "birthplace": "Pontcharra",
     "birthCountry": "France",
+    "bio": "Won four races for Renault and three for Ferrari, finishing third in 1983. Best remembered for his wheel-to-wheel fight with Gilles Villeneuve for second place at Dijon in 1979.",
     "sources": [
       {
         "facts": [
@@ -242,10 +243,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/René_Arnoux"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/arnoux.json"
       }
     ]
   }

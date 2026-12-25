@@ -65,6 +65,7 @@
     "nationality": "Brazilian",
     "birthplace": "Brasília",
     "birthCountry": "Brazil",
+    "bio": "Nelson Piquet's son, he won a race in the first FIA F3 season, in 2019, with Trident. Raced a season of F2 with Charouz in 2020.",
     "sources": [
       {
         "facts": [
@@ -78,10 +79,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Pedro_Piquet"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/pedro-piquet.json"
       }
     ]
   }

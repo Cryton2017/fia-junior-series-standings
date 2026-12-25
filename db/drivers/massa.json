@@ -266,6 +266,7 @@
     "nationality": "Brazilian",
     "birthplace": "São Paulo",
     "birthCountry": "Brazil",
+    "bio": "Made his debut with Sauber in 2002 and joined Ferrari in 2006. Lost the 2008 title to Lewis Hamilton by one point at the final race in Brazil, and was badly hurt in qualifying in Hungary a year later. Finished his career with four seasons at Williams.",
     "sources": [
       {
         "facts": [
@@ -286,10 +287,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Felipe_Massa"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/massa.json"
       }
     ]
   }

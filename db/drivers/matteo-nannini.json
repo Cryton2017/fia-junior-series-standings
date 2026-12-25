@@ -85,6 +85,7 @@
     "nationality": "Italian",
     "birthplace": "Faenza",
     "birthCountry": "Italy",
+    "bio": "Won a FIA F3 race for HWA Racelab in 2021 and also raced in F2 that year.",
     "sources": [
       {
         "facts": [
@@ -98,10 +99,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Matteo_Nannini"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/matteo-nannini.json"
       }
     ]
   }

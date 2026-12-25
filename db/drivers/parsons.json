@@ -155,6 +155,7 @@
     "nationality": "American",
     "birthplace": "Los Angeles",
     "birthCountry": "United States",
+    "bio": "Won the rain-shortened 1950 Indianapolis 500, part of the first world championship. Was American national champion the year before.",
     "sources": [
       {
         "facts": [
@@ -177,10 +178,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Johnnie_Parsons"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/parsons.json"
       }
     ]
   }

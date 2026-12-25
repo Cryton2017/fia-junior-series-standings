@@ -74,6 +74,7 @@
     "nationality": "British",
     "birthplace": "Cambridge",
     "birthCountry": "United Kingdom",
+    "bio": "Was runner-up to Mick Schumacher in F2 in 2020 with UNI-Virtuosi, winning three races. Later raced in IndyCar.",
     "sources": [
       {
         "facts": [
@@ -87,10 +88,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Callum_Ilott"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/callum-ilott.json"
       }
     ]
   }

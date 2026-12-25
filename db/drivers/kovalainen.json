@@ -138,6 +138,7 @@
     "nationality": "Finnish",
     "birthplace": "Suomussalmi",
     "birthCountry": "Finland",
+    "bio": "Won the 2008 Hungarian Grand Prix as Lewis Hamilton's team-mate at McLaren. Then spent three seasons with the new Lotus team, later Caterham, and returned for two races with Lotus F1 in 2013.",
     "sources": [
       {
         "facts": [
@@ -158,10 +159,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Heikki_Kovalainen"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/kovalainen.json"
       }
     ]
   }

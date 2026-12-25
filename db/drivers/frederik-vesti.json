@@ -97,6 +97,7 @@
     "nationality": "Danish",
     "birthplace": "Vejle Municipality",
     "birthCountry": "Denmark",
+    "bio": "Finished fourth in FIA F3 in 2020 and 2021, then moved up to F2. Was runner-up to Théo Pourchaire in 2023 with PREMA Racing, winning six races.",
     "sources": [
       {
         "facts": [
@@ -110,10 +111,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Frederik_Vesti"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/frederik-vesti.json"
       }
     ]
   }

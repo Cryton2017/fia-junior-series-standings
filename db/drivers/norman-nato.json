@@ -42,6 +42,7 @@
     "nationality": "French",
     "birthplace": "Cannes",
     "birthCountry": "France",
+    "bio": "Won an F2 race for Arden in 2017, the series' first season, and later raced in Formula E.",
     "sources": [
       {
         "facts": [
@@ -55,10 +56,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Norman_Nato"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/norman-nato.json"
       }
     ]
   }

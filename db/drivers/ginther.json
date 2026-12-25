@@ -147,6 +147,7 @@
     "nationality": "American",
     "birthplace": "Hollywood",
     "birthCountry": "United States",
+    "bio": "Gave Honda its first Grand Prix win, in Mexico in 1965, the last race of the 1.5-litre era. Earlier raced for Ferrari and BRM, finishing third in 1963.",
     "sources": [
       {
         "facts": [
@@ -169,10 +170,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Richie_Ginther"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/ginther.json"
       }
     ]
   }

@@ -74,6 +74,7 @@
     "nationality": "British",
     "birthplace": "Whitehaven",
     "birthCountry": "United Kingdom",
+    "bio": "Raced three seasons of FIA F3 and won for MP Motorsport in 2023.",
     "sources": [
       {
         "facts": [
@@ -87,10 +88,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jonny_Edgar"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/jonny-edgar.json"
       }
     ]
   }

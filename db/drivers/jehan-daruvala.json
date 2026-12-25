@@ -113,6 +113,7 @@
     "nationality": "Indian",
     "birthplace": "Mumbai",
     "birthCountry": "India",
+    "bio": "Finished third in the first FIA F3 season, in 2019, then raced four seasons of F2. Won four races there, the first Indian driver to win in the series.",
     "sources": [
       {
         "facts": [
@@ -126,10 +127,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jehan_Daruvala"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/jehan-daruvala.json"
       }
     ]
   }

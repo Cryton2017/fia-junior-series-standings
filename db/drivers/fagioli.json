@@ -59,6 +59,7 @@
     "nationality": "Italian",
     "birthplace": "Osimo",
     "birthCountry": "Italy",
+    "bio": "Finished third in the first world championship, in 1950, with Alfa Romeo. Shared the 1951 French Grand Prix win with Juan Manuel Fangio, who took over his car, and remains the oldest driver to win a championship Grand Prix.",
     "sources": [
       {
         "facts": [
@@ -81,10 +82,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Luigi_Fagioli"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/fagioli.json"
       }
     ]
   }

@@ -97,6 +97,7 @@
     "nationality": "Danish",
     "birthplace": "Hedensted",
     "birthCountry": "Denmark",
+    "bio": "Won a race in the first FIA F3 season, in 2019, then two more in F2 with ART Grand Prix in 2020. Moved to IndyCar in 2022.",
     "sources": [
       {
         "facts": [
@@ -110,10 +111,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Christian_Lundgaard"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/christian-lundgaard.json"
       }
     ]
   }

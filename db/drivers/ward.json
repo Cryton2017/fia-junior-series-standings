@@ -191,6 +191,7 @@
     "nationality": "American",
     "birthplace": "Beloit",
     "birthCountry": "United States",
+    "bio": "Won the Indianapolis 500 in 1959, when it counted towards the world championship, and again in 1962. Also started the 1959 United States Grand Prix in a midget car.",
     "sources": [
       {
         "facts": [
@@ -213,10 +214,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Rodger_Ward"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/ward.json"
       }
     ]
   }

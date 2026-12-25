@@ -127,6 +127,7 @@
     "nationality": "Italian",
     "birthplace": "Turin",
     "birthCountry": "Italy",
+    "bio": "Won the 1966 Italian Grand Prix for Ferrari at Monza, and the Le Mans 24 Hours in 1963. Was killed in a hill climb in 1968.",
     "sources": [
       {
         "facts": [
@@ -149,10 +150,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Ludovico_Scarfiotti"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/scarfiotti.json"
       }
     ]
   }

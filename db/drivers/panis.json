@@ -186,6 +186,7 @@
     "nationality": "French",
     "birthplace": "Lyon",
     "birthCountry": "France",
+    "bio": "Won the 1996 Monaco Grand Prix for Ligier in a race in which only three cars took the chequered flag. Broke both legs in Canada the next year, and later raced for BAR and Toyota.",
     "sources": [
       {
         "facts": [
@@ -206,10 +207,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Olivier_Panis"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/panis.json"
       }
     ]
   }

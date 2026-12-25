@@ -179,6 +179,7 @@
     "nationality": "Argentine",
     "birthplace": "Arrecifes",
     "birthCountry": "Argentina",
+    "bio": "Gave Ferrari its first world championship win, at Silverstone in 1951. Won the British Grand Prix again in 1954, finished runner-up to Juan Manuel Fangio that year, and also won the Le Mans 24 Hours.",
     "sources": [
       {
         "facts": [
@@ -201,10 +202,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/José_Froilán_González"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/gonzalez.json"
       }
     ]
   }

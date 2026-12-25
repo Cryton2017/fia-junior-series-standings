@@ -139,6 +139,7 @@
     "nationality": "American",
     "birthplace": "Columbus",
     "birthCountry": "United States",
+    "bio": "Won the Indianapolis 500 in 1957, when it counted towards the world championship, and announced his retirement in victory lane.",
     "sources": [
       {
         "facts": [
@@ -161,10 +162,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Sam_Hanks"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/hanks.json"
       }
     ]
   }

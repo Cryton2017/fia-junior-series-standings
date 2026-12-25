@@ -122,6 +122,7 @@
     "nationality": "Colombian",
     "birthplace": "Bogotá",
     "birthCountry": "Colombia",
+    "bio": "Arrived from American racing, where he had won the CART title and the Indianapolis 500, and won seven Grands Prix for Williams and McLaren. Left F1 during the 2006 season for NASCAR.",
     "sources": [
       {
         "facts": [
@@ -141,10 +142,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Juan_Pablo_Montoya"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/montoya.json"
       }
     ]
   }

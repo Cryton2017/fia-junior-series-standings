@@ -127,6 +127,7 @@
     "nationality": "Brazilian",
     "birthplace": "São Paulo",
     "birthCountry": "Brazil",
+    "bio": "Won his home race, the 1975 Brazilian Grand Prix at Interlagos, for Brabham. The circuit was later named after him.",
     "sources": [
       {
         "facts": [
@@ -149,10 +150,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Carlos_Pace"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/pace.json"
       }
     ]
   }

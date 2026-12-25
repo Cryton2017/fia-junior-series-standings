@@ -152,6 +152,7 @@
     "nationality": "American",
     "birthplace": "Fort Lauderdale",
     "birthCountry": "United States",
+    "bio": "Finished third in FIA F3 in 2020 and fourth in F2 with Carlin in 2022. Moved up to F1 with Williams in 2023, scoring a point at his home race in Austin.",
     "sources": [
       {
         "facts": [
@@ -172,10 +173,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Logan_Sargeant"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/sargeant.json"
       }
     ]
   }

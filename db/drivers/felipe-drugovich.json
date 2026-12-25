@@ -97,6 +97,7 @@
     "nationality": "Brazilian",
     "birthplace": "Maringá",
     "birthCountry": "Brazil",
+    "bio": "Won three races in his first F2 season with MP Motorsport in 2020, and the title with the team in 2022. Then became Aston Martin's reserve driver in F1.",
     "sources": [
       {
         "facts": [
@@ -110,10 +111,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Felipe_Drugovich"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/felipe-drugovich.json"
       }
     ]
   }

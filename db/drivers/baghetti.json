@@ -139,6 +139,7 @@
     "nationality": "Italian",
     "birthplace": "Milan",
     "birthCountry": "Italy",
+    "bio": "Won the 1961 French Grand Prix at Reims in his first world championship race, for Ferrari, a feat no one has matched since. It remained his only win in a career that ran until 1967.",
     "sources": [
       {
         "facts": [
@@ -161,10 +162,18 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Giancarlo_Baghetti"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/baghetti.json"
       }
     ]
   }

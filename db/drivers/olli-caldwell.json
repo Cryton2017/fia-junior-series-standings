@@ -97,6 +97,7 @@
     "nationality": "British",
     "birthplace": "Winchester",
     "birthCountry": "United Kingdom",
+    "bio": "Won a FIA F3 race for PREMA Racing in 2021, then raced in F2 with Campos Racing.",
     "sources": [
       {
         "facts": [
@@ -110,10 +111,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Olli_Caldwell"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/olli-caldwell.json"
       }
     ]
   }

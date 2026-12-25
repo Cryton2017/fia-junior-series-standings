@@ -129,6 +129,7 @@
     "nationality": "Chinese",
     "birthplace": "Shanghai",
     "birthCountry": "China",
+    "bio": "Finished third in F2 in 2021 with UNI-Virtuosi. Became the first Chinese driver to race in F1, scoring points on his debut for Alfa Romeo in 2022, and stayed with the team through 2024.",
     "sources": [
       {
         "facts": [
@@ -149,10 +150,18 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Zhou_Guanyu"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/zhou.json"
       }
     ]
   }
