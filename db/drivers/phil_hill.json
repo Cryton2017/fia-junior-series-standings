@@ -144,5 +144,46 @@
         "rounds": 51
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1927-04-20",
+    "dateOfDeath": "2008-08-28",
+    "nationality": "American",
+    "birthplace": "Miami",
+    "birthCountry": "United States",
+    "bio": "Raced for Ferrari from 1958 and won the 1961 world title with them, the first American champion.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/phil_hill/"
+      },
+      {
+        "facts": [
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q3112"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Phil_Hill"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/phil_hill.json"
+      }
+    ]
   }
 }

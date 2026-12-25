@@ -36,5 +36,20 @@
         "rounds": 2
       }
     }
+  },
+  "about": {
+    "under18": true,
+    "nationality": "Colombian",
+    "birthCountry": "Colombia",
+    "sources": [
+      {
+        "facts": [
+          "birthCountry",
+          "nationality"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q136410926"
+      }
+    ]
   }
 }

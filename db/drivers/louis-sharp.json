@@ -52,5 +52,38 @@
         "rounds": 17
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2007-05-11",
+    "nationality": "New Zealander",
+    "birthplace": "Nottingham",
+    "birthCountry": "United Kingdom",
+    "bio": "Raced in FIA F3 with Rodin Motorsport in 2025 and PREMA Racing in 2026.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry",
+          "nationality"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q112262887"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Louis_Sharp"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/louis-sharp.json"
+      }
+    ]
   }
 }

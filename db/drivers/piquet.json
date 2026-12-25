@@ -256,5 +256,44 @@
         "rounds": 205
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1952-08-17",
+    "nationality": "Brazilian",
+    "birthplace": "Rio de Janeiro",
+    "birthCountry": "Brazil",
+    "bio": "Won the world title with Brabham in 1981 and 1983, and a third with Williams in 1987. Later raced for Lotus and Benetton.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/piquet/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171346"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nelson_Piquet"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/piquet.json"
+      }
+    ]
   }
 }

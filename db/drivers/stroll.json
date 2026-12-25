@@ -180,5 +180,44 @@
         "rounds": 214
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1998-10-29",
+    "nationality": "Canadian",
+    "birthplace": "Montreal",
+    "birthCountry": "Canada",
+    "bio": "Joined F1 with Williams in 2017 and took a podium in his first season. Has raced for the team now called Aston Martin since 2019.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/stroll/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q16238921"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lance_Stroll"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/stroll.json"
+      }
+    ]
   }
 }

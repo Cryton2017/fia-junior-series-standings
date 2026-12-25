@@ -52,5 +52,38 @@
         "rounds": 20
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2006-03-06",
+    "nationality": "British",
+    "birthplace": "Bath",
+    "birthCountry": "United Kingdom",
+    "bio": "Raced two seasons of FIA F3 with Rodin Motorsport, winning a race in his first, 2024.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry",
+          "nationality"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q115707246"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Callum_Voisin"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/callum-voisin.json"
+      }
+    ]
   }
 }

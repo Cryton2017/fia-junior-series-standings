@@ -136,5 +136,46 @@
         "rounds": 93
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1947-08-29",
+    "dateOfDeath": "1993-06-15",
+    "nationality": "British",
+    "birthplace": "Belmont",
+    "birthCountry": "United Kingdom",
+    "bio": "Made his name with the Hesketh team, winning for them in 1975. Moved to McLaren and won the 1976 world title by a single point from Niki Lauda.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/hunt/"
+      },
+      {
+        "facts": [
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q140393"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/James_Hunt"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/hunt.json"
+      }
+    ]
   }
 }

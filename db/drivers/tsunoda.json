@@ -166,5 +166,44 @@
         "rounds": 8
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2000-05-11",
+    "nationality": "Japanese",
+    "birthplace": "Sagamihara",
+    "birthCountry": "Japan",
+    "bio": "Third in F2 with Carlin in 2020, then joined AlphaTauri in 2021. Has raced for the team ever since, with a spell at Red Bull in 2025.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/tsunoda/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q59209579"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yuki_Tsunoda"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/tsunoda.json"
+      }
+    ]
   }
 }

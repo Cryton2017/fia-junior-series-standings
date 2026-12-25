@@ -91,5 +91,38 @@
         "rounds": 10
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2005-03-07",
+    "nationality": "British",
+    "birthplace": "Glasgow",
+    "birthCountry": "United Kingdom",
+    "bio": "Moved from FIA F3 to F2 with AIX Racing late in 2024 and has raced there since.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry",
+          "nationality"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q123382916"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cian_Shields"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/cian-shields.json"
+      }
+    ]
   }
 }

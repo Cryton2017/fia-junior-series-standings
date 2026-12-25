@@ -36,5 +36,38 @@
         "rounds": 10
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2003-05-14",
+    "nationality": "Italian",
+    "birthplace": "Foligno",
+    "birthCountry": "Italy",
+    "bio": "Raced in FIA F3 with AIX Racing in 2025.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry",
+          "nationality"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q99237181"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nicola_Marinangeli"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/nicola-marinangeli.json"
+      }
+    ]
   }
 }

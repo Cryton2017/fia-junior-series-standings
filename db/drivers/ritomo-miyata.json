@@ -68,5 +68,44 @@
         "rounds": 41
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1999-08-10",
+    "nationality": "Japanese",
+    "birthplace": "Zushi",
+    "birthCountry": "Japan",
+    "bio": "Moved to F2 in 2024 and won a race with Hitech in 2026, his third season.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F2 driver profile",
+        "url": "https://www.fiaformula2.com/en/drivers/ritomo-miyata"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q17221261"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ritomo_Miyata"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/ritomo-miyata.json"
+      }
+    ]
   }
 }

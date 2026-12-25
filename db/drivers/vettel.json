@@ -280,5 +280,44 @@
         "rounds": 300
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1987-07-03",
+    "nationality": "German",
+    "birthplace": "Heppenheim",
+    "birthCountry": "Germany",
+    "bio": "Won his first Grand Prix for Toro Rosso at Monza in 2008. Won four world titles in a row with Red Bull, from 2010 to 2013, then raced for Ferrari and Aston Martin until 2022.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/vettel/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q42311"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sebastian_Vettel"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/vettel.json"
+      }
+    ]
   }
 }

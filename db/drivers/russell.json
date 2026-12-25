@@ -175,5 +175,44 @@
         "rounds": 12
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1998-02-15",
+    "nationality": "British",
+    "birthplace": "King's Lynn",
+    "birthCountry": "United Kingdom",
+    "bio": "Won the F2 title with ART Grand Prix in 2018, his first season. Raced three seasons for Williams before joining Mercedes in 2022.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/russell/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q17319645"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/George_Russell_(racing_driver)"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/russell.json"
+      }
+    ]
   }
 }

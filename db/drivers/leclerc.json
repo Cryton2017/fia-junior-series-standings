@@ -187,5 +187,44 @@
         "rounds": 11
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1997-10-16",
+    "nationality": "Monegasque",
+    "birthplace": "Monte Carlo",
+    "birthCountry": "Monaco",
+    "bio": "Won the F2 title with PREMA Racing in 2017, his first season in the series. Raced for Sauber in 2018 and has driven for Ferrari since 2019.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/leclerc/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q17541912"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Charles_Leclerc"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/leclerc.json"
+      }
+    ]
   }
 }

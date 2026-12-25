@@ -68,5 +68,44 @@
         "rounds": 41
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2003-10-27",
+    "nationality": "Paraguayan",
+    "birthplace": "Asunción",
+    "birthCountry": "Paraguay",
+    "bio": "Has won races in every season of his F2 career, with AIX Racing in 2024 and 2025 and Invicta Racing in 2026.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F2 driver profile",
+        "url": "https://www.fiaformula2.com/en/drivers/joshua-durksen"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q99693702"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Joshua_Dürksen"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/joshua-durksen.json"
+      }
+    ]
   }
 }

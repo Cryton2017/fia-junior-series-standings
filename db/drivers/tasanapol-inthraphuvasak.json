@@ -91,5 +91,44 @@
         "rounds": 20
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2005-11-14",
+    "nationality": "Thai",
+    "birthplace": "Bangkok",
+    "birthCountry": "Thailand",
+    "bio": "Won three races in FIA F3 with Campos Racing in 2025, then moved up to F2 with ART Grand Prix in 2026.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F2 driver profile",
+        "url": "https://www.fiaformula2.com/en/drivers/tasanapol-inthraphuvasak"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q116203428"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tasanapol_Inthraphuvasak"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/tasanapol-inthraphuvasak.json"
+      }
+    ]
   }
 }

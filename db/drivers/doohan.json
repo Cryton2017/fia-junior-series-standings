@@ -146,5 +146,44 @@
         "rounds": 16
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2003-01-20",
+    "nationality": "Australian",
+    "birthplace": "Gold Coast",
+    "birthCountry": "Australia",
+    "bio": "Runner-up in FIA F3 with Trident in 2021 and third in F2 in 2023. Made his F1 debut with Alpine at the end of 2024 and started the 2025 season with the team.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/doohan/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q81453998"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jack_Doohan"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/doohan.json"
+      }
+    ]
   }
 }

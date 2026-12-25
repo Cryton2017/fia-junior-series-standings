@@ -187,5 +187,44 @@
         "rounds": 13
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1999-11-13",
+    "nationality": "British",
+    "birthplace": "Bristol",
+    "birthCountry": "United Kingdom",
+    "bio": "Runner-up in F2 with Carlin in 2018, then joined McLaren in 2019. Won his first Grand Prix in Miami in 2024 and the world title with McLaren in 2025.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/norris/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q22007193"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lando_Norris"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/norris.json"
+      }
+    ]
   }
 }

@@ -75,5 +75,44 @@
         "rounds": 13
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2006-08-25",
+    "nationality": "Italian",
+    "birthplace": "Bologna",
+    "birthCountry": "Italy",
+    "bio": "Spent a single season in F2 with PREMA Racing in 2024, winning twice, before taking Lewis Hamilton's seat at Mercedes for 2025, aged 18. Won the world title in his second season, 2026.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/antonelli/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q112073790"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kimi_Antonelli"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/antonelli.json"
+      }
+    ]
   }
 }

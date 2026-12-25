@@ -232,5 +232,46 @@
         "rounds": 173
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1949-02-22",
+    "dateOfDeath": "2019-05-20",
+    "nationality": "Austrian",
+    "birthplace": "Vienna",
+    "birthCountry": "Austria",
+    "bio": "Won the world title with Ferrari in 1975 and again in 1977, after returning within weeks from a near-fatal crash at the Nürburgring in 1976. Came back from retirement to win a third title with McLaren in 1984, by half a point.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/lauda/"
+      },
+      {
+        "facts": [
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q78489"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Niki_Lauda"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/lauda.json"
+      }
+    ]
   }
 }

@@ -252,5 +252,44 @@
         "rounds": 128
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1940-02-28",
+    "nationality": "American",
+    "birthplace": "Motovun",
+    "birthCountry": "Croatia",
+    "bio": "Won the 1978 world title with Lotus. Also won the Indianapolis 500, and raced in F1 on and off from 1968 to 1982.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/mario_andretti/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171312"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mario_Andretti"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/mario_andretti.json"
+      }
+    ]
   }
 }

@@ -328,5 +328,44 @@
         "rounds": 308
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1969-01-03",
+    "nationality": "German",
+    "birthplace": "Hürth",
+    "birthCountry": "Germany",
+    "bio": "Made his F1 debut with Jordan in 1991 and won two world titles with Benetton, in 1994 and 1995. Won five more in a row with Ferrari from 2000 to 2004, then came back with Mercedes from 2010 to 2012.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/michael_schumacher/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q9671"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Michael_Schumacher"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/michael_schumacher.json"
+      }
+    ]
   }
 }

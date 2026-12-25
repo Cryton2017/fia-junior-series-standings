@@ -26,7 +26,7 @@ problems if any of these is wrong. It never changes a file.
   photo and skyline has a credit.
 - Each driver's career, `db/drivers/<id>.json` (decision 27): named after its
   `driverId`, with at least one season. Its `about`, when present, has only
-  the known facts, each one sourced. A driver under 18 (decision 22 in the
+  the known facts, each named by a source with a link. A driver under 18 (decision 22 in the
   app) has no date of birth, town or bio, and anyone with a date of birth is
   18 or over today. Its `photo` is a picture in `assets/drivers/` with a
   credit, and no one under 18 has one.
@@ -261,7 +261,7 @@ def check_credits(problems):
 
 # The facts a driver's `about` may hold; anything else (where they live, for
 # one) is a mistake. under18 drivers may hold only UNDER_18_FACTS.
-ABOUT_FACTS = {"dateOfBirth", "dateOfDeath", "under18", "nationality", "birthplace", "birthCountry", "bio", "sources"}
+ABOUT_FACTS = {"dateOfBirth", "birthYear", "dateOfDeath", "under18", "nationality", "birthplace", "birthCountry", "bio", "sources"}
 UNDER_18_FACTS = {"under18", "nationality", "birthCountry", "sources"}
 
 
@@ -286,8 +286,16 @@ def check_career(path, career, images, problems, today=None):
         unknown = set(about) - ABOUT_FACTS
         if unknown:
             problems.append(f"{where}: about has unknown facts {sorted(unknown)}")
-        if not about.get("sources"):
+        sources = about.get("sources")
+        if not isinstance(sources, list) or not sources:
             problems.append(f"{where}: about has no sources")
+        else:
+            # Every fact needs a source that names it and links to it.
+            sourced = {fact for source in sources if isinstance(source, dict) and source.get("url")
+                       for fact in source.get("facts", [])}
+            unsourced = set(about) - {"sources", "under18"} - sourced
+            if unsourced:
+                problems.append(f"{where}: no source for {sorted(unsourced)}")
         if about.get("under18"):
             extra = set(about) - UNDER_18_FACTS
             if extra:

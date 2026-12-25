@@ -114,5 +114,44 @@
         "rounds": 9
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2004-09-28",
+    "nationality": "French",
+    "birthplace": "Paris",
+    "birthCountry": "France",
+    "bio": "Runner-up in F2 with Campos Racing in 2024, after a season with Hitech. Joined F1 with Racing Bulls in 2025 and moved up to Red Bull for 2026.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/hadjar/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q105071364"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Isack_Hadjar"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/hadjar.json"
+      }
+    ]
   }
 }

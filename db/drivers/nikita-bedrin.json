@@ -68,5 +68,38 @@
         "rounds": 20
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2006-01-06",
+    "nationality": "Italian",
+    "birthplace": "Belgorod",
+    "birthCountry": "Russia",
+    "bio": "Raced three seasons of FIA F3, with Jenzer Motorsport and AIX Racing, winning a race in 2024.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q114287639"
+      },
+      {
+        "facts": [
+          "bio",
+          "nationality"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nikita_Bedrin"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/nikita-bedrin.json"
+      }
+    ]
   }
 }

@@ -147,5 +147,38 @@
         "rounds": 17
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2000-12-16",
+    "nationality": "Dutch",
+    "birthplace": "Benschop",
+    "birthCountry": "Netherlands",
+    "bio": "Raced two seasons of FIA F3 with MP Motorsport, then won races in each of his five F2 seasons, finishing third with MP Motorsport in 2025.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry",
+          "nationality"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q24717015"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Richard_Verschoor"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/richard-verschoor.json"
+      }
+    ]
   }
 }

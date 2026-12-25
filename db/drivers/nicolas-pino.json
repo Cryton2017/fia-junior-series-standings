@@ -36,5 +36,44 @@
         "rounds": 2
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2004-09-21",
+    "nationality": "British",
+    "birthplace": "Santiago",
+    "birthCountry": "Chile",
+    "bio": "Raced in F2 with AIX Racing in 2026.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F2 driver profile",
+        "url": "https://www.fiaformula2.com/en/drivers/nicolas-pino"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q108845915"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nico_Pino"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/nicolas-pino.json"
+      }
+    ]
   }
 }

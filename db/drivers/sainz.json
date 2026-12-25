@@ -216,5 +216,44 @@
         "rounds": 255
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1994-09-01",
+    "nationality": "Spanish",
+    "birthplace": "Madrid",
+    "birthCountry": "Spain",
+    "bio": "Started in F1 with Toro Rosso in 2015 and raced for Renault and McLaren before joining Ferrari, where he won four races. Has raced for Williams since 2025.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/sainz/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q544856"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Carlos_Sainz_Jr."
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/sainz.json"
+      }
+    ]
   }
 }

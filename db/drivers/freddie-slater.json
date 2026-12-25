@@ -79,5 +79,44 @@
         "rounds": 11
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2008-08-09",
+    "nationality": "British",
+    "birthplace": "Stratford-upon-Avon",
+    "birthCountry": "United Kingdom",
+    "bio": "Runner-up in FIA F3 with Trident in 2026, his second season, and made his F2 debut with Invicta Racing the same year.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F3 driver profile",
+        "url": "https://www.fiaformula3.com/en/drivers/freddie-slater"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q122641927"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Freddie_Slater_(racing_driver)"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/freddie-slater.json"
+      }
+    ]
   }
 }

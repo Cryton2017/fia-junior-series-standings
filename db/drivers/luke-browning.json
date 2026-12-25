@@ -91,5 +91,38 @@
         "rounds": 19
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2002-01-31",
+    "nationality": "British",
+    "birthplace": "Kingsley",
+    "birthCountry": "United Kingdom",
+    "bio": "Third in FIA F3 with Hitech in 2024, then fourth in F2 with Hitech in 2025, his first full season.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry",
+          "nationality"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q108545692"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Luke_Browning"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/luke-browning.json"
+      }
+    ]
   }
 }

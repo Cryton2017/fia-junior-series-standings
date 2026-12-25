@@ -91,5 +91,38 @@
         "rounds": 18
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2005-06-13",
+    "nationality": "Spanish",
+    "birthplace": "Sabadell",
+    "birthCountry": "Spain",
+    "bio": "Fifth in FIA F3 with Campos Racing in 2023, then raced in F2 with Campos, winning three races in 2025.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry",
+          "nationality"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q110698592"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pepe_Martí"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/pepe-marti.json"
+      }
+    ]
   }
 }

@@ -312,5 +312,46 @@
         "rounds": 177
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1929-02-15",
+    "dateOfDeath": "1975-11-29",
+    "nationality": "British",
+    "birthplace": "Hampstead",
+    "birthCountry": "United Kingdom",
+    "bio": "Won the world title with BRM in 1962 and with Lotus in 1968, and won at Monaco five times. Also won the Indianapolis 500 and Le Mans, and later ran his own team.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/hill/"
+      },
+      {
+        "facts": [
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q3128"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Graham_Hill"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/hill.json"
+      }
+    ]
   }
 }

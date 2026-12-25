@@ -236,5 +236,46 @@
         "rounds": 112
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1934-02-11",
+    "dateOfDeath": "2017-03-10",
+    "nationality": "British",
+    "birthplace": "Tatsfield",
+    "birthCountry": "United Kingdom",
+    "bio": "A world champion on motorcycles before he moved to cars, he won the 1964 F1 title with Ferrari, the only person to be champion on both. Later ran his own team.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/surtees/"
+      },
+      {
+        "facts": [
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q3153"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/John_Surtees"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/surtees.json"
+      }
+    ]
   }
 }

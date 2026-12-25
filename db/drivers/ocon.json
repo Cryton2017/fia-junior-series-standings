@@ -180,5 +180,44 @@
         "rounds": 198
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1996-09-17",
+    "nationality": "French",
+    "birthplace": "Évreux",
+    "birthCountry": "France",
+    "bio": "Made his F1 debut with Manor in 2016 and raced for Force India, then Renault and Alpine, winning the 2021 Hungarian Grand Prix. Has raced for Haas since 2025.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/ocon/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q15074165"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Esteban_Ocon"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/ocon.json"
+      }
+    ]
   }
 }

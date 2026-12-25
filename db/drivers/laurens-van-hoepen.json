@@ -91,5 +91,44 @@
         "rounds": 20
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2005-09-06",
+    "nationality": "Dutch",
+    "birthplace": "Wassenaar",
+    "birthCountry": "Netherlands",
+    "bio": "Raced two seasons of FIA F3 with ART Grand Prix, then moved up to F2 with Trident, finishing eighth in 2026.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F2 driver profile",
+        "url": "https://www.fiaformula2.com/en/drivers/laurens-van-hoepen"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q111418072"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Laurens_van_Hoepen"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/laurens-van-hoepen.json"
+      }
+    ]
   }
 }

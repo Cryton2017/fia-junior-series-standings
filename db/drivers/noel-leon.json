@@ -75,5 +75,44 @@
         "rounds": 20
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2004-12-21",
+    "nationality": "Mexican",
+    "birthplace": "Monterrey",
+    "birthCountry": "Mexico",
+    "bio": "Raced two seasons of FIA F3, then moved up to F2 with Campos Racing in 2026 and won three races.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F2 driver profile",
+        "url": "https://www.fiaformula2.com/en/drivers/noel-leon"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q110572952"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Noel_León"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/noel-leon.json"
+      }
+    ]
   }
 }

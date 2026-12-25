@@ -123,5 +123,44 @@
         "rounds": 25
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2001-11-10",
+    "nationality": "Mexican",
+    "birthplace": "León",
+    "birthCountry": "Mexico",
+    "bio": "Raced three seasons of FIA F3, then has raced in F2 with Van Amersfoort Racing since 2024.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F2 driver profile",
+        "url": "https://www.fiaformula2.com/en/drivers/rafael-villagomez"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q105336890"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rafael_Villagómez"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/rafael-villagomez.json"
+      }
+    ]
   }
 }

@@ -36,5 +36,44 @@
         "rounds": 9
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2007-11-25",
+    "nationality": "Japanese",
+    "birthplace": "Taki",
+    "birthCountry": "Japan",
+    "bio": "Joined FIA F3 with ART Grand Prix in 2026 and finished fourth, with a win.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F3 driver profile",
+        "url": "https://www.fiaformula3.com/en/drivers/taito-kato"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q131426164"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Taito_Kato"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/taito-kato.json"
+      }
+    ]
   }
 }

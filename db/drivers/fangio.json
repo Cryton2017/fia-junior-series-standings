@@ -152,5 +152,46 @@
         "rounds": 51
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1911-06-24",
+    "dateOfDeath": "1995-07-17",
+    "nationality": "Argentine",
+    "birthplace": "Balcarce",
+    "birthCountry": "Argentina",
+    "bio": "Won five world titles in the 1950s, with Alfa Romeo, Maserati, Mercedes and Ferrari, a record that stood for almost half a century. Retired early in 1958.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/fangio/"
+      },
+      {
+        "facts": [
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q2069"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Juan_Manuel_Fangio"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/fangio.json"
+      }
+    ]
   }
 }

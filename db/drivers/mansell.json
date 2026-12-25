@@ -260,5 +260,44 @@
         "rounds": 190
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1953-08-08",
+    "nationality": "British",
+    "birthplace": "Upton upon Severn",
+    "birthCountry": "United Kingdom",
+    "bio": "Raced for Lotus, Williams, Ferrari and McLaren, winning 31 Grands Prix. Won the 1992 world title with Williams, winning nine races that year, then won the IndyCar title in his first season in America.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/mansell/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q10501"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nigel_Mansell"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/mansell.json"
+      }
+    ]
   }
 }

@@ -170,5 +170,44 @@
         "rounds": 17
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2002-02-11",
+    "nationality": "New Zealander",
+    "birthplace": "Hastings",
+    "birthCountry": "New Zealand",
+    "bio": "Third in F2 with Carlin in 2022, after FIA F3 and F2 seasons with MP Motorsport and Hitech. Made his F1 debut as a stand-in for AlphaTauri in 2023, and has raced for Racing Bulls and Red Bull since.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/lawson/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q59180330"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Liam_Lawson"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/lawson.json"
+      }
+    ]
   }
 }

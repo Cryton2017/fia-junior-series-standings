@@ -175,5 +175,44 @@
         "rounds": 22
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1996-03-23",
+    "nationality": "Thai",
+    "birthplace": "The Portland Hospital",
+    "birthCountry": "United Kingdom",
+    "bio": "Third in F2 in 2018 with DAMS, winning four races, then went straight to F1 with Toro Rosso in 2019 and moved up to Red Bull halfway through that season. Has raced for Williams since 2022.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/albon/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q16149172"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alex_Albon"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/albon.json"
+      }
+    ]
   }
 }

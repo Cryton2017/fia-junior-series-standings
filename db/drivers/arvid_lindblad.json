@@ -82,5 +82,44 @@
         "rounds": 10
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2007-08-08",
+    "nationality": "British",
+    "birthplace": "London",
+    "birthCountry": "United Kingdom",
+    "bio": "Fourth in FIA F3 with PREMA Racing in 2024 and sixth in F2 with Campos Racing in 2025, winning races in both. Stepped up to F1 with Racing Bulls in 2026.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/arvid_lindblad/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q117035650"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Arvid_Lindblad"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/arvid_lindblad.json"
+      }
+    ]
   }
 }

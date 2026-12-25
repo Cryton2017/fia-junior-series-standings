@@ -68,5 +68,44 @@
         "rounds": 29
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2003-09-15",
+    "nationality": "British",
+    "birthplace": "Salisbury",
+    "birthCountry": "United Kingdom",
+    "bio": "Raced two seasons of F2 with Van Amersfoort Racing, then took his first win with Trident in 2026.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F2 driver profile",
+        "url": "https://www.fiaformula2.com/en/drivers/john-bennett"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q126897772"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/John_Bennett_(racing_driver)"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/john-bennett.json"
+      }
+    ]
   }
 }

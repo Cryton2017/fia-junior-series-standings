@@ -52,5 +52,38 @@
         "rounds": 19
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2003-09-08",
+    "nationality": "Peruvian",
+    "birthplace": "Lima",
+    "birthCountry": "Peru",
+    "bio": "Raced in FIA F3 with Jenzer Motorsport in 2024 and DAMS in 2025.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry",
+          "nationality"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q111418084"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Matías_Zagazeta"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/matias-zagazeta.json"
+      }
+    ]
   }
 }

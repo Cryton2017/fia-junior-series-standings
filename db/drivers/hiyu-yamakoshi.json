@@ -59,5 +59,44 @@
         "rounds": 9
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2006-10-13",
+    "nationality": "Japanese",
+    "birthplace": "Tokyo",
+    "birthCountry": "Japan",
+    "bio": "Raced in FIA F3 with Van Amersfoort Racing in 2026, finishing ninth, and stepped up to F2 with the team the same year.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F3 driver profile",
+        "url": "https://www.fiaformula3.com/en/drivers/hiyu-yamakoshi"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q131178901"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hiyu_Yamakoshi"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/hiyu-yamakoshi.json"
+      }
+    ]
   }
 }

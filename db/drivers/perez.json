@@ -260,5 +260,44 @@
         "rounds": 306
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1990-01-26",
+    "nationality": "Mexican",
+    "birthplace": "Guadalajara",
+    "birthCountry": "Mexico",
+    "bio": "Made his F1 debut with Sauber in 2011 and won for the first time with Racing Point in 2020. Raced for Red Bull from 2021 to 2024, finishing runner-up in 2023, and joined the new Cadillac team in 2026.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/perez/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q82805"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sergio_Pérez"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/perez.json"
+      }
+    ]
   }
 }

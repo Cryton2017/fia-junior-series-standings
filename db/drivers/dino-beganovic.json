@@ -107,5 +107,44 @@
         "rounds": 19
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2004-01-19",
+    "nationality": "Swedish",
+    "birthplace": "Linköping",
+    "birthCountry": "Sweden",
+    "bio": "Raced two seasons of FIA F3 with PREMA Racing, then moved up to F2, winning races with Hitech in 2025 and DAMS in 2026.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F2 driver profile",
+        "url": "https://www.fiaformula2.com/en/drivers/dino-beganovic"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q88223519"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dino_Beganovic"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/dino-beganovic.json"
+      }
+    ]
   }
 }

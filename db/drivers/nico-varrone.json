@@ -36,5 +36,38 @@
         "rounds": 11
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2000-12-06",
+    "nationality": "Argentine",
+    "birthplace": "Ingeniero Maschwitz",
+    "birthCountry": "Argentina",
+    "bio": "Raced in F2 with Van Amersfoort Racing in 2026.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry",
+          "nationality"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q112947069"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nicolás_Varrone"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/nico-varrone.json"
+      }
+    ]
   }
 }

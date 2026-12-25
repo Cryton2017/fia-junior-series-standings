@@ -146,5 +146,44 @@
         "rounds": 18
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2003-05-27",
+    "nationality": "Argentine",
+    "birthplace": "Pilar",
+    "birthCountry": "Argentina",
+    "bio": "Fourth in FIA F3 with MP Motorsport in 2023, then raced in F2 before Williams brought him into F1 midway through 2024. Has raced for Alpine since 2025.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/colapinto/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q88463514"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Franco_Colapinto"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/colapinto.json"
+      }
+    ]
   }
 }

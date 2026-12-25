@@ -216,5 +216,44 @@
         "rounds": 256
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1997-09-30",
+    "nationality": "Dutch",
+    "birthplace": "Hasselt",
+    "birthCountry": "Belgium",
+    "bio": "Joined F1 with Toro Rosso in 2015, aged 17, and won his first race for Red Bull in Spain in 2016, the youngest Grand Prix winner. Won four world titles in a row with Red Bull, from 2021 to 2024.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/max_verstappen/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q2239218"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Max_Verstappen"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/max_verstappen.json"
+      }
+    ]
   }
 }

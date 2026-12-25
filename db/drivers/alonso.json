@@ -388,5 +388,44 @@
         "rounds": 451
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1981-07-29",
+    "nationality": "Spanish",
+    "birthplace": "Oviedo",
+    "birthCountry": "Spain",
+    "bio": "Started in F1 with Minardi in 2001 and won back-to-back world titles with Renault in 2005 and 2006, the youngest champion at the time. Has since raced for McLaren, Ferrari, Alpine and, from 2023, Aston Martin, in one of the longest careers in the sport.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/alonso/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q10514"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fernando_Alonso"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/alonso.json"
+      }
+    ]
   }
 }

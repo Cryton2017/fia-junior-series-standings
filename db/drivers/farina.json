@@ -116,5 +116,46 @@
         "rounds": 34
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1906-10-30",
+    "dateOfDeath": "1966-06-30",
+    "nationality": "Italian",
+    "birthplace": "Turin",
+    "birthCountry": "Italy",
+    "bio": "Won the first world championship, in 1950, driving for Alfa Romeo. Later raced for Ferrari until 1955.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/farina/"
+      },
+      {
+        "facts": [
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q2040"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Giuseppe_Farina"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/farina.json"
+      }
+    ]
   }
 }

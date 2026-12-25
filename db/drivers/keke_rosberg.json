@@ -172,5 +172,44 @@
         "rounds": 114
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1948-12-06",
+    "nationality": "Finnish",
+    "birthplace": "Solna Municipality",
+    "birthCountry": "Sweden",
+    "bio": "Joined Williams in 1982 and won the world title that year, with a single race win. Raced for Williams until 1985 and for McLaren in 1986.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/keke_rosberg/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171381"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Keke_Rosberg"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/keke_rosberg.json"
+      }
+    ]
   }
 }

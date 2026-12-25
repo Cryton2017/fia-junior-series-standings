@@ -75,5 +75,44 @@
         "rounds": 10
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2005-11-11",
+    "nationality": "Irish",
+    "birthplace": "Clonbullogue",
+    "birthCountry": "Ireland",
+    "bio": "Came up through FIA F3 with MP Motorsport in 2024, then won twice in his first F2 season with Rodin Motorsport in 2025. Won the F2 title with Rodin in 2026.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F2 driver profile",
+        "url": "https://www.fiaformula2.com/en/drivers/alexander-dunne"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q113227141"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alex_Dunne"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/alex-dunne.json"
+      }
+    ]
   }
 }

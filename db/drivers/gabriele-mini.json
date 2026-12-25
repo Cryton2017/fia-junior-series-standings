@@ -107,5 +107,44 @@
         "rounds": 19
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2005-03-20",
+    "nationality": "Italian",
+    "birthplace": "Palermo",
+    "birthCountry": "Italy",
+    "bio": "Runner-up in FIA F3 with PREMA Racing in 2024, then moved up to F2. Finished fourth with MP Motorsport in 2026, winning twice.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F2 driver profile",
+        "url": "https://www.fiaformula2.com/en/drivers/gabriele-mini"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q104591525"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gabriele_Minì"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/gabriele-mini.json"
+      }
+    ]
   }
 }

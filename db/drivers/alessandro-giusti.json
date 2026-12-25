@@ -52,5 +52,44 @@
         "rounds": 19
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2006-09-10",
+    "nationality": "French",
+    "birthplace": "Bièvres",
+    "birthCountry": "France",
+    "bio": "Raced in FIA F3 with MP Motorsport in 2025 and 2026, finishing tenth in his first season.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F3 driver profile",
+        "url": "https://www.fiaformula3.com/en/drivers/alessandro-giusti"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q114708426"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alessandro_Giusti"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/alessandro-giusti.json"
+      }
+    ]
   }
 }

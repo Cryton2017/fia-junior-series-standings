@@ -284,5 +284,46 @@
         "rounds": 128
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1926-04-02",
+    "dateOfDeath": "2014-05-19",
+    "nationality": "Australian",
+    "birthplace": "Hurstville",
+    "birthCountry": "Australia",
+    "bio": "Won the world title with Cooper in 1959 and 1960, then won a third in 1966 in a car built by his own team, the only driver to do so.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/jack_brabham/"
+      },
+      {
+        "facts": [
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q2125"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jack_Brabham"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/jack_brabham.json"
+      }
+    ]
   }
 }

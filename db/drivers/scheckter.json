@@ -164,5 +164,44 @@
         "rounds": 112
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1950-01-29",
+    "nationality": "South African",
+    "birthplace": "East London",
+    "birthCountry": "South Africa",
+    "bio": "Won races for Tyrrell and the new Wolf team, then won the 1979 world title with Ferrari.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/scheckter/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172775"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jody_Scheckter"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/scheckter.json"
+      }
+    ]
   }
 }

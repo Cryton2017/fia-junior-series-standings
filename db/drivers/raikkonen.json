@@ -324,5 +324,44 @@
         "rounds": 352
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1979-10-17",
+    "nationality": "Finnish",
+    "birthplace": "Espoo",
+    "birthCountry": "Finland",
+    "bio": "Went straight from junior racing to F1 with Sauber in 2001, then won races for McLaren. Won the 2007 world title with Ferrari by a single point, and raced on until 2021.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/raikkonen/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q11192"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kimi_Räikkönen"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/raikkonen.json"
+      }
+    ]
   }
 }

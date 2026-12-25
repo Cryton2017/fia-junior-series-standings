@@ -59,5 +59,38 @@
         "rounds": 10
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2004-05-24",
+    "nationality": "French",
+    "birthplace": "Marseille",
+    "birthCountry": "France",
+    "bio": "Eighth in FIA F3 with Trident in 2024, winning twice, then moved up to F2 with Trident in 2025.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry",
+          "nationality"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q108799958"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sami_Meguetounif"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/sami-meguetounif.json"
+      }
+    ]
   }
 }

@@ -82,5 +82,44 @@
         "rounds": 10
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2005-05-05",
+    "nationality": "Brazilian",
+    "birthplace": "Recife",
+    "birthCountry": "Brazil",
+    "bio": "Won the FIA F3 title with Trident in 2025, then finished third in F2 with Invicta Racing in 2026, his first season. Made his F1 debut with Haas the same year.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/rafael_camara/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q114284706"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rafael_Câmara"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/rafael_camara.json"
+      }
+    ]
   }
 }

@@ -228,5 +228,44 @@
         "rounds": 202
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1955-02-24",
+    "nationality": "French",
+    "birthplace": "Lorette",
+    "birthCountry": "France",
+    "bio": "Won four world titles, three with McLaren in 1985, 1986 and 1989 and the last with Williams in 1993, his final season. His rivalry with Ayrton Senna, his McLaren teammate, defined the late 1980s.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/prost/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q10494"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alain_Prost"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/prost.json"
+      }
+    ]
   }
 }

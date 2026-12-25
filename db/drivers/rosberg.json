@@ -196,5 +196,44 @@
         "rounds": 206
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1985-06-27",
+    "nationality": "German",
+    "birthplace": "Wiesbaden",
+    "birthCountry": "Germany",
+    "bio": "Joined Williams in 2006 and moved to Mercedes in 2010, giving the team its first win in China in 2012. Won the 2016 world title, then retired days later. His father Keke was champion in 1982.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/rosberg/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q75820"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nico_Rosberg"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/rosberg.json"
+      }
+    ]
   }
 }

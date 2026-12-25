@@ -228,5 +228,44 @@
         "rounds": 270
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1989-08-28",
+    "nationality": "Finnish",
+    "birthplace": "Nastola",
+    "birthCountry": "Finland",
+    "bio": "Joined F1 with Williams in 2013 and moved to Mercedes in 2017, where he won ten races alongside Lewis Hamilton. Raced for Alfa Romeo and Sauber before returning with the new Cadillac team in 2026.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/bottas/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q138745"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Valtteri_Bottas"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/bottas.json"
+      }
+    ]
   }
 }

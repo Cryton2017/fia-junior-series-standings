@@ -52,5 +52,44 @@
         "rounds": 18
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2006-09-24",
+    "nationality": "Chinese",
+    "birthplace": "Hong Kong",
+    "birthCountry": "China",
+    "bio": "Raced in FIA F3 with Hitech in 2025, then won a race with DAMS in 2026.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F3 driver profile",
+        "url": "https://www.fiaformula3.com/en/drivers/gerrard-xie"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q118314123"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gerrard_Xie"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/gerrard-xie.json"
+      }
+    ]
   }
 }

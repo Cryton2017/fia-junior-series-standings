@@ -123,5 +123,38 @@
         "rounds": 25
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2004-02-25",
+    "nationality": "Czech",
+    "birthplace": "Valašské Meziříčí",
+    "birthCountry": "Czechia",
+    "bio": "Fifth in FIA F3 with Trident in 2022, then raced three seasons of F2 with Trident and Invicta Racing, winning races in 2024 and 2025.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry",
+          "nationality"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q96776893"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Roman_Staněk"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/roman-stanek.json"
+      }
+    ]
   }
 }

@@ -91,5 +91,38 @@
         "rounds": 19
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2004-12-03",
+    "nationality": "Italian",
+    "birthplace": "Piacenza",
+    "birthCountry": "Italy",
+    "bio": "Won the FIA F3 title with Trident in 2024 without winning a race, then won the F2 title with Invicta Racing in 2025.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry",
+          "nationality"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q112943678"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Leonardo_Fornaroli"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/leonardo-fornaroli.json"
+      }
+    ]
   }
 }

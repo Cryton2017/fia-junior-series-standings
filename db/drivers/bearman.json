@@ -134,5 +134,44 @@
         "rounds": 9
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2005-05-08",
+    "nationality": "British",
+    "birthplace": "Chelmsford",
+    "birthCountry": "United Kingdom",
+    "bio": "Third in FIA F3 in 2022, then raced two F2 seasons with PREMA Racing. Made his F1 debut standing in for Ferrari in Saudi Arabia in 2024 and scored points, and has raced for Haas since 2025.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/bearman/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q107023292"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Oliver_Bearman"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/bearman.json"
+      }
+    ]
   }
 }

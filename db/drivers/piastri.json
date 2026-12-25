@@ -130,5 +130,44 @@
         "rounds": 9
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2001-04-06",
+    "nationality": "Australian",
+    "birthplace": "Melbourne",
+    "birthCountry": "Australia",
+    "bio": "Won the FIA F3 title in 2020 and the F2 title in 2021, both with PREMA Racing and both in his first season. Joined McLaren in 2023 and won his first Grand Prix in Hungary in 2024.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/piastri/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q28741262"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Oscar_Piastri"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/piastri.json"
+      }
+    ]
   }
 }

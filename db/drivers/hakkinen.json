@@ -196,5 +196,44 @@
         "rounds": 163
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1968-09-28",
+    "nationality": "Finnish",
+    "birthplace": "Vantaa",
+    "birthCountry": "Finland",
+    "bio": "Started in F1 with Lotus in 1991 and moved to McLaren, where he won his first Grand Prix in 1997. Won back-to-back world titles with McLaren in 1998 and 1999.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/hakkinen/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172842"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mika_Häkkinen"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/hakkinen.json"
+      }
+    ]
   }
 }

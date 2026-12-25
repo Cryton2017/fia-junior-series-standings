@@ -52,5 +52,38 @@
         "rounds": 20
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2004-11-16",
+    "nationality": "German",
+    "birthplace": "Hamburg",
+    "birthCountry": "Germany",
+    "bio": "Raced two seasons of FIA F3 with MP Motorsport, finishing fourth in 2025.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry",
+          "nationality"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q111363917"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tim_Tramnitz"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/tim-tramnitz.json"
+      }
+    ]
   }
 }

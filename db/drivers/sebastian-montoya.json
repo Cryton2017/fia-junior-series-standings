@@ -111,5 +111,44 @@
         "rounds": 20
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2005-04-11",
+    "nationality": "Colombian",
+    "birthplace": "Miami",
+    "birthCountry": "United States",
+    "bio": "Raced three seasons of FIA F3, then moved up to F2 with PREMA Racing in 2025.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F2 driver profile",
+        "url": "https://www.fiaformula2.com/en/drivers/sebastian-montoya"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q107203669"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sebastián_Montoya"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/sebastian-montoya.json"
+      }
+    ]
   }
 }

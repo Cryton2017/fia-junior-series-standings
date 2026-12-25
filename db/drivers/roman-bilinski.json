@@ -63,5 +63,44 @@
         "rounds": 10
       }
     }
+  },
+  "about": {
+    "birthYear": 2004,
+    "nationality": "Polish",
+    "birthplace": "Lechlade-on-Thames",
+    "birthCountry": "United Kingdom",
+    "bio": "Won a race in FIA F3 with Rodin Motorsport in 2025, then moved up to F2 in 2026.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F2 driver profile",
+        "url": "https://www.fiaformula2.com/en/drivers/roman-bilinski"
+      },
+      {
+        "facts": [
+          "birthYear",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q108006520"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Roman_Bilinski"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/roman-bilinski.json"
+      }
+    ]
   }
 }

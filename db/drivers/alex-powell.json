@@ -36,5 +36,44 @@
         "rounds": 2
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2007-09-18",
+    "nationality": "American",
+    "birthplace": "Miami",
+    "birthCountry": "United States",
+    "bio": "Joined FIA F3 with PREMA Racing in 2026.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F3 driver profile",
+        "url": "https://www.fiaformula3.com/en/drivers/alex-powell"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q131304657"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alex_Powell"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/alex-powell.json"
+      }
+    ]
   }
 }

@@ -260,5 +260,44 @@
         "rounds": 277
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1987-08-19",
+    "nationality": "German",
+    "birthplace": "Emmerich am Rhein",
+    "birthCountry": "Germany",
+    "bio": "Took pole position in his first F1 season, with Williams in 2010, and has since raced for Force India, Sauber, Renault and Haas. Took his first podium with Sauber in 2025 and stayed on as the team became Audi.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/hulkenberg/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q76547"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nico_Hülkenberg"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/hulkenberg.json"
+      }
+    ]
   }
 }

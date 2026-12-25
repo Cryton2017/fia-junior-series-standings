@@ -196,5 +196,46 @@
         "rounds": 161
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1960-03-21",
+    "dateOfDeath": "1994-05-01",
+    "nationality": "Brazilian",
+    "birthplace": "São Paulo",
+    "birthCountry": "Brazil",
+    "bio": "Reached F1 with Toleman in 1984 and won for the first time with Lotus a year later. Took three world titles with McLaren, in 1988, 1990 and 1991, and was best known for his speed over a single lap. Was killed in the 1994 San Marino Grand Prix.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/senna/"
+      },
+      {
+        "facts": [
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q10490"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ayrton_Senna"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/senna.json"
+      }
+    ]
   }
 }

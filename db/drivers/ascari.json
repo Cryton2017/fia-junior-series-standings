@@ -124,5 +124,46 @@
         "rounds": 31
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1918-07-13",
+    "dateOfDeath": "1955-05-26",
+    "nationality": "Italian",
+    "birthplace": "Milan",
+    "birthCountry": "Italy",
+    "bio": "Won back-to-back world titles with Ferrari in 1952 and 1953, taking nine Grand Prix wins in a row along the way. Moved to Lancia for 1954 and was killed testing a sports car at Monza in 1955.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/ascari/"
+      },
+      {
+        "facts": [
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q2086"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alberto_Ascari"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/ascari.json"
+      }
+    ]
   }
 }

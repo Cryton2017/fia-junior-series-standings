@@ -91,5 +91,44 @@
         "rounds": 20
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2006-10-26",
+    "nationality": "Finnish",
+    "birthplace": "Lohja",
+    "birthCountry": "Finland",
+    "bio": "Third in FIA F3 with MP Motorsport in 2026, after two seasons with ART Grand Prix, and made his F2 debut the same year.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F3 driver profile",
+        "url": "https://www.fiaformula3.com/en/drivers/tuukka-taponen"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q110322464"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tuukka_Taponen"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/tuukka-taponen.json"
+      }
+    ]
   }
 }

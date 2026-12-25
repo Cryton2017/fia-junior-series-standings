@@ -107,5 +107,38 @@
         "rounds": 9
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2000-09-22",
+    "nationality": "Indian",
+    "birthplace": "Bengaluru",
+    "birthCountry": "India",
+    "bio": "Raced in FIA F3 with MP Motorsport in 2022, then moved up to F2, winning races with Invicta Racing, DAMS and ART Grand Prix.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q108757598"
+      },
+      {
+        "facts": [
+          "bio",
+          "nationality"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kush_Maini"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/kush-maini.json"
+      }
+    ]
   }
 }

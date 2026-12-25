@@ -36,5 +36,38 @@
         "rounds": 12
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2000-03-30",
+    "nationality": "American",
+    "birthplace": "Valencia",
+    "birthCountry": "United States",
+    "bio": "A race winner in IndyCar in the United States, he switched to F2 with Hitech in 2026.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry",
+          "nationality"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q21259182"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Colton_Herta"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/colton-herta.json"
+      }
+    ]
   }
 }
