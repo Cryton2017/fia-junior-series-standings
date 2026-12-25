@@ -156,5 +156,40 @@
         "rounds": 85
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1937-04-26",
+    "dateOfDeath": "2015-01-05",
+    "nationality": "French",
+    "birthplace": "Paris",
+    "birthCountry": "France",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/beltoise/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171526"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jean-Pierre_Beltoise"
+      }
+    ]
   }
 }

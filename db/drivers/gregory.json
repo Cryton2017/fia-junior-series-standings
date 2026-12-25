@@ -164,5 +164,40 @@
         "rounds": 42
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1932-02-29",
+    "dateOfDeath": "1985-11-08",
+    "nationality": "American",
+    "birthplace": "Kansas City",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/gregory/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173421"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Masten_Gregory"
+      }
+    ]
   }
 }

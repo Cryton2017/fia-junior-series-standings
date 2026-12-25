@@ -124,5 +124,40 @@
         "rounds": 39
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1932-02-25",
+    "dateOfDeath": "2022-05-03",
+    "nationality": "British",
+    "birthplace": "Dukinfield",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/brooks/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171481"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tony_Brooks_(racing_driver)"
+      }
+    ]
   }
 }

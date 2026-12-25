@@ -52,5 +52,40 @@
         "rounds": 2
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1914-04-29",
+    "dateOfDeath": "1988-02-14",
+    "nationality": "American",
+    "birthplace": "Turlock",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/niday/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172583"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cal_Niday"
+      }
+    ]
   }
 }

@@ -36,5 +36,40 @@
         "rounds": 1
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1933-06-21",
+    "dateOfDeath": "1999-10-18",
+    "nationality": "Canadian",
+    "birthplace": "London",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/Cannoc/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172525"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/John_Cannon_(racing_driver)"
+      }
+    ]
   }
 }

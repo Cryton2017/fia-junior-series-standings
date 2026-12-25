@@ -188,5 +188,37 @@
         "rounds": 158
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1967-05-18",
+    "nationality": "German",
+    "birthplace": "Mönchengladbach",
+    "birthCountry": "Germany",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/frentzen/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q76720"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Heinz-Harald_Frentzen"
+      }
+    ]
   }
 }

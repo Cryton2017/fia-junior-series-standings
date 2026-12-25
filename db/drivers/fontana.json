@@ -36,5 +36,37 @@
         "rounds": 4
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1975-01-20",
+    "nationality": "Argentine",
+    "birthplace": "Arrecifes",
+    "birthCountry": "Argentina",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/fontana/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173311"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Norberto_Fontana"
+      }
+    ]
   }
 }

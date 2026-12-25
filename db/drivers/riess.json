@@ -36,5 +36,40 @@
         "rounds": 1
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1922-07-11",
+    "dateOfDeath": "1991-05-15",
+    "nationality": "German",
+    "birthplace": "Nuremberg",
+    "birthCountry": "Germany",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/riess/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q60925"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fritz_Riess"
+      }
+    ]
   }
 }

@@ -196,5 +196,37 @@
         "rounds": 163
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1957-07-13",
+    "nationality": "Belgian",
+    "birthplace": "Brussels",
+    "birthCountry": "Belgium",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/boutsen/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172761"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thierry_Boutsen"
+      }
+    ]
   }
 }

@@ -123,5 +123,30 @@
         "rounds": 15
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1999-08-09",
+    "nationality": "American",
+    "birthplace": "Ibarra",
+    "birthCountry": "Ecuador",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q27924791"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Juan_Manuel_Correa"
+      }
+    ]
   }
 }

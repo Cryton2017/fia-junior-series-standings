@@ -36,5 +36,40 @@
         "rounds": 1
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1940-06-10",
+    "dateOfDeath": "1962-07-02",
+    "nationality": "Canadian",
+    "birthplace": "Philadelphia",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/ryan/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172806"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peter_Ryan_(racing_driver)"
+      }
+    ]
   }
 }

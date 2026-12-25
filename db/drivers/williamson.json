@@ -36,5 +36,40 @@
         "rounds": 2
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1948-02-02",
+    "dateOfDeath": "1973-07-29",
+    "nationality": "British",
+    "birthplace": "Ashby-de-la-Zouch",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/williamson/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171501"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Roger_Williamson"
+      }
+    ]
   }
 }

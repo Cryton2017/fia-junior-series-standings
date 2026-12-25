@@ -52,5 +52,30 @@
         "rounds": 17
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2000-07-12",
+    "nationality": "Spanish",
+    "birthplace": "Caracas",
+    "birthCountry": "Venezuela",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q27925063"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sebastián_Fernández_(racing_driver)"
+      }
+    ]
   }
 }

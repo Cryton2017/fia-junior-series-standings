@@ -52,5 +52,40 @@
         "rounds": 2
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1906-07-24",
+    "dateOfDeath": "1963-05-10",
+    "nationality": "Italian",
+    "birthplace": "Brescia",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/comotti/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173528"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Franco_Comotti"
+      }
+    ]
   }
 }

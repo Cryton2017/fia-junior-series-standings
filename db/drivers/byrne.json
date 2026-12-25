@@ -36,5 +36,37 @@
         "rounds": 2
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1958-05-06",
+    "nationality": "Irish",
+    "birthplace": "Drogheda",
+    "birthCountry": "Ireland",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/byrne/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172167"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tommy_Byrne_(racing_driver)"
+      }
+    ]
   }
 }

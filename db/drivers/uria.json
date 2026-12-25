@@ -52,5 +52,40 @@
         "rounds": 2
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1924-07-11",
+    "dateOfDeath": "1988-12-04",
+    "nationality": "Uruguayan",
+    "birthplace": "Montevideo",
+    "birthCountry": "Uruguay",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/uria/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173195"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alberto_Uría"
+      }
+    ]
   }
 }

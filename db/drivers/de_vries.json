@@ -111,5 +111,37 @@
         "rounds": 34
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1995-02-06",
+    "nationality": "Dutch",
+    "birthplace": "Uitwellingerga",
+    "birthCountry": "Netherlands",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/de_vries/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q771382"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nyck_de_Vries"
+      }
+    ]
   }
 }

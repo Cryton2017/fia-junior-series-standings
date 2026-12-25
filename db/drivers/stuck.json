@@ -120,5 +120,37 @@
         "rounds": 76
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1951-01-01",
+    "nationality": "German",
+    "birthplace": "Grainau",
+    "birthCountry": "Germany",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/stuck/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q58654"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hans-Joachim_Stuck"
+      }
+    ]
   }
 }

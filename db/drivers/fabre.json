@@ -36,5 +36,37 @@
         "rounds": 11
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1960-01-09",
+    "nationality": "French",
+    "birthplace": "2nd arrondissement of Lyon",
+    "birthCountry": "France",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/fabre/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171884"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pascal_Fabre"
+      }
+    ]
   }
 }

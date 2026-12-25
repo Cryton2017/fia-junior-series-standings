@@ -68,5 +68,30 @@
         "rounds": 34
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1998-05-23",
+    "nationality": "Brazilian",
+    "birthplace": "Belo Horizonte",
+    "birthCountry": "Brazil",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q18195633"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sérgio_Sette_Câmara"
+      }
+    ]
   }
 }

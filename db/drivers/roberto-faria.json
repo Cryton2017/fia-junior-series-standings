@@ -36,5 +36,30 @@
         "rounds": 9
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2004-01-15",
+    "nationality": "Brazilian",
+    "birthplace": "Rio de Janeiro",
+    "birthCountry": "Brazil",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q108743792"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Roberto_Faria"
+      }
+    ]
   }
 }

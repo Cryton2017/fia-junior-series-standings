@@ -52,5 +52,40 @@
         "rounds": 2
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1935-03-28",
+    "dateOfDeath": "2019-04-24",
+    "nationality": "German",
+    "birthplace": "Moers",
+    "birthCountry": "Germany",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/hahne/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q61858"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hubert_Hahne"
+      }
+    ]
   }
 }

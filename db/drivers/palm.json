@@ -36,5 +36,37 @@
         "rounds": 1
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1947-07-23",
+    "nationality": "Swedish",
+    "birthplace": "Kristinehamn",
+    "birthCountry": "Sweden",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/palm/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172386"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Torsten_Palm"
+      }
+    ]
   }
 }

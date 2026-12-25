@@ -36,5 +36,30 @@
         "rounds": 8
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2005-09-15",
+    "nationality": "Australian",
+    "birthplace": "Nagoya",
+    "birthCountry": "Japan",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q116266949"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hugh_Barter"
+      }
+    ]
   }
 }

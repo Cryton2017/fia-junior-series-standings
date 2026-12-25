@@ -100,5 +100,37 @@
         "rounds": 17
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1940-04-04",
+    "nationality": "British",
+    "birthplace": "Wolverhampton",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/attwood/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172194"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Richard_Attwood"
+      }
+    ]
   }
 }

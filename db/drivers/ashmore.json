@@ -52,5 +52,40 @@
         "rounds": 3
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1936-07-25",
+    "dateOfDeath": "2021-08-25",
+    "nationality": "British",
+    "birthplace": "West Bromwich",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/ashmore/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172826"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gerry_Ashmore"
+      }
+    ]
   }
 }

@@ -52,5 +52,37 @@
         "rounds": 18
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1963-09-05",
+    "nationality": "Japanese",
+    "birthplace": "Kobe",
+    "birthCountry": "Japan",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/inoue/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172985"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Taki_Inoue"
+      }
+    ]
   }
 }

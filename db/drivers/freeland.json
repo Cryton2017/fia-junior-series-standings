@@ -132,5 +132,40 @@
         "rounds": 7
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1925-03-25",
+    "dateOfDeath": "2007-11-02",
+    "nationality": "American",
+    "birthplace": "Los Angeles",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/freeland/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172547"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Don_Freeland"
+      }
+    ]
   }
 }

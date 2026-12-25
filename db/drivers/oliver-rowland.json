@@ -36,5 +36,30 @@
         "rounds": 11
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1992-08-10",
+    "nationality": "British",
+    "birthplace": "Sheffield",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q1494727"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Oliver_Rowland"
+      }
+    ]
   }
 }

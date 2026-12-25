@@ -36,5 +36,30 @@
         "rounds": 1
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2000-01-14",
+    "nationality": "Russian",
+    "birthplace": "Saint Petersburg",
+    "birthCountry": "Russia",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q49476296"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Artem_Petrov"
+      }
+    ]
   }
 }

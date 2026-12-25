@@ -68,5 +68,39 @@
         "rounds": 3
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1925-11-19",
+    "dateOfDeath": "2012-10-14",
+    "nationality": "American",
+    "birthplace": "Chicago",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/russo/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173682"
+      },
+      {
+        "facts": [
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eddie_Russo"
+      }
+    ]
   }
 }

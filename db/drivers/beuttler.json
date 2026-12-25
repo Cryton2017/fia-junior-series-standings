@@ -68,5 +68,40 @@
         "rounds": 28
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1940-04-13",
+    "dateOfDeath": "1988-12-29",
+    "nationality": "British",
+    "birthplace": "Cairo",
+    "birthCountry": "Egypt",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/beuttler/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171734"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mike_Beuttler"
+      }
+    ]
   }
 }

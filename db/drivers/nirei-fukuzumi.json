@@ -36,5 +36,30 @@
         "rounds": 12
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1997-01-24",
+    "nationality": "Japanese",
+    "birthplace": "Tokushima",
+    "birthCountry": "Japan",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q22695709"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nirei_Fukuzumi"
+      }
+    ]
   }
 }

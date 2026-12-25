@@ -91,5 +91,30 @@
         "rounds": 21
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2005-02-09",
+    "nationality": "Australian",
+    "birthplace": "Maitland",
+    "birthCountry": "Australia",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q107309880"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Christian_Mansell"
+      }
+    ]
   }
 }

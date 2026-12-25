@@ -36,5 +36,30 @@
         "rounds": 6
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2000-11-15",
+    "nationality": "British",
+    "birthplace": "Spalding",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q93130609"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Johnathan_Hoggard"
+      }
+    ]
   }
 }

@@ -52,5 +52,40 @@
         "rounds": 4
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1932-11-18",
+    "dateOfDeath": "1973-10-21",
+    "nationality": "Argentine",
+    "birthplace": "Concepción",
+    "birthCountry": "Argentina",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/estefano/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172090"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nasif_Estéfano"
+      }
+    ]
   }
 }

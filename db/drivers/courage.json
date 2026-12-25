@@ -88,5 +88,40 @@
         "rounds": 29
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1942-05-27",
+    "dateOfDeath": "1970-06-21",
+    "nationality": "British",
+    "birthplace": "Colchester",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/courage/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171621"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Piers_Courage"
+      }
+    ]
   }
 }

@@ -116,5 +116,40 @@
         "rounds": 7
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1914-01-19",
+    "dateOfDeath": "1990-01-26",
+    "nationality": "British",
+    "birthplace": "Leicester",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/gerard/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172325"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bob_Gerard"
+      }
+    ]
   }
 }

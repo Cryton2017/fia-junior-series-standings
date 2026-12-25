@@ -68,5 +68,40 @@
         "rounds": 3
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1918-10-16",
+    "dateOfDeath": "2008-02-06",
+    "nationality": "British",
+    "birthplace": "Bordon",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/rolt/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172202"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tony_Rolt"
+      }
+    ]
   }
 }

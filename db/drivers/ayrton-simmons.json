@@ -52,5 +52,30 @@
         "rounds": 2
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2001-04-29",
+    "nationality": "British",
+    "birthplace": "Harlow",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q27996348"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ayrton_Simmons"
+      }
+    ]
   }
 }

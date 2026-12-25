@@ -36,5 +36,40 @@
         "rounds": 1
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1918-11-01",
+    "dateOfDeath": "1966-08-17",
+    "nationality": "British",
+    "birthplace": "Sutton Coldfield",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/ken_miles/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q949196"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ken_Miles"
+      }
+    ]
   }
 }

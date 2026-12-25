@@ -36,5 +36,30 @@
         "rounds": 11
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1995-11-04",
+    "nationality": "Swedish",
+    "birthplace": "Malmö",
+    "birthCountry": "Sweden",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q16556167"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gustav_Malja"
+      }
+    ]
   }
 }

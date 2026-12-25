@@ -36,5 +36,40 @@
         "rounds": 1
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1916-06-23",
+    "dateOfDeath": "1993-07-13",
+    "nationality": "British",
+    "birthplace": "Greenock",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/thorne/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172410"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Leslie_Thorne"
+      }
+    ]
   }
 }

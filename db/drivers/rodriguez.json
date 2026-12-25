@@ -172,5 +172,40 @@
         "rounds": 54
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1940-01-18",
+    "dateOfDeath": "1971-07-11",
+    "nationality": "Mexican",
+    "birthplace": "Mexico City",
+    "birthCountry": "Mexico",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/rodriguez/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171452"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pedro_Rodríguez_(racing_driver)"
+      }
+    ]
   }
 }

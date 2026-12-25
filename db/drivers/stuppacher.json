@@ -36,5 +36,39 @@
         "rounds": 1
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1947-03-03",
+    "dateOfDeath": "2001-08-13",
+    "nationality": "Austrian",
+    "birthplace": "Vienna",
+    "birthCountry": "Austria",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/stuppacher/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q78582"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Otto_Stuppacher"
+      }
+    ]
   }
 }

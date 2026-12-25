@@ -52,5 +52,30 @@
         "rounds": 8
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2002-09-12",
+    "nationality": "Romanian",
+    "birthplace": "Târgu Mureș",
+    "birthCountry": "Romania",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q105722911"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Filip_Ugran"
+      }
+    ]
   }
 }

@@ -146,5 +146,37 @@
         "rounds": 24
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2000-12-31",
+    "nationality": "American",
+    "birthplace": "Fort Lauderdale",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/sargeant/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q28037494"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Logan_Sargeant"
+      }
+    ]
   }
 }

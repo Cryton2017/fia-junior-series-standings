@@ -68,5 +68,40 @@
         "rounds": 3
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1919-08-12",
+    "dateOfDeath": "1962-08-24",
+    "nationality": "American",
+    "birthplace": "Pueblo",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/templeman/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173700"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shorty_Templeman"
+      }
+    ]
   }
 }

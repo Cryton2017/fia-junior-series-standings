@@ -68,5 +68,37 @@
         "rounds": 40
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1971-01-18",
+    "nationality": "Brazilian",
+    "birthplace": "São Paulo",
+    "birthCountry": "Brazil",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/fittipaldi/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172954"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Christian_Fittipaldi"
+      }
+    ]
   }
 }

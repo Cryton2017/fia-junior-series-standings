@@ -36,5 +36,39 @@
         "rounds": 1
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1932-09-13",
+    "dateOfDeath": "2016-01-18",
+    "nationality": "British",
+    "birthplace": "Great Yarmouth",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/macdowel/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173599"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mike_MacDowel"
+      }
+    ]
   }
 }

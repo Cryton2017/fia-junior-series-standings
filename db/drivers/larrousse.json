@@ -36,5 +36,37 @@
         "rounds": 1
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1940-05-23",
+    "nationality": "French",
+    "birthplace": "3rd arrondissement of Lyon",
+    "birthCountry": "France",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/larrousse/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171768"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gérard_Larrousse"
+      }
+    ]
   }
 }

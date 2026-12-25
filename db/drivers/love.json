@@ -164,5 +164,40 @@
         "rounds": 9
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1924-12-07",
+    "dateOfDeath": "2005-04-25",
+    "nationality": "Rhodesian",
+    "birthplace": "Bulawayo",
+    "birthCountry": "Zimbabwe",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/love/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172192"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/John_Love_(racing_driver)"
+      }
+    ]
   }
 }

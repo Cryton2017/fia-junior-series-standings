@@ -68,5 +68,30 @@
         "rounds": 27
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2000-12-01",
+    "nationality": "German",
+    "birthplace": "Munich",
+    "birthCountry": "Germany",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q20973715"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sophia_Flörsch"
+      }
+    ]
   }
 }

@@ -68,5 +68,40 @@
         "rounds": 11
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1936-04-05",
+    "dateOfDeath": "1992-04-23",
+    "nationality": "American",
+    "birthplace": "Alhambra",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/bucknum/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172034"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ronnie_Bucknum"
+      }
+    ]
   }
 }

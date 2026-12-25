@@ -36,5 +36,37 @@
         "rounds": 1
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1953-08-31",
+    "nationality": "Argentine",
+    "birthplace": "Buenos Aires",
+    "birthCountry": "Argentina",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/guerra/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172131"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Miguel_Ángel_Guerra"
+      }
+    ]
   }
 }

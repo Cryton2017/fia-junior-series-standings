@@ -160,5 +160,37 @@
         "rounds": 58
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1943-03-11",
+    "nationality": "Italian",
+    "birthplace": "Civenna",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/merzario/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171518"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Arturo_Merzario"
+      }
+    ]
   }
 }

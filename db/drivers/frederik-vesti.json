@@ -91,5 +91,30 @@
         "rounds": 16
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2002-01-13",
+    "nationality": "Danish",
+    "birthplace": "Vejle Municipality",
+    "birthCountry": "Denmark",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q57315136"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Frederik_Vesti"
+      }
+    ]
   }
 }

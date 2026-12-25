@@ -40,5 +40,30 @@
         "rounds": 7
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1986-04-30",
+    "nationality": "Spanish",
+    "birthplace": "Madrid",
+    "birthCountry": "Spain",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q781624"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sergio_Canamasas"
+      }
+    ]
   }
 }

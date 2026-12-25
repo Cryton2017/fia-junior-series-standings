@@ -75,5 +75,30 @@
         "rounds": 9
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2004-02-04",
+    "nationality": "Estonian",
+    "birthplace": "Tallinn",
+    "birthCountry": "Estonia",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q93973312"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paul_Aron"
+      }
+    ]
   }
 }

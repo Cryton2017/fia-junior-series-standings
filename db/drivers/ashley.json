@@ -84,5 +84,37 @@
         "rounds": 6
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1947-10-26",
+    "nationality": "British",
+    "birthplace": "Wuppertal",
+    "birthCountry": "Germany",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/ashley/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173469"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ian_Ashley"
+      }
+    ]
   }
 }

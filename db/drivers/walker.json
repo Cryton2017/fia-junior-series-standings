@@ -52,5 +52,40 @@
         "rounds": 11
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1941-06-10",
+    "dateOfDeath": "2024-05-24",
+    "nationality": "Australian",
+    "birthplace": "Sydney",
+    "birthCountry": "Australia",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/walker/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172091"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/David_Walker_(racing_driver)"
+      }
+    ]
   }
 }

@@ -75,5 +75,30 @@
         "rounds": 8
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1999-09-16",
+    "nationality": "Russian",
+    "birthplace": "Tel Aviv",
+    "birthCountry": "Israel",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q27899203"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Robert_Shwartzman"
+      }
+    ]
   }
 }

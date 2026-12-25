@@ -52,5 +52,37 @@
         "rounds": 6
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1968-02-24",
+    "nationality": "Italian",
+    "birthplace": "Ancona",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/naspetti/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171508"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emanuele_Naspetti"
+      }
+    ]
   }
 }

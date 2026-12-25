@@ -84,5 +84,37 @@
         "rounds": 51
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1983-02-07",
+    "nationality": "Austrian",
+    "birthplace": "Hohenems",
+    "birthCountry": "Austria",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/klien/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q84178"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Christian_Klien"
+      }
+    ]
   }
 }

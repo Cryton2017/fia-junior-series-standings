@@ -68,5 +68,40 @@
         "rounds": 8
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1932-10-21",
+    "dateOfDeath": "1998-05-10",
+    "nationality": "Italian",
+    "birthplace": "Bologna",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/perdisa/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172138"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cesare_Perdisa"
+      }
+    ]
   }
 }

@@ -52,5 +52,30 @@
         "rounds": 19
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2002-06-06",
+    "nationality": "Australian",
+    "birthplace": "Melbourne",
+    "birthCountry": "Australia",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q93771182"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tommy_Smith_(racing_driver)"
+      }
+    ]
   }
 }

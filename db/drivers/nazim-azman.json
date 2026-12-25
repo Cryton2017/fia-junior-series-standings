@@ -36,5 +36,30 @@
         "rounds": 9
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2001-08-17",
+    "nationality": "Malaysian",
+    "birthplace": "Kuala Lumpur",
+    "birthCountry": "Malaysia",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q108744789"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nazim_Azman"
+      }
+    ]
   }
 }

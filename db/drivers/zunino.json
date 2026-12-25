@@ -68,5 +68,37 @@
         "rounds": 10
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1949-04-13",
+    "nationality": "Argentine",
+    "birthplace": "San Juan",
+    "birthCountry": "Argentina",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/zunino/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172229"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ricardo_Zunino"
+      }
+    ]
   }
 }

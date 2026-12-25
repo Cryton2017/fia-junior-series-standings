@@ -36,5 +36,30 @@
         "rounds": 7
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2004-01-26",
+    "nationality": "Dutch",
+    "birthplace": "Amsterdam",
+    "birthCountry": "Netherlands",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q105523377"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tijmen_van_der_Helm"
+      }
+    ]
   }
 }

@@ -36,5 +36,37 @@
         "rounds": 1
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1980-06-13",
+    "nationality": "German",
+    "birthplace": "Stuttgart",
+    "birthCountry": "Germany",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/markus_winkelhock/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q75841"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Markus_Winkelhock"
+      }
+    ]
   }
 }

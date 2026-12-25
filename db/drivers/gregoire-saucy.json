@@ -52,5 +52,29 @@
         "rounds": 18
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1999-12-26",
+    "nationality": "Swiss",
+    "birthplace": "Bassecourt",
+    "birthCountry": "Switzerland",
+    "sources": [
+      {
+        "facts": [
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q94019463"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Grégoire_Saucy"
+      }
+    ]
   }
 }

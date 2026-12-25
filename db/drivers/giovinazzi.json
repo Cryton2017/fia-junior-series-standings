@@ -84,5 +84,37 @@
         "rounds": 62
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1993-12-14",
+    "nationality": "Italian",
+    "birthplace": "Martina Franca",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/giovinazzi/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q7084843"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Antonio_Giovinazzi"
+      }
+    ]
   }
 }

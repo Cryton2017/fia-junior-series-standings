@@ -168,5 +168,36 @@
         "rounds": 110
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1954-07-27",
+    "nationality": "French",
+    "birthplace": "Voves",
+    "birthCountry": "France",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/alliot/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173305"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Philippe_Alliot"
+      }
+    ]
   }
 }

@@ -52,5 +52,40 @@
         "rounds": 3
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1918-07-10",
+    "dateOfDeath": "1998-06-16",
+    "nationality": "American",
+    "birthplace": "Chicago",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/wacker/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172374"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fred_Wacker"
+      }
+    ]
   }
 }

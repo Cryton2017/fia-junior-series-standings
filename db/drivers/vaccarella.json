@@ -72,5 +72,40 @@
         "rounds": 4
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1933-03-04",
+    "dateOfDeath": "2021-09-23",
+    "nationality": "Italian",
+    "birthplace": "Palermo",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/vaccarella/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173443"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nino_Vaccarella"
+      }
+    ]
   }
 }

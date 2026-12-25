@@ -36,5 +36,39 @@
         "rounds": 1
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1925-08-09",
+    "dateOfDeath": "2006-12-04",
+    "nationality": "American",
+    "birthplace": "Oregon",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/sutton/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173674"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Len_Sutton"
+      }
+    ]
   }
 }

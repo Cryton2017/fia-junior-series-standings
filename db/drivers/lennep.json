@@ -84,5 +84,37 @@
         "rounds": 8
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1942-03-16",
+    "nationality": "Dutch",
+    "birthplace": "Aerdenhout",
+    "birthCountry": "Netherlands",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/lennep/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q120308"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gijs_van_Lennep"
+      }
+    ]
   }
 }

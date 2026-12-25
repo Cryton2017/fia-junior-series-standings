@@ -68,5 +68,40 @@
         "rounds": 3
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1925-10-02",
+    "dateOfDeath": "2024-09-06",
+    "nationality": "American",
+    "birthplace": "Parkersburg",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/goldsmith/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172557"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paul_Goldsmith_(racing_driver)"
+      }
+    ]
   }
 }

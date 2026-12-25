@@ -52,5 +52,40 @@
         "rounds": 10
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1946-11-25",
+    "dateOfDeath": "2023-02-23",
+    "nationality": "Swedish",
+    "birthplace": "Borgholm",
+    "birthCountry": "Sweden",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/borgudd/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172264"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Slim_Borgudd"
+      }
+    ]
   }
 }

@@ -140,5 +140,40 @@
         "rounds": 33
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1909-05-16",
+    "dateOfDeath": "1997-08-24",
+    "nationality": "Italian",
+    "birthplace": "Milan",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/villoresi/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171514"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Luigi_Villoresi"
+      }
+    ]
   }
 }

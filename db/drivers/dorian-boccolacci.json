@@ -56,5 +56,30 @@
         "rounds": 10
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1998-09-09",
+    "nationality": "French",
+    "birthplace": "Cannes",
+    "birthCountry": "France",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q18777205"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dorian_Boccolacci"
+      }
+    ]
   }
 }

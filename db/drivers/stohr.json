@@ -36,5 +36,37 @@
         "rounds": 9
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1952-10-10",
+    "nationality": "Italian",
+    "birthplace": "Rimini",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/stohr/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172147"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siegfried_Stohr"
+      }
+    ]
   }
 }

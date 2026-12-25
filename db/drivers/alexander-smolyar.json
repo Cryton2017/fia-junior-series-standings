@@ -68,5 +68,30 @@
         "rounds": 24
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2001-07-19",
+    "nationality": "Russian",
+    "birthplace": "Yuzhno-Sakhalinsk",
+    "birthCountry": "Russia",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q79488722"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alexander_Smolyar"
+      }
+    ]
   }
 }

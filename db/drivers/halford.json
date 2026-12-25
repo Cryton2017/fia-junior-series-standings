@@ -84,5 +84,40 @@
         "rounds": 8
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1931-05-18",
+    "dateOfDeath": "2001-12-02",
+    "nationality": "British",
+    "birthplace": "Hampton in Arden",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/halford/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172443"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bruce_Halford"
+      }
+    ]
   }
 }

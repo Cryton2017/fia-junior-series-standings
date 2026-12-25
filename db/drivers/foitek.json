@@ -40,5 +40,37 @@
         "rounds": 7
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1965-03-27",
+    "nationality": "Swiss",
+    "birthplace": "Zurich",
+    "birthCountry": "Switzerland",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/foitek/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171725"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gregor_Foitek"
+      }
+    ]
   }
 }

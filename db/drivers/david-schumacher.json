@@ -88,5 +88,30 @@
         "rounds": 19
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2001-10-23",
+    "nationality": "German",
+    "birthplace": "Salzburg",
+    "birthCountry": "Austria",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q56706838"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/David_Schumacher_(racing_driver)"
+      }
+    ]
   }
 }

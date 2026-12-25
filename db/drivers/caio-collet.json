@@ -68,5 +68,30 @@
         "rounds": 25
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2002-04-03",
+    "nationality": "Brazilian",
+    "birthplace": "São Paulo",
+    "birthCountry": "Brazil",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q85844001"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Caio_Collet"
+      }
+    ]
   }
 }

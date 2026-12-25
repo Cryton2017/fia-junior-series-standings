@@ -40,5 +40,40 @@
         "rounds": 16
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1978-07-31",
+    "dateOfDeath": "2015-08-24",
+    "nationality": "British",
+    "birthplace": "Sheffield",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/wilson/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171577"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Justin_Wilson_(racing_driver)"
+      }
+    ]
   }
 }

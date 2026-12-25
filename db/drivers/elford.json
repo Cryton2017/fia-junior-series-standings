@@ -72,5 +72,40 @@
         "rounds": 13
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1935-06-10",
+    "dateOfDeath": "2022-03-13",
+    "nationality": "British",
+    "birthplace": "London",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/elford/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173244"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vic_Elford"
+      }
+    ]
   }
 }

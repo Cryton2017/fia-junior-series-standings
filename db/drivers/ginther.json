@@ -140,5 +140,40 @@
         "rounds": 53
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1930-08-05",
+    "dateOfDeath": "1989-09-20",
+    "nationality": "American",
+    "birthplace": "Hollywood",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/ginther/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171460"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Richie_Ginther"
+      }
+    ]
   }
 }

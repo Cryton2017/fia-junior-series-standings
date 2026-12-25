@@ -60,5 +60,40 @@
         "rounds": 13
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1941-03-26",
+    "dateOfDeath": "1992-03-03",
+    "nationality": "Italian",
+    "birthplace": "Frugarolo",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/lombardi/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171569"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lella_Lombardi"
+      }
+    ]
   }
 }

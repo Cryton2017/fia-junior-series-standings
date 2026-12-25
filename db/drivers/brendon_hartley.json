@@ -52,5 +52,37 @@
         "rounds": 25
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1989-11-10",
+    "nationality": "New Zealander",
+    "birthplace": "Palmerston North",
+    "birthCountry": "New Zealand",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/brendon_hartley/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q361113"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brendon_Hartley"
+      }
+    ]
   }
 }

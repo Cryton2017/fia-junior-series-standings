@@ -56,5 +56,30 @@
         "rounds": 23
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1999-09-20",
+    "nationality": "French",
+    "birthplace": "Avignon",
+    "birthCountry": "France",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q22003067"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Giuliano_Alesi"
+      }
+    ]
   }
 }

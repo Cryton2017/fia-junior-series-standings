@@ -76,5 +76,40 @@
         "rounds": 16
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1940-10-02",
+    "dateOfDeath": "2019-10-12",
+    "nationality": "Italian",
+    "birthplace": "Bologna",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/galli/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173349"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nanni_Galli"
+      }
+    ]
   }
 }

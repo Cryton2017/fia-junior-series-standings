@@ -100,5 +100,40 @@
         "rounds": 5
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1918-12-13",
+    "dateOfDeath": "1955-05-30",
+    "nationality": "American",
+    "birthplace": "Fresno",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/vukovich/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171619"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bill_Vukovich"
+      }
+    ]
   }
 }

@@ -68,5 +68,37 @@
         "rounds": 21
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1982-07-09",
+    "nationality": "Japanese",
+    "birthplace": "Toyohashi",
+    "birthCountry": "Japan",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/yamamoto/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171394"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sakon_Yamamoto"
+      }
+    ]
   }
 }

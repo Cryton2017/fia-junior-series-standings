@@ -92,5 +92,37 @@
         "rounds": 45
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1964-08-24",
+    "nationality": "French",
+    "birthplace": "Martigues",
+    "birthCountry": "France",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/bernard/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171546"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Éric_Bernard"
+      }
+    ]
   }
 }

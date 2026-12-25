@@ -104,5 +104,40 @@
         "rounds": 11
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1917-01-30",
+    "dateOfDeath": "2008-02-23",
+    "nationality": "Belgian",
+    "birthplace": "Le Havre",
+    "birthCountry": "France",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/frere/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173328"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paul_Frère"
+      }
+    ]
   }
 }

@@ -196,5 +196,37 @@
         "rounds": 132
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1958-01-10",
+    "nationality": "American",
+    "birthplace": "Phoenix",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/cheever/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173205"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eddie_Cheever"
+      }
+    ]
   }
 }

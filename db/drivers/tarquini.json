@@ -136,5 +136,37 @@
         "rounds": 38
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1962-03-02",
+    "nationality": "Italian",
+    "birthplace": "Giulianova",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/tarquini/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173299"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gabriele_Tarquini"
+      }
+    ]
   }
 }

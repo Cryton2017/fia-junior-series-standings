@@ -116,5 +116,40 @@
         "rounds": 6
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1921-08-24",
+    "dateOfDeath": "2008-12-19",
+    "nationality": "Rhodesian",
+    "birthplace": "Manchester",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/tingle/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172493"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sam_Tingle"
+      }
+    ]
   }
 }

@@ -100,5 +100,38 @@
         "rounds": 5
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1918-02-06",
+    "dateOfDeath": "1956-04-22",
+    "nationality": "American",
+    "birthplace": "Tell",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/faulkner/"
+      },
+      {
+        "facts": [
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173418"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Walt_Faulkner"
+      }
+    ]
   }
 }

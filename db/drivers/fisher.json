@@ -36,5 +36,37 @@
         "rounds": 2
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1943-03-13",
+    "nationality": "American",
+    "birthplace": "Hollywood",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/fisher/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172357"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mike_Fisher_(racing_driver)"
+      }
+    ]
   }
 }

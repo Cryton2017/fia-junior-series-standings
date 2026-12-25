@@ -116,5 +116,37 @@
         "rounds": 80
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1980-08-06",
+    "nationality": "Italian",
+    "birthplace": "Locorotondo",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/liuzzi/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171294"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vitantonio_Liuzzi"
+      }
+    ]
   }
 }

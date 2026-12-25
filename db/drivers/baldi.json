@@ -84,5 +84,37 @@
         "rounds": 36
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1954-01-31",
+    "nationality": "Italian",
+    "birthplace": "Reggio Emilia",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/baldi/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171521"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mauro_Baldi"
+      }
+    ]
   }
 }

@@ -75,5 +75,37 @@
         "rounds": 23
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1999-03-02",
+    "nationality": "Russian",
+    "birthplace": "Moscow",
+    "birthCountry": "Russia",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/mazepin/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q22008968"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nikita_Mazepin"
+      }
+    ]
   }
 }

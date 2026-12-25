@@ -228,5 +228,40 @@
         "rounds": 67
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1929-09-17",
+    "dateOfDeath": "2020-04-12",
+    "nationality": "British",
+    "birthplace": "West Kensington",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/moss/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172728"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stirling_Moss"
+      }
+    ]
   }
 }

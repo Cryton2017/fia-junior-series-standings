@@ -52,5 +52,40 @@
         "rounds": 5
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1920-09-04",
+    "dateOfDeath": "2011-01-12",
+    "nationality": "Argentine",
+    "birthplace": "Santa Fe Province",
+    "birthCountry": "Argentina",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/bucci/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173281"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Clemar_Bucci"
+      }
+    ]
   }
 }

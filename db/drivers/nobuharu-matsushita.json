@@ -68,5 +68,30 @@
         "rounds": 31
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1993-10-13",
+    "nationality": "Japanese",
+    "birthplace": "Saitama",
+    "birthCountry": "Japan",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q11528918"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nobuharu_Matsushita"
+      }
+    ]
   }
 }

@@ -84,5 +84,40 @@
         "rounds": 20
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1948-08-31",
+    "dateOfDeath": "1982-04-07",
+    "nationality": "Austrian",
+    "birthplace": "Zell am See",
+    "birthCountry": "Austria",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/ertl/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q78548"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harald_Ertl"
+      }
+    ]
   }
 }

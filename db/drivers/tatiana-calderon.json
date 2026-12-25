@@ -52,5 +52,30 @@
         "rounds": 14
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1993-03-10",
+    "nationality": "Colombian",
+    "birthplace": "Bogotá",
+    "birthCountry": "Colombia",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q6454881"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tatiana_Calderón"
+      }
+    ]
   }
 }

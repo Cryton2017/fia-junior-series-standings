@@ -52,5 +52,37 @@
         "rounds": 27
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1979-02-28",
+    "nationality": "French",
+    "birthplace": "Le Mans",
+    "birthCountry": "France",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/bourdais/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171307"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sébastien_Bourdais"
+      }
+    ]
   }
 }

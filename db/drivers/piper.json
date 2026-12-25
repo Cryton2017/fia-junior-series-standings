@@ -52,5 +52,37 @@
         "rounds": 3
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1930-12-02",
+    "nationality": "British",
+    "birthplace": "Edgware",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/piper/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172288"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/David_Piper_(racing_driver)"
+      }
+    ]
   }
 }

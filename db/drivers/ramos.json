@@ -56,5 +56,40 @@
         "rounds": 7
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1925-12-07",
+    "dateOfDeath": "2026-05-04",
+    "nationality": "Brazilian",
+    "birthplace": "16th arrondissement of Paris",
+    "birthCountry": "France",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/ramos/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171770"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hermano_da_Silva_Ramos"
+      }
+    ]
   }
 }

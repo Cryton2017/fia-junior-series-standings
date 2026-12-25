@@ -36,5 +36,30 @@
         "rounds": 8
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2000-09-11",
+    "nationality": "Japanese",
+    "birthplace": "Tokyo",
+    "birthCountry": "Japan",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q60595150"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Teppei_Natori"
+      }
+    ]
   }
 }

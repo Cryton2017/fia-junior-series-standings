@@ -36,5 +36,30 @@
         "rounds": 2
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2006-01-16",
+    "nationality": "British",
+    "birthplace": "Kingston upon Thames",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q120047188"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/McKenzy_Cresswell"
+      }
+    ]
   }
 }

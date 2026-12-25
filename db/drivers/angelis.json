@@ -148,5 +148,40 @@
         "rounds": 109
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1958-03-26",
+    "dateOfDeath": "1986-05-15",
+    "nationality": "Italian",
+    "birthplace": "Rome",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/angelis/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173115"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elio_de_Angelis"
+      }
+    ]
   }
 }

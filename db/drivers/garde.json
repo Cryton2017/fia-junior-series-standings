@@ -36,5 +36,37 @@
         "rounds": 19
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1985-04-25",
+    "nationality": "Dutch",
+    "birthplace": "Rhenen",
+    "birthCountry": "Netherlands",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/garde/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q453177"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Giedo_van_der_Garde"
+      }
+    ]
   }
 }

@@ -60,5 +60,40 @@
         "rounds": 4
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1930-01-21",
+    "dateOfDeath": "2020-03-24",
+    "nationality": "British",
+    "birthplace": "Leatherhead",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/campbell-jones/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173644"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/John_Campbell-Jones"
+      }
+    ]
   }
 }

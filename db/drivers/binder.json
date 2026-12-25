@@ -60,5 +60,37 @@
         "rounds": 13
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1948-06-12",
+    "nationality": "Austrian",
+    "birthplace": "Zell am Ziller",
+    "birthCountry": "Austria",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/binder/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q78593"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hans_Binder"
+      }
+    ]
   }
 }

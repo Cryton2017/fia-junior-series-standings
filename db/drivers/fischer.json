@@ -52,5 +52,40 @@
         "rounds": 7
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1912-04-19",
+    "dateOfDeath": "1976-12-30",
+    "nationality": "Swiss",
+    "birthplace": "Stuttgart",
+    "birthCountry": "Germany",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/fischer/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171968"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rudi_Fischer"
+      }
+    ]
   }
 }

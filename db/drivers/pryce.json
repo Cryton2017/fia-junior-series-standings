@@ -88,5 +88,40 @@
         "rounds": 42
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1949-06-11",
+    "dateOfDeath": "1977-03-05",
+    "nationality": "British",
+    "birthplace": "Ruthin",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/pryce/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172835"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tom_Pryce"
+      }
+    ]
   }
 }

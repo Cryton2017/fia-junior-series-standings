@@ -36,5 +36,30 @@
         "rounds": 10
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2005-04-17",
+    "nationality": "British",
+    "birthplace": "Macclesfield",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q124260527"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Joseph_Loake"
+      }
+    ]
   }
 }

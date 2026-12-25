@@ -75,5 +75,30 @@
         "rounds": 16
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2000-10-14",
+    "nationality": "Monegasque",
+    "birthplace": "Monte Carlo",
+    "birthCountry": "Monaco",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q63111192"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Arthur_Leclerc"
+      }
+    ]
   }
 }

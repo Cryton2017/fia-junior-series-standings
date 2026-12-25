@@ -91,5 +91,30 @@
         "rounds": 9
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2003-10-02",
+    "nationality": "Barbadian",
+    "birthplace": "Bridgetown",
+    "birthCountry": "Barbados",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q86923950"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Zane_Maloney"
+      }
+    ]
   }
 }

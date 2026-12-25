@@ -36,5 +36,37 @@
         "rounds": 18
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1981-05-30",
+    "nationality": "Italian",
+    "birthplace": "Rome",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/bruni/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173190"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gianmaria_Bruni"
+      }
+    ]
   }
 }

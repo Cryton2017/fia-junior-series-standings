@@ -52,5 +52,37 @@
         "rounds": 10
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1948-11-07",
+    "nationality": "Brazilian",
+    "birthplace": "Belo Horizonte",
+    "birthCountry": "Brazil",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/ribeiro/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172893"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alex_Ribeiro"
+      }
+    ]
   }
 }

@@ -68,5 +68,30 @@
         "rounds": 24
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1998-11-11",
+    "nationality": "British",
+    "birthplace": "Cambridge",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q19204630"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Callum_Ilott"
+      }
+    ]
   }
 }

@@ -68,5 +68,40 @@
         "rounds": 8
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1929-05-22",
+    "dateOfDeath": "2001-02-23",
+    "nationality": "Italian",
+    "birthplace": "Cusano Milanino",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/mantovani/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172124"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sergio_Mantovani"
+      }
+    ]
   }
 }

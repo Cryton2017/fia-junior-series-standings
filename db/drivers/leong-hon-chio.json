@@ -36,5 +36,30 @@
         "rounds": 1
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2001-09-12",
+    "nationality": "Macanese",
+    "birthplace": "Zhuhai",
+    "birthCountry": "China",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q56560514"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hon_Chio_Leong"
+      }
+    ]
   }
 }

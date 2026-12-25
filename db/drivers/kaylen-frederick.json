@@ -68,5 +68,30 @@
         "rounds": 22
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2002-06-04",
+    "nationality": "American",
+    "birthplace": "Potomac",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q106302249"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kaylen_Frederick"
+      }
+    ]
   }
 }

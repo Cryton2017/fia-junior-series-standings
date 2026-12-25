@@ -168,5 +168,40 @@
         "rounds": 117
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1949-06-25",
+    "dateOfDeath": "2022-12-04",
+    "nationality": "French",
+    "birthplace": "14th arrondissement of Paris",
+    "birthCountry": "France",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/tambay/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173020"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Patrick_Tambay"
+      }
+    ]
   }
 }

@@ -184,5 +184,40 @@
         "rounds": 11
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1921-01-10",
+    "dateOfDeath": "2004-07-05",
+    "nationality": "American",
+    "birthplace": "Beloit",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/ward/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172475"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rodger_Ward"
+      }
+    ]
   }
 }

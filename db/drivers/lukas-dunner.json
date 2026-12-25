@@ -36,5 +36,30 @@
         "rounds": 9
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2002-02-12",
+    "nationality": "Austrian",
+    "birthplace": "Vienna",
+    "birthCountry": "Austria",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q86400418"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lukas_Dunner"
+      }
+    ]
   }
 }

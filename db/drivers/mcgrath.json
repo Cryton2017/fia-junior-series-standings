@@ -116,5 +116,40 @@
         "rounds": 6
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1919-10-08",
+    "dateOfDeath": "1955-11-06",
+    "nationality": "American",
+    "birthplace": "Los Angeles",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/mcgrath/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172215"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jack_McGrath_(racing_driver)"
+      }
+    ]
   }
 }

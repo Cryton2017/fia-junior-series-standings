@@ -36,5 +36,30 @@
         "rounds": 8
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2000-06-16",
+    "nationality": "Chinese",
+    "birthplace": "Xi'an",
+    "birthCountry": "China",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q27922260"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yifei_Ye"
+      }
+    ]
   }
 }

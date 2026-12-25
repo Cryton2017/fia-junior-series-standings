@@ -68,5 +68,40 @@
         "rounds": 17
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1924-12-03",
+    "dateOfDeath": "2012-01-26",
+    "nationality": "Argentine",
+    "birthplace": "Mar del Plata",
+    "birthCountry": "Argentina",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/mieres/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171777"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Roberto_Mieres"
+      }
+    ]
   }
 }

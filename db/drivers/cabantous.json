@@ -84,5 +84,39 @@
         "rounds": 13
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1903-10-08",
+    "dateOfDeath": "1973-03-30",
+    "nationality": "French",
+    "birthplace": "14th arrondissement of Paris",
+    "birthCountry": "France",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/cabantous/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171565"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yves_Giraud-Cabantous"
+      }
+    ]
   }
 }

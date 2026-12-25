@@ -88,5 +88,30 @@
         "rounds": 46
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1997-04-22",
+    "nationality": "Swiss",
+    "birthplace": "Geneva",
+    "birthCountry": "Switzerland",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q6687011"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Louis_Delétraz"
+      }
+    ]
   }
 }

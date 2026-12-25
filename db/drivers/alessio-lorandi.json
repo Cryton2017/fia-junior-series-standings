@@ -36,5 +36,30 @@
         "rounds": 5
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1998-09-08",
+    "nationality": "Italian",
+    "birthplace": "Brescia",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q18755616"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alessio_Lorandi"
+      }
+    ]
   }
 }

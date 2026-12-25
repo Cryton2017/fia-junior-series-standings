@@ -52,5 +52,40 @@
         "rounds": 18
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1960-06-17",
+    "dateOfDeath": "2021-01-27",
+    "nationality": "Spanish",
+    "birthplace": "Alzira",
+    "birthCountry": "Spain",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/campos/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171456"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adrián_Campos"
+      }
+    ]
   }
 }

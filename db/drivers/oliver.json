@@ -152,5 +152,37 @@
         "rounds": 51
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1942-08-14",
+    "nationality": "British",
+    "birthplace": "Chadwell Heath",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/oliver/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171720"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jackie_Oliver"
+      }
+    ]
   }
 }

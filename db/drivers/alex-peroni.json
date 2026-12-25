@@ -52,5 +52,30 @@
         "rounds": 16
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1999-11-27",
+    "nationality": "Australian",
+    "birthplace": "Hobart",
+    "birthCountry": "Australia",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q27979044"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alex_Peroni"
+      }
+    ]
   }
 }

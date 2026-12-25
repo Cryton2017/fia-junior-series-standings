@@ -68,5 +68,40 @@
         "rounds": 4
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1930-10-07",
+    "dateOfDeath": "2011-09-19",
+    "nationality": "French",
+    "birthplace": "Annecy",
+    "birthCountry": "France",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/collomb/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172805"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bernard_Collomb"
+      }
+    ]
   }
 }

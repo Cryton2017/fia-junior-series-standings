@@ -220,5 +220,40 @@
         "rounds": 57
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1921-06-29",
+    "dateOfDeath": "1960-05-13",
+    "nationality": "American",
+    "birthplace": "Paris",
+    "birthCountry": "France",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/schell/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171561"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harry_Schell"
+      }
+    ]
   }
 }

@@ -52,5 +52,37 @@
         "rounds": 7
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1961-10-09",
+    "nationality": "British",
+    "birthplace": "Woolwich",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/bailey/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173304"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Julian_Bailey_(racing_driver)"
+      }
+    ]
   }
 }

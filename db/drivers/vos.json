@@ -36,5 +36,40 @@
         "rounds": 1
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1941-07-01",
+    "dateOfDeath": "2005-03-05",
+    "nationality": "Canadian",
+    "birthplace": "The Hague",
+    "birthCountry": "Netherlands",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/vos/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q2745970"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "nationality"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ernie_de_Vos"
+      }
+    ]
   }
 }

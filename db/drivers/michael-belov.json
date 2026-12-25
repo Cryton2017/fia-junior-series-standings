@@ -36,5 +36,30 @@
         "rounds": 3
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2001-11-21",
+    "nationality": "Russian",
+    "birthplace": "Lyubertsy",
+    "birthCountry": "Russia",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q98690874"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Michael_Belov"
+      }
+    ]
   }
 }

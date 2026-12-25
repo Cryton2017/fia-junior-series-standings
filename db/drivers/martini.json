@@ -164,5 +164,37 @@
         "rounds": 120
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1961-04-23",
+    "nationality": "Italian",
+    "birthplace": "Lugo",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/martini/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171541"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pierluigi_Martini"
+      }
+    ]
   }
 }

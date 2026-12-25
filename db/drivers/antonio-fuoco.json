@@ -52,5 +52,30 @@
         "rounds": 23
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1996-05-20",
+    "nationality": "Italian",
+    "birthplace": "Cariati",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q15550466"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Antonio_Fuoco"
+      }
+    ]
   }
 }

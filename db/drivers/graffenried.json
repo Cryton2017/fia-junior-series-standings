@@ -120,5 +120,40 @@
         "rounds": 22
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1914-05-18",
+    "dateOfDeath": "2007-01-22",
+    "nationality": "Swiss",
+    "birthplace": "16th arrondissement of Paris",
+    "birthCountry": "France",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/graffenried/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q115778"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Toulo_de_Graffenried"
+      }
+    ]
   }
 }

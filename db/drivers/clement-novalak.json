@@ -107,5 +107,30 @@
         "rounds": 16
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2000-12-23",
+    "nationality": "French",
+    "birthplace": "Avignon",
+    "birthCountry": "France",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q86274904"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Clément_Novalak"
+      }
+    ]
   }
 }

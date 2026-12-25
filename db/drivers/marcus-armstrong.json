@@ -91,5 +91,30 @@
         "rounds": 8
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2000-07-29",
+    "nationality": "New Zealander",
+    "birthplace": "Christchurch",
+    "birthCountry": "New Zealand",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q27889082"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Marcus_Armstrong"
+      }
+    ]
   }
 }

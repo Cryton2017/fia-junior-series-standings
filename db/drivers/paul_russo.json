@@ -148,5 +148,40 @@
         "rounds": 7
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1914-04-10",
+    "dateOfDeath": "1976-02-13",
+    "nationality": "American",
+    "birthplace": "Kenosha",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/paul_russo/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172655"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paul_Russo"
+      }
+    ]
   }
 }

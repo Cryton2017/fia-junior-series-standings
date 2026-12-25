@@ -36,5 +36,30 @@
         "rounds": 2
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1997-04-01",
+    "nationality": "Spanish",
+    "birthplace": "Sant Antoni de Vilamajor",
+    "birthCountry": "Spain",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q19244567"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Álex_Palou"
+      }
+    ]
   }
 }

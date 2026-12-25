@@ -104,5 +104,40 @@
         "rounds": 11
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1914-11-12",
+    "dateOfDeath": "1958-09-21",
+    "nationality": "British",
+    "birthplace": "Yorkshire",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/whitehead/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173049"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peter_Whitehead_(racing_driver)"
+      }
+    ]
   }
 }

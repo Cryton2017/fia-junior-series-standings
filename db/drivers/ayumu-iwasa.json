@@ -75,5 +75,30 @@
         "rounds": 7
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2001-09-22",
+    "nationality": "Japanese",
+    "birthplace": "Osaka",
+    "birthCountry": "Japan",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q104848832"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ayumu_Iwasa"
+      }
+    ]
   }
 }

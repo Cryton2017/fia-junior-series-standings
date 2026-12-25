@@ -72,5 +72,40 @@
         "rounds": 15
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1937-03-18",
+    "dateOfDeath": "1975-08-19",
+    "nationality": "American",
+    "birthplace": "Summit",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/donohue/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171732"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mark_Donohue"
+      }
+    ]
   }
 }

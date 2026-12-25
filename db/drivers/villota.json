@@ -36,5 +36,37 @@
         "rounds": 2
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1946-07-26",
+    "nationality": "Spanish",
+    "birthplace": "Madrid",
+    "birthCountry": "Spain",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/villota/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173206"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emilio_de_Villota"
+      }
+    ]
   }
 }

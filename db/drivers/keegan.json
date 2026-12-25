@@ -84,5 +84,40 @@
         "rounds": 27
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1955-02-26",
+    "dateOfDeath": "2024-09-23",
+    "nationality": "British",
+    "birthplace": "Westcliff-on-Sea",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/keegan/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171783"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rupert_Keegan"
+      }
+    ]
   }
 }

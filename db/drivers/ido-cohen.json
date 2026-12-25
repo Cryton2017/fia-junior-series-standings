@@ -68,5 +68,30 @@
         "rounds": 25
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2001-08-16",
+    "nationality": "Israeli",
+    "birthplace": "Tel Aviv",
+    "birthCountry": "Israel",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q105531578"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ido_Cohen"
+      }
+    ]
   }
 }

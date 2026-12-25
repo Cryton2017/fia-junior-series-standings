@@ -36,5 +36,37 @@
         "rounds": 11
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1980-09-26",
+    "nationality": "Austrian",
+    "birthplace": "Wolfsberg",
+    "birthCountry": "Austria",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/friesacher/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q84167"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Patrick_Friesacher"
+      }
+    ]
   }
 }

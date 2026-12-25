@@ -56,5 +56,37 @@
         "rounds": 19
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1956-12-30",
+    "nationality": "French",
+    "birthplace": "Neuilly-sur-Seine",
+    "birthCountry": "France",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/hesnault/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172232"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/François_Hesnault"
+      }
+    ]
   }
 }

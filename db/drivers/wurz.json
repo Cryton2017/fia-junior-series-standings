@@ -116,5 +116,37 @@
         "rounds": 69
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1974-02-15",
+    "nationality": "Austrian",
+    "birthplace": "Waidhofen an der Thaya",
+    "birthCountry": "Austria",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/wurz/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q78499"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alexander_Wurz"
+      }
+    ]
   }
 }

@@ -100,5 +100,40 @@
         "rounds": 27
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1937-02-09",
+    "dateOfDeath": "2009-06-02",
+    "nationality": "South African",
+    "birthplace": "Pretoria",
+    "birthCountry": "South Africa",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/maggs/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171830"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tony_Maggs"
+      }
+    ]
   }
 }

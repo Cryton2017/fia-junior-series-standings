@@ -84,5 +84,40 @@
         "rounds": 12
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1919-09-02",
+    "dateOfDeath": "2002-08-29",
+    "nationality": "British",
+    "birthplace": "London",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/macklin/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172199"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lance_Macklin"
+      }
+    ]
   }
 }

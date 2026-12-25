@@ -36,5 +36,30 @@
         "rounds": 9
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2003-07-17",
+    "nationality": "Mexican",
+    "birthplace": "Mexico City",
+    "birthCountry": "Mexico",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q114772333"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alex_García_(racing_driver,_born_2003)"
+      }
+    ]
   }
 }

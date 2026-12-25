@@ -52,5 +52,37 @@
         "rounds": 9
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1943-04-27",
+    "nationality": "Austrian",
+    "birthplace": "Graz",
+    "birthCountry": "Austria",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/marko/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q78545"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Helmut_Marko"
+      }
+    ]
   }
 }

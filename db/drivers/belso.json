@@ -36,5 +36,39 @@
         "rounds": 2
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1942-08-27",
+    "dateOfDeath": "2020-01-11",
+    "nationality": "Danish",
+    "birthplace": "Copenhagen",
+    "birthCountry": "Denmark",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/belso/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173098"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tom_Belsø"
+      }
+    ]
   }
 }

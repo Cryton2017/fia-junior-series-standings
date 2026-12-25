@@ -100,5 +100,40 @@
         "rounds": 10
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1928-06-05",
+    "dateOfDeath": "1999-02-07",
+    "nationality": "Italian",
+    "birthplace": "Bioglio",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/maglioli/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q113327"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Umberto_Maglioli"
+      }
+    ]
   }
 }

@@ -52,5 +52,40 @@
         "rounds": 6
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1928-08-10",
+    "dateOfDeath": "2013-04-17",
+    "nationality": "Italian",
+    "birthplace": "Rome",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/gerini/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q139349"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gerino_Gerini"
+      }
+    ]
   }
 }

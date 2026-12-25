@@ -244,5 +244,37 @@
         "rounds": 116
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1945-01-01",
+    "nationality": "Belgian",
+    "birthplace": "Brussels",
+    "birthCountry": "Belgium",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/ickx/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173123"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jacky_Ickx"
+      }
+    ]
   }
 }

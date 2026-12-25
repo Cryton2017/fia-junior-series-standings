@@ -52,5 +52,30 @@
         "rounds": 21
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1994-02-26",
+    "nationality": "British",
+    "birthplace": "Warwick",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q979879"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jordan_King"
+      }
+    ]
   }
 }

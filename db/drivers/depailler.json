@@ -148,5 +148,40 @@
         "rounds": 95
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1944-08-09",
+    "dateOfDeath": "1980-08-01",
+    "nationality": "French",
+    "birthplace": "Clermont-Ferrand",
+    "birthCountry": "France",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/depailler/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171611"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Patrick_Depailler"
+      }
+    ]
   }
 }

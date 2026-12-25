@@ -104,5 +104,40 @@
         "rounds": 16
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1899-08-03",
+    "dateOfDeath": "1979-06-22",
+    "nationality": "Monegasque",
+    "birthplace": "Monte Carlo",
+    "birthCountry": "Monaco",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/chiron/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173226"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Louis_Chiron"
+      }
+    ]
   }
 }

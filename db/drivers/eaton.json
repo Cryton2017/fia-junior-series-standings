@@ -68,5 +68,37 @@
         "rounds": 11
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1945-11-12",
+    "nationality": "Canadian",
+    "birthplace": "Toronto",
+    "birthCountry": "Canada",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/eaton/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172283"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/George_Eaton_(racing_driver)"
+      }
+    ]
   }
 }

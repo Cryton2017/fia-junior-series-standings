@@ -68,5 +68,30 @@
         "rounds": 21
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1999-06-08",
+    "nationality": "British",
+    "birthplace": "London",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q28420178"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dan_Ticktum"
+      }
+    ]
   }
 }

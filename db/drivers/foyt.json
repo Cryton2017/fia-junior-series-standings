@@ -68,5 +68,37 @@
         "rounds": 3
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1935-01-16",
+    "nationality": "American",
+    "birthplace": "Houston",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/foyt/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173228"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/A._J._Foyt"
+      }
+    ]
   }
 }

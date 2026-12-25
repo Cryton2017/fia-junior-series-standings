@@ -156,5 +156,37 @@
         "rounds": 79
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1956-09-08",
+    "nationality": "Swedish",
+    "birthplace": "Växjö",
+    "birthCountry": "Sweden",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/johansson/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171474"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stefan_Johansson"
+      }
+    ]
   }
 }

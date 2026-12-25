@@ -84,5 +84,30 @@
         "rounds": 37
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1999-05-12",
+    "nationality": "Japanese",
+    "birthplace": "Yokohama",
+    "birthCountry": "Japan",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q28777402"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Marino_Sato"
+      }
+    ]
   }
 }

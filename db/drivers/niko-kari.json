@@ -75,5 +75,30 @@
         "rounds": 9
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1999-10-06",
+    "nationality": "Finnish",
+    "birthplace": "Hyvinkää",
+    "birthCountry": "Finland",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q20249431"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Niko_Kari"
+      }
+    ]
   }
 }

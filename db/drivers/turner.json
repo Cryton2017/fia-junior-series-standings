@@ -84,5 +84,40 @@
         "rounds": 4
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1920-02-12",
+    "dateOfDeath": "2004-09-12",
+    "nationality": "American",
+    "birthplace": "Seattle",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/turner/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173686"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jack_Turner_(racing_driver)"
+      }
+    ]
   }
 }

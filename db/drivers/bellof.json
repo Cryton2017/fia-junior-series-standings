@@ -52,5 +52,39 @@
         "rounds": 21
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1957-11-20",
+    "dateOfDeath": "1985-09-01",
+    "nationality": "German",
+    "birthplace": "Giessen",
+    "birthCountry": "Germany",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/bellof/"
+      },
+      {
+        "facts": [
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q57435"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stefan_Bellof"
+      }
+    ]
   }
 }

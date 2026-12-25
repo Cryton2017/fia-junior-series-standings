@@ -100,5 +100,30 @@
         "rounds": 56
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1994-11-30",
+    "nationality": "Israeli",
+    "birthplace": "Tel Aviv",
+    "birthCountry": "Israel",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q7373213"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Roy_Nissany"
+      }
+    ]
   }
 }

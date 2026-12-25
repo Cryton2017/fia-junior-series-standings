@@ -104,5 +104,37 @@
         "rounds": 34
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1943-09-26",
+    "nationality": "Australian",
+    "birthplace": "Sydney",
+    "birthCountry": "Australia",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/schenken/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171499"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tim_Schenken"
+      }
+    ]
   }
 }

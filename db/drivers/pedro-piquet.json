@@ -59,5 +59,30 @@
         "rounds": 8
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1998-07-03",
+    "nationality": "Brazilian",
+    "birthplace": "Brasília",
+    "birthCountry": "Brazil",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q16940532"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pedro_Piquet"
+      }
+    ]
   }
 }

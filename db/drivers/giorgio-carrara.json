@@ -36,5 +36,30 @@
         "rounds": 4
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2001-02-16",
+    "nationality": "Argentine",
+    "birthplace": "Las Breñas",
+    "birthCountry": "Argentina",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q63743127"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Giorgio_Carrara"
+      }
+    ]
   }
 }

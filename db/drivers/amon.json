@@ -264,5 +264,40 @@
         "rounds": 102
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1943-07-20",
+    "dateOfDeath": "2016-08-03",
+    "nationality": "New Zealander",
+    "birthplace": "Bulls",
+    "birthCountry": "New Zealand",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/amon/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171469"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chris_Amon"
+      }
+    ]
   }
 }

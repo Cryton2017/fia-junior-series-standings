@@ -52,5 +52,37 @@
         "rounds": 21
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1975-05-08",
+    "nationality": "Argentine",
+    "birthplace": "La Plata",
+    "birthCountry": "Argentina",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/mazzacane/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172017"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gastón_Mazzacane"
+      }
+    ]
   }
 }

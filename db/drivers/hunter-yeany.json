@@ -68,5 +68,30 @@
         "rounds": 12
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2005-05-11",
+    "nationality": "American",
+    "birthplace": "Virginia Beach",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q105755872"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hunter_Yeany"
+      }
+    ]
   }
 }

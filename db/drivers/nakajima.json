@@ -68,5 +68,37 @@
         "rounds": 36
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1985-01-11",
+    "nationality": "Japanese",
+    "birthplace": "Okazaki",
+    "birthCountry": "Japan",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/nakajima/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171302"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kazuki_Nakajima"
+      }
+    ]
   }
 }

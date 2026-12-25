@@ -36,5 +36,30 @@
         "rounds": 7
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1996-02-10",
+    "nationality": "Romanian",
+    "birthplace": "Pitești",
+    "birthCountry": "Romania",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q1335780"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Robert_Vișoiu"
+      }
+    ]
   }
 }

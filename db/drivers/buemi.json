@@ -68,5 +68,37 @@
         "rounds": 55
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1988-10-31",
+    "nationality": "Swiss",
+    "birthplace": "Aigle",
+    "birthCountry": "Switzerland",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/buemi/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171310"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sébastien_Buemi"
+      }
+    ]
   }
 }

@@ -124,5 +124,40 @@
         "rounds": 12
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1921-10-02",
+    "dateOfDeath": "1990-07-26",
+    "nationality": "Italian",
+    "birthplace": "Rome",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/scarlatti/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172029"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Giorgio_Scarlatti"
+      }
+    ]
   }
 }

@@ -52,5 +52,30 @@
         "rounds": 12
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1998-05-31",
+    "nationality": "American",
+    "birthplace": "Woodbury",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q15895831"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Santino_Ferrucci"
+      }
+    ]
   }
 }

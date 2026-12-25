@@ -123,5 +123,30 @@
         "rounds": 13
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2001-07-18",
+    "nationality": "Brazilian",
+    "birthplace": "Miami",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q28054103"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Enzo_Fittipaldi"
+      }
+    ]
   }
 }

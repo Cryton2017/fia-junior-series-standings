@@ -124,5 +124,40 @@
         "rounds": 13
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1923-06-16",
+    "dateOfDeath": "1962-04-12",
+    "nationality": "British",
+    "birthplace": "Edinburgh",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/flockhart/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172479"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ron_Flockhart_(racing_driver)"
+      }
+    ]
   }
 }

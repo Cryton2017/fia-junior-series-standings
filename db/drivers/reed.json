@@ -36,5 +36,39 @@
         "rounds": 1
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1932-04-30",
+    "dateOfDeath": "1965-01-01",
+    "nationality": "South African",
+    "birthplace": "Gweru",
+    "birthCountry": "Zimbabwe",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/reed/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q1638803"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ray_Reed_(racing_driver)"
+      }
+    ]
   }
 }

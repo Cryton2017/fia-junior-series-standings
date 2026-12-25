@@ -52,5 +52,30 @@
         "rounds": 14
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2003-08-20",
+    "nationality": "Polish",
+    "birthplace": "Warsaw",
+    "birthCountry": "Poland",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q114642549"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Piotr_Wiśnicki"
+      }
+    ]
   }
 }

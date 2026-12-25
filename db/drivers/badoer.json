@@ -100,5 +100,37 @@
         "rounds": 52
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1971-01-25",
+    "nationality": "Italian",
+    "birthplace": "Montebelluna",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/badoer/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172749"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Luca_Badoer"
+      }
+    ]
   }
 }

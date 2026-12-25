@@ -52,5 +52,39 @@
         "rounds": 2
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1938-05-28",
+    "dateOfDeath": "2020-06-11",
+    "nationality": "Canadian",
+    "birthplace": "Assen",
+    "birthCountry": "Netherlands",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/wietzes/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172285"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eppie_Wietzes"
+      }
+    ]
   }
 }

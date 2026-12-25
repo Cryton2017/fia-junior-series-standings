@@ -36,5 +36,29 @@
         "rounds": 1
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2003-02-11",
+    "nationality": "Venezuelan",
+    "birthplace": "Maturín",
+    "birthCountry": "Venezuela",
+    "sources": [
+      {
+        "facts": [
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q99336906"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alessandro_Famularo"
+      }
+    ]
   }
 }

@@ -132,5 +132,37 @@
         "rounds": 99
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1984-12-07",
+    "nationality": "Polish",
+    "birthplace": "Kraków",
+    "birthCountry": "Poland",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/kubica/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q160359"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Robert_Kubica"
+      }
+    ]
   }
 }

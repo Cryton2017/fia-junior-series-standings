@@ -152,5 +152,37 @@
         "rounds": 79
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1952-01-16",
+    "nationality": "Italian",
+    "birthplace": "Riviera d'Adda",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/ghinzani/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172994"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Piercarlo_Ghinzani"
+      }
+    ]
   }
 }

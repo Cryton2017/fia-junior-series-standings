@@ -116,5 +116,36 @@
         "rounds": 95
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1975-09-20",
+    "nationality": "Colombian",
+    "birthplace": "Bogotá",
+    "birthCountry": "Colombia",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/montoya/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172744"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Juan_Pablo_Montoya"
+      }
+    ]
   }
 }

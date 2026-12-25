@@ -136,5 +136,40 @@
         "rounds": 51
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1940-04-02",
+    "dateOfDeath": "1981-03-23",
+    "nationality": "British",
+    "birthplace": "Great Milton",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/hailwood/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173147"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mike_Hailwood"
+      }
+    ]
   }
 }

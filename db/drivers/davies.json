@@ -100,5 +100,39 @@
         "rounds": 5
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1929-08-08",
+    "dateOfDeath": "1966-06-11",
+    "nationality": "American",
+    "birthplace": "Glendale",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/davies/"
+      },
+      {
+        "facts": [
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172568"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jimmy_Davies_(racing_driver)"
+      }
+    ]
   }
 }

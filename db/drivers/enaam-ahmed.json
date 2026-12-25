@@ -36,5 +36,30 @@
         "rounds": 3
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2000-02-04",
+    "nationality": "British",
+    "birthplace": "London",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q22681187"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Enaam_Ahmed"
+      }
+    ]
   }
 }

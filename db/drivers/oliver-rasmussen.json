@@ -52,5 +52,29 @@
         "rounds": 9
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2000-11-06",
+    "nationality": "Danish",
+    "birthplace": "Mougins",
+    "birthCountry": "France",
+    "sources": [
+      {
+        "facts": [
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q96477595"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Oliver_Rasmussen"
+      }
+    ]
   }
 }

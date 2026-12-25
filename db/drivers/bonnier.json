@@ -300,5 +300,40 @@
         "rounds": 106
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1930-01-31",
+    "dateOfDeath": "1972-06-11",
+    "nationality": "Swedish",
+    "birthplace": "Stockholm",
+    "birthCountry": "Sweden",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/bonnier/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172239"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jo_Bonnier"
+      }
+    ]
   }
 }

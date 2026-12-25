@@ -52,5 +52,37 @@
         "rounds": 13
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1961-04-12",
+    "nationality": "Italian",
+    "birthplace": "Milan",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/corrado_fabi/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171616"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Corrado_Fabi"
+      }
+    ]
   }
 }

@@ -68,5 +68,39 @@
         "rounds": 3
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1921-02-22",
+    "dateOfDeath": "1959-02-11",
+    "nationality": "American",
+    "birthplace": "Daytona Beach",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/teague/"
+      },
+      {
+        "facts": [
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173569"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Marshall_Teague_(racing_driver)"
+      }
+    ]
   }
 }

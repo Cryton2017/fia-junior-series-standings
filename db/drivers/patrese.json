@@ -296,5 +296,37 @@
         "rounds": 257
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1954-04-17",
+    "nationality": "Italian",
+    "birthplace": "Padua",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/patrese/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172759"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Riccardo_Patrese"
+      }
+    ]
   }
 }

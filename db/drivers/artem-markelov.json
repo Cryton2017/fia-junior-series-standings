@@ -88,5 +88,30 @@
         "rounds": 38
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1994-09-10",
+    "nationality": "Russian",
+    "birthplace": "Moscow",
+    "birthCountry": "Russia",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q14924659"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Artem_Markelov"
+      }
+    ]
   }
 }

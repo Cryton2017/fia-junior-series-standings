@@ -36,5 +36,30 @@
         "rounds": 4
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2002-03-19",
+    "nationality": "British",
+    "birthplace": "Birmingham",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q108913723"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Josh_Mason"
+      }
+    ]
   }
 }

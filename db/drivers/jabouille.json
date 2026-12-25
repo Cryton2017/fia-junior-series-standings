@@ -116,5 +116,40 @@
         "rounds": 50
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1942-10-01",
+    "dateOfDeath": "2023-02-02",
+    "nationality": "French",
+    "birthplace": "5th arrondissement of Paris",
+    "birthCountry": "France",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/jabouille/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171462"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jean-Pierre_Jabouille"
+      }
+    ]
   }
 }

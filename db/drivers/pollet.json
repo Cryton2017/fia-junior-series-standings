@@ -52,5 +52,39 @@
         "rounds": 5
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1922-07-02",
+    "dateOfDeath": "1997-08-16",
+    "nationality": "French",
+    "birthplace": "Roubaix",
+    "birthCountry": "France",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/pollet/"
+      },
+      {
+        "facts": [
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172355"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jacques_Pollet"
+      }
+    ]
   }
 }

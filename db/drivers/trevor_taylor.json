@@ -104,5 +104,40 @@
         "rounds": 27
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1936-12-26",
+    "dateOfDeath": "2010-09-27",
+    "nationality": "British",
+    "birthplace": "Sheffield",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/trevor_taylor/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173442"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Trevor_Taylor_(racing_driver)"
+      }
+    ]
   }
 }

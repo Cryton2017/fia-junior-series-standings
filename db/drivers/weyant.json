@@ -84,5 +84,39 @@
         "rounds": 4
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1923-04-03",
+    "dateOfDeath": "2017-01-24",
+    "nationality": "American",
+    "birthplace": "St. Marys",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/weyant/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172629"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chuck_Weyant"
+      }
+    ]
   }
 }

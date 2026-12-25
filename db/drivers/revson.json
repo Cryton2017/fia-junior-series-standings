@@ -104,5 +104,40 @@
         "rounds": 30
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1939-02-27",
+    "dateOfDeath": "1974-03-22",
+    "nationality": "American",
+    "birthplace": "New York City",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/revson/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171535"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peter_Revson"
+      }
+    ]
   }
 }

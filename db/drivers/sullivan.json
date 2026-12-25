@@ -36,5 +36,37 @@
         "rounds": 15
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1950-03-09",
+    "nationality": "American",
+    "birthplace": "Louisville",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/sullivan/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173105"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Danny_Sullivan"
+      }
+    ]
   }
 }

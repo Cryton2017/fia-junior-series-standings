@@ -100,5 +100,37 @@
         "rounds": 96
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1985-03-09",
+    "nationality": "Venezuelan",
+    "birthplace": "Maracay",
+    "birthCountry": "Venezuela",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/maldonado/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q82845"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pastor_Maldonado"
+      }
+    ]
   }
 }

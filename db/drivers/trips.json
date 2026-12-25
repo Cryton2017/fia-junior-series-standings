@@ -124,5 +124,40 @@
         "rounds": 28
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1928-05-04",
+    "dateOfDeath": "1961-09-10",
+    "nationality": "German",
+    "birthplace": "Cologne",
+    "birthCountry": "Germany",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/trips/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q57451"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wolfgang_von_Trips"
+      }
+    ]
   }
 }

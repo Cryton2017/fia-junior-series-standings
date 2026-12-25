@@ -91,5 +91,30 @@
         "rounds": 16
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2002-06-11",
+    "nationality": "British",
+    "birthplace": "Winchester",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q85314596"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olli_Caldwell"
+      }
+    ]
   }
 }

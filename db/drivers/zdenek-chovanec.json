@@ -52,5 +52,33 @@
         "rounds": 5
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2004-10-09",
+    "dateOfDeath": "2026-07-18",
+    "nationality": "Czech",
+    "birthplace": "Puerto La Cruz",
+    "birthCountry": "Venezuela",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q108285007"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "nationality"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Zdeněk_Chovanec"
+      }
+    ]
   }
 }

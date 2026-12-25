@@ -52,5 +52,39 @@
         "rounds": 2
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1911-12-30",
+    "dateOfDeath": "1951-07-29",
+    "nationality": "American",
+    "birthplace": "Springfield",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/walt_brown/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172561"
+      },
+      {
+        "facts": [
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Walt_Brown_(racing_driver)"
+      }
+    ]
   }
 }

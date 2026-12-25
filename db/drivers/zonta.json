@@ -100,5 +100,37 @@
         "rounds": 37
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1976-03-23",
+    "nationality": "Brazilian",
+    "birthplace": "Curitiba",
+    "birthCountry": "Brazil",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/zonta/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172004"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ricardo_Zonta"
+      }
+    ]
   }
 }

@@ -68,5 +68,37 @@
         "rounds": 46
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1990-03-23",
+    "nationality": "Spanish",
+    "birthplace": "Barcelona",
+    "birthCountry": "Spain",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/alguersuari/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171355"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jaime_Alguersuari"
+      }
+    ]
   }
 }

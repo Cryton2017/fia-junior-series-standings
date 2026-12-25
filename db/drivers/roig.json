@@ -52,5 +52,36 @@
         "rounds": 6
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1932-10-29",
+    "nationality": "Spanish",
+    "birthplace": "Barcelona",
+    "birthCountry": "Spain",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/roig/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172246"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alex_Soler-Roig"
+      }
+    ]
   }
 }

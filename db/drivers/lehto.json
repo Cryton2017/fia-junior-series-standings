@@ -120,5 +120,37 @@
         "rounds": 62
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1966-01-31",
+    "nationality": "Finnish",
+    "birthplace": "Espoo",
+    "birthCountry": "Finland",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/lehto/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172979"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/JJ_Lehto"
+      }
+    ]
   }
 }

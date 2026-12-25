@@ -100,5 +100,40 @@
         "rounds": 42
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1966-10-23",
+    "dateOfDeath": "2026-05-01",
+    "nationality": "Italian",
+    "birthplace": "Bologna",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/zanardi/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173188"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alex_Zanardi"
+      }
+    ]
   }
 }

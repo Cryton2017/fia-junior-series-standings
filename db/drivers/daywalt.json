@@ -100,5 +100,40 @@
         "rounds": 5
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1924-08-28",
+    "dateOfDeath": "1966-04-04",
+    "nationality": "American",
+    "birthplace": "Wabash",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/daywalt/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172651"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jimmy_Daywalt"
+      }
+    ]
   }
 }

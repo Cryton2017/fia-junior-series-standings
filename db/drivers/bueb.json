@@ -76,5 +76,40 @@
         "rounds": 5
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1923-06-06",
+    "dateOfDeath": "1959-08-01",
+    "nationality": "British",
+    "birthplace": "East Ham",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/bueb/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172127"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ivor_Bueb"
+      }
+    ]
   }
 }

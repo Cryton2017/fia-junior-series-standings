@@ -232,5 +232,37 @@
         "rounds": 138
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1946-07-10",
+    "nationality": "French",
+    "birthplace": "Charenton-le-Pont",
+    "birthCountry": "France",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/jarier/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171683"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jean-Pierre_Jarier"
+      }
+    ]
   }
 }

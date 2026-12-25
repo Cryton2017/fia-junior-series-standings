@@ -104,5 +104,40 @@
         "rounds": 30
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1940-02-21",
+    "dateOfDeath": "2011-12-05",
+    "nationality": "British",
+    "birthplace": "Ewell",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/gethin/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171511"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peter_Gethin"
+      }
+    ]
   }
 }

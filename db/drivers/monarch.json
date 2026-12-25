@@ -36,5 +36,19 @@
         "rounds": 1
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1945-09-03",
+    "nationality": "American",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/monarch/"
+      }
+    ]
   }
 }

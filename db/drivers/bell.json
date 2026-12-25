@@ -120,5 +120,37 @@
         "rounds": 8
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1941-10-31",
+    "nationality": "British",
+    "birthplace": "Pinner",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/bell/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q165814"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Derek_Bell_(racing_driver)"
+      }
+    ]
   }
 }

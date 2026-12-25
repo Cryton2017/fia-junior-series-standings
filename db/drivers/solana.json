@@ -120,5 +120,40 @@
         "rounds": 8
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1935-12-26",
+    "dateOfDeath": "1969-07-27",
+    "nationality": "Mexican",
+    "birthplace": "Mexico City",
+    "birthCountry": "Mexico",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/solana/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172143"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moisés_Solana"
+      }
+    ]
   }
 }

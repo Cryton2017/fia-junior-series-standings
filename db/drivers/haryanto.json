@@ -36,5 +36,37 @@
         "rounds": 12
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1993-01-22",
+    "nationality": "Indonesian",
+    "birthplace": "Surakarta",
+    "birthCountry": "Indonesia",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/haryanto/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q981543"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rio_Haryanto"
+      }
+    ]
   }
 }

@@ -99,5 +99,30 @@
         "rounds": 16
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2000-04-27",
+    "nationality": "German",
+    "birthplace": "Iserlohn",
+    "birthCountry": "Germany",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q20752093"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/David_Beckmann"
+      }
+    ]
   }
 }

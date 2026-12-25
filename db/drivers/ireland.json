@@ -156,5 +156,40 @@
         "rounds": 55
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1930-06-12",
+    "dateOfDeath": "1993-10-22",
+    "nationality": "British",
+    "birthplace": "Mytholmroyd",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/ireland/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173336"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Innes_Ireland"
+      }
+    ]
   }
 }

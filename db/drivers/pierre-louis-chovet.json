@@ -56,5 +56,30 @@
         "rounds": 4
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2002-04-11",
+    "nationality": "French",
+    "birthplace": "Avignon",
+    "birthCountry": "France",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q96483289"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pierre-Louis_Chovet"
+      }
+    ]
   }
 }

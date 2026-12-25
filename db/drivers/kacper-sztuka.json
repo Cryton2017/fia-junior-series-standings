@@ -36,5 +36,30 @@
         "rounds": 10
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2006-01-28",
+    "nationality": "Polish",
+    "birthplace": "Cieszyn",
+    "birthCountry": "Poland",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q112119269"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kacper_Sztuka"
+      }
+    ]
   }
 }

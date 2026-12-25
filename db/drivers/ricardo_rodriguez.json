@@ -52,5 +52,40 @@
         "rounds": 6
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1942-02-14",
+    "dateOfDeath": "1962-11-01",
+    "nationality": "Mexican",
+    "birthplace": "Mexico City",
+    "birthCountry": "Mexico",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/ricardo_rodriguez/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171766"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ricardo_Rodríguez_(racing_driver)"
+      }
+    ]
   }
 }

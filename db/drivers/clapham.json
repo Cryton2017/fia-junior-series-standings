@@ -36,5 +36,39 @@
         "rounds": 1
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1931-05-17",
+    "dateOfDeath": "2005-10-22",
+    "nationality": "South African",
+    "birthplace": "Rawmarsh",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/clapham/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q2189587"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/David_Clapham"
+      }
+    ]
   }
 }

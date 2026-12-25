@@ -200,5 +200,32 @@
         "rounds": 97
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1936-07-07",
+    "dateOfDeath": "1971-10-24",
+    "nationality": "Swiss",
+    "birthplace": "Fribourg",
+    "birthCountry": "Switzerland",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/siffert/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171531"
+      }
+    ]
   }
 }

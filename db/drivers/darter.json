@@ -148,5 +148,40 @@
         "rounds": 8
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1913-05-05",
+    "dateOfDeath": "1993-03-07",
+    "nationality": "American",
+    "birthplace": "Fresno",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/darter/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172312"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Duane_Carter"
+      }
+    ]
   }
 }

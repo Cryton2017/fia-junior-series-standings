@@ -52,5 +52,37 @@
         "rounds": 3
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1963-10-01",
+    "nationality": "Swiss",
+    "birthplace": "Geneva",
+    "birthCountry": "Switzerland",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/deletraz/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q123904"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jean-Denis_Delétraz"
+      }
+    ]
   }
 }

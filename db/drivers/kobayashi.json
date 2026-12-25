@@ -100,5 +100,37 @@
         "rounds": 76
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1986-09-13",
+    "nationality": "Japanese",
+    "birthplace": "Amagasaki",
+    "birthCountry": "Japan",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/kobayashi/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q82798"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kamui_Kobayashi"
+      }
+    ]
   }
 }

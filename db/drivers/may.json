@@ -36,5 +36,37 @@
         "rounds": 3
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1934-08-18",
+    "nationality": "Swiss",
+    "birthplace": "Stuttgart",
+    "birthCountry": "Germany",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/may/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173561"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Michael_May_(racing_driver)"
+      }
+    ]
   }
 }

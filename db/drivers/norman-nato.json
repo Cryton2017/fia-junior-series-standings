@@ -36,5 +36,30 @@
         "rounds": 11
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1992-07-08",
+    "nationality": "French",
+    "birthplace": "Cannes",
+    "birthCountry": "France",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q495561"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Norman_Nato"
+      }
+    ]
   }
 }

@@ -52,5 +52,37 @@
         "rounds": 15
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1976-07-20",
+    "nationality": "Malaysian",
+    "birthplace": "Kuala Lumpur",
+    "birthCountry": "Malaysia",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/yoong/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172006"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alex_Yoong"
+      }
+    ]
   }
 }

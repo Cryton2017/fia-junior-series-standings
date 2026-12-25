@@ -240,5 +240,40 @@
         "rounds": 103
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1937-08-30",
+    "dateOfDeath": "1970-06-02",
+    "nationality": "New Zealander",
+    "birthplace": "Auckland",
+    "birthCountry": "New Zealand",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/mclaren/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173081"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bruce_McLaren"
+      }
+    ]
   }
 }

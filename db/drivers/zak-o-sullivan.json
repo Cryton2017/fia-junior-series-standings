@@ -75,5 +75,30 @@
         "rounds": 18
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2005-02-06",
+    "nationality": "British",
+    "birthplace": "Cheltenham",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q107021746"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Zak_O'Sullivan"
+      }
+    ]
   }
 }

@@ -84,5 +84,40 @@
         "rounds": 6
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1928-01-01",
+    "dateOfDeath": "1993-05-07",
+    "nationality": "American",
+    "birthplace": "Tulsa",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/sharp/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171960"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hap_Sharp"
+      }
+    ]
   }
 }

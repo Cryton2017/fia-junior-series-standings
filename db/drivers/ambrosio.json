@@ -52,5 +52,37 @@
         "rounds": 20
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1985-12-27",
+    "nationality": "Belgian",
+    "birthplace": "Etterbeek",
+    "birthCountry": "Belgium",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/ambrosio/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171996"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jérôme_d'Ambrosio"
+      }
+    ]
   }
 }

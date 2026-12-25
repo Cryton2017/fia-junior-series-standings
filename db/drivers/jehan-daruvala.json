@@ -107,5 +107,30 @@
         "rounds": 8
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1998-10-01",
+    "nationality": "Indian",
+    "birthplace": "Mumbai",
+    "birthCountry": "India",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q27899139"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jehan_Daruvala"
+      }
+    ]
   }
 }

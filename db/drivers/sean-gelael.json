@@ -84,5 +84,30 @@
         "rounds": 41
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1996-11-01",
+    "nationality": "Indonesian",
+    "birthplace": "Jakarta",
+    "birthCountry": "Indonesia",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q7441028"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sean_Gelael"
+      }
+    ]
   }
 }

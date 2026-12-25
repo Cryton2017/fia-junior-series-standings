@@ -100,5 +100,30 @@
         "rounds": 47
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1995-02-24",
+    "nationality": "Italian",
+    "birthplace": "Arzignano",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q15710861"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Luca_Ghiotto"
+      }
+    ]
   }
 }

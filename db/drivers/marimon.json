@@ -68,5 +68,39 @@
         "rounds": 12
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1923-12-19",
+    "dateOfDeath": "1954-07-31",
+    "nationality": "Argentine",
+    "birthplace": "Zárate",
+    "birthCountry": "Argentina",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/marimon/"
+      },
+      {
+        "facts": [
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171624"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Onofre_Marimón"
+      }
+    ]
   }
 }

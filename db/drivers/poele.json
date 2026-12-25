@@ -56,5 +56,37 @@
         "rounds": 6
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1961-09-30",
+    "nationality": "Belgian",
+    "birthplace": "Verviers",
+    "birthCountry": "Belgium",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/poele/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171737"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eric_van_de_Poele"
+      }
+    ]
   }
 }

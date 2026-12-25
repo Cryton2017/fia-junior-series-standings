@@ -107,5 +107,23 @@
         "rounds": 16
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2003-03-17",
+    "nationality": "Norwegian",
+    "birthplace": "Oslo",
+    "birthCountry": "Norway",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q72714072"
+      }
+    ]
   }
 }

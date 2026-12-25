@@ -36,5 +36,37 @@
         "rounds": 2
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1953-05-24",
+    "nationality": "Italian",
+    "birthplace": "Argenta",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/leoni/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171967"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lamberto_Leoni"
+      }
+    ]
   }
 }

@@ -75,5 +75,30 @@
         "rounds": 17
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1994-12-10",
+    "nationality": "Italian",
+    "birthplace": "Genzano di Roma",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q61868467"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alessio_Deledda"
+      }
+    ]
   }
 }

@@ -123,5 +123,30 @@
         "rounds": 18
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1994-05-30",
+    "nationality": "British",
+    "birthplace": "Birmingham",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q17541830"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jake_Hughes"
+      }
+    ]
   }
 }

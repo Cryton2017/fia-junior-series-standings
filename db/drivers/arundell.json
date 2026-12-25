@@ -88,5 +88,40 @@
         "rounds": 15
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1933-11-08",
+    "dateOfDeath": "2009-06-16",
+    "nationality": "British",
+    "birthplace": "Ilford",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/arundell/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173456"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peter_Arundell"
+      }
+    ]
   }
 }

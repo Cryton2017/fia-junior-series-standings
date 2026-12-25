@@ -36,5 +36,33 @@
         "rounds": 8
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1996-09-22",
+    "dateOfDeath": "2019-08-31",
+    "nationality": "French",
+    "birthplace": "7th arrondissement of Lyon",
+    "birthCountry": "France",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q16529407"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Anthoine_Hubert"
+      }
+    ]
   }
 }

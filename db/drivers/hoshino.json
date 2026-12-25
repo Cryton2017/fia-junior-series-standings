@@ -52,5 +52,37 @@
         "rounds": 2
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1947-07-01",
+    "nationality": "Japanese",
+    "birthplace": "Shizuoka",
+    "birthCountry": "Japan",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/hoshino/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171739"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kazuyoshi_Hoshino"
+      }
+    ]
   }
 }

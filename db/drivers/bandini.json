@@ -136,5 +136,40 @@
         "rounds": 44
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1935-12-21",
+    "dateOfDeath": "1967-05-10",
+    "nationality": "Italian",
+    "birthplace": "Al Marj",
+    "birthCountry": "Libya",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/bandini/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173006"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lorenzo_Bandini"
+      }
+    ]
   }
 }

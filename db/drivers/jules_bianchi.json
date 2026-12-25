@@ -52,5 +52,40 @@
         "rounds": 34
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1989-08-03",
+    "dateOfDeath": "2015-07-17",
+    "nationality": "French",
+    "birthplace": "Nice",
+    "birthCountry": "France",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/jules_bianchi/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q281294"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jules_Bianchi"
+      }
+    ]
   }
 }

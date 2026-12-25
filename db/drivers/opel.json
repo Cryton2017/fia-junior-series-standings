@@ -52,5 +52,37 @@
         "rounds": 11
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1947-10-14",
+    "nationality": "Liechtensteiner",
+    "birthplace": "New York City",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/opel/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171562"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rikky_von_Opel"
+      }
+    ]
   }
 }

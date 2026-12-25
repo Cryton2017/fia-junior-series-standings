@@ -36,5 +36,30 @@
         "rounds": 2
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1998-04-17",
+    "nationality": "Russian",
+    "birthplace": "Moscow",
+    "birthCountry": "Russia",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q19757575"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Matevos_Isaakyan"
+      }
+    ]
   }
 }

@@ -56,5 +56,40 @@
         "rounds": 13
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1930-07-12",
+    "dateOfDeath": "2015-08-23",
+    "nationality": "French",
+    "birthplace": "Vichy",
+    "birthCountry": "France",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/ligier/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172174"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Guy_Ligier"
+      }
+    ]
   }
 }

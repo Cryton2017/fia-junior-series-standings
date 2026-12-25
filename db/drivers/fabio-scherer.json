@@ -36,5 +36,30 @@
         "rounds": 8
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1999-06-13",
+    "nationality": "Swiss",
+    "birthplace": "Engelberg",
+    "birthCountry": "Switzerland",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q47092130"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fabio_Scherer"
+      }
+    ]
   }
 }

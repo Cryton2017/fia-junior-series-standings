@@ -68,5 +68,37 @@
         "rounds": 46
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1977-01-14",
+    "nationality": "Indian",
+    "birthplace": "Coimbatore",
+    "birthCountry": "India",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/karthikeyan/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q82936"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Narain_Karthikeyan"
+      }
+    ]
   }
 }

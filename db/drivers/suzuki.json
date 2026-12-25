@@ -136,5 +136,37 @@
         "rounds": 66
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1960-09-08",
+    "nationality": "Japanese",
+    "birthplace": "Tokyo",
+    "birthCountry": "Japan",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/suzuki/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173197"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aguri_Suzuki"
+      }
+    ]
   }
 }

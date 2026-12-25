@@ -36,5 +36,30 @@
         "rounds": 1
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1994-12-17",
+    "nationality": "Italian",
+    "birthplace": "Zurich",
+    "birthCountry": "Switzerland",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q128423"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Raffaele_Marciello"
+      }
+    ]
   }
 }

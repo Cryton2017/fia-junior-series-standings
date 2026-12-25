@@ -172,5 +172,40 @@
         "rounds": 26
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1922-10-05",
+    "dateOfDeath": "2013-06-15",
+    "nationality": "Argentine",
+    "birthplace": "Arrecifes",
+    "birthCountry": "Argentina",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/gonzalez/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171447"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/José_Froilán_González"
+      }
+    ]
   }
 }

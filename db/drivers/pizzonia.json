@@ -68,5 +68,37 @@
         "rounds": 20
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "1980-09-11",
+    "nationality": "Brazilian",
+    "birthplace": "Manaus",
+    "birthCountry": "Brazil",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/pizzonia/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172734"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Antônio_Pizzonia"
+      }
+    ]
   }
 }

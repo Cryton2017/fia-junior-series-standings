@@ -36,5 +36,30 @@
         "rounds": 7
       }
     }
+  },
+  "about": {
+    "dateOfBirth": "2000-09-13",
+    "nationality": "Italian",
+    "birthplace": "Legnano",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q104587850"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lorenzo_Colombo_(racing_driver)"
+      }
+    ]
   }
 }
