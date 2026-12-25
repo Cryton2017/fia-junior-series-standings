@@ -1,0 +1,422 @@
+{
+  "results": [
+    {
+      "position": "1",
+      "Driver": {
+        "driverId": "paul-aron",
+        "givenName": "Paul",
+        "familyName": "Aron"
+      },
+      "Constructor": {
+        "constructorId": "hitech",
+        "name": "Hitech Pulse-Eight"
+      },
+      "Time": {
+        "time": "1:28.852",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "15"
+    },
+    {
+      "position": "2",
+      "Driver": {
+        "driverId": "bortoleto",
+        "givenName": "Gabriel",
+        "familyName": "Bortoleto"
+      },
+      "Constructor": {
+        "constructorId": "invicta",
+        "name": "Invicta Racing"
+      },
+      "Time": {
+        "time": "+0.071",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "15"
+    },
+    {
+      "position": "3",
+      "Driver": {
+        "driverId": "zane-maloney",
+        "givenName": "Zane",
+        "familyName": "Maloney"
+      },
+      "Constructor": {
+        "constructorId": "rodin",
+        "name": "Rodin Motorsport"
+      },
+      "Time": {
+        "time": "+0.077",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "17"
+    },
+    {
+      "position": "4",
+      "Driver": {
+        "driverId": "hadjar",
+        "givenName": "Isack",
+        "familyName": "Hadjar"
+      },
+      "Constructor": {
+        "constructorId": "campos",
+        "name": "Campos Racing"
+      },
+      "Time": {
+        "time": "+0.232",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "17"
+    },
+    {
+      "position": "5",
+      "Driver": {
+        "driverId": "antonelli",
+        "givenName": "Andrea Kimi",
+        "familyName": "Antonelli"
+      },
+      "Constructor": {
+        "constructorId": "prema",
+        "name": "PREMA Racing"
+      },
+      "Time": {
+        "time": "+0.299",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "15"
+    },
+    {
+      "position": "6",
+      "Driver": {
+        "driverId": "dennis-hauger",
+        "givenName": "Dennis",
+        "familyName": "Hauger"
+      },
+      "Constructor": {
+        "constructorId": "mp_motorsport",
+        "name": "MP Motorsport"
+      },
+      "Time": {
+        "time": "+0.355",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "14"
+    },
+    {
+      "position": "7",
+      "Driver": {
+        "driverId": "bearman",
+        "givenName": "Oliver",
+        "familyName": "Bearman"
+      },
+      "Constructor": {
+        "constructorId": "prema",
+        "name": "PREMA Racing"
+      },
+      "Time": {
+        "time": "+0.588",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "15"
+    },
+    {
+      "position": "8",
+      "Driver": {
+        "driverId": "kush-maini",
+        "givenName": "Kush",
+        "familyName": "Maini"
+      },
+      "Constructor": {
+        "constructorId": "invicta",
+        "name": "Invicta Racing"
+      },
+      "Time": {
+        "time": "+0.635",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "15"
+    },
+    {
+      "position": "9",
+      "Driver": {
+        "driverId": "colapinto",
+        "givenName": "Franco",
+        "familyName": "Colapinto"
+      },
+      "Constructor": {
+        "constructorId": "mp_motorsport",
+        "name": "MP Motorsport"
+      },
+      "Time": {
+        "time": "+0.657",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "16"
+    },
+    {
+      "position": "10",
+      "Driver": {
+        "driverId": "taylor-barnard",
+        "givenName": "Taylor",
+        "familyName": "Barnard"
+      },
+      "Constructor": {
+        "constructorId": "aix",
+        "name": "AIX Racing"
+      },
+      "Time": {
+        "time": "+0.697",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "16"
+    },
+    {
+      "position": "11",
+      "Driver": {
+        "driverId": "roman-stanek",
+        "givenName": "Roman",
+        "familyName": "Staněk"
+      },
+      "Constructor": {
+        "constructorId": "trident",
+        "name": "Trident"
+      },
+      "Time": {
+        "time": "+0.710",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "17"
+    },
+    {
+      "position": "12",
+      "Driver": {
+        "driverId": "jak-crawford",
+        "givenName": "Jak",
+        "familyName": "Crawford"
+      },
+      "Constructor": {
+        "constructorId": "dams",
+        "name": "DAMS Lucas Oil"
+      },
+      "Time": {
+        "time": "+0.742",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "16"
+    },
+    {
+      "position": "13",
+      "Driver": {
+        "driverId": "victor-martins",
+        "givenName": "Victor",
+        "familyName": "Martins"
+      },
+      "Constructor": {
+        "constructorId": "art_grand_prix",
+        "name": "ART Grand Prix"
+      },
+      "Time": {
+        "time": "+0.768",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "16"
+    },
+    {
+      "position": "14",
+      "Driver": {
+        "driverId": "pepe-marti",
+        "givenName": "Pepe",
+        "familyName": "Martí"
+      },
+      "Constructor": {
+        "constructorId": "campos",
+        "name": "Campos Racing"
+      },
+      "Time": {
+        "time": "+0.794",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "17"
+    },
+    {
+      "position": "15",
+      "Driver": {
+        "driverId": "joshua-durksen",
+        "givenName": "Joshua",
+        "familyName": "Dürksen"
+      },
+      "Constructor": {
+        "constructorId": "aix",
+        "name": "AIX Racing"
+      },
+      "Time": {
+        "time": "+0.859",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "17"
+    },
+    {
+      "position": "16",
+      "Driver": {
+        "driverId": "zak-o-sullivan",
+        "givenName": "Zak",
+        "familyName": "O'Sullivan"
+      },
+      "Constructor": {
+        "constructorId": "art_grand_prix",
+        "name": "ART Grand Prix"
+      },
+      "Time": {
+        "time": "+0.867",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "17"
+    },
+    {
+      "position": "17",
+      "Driver": {
+        "driverId": "amaury-cordeel",
+        "givenName": "Amaury",
+        "familyName": "Cordeel"
+      },
+      "Constructor": {
+        "constructorId": "hitech",
+        "name": "Hitech Pulse-Eight"
+      },
+      "Time": {
+        "time": "+0.913",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "14"
+    },
+    {
+      "position": "18",
+      "Driver": {
+        "driverId": "juan-manuel-correa",
+        "givenName": "Juan Manuel",
+        "familyName": "Correa"
+      },
+      "Constructor": {
+        "constructorId": "dams",
+        "name": "DAMS Lucas Oil"
+      },
+      "Time": {
+        "time": "+0.981",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "15"
+    },
+    {
+      "position": "19",
+      "Driver": {
+        "driverId": "richard-verschoor",
+        "givenName": "Richard",
+        "familyName": "Verschoor"
+      },
+      "Constructor": {
+        "constructorId": "trident",
+        "name": "Trident"
+      },
+      "Time": {
+        "time": "+1.095",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "15"
+    },
+    {
+      "position": "20",
+      "Driver": {
+        "driverId": "enzo-fittipaldi",
+        "givenName": "Enzo",
+        "familyName": "Fittipaldi"
+      },
+      "Constructor": {
+        "constructorId": "van_amersfoort",
+        "name": "Van Amersfoort Racing"
+      },
+      "Time": {
+        "time": "+1.168",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "16"
+    },
+    {
+      "position": "21",
+      "Driver": {
+        "driverId": "ritomo-miyata",
+        "givenName": "Ritomo",
+        "familyName": "Miyata"
+      },
+      "Constructor": {
+        "constructorId": "rodin",
+        "name": "Rodin Motorsport"
+      },
+      "Time": {
+        "time": "+1.237",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "15"
+    },
+    {
+      "position": "22",
+      "Driver": {
+        "driverId": "rafael-villagomez",
+        "givenName": "Rafael",
+        "familyName": "Villagómez"
+      },
+      "Constructor": {
+        "constructorId": "van_amersfoort",
+        "name": "Van Amersfoort Racing"
+      },
+      "Time": {
+        "time": "+1.380",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "16"
+    }
+  ]
+}

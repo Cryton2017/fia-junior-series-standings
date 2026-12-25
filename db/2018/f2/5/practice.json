@@ -1,0 +1,384 @@
+{
+  "results": [
+    {
+      "position": "1",
+      "Driver": {
+        "driverId": "norris",
+        "givenName": "Lando",
+        "familyName": "Norris"
+      },
+      "Constructor": {
+        "constructorId": "rodin",
+        "name": "Carlin"
+      },
+      "Time": {
+        "time": "1:45.562",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "20"
+    },
+    {
+      "position": "2",
+      "Driver": {
+        "driverId": "russell",
+        "givenName": "George",
+        "familyName": "Russell"
+      },
+      "Constructor": {
+        "constructorId": "art_grand_prix",
+        "name": "ART Grand Prix"
+      },
+      "Time": {
+        "time": "+0.083",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "19"
+    },
+    {
+      "position": "3",
+      "Driver": {
+        "driverId": "maximilian-gunther",
+        "givenName": "Maximilian",
+        "familyName": "Günther"
+      },
+      "Constructor": {
+        "constructorId": "arden",
+        "name": "BWT Arden"
+      },
+      "Time": {
+        "time": "+0.138",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "21"
+    },
+    {
+      "position": "4",
+      "Driver": {
+        "driverId": "de_vries",
+        "givenName": "Nyck",
+        "familyName": "de Vries"
+      },
+      "Constructor": {
+        "constructorId": "prema",
+        "name": "PERTAMINA PREMA Theodore Racing"
+      },
+      "Time": {
+        "time": "+0.226",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "17"
+    },
+    {
+      "position": "5",
+      "Driver": {
+        "driverId": "louis-deletraz",
+        "givenName": "Louis",
+        "familyName": "Delétraz"
+      },
+      "Constructor": {
+        "constructorId": "aix",
+        "name": "Charouz Racing System"
+      },
+      "Time": {
+        "time": "+0.543",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "18"
+    },
+    {
+      "position": "6",
+      "Driver": {
+        "driverId": "albon",
+        "givenName": "Alexander",
+        "familyName": "Albon"
+      },
+      "Constructor": {
+        "constructorId": "dams",
+        "name": "DAMS"
+      },
+      "Time": {
+        "time": "+0.559",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "13"
+    },
+    {
+      "position": "7",
+      "Driver": {
+        "driverId": "luca-ghiotto",
+        "givenName": "Luca",
+        "familyName": "Ghiotto"
+      },
+      "Constructor": {
+        "constructorId": "campos",
+        "name": "Campos Vexatec Racing"
+      },
+      "Time": {
+        "time": "+0.784",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "18"
+    },
+    {
+      "position": "8",
+      "Driver": {
+        "driverId": "aitken",
+        "givenName": "Jack",
+        "familyName": "Aitken"
+      },
+      "Constructor": {
+        "constructorId": "art_grand_prix",
+        "name": "ART Grand Prix"
+      },
+      "Time": {
+        "time": "+0.808",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "19"
+    },
+    {
+      "position": "9",
+      "Driver": {
+        "driverId": "roy-nissany",
+        "givenName": "Roy",
+        "familyName": "Nissany"
+      },
+      "Constructor": {
+        "constructorId": "campos",
+        "name": "Campos Vexatec Racing"
+      },
+      "Time": {
+        "time": "+0.861",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "20"
+    },
+    {
+      "position": "10",
+      "Driver": {
+        "driverId": "artem-markelov",
+        "givenName": "Artem",
+        "familyName": "Markelov"
+      },
+      "Constructor": {
+        "constructorId": "invicta",
+        "name": "Russian Time"
+      },
+      "Time": {
+        "time": "+0.921",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "10"
+    },
+    {
+      "position": "11",
+      "Driver": {
+        "driverId": "antonio-fuoco",
+        "givenName": "Antonio",
+        "familyName": "Fuoco"
+      },
+      "Constructor": {
+        "constructorId": "aix",
+        "name": "Charouz Racing System"
+      },
+      "Time": {
+        "time": "+0.930",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "17"
+    },
+    {
+      "position": "12",
+      "Driver": {
+        "driverId": "sergio-sette-camara",
+        "givenName": "Sérgio",
+        "familyName": "Sette Câmara"
+      },
+      "Constructor": {
+        "constructorId": "rodin",
+        "name": "Carlin"
+      },
+      "Time": {
+        "time": "+0.990",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "19"
+    },
+    {
+      "position": "13",
+      "Driver": {
+        "driverId": "merhi",
+        "givenName": "Roberto",
+        "familyName": "Merhi"
+      },
+      "Constructor": {
+        "constructorId": "mp_motorsport",
+        "name": "MP Motorsport"
+      },
+      "Time": {
+        "time": "+1.097",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "18"
+    },
+    {
+      "position": "14",
+      "Driver": {
+        "driverId": "santino-ferrucci",
+        "givenName": "Santino",
+        "familyName": "Ferrucci"
+      },
+      "Constructor": {
+        "constructorId": "trident",
+        "name": "Trident"
+      },
+      "Time": {
+        "time": "+1.105",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "16"
+    },
+    {
+      "position": "15",
+      "Driver": {
+        "driverId": "sean-gelael",
+        "givenName": "Sean",
+        "familyName": "Gelael"
+      },
+      "Constructor": {
+        "constructorId": "prema",
+        "name": "PERTAMINA PREMA Theodore Racing"
+      },
+      "Time": {
+        "time": "+1.306",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "17"
+    },
+    {
+      "position": "16",
+      "Driver": {
+        "driverId": "latifi",
+        "givenName": "Nicholas",
+        "familyName": "Latifi"
+      },
+      "Constructor": {
+        "constructorId": "dams",
+        "name": "DAMS"
+      },
+      "Time": {
+        "time": "+1.347",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "18"
+    },
+    {
+      "position": "17",
+      "Driver": {
+        "driverId": "ralph-boschung",
+        "givenName": "Ralph",
+        "familyName": "Boschung"
+      },
+      "Constructor": {
+        "constructorId": "mp_motorsport",
+        "name": "MP Motorsport"
+      },
+      "Time": {
+        "time": "+1.464",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "16"
+    },
+    {
+      "position": "18",
+      "Driver": {
+        "driverId": "arjun-maini",
+        "givenName": "Arjun",
+        "familyName": "Maini"
+      },
+      "Constructor": {
+        "constructorId": "trident",
+        "name": "Trident"
+      },
+      "Time": {
+        "time": "+1.580",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "19"
+    },
+    {
+      "position": "19",
+      "Driver": {
+        "driverId": "tadasuke-makino",
+        "givenName": "Tadasuke",
+        "familyName": "Makino"
+      },
+      "Constructor": {
+        "constructorId": "invicta",
+        "name": "Russian Time"
+      },
+      "Time": {
+        "time": "+1.856",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "16"
+    },
+    {
+      "position": "20",
+      "Driver": {
+        "driverId": "nirei-fukuzumi",
+        "givenName": "Nirei",
+        "familyName": "Fukuzumi"
+      },
+      "Constructor": {
+        "constructorId": "arden",
+        "name": "BWT Arden"
+      },
+      "Time": {
+        "time": "+2.062",
+        "group": "NA",
+        "groupPosition": "NA"
+      },
+      "status": "Finished",
+      "laps": "18"
+    }
+  ]
+}
