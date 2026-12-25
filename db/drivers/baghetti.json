@@ -1,0 +1,136 @@
+{
+  "driverId": "baghetti",
+  "givenName": "Giancarlo",
+  "familyName": "Baghetti",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1967",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "lotus-ford",
+          "name": "Lotus-Ford"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1966",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1965",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "brabham-climax",
+          "name": "Brabham-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1964",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1963",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "ats",
+          "name": "ATS"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1962",
+      "series": "f1",
+      "position": "11",
+      "points": "5",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1961",
+      "series": "f1",
+      "position": "9",
+      "points": "9",
+      "wins": "1",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 7,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 26,
+    "bySeries": {
+      "f1": {
+        "seasons": 7,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 26
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "driverId": "filip-ugran",
+  "givenName": "Filip",
+  "familyName": "Ugran",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2022",
+      "series": "f3",
+      "position": "35",
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f3",
+      "position": "31",
+      "points": "0",
+      "wins": "0",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "jenzer",
+          "name": "Jenzer Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 8,
+    "bySeries": {
+      "f3": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 8
+      }
+    }
+  }
+}

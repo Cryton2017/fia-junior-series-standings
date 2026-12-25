@@ -1,0 +1,40 @@
+{
+  "driverId": "hugh-barter",
+  "givenName": "Hugh",
+  "familyName": "Barter",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2023",
+      "series": "f3",
+      "position": "19",
+      "points": "14",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "campos",
+          "name": "Campos Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 8,
+    "bySeries": {
+      "f3": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 8
+      }
+    }
+  }
+}

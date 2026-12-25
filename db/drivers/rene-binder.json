@@ -1,0 +1,40 @@
+{
+  "driverId": "rene-binder",
+  "givenName": "Rene",
+  "familyName": "Binder",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2017",
+      "series": "f2",
+      "position": "28",
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "rapax",
+          "name": "Rapax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 1,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 1
+      }
+    }
+  }
+}

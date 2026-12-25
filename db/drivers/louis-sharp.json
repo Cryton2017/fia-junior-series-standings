@@ -1,0 +1,56 @@
+{
+  "driverId": "louis-sharp",
+  "givenName": "Louis",
+  "familyName": "Sharp",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f3",
+      "position": "21",
+      "points": "21",
+      "wins": "0",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f3",
+      "position": "26",
+      "points": "11",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Rodin Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 17,
+    "bySeries": {
+      "f3": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 17
+      }
+    }
+  }
+}

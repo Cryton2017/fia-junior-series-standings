@@ -1,0 +1,104 @@
+{
+  "driverId": "davies",
+  "givenName": "Jimmy",
+  "familyName": "Davies",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1955",
+      "series": "f1",
+      "position": "12",
+      "points": "4",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "kurtis_kraft",
+          "name": "Kurtis Kraft"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1954",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "kurtis_kraft",
+          "name": "Kurtis Kraft"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1953",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "kurtis_kraft",
+          "name": "Kurtis Kraft"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1951",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "pawl",
+          "name": "Pawl"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1950",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "ewing",
+          "name": "Ewing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 5,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 5,
+    "bySeries": {
+      "f1": {
+        "seasons": 5,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 5
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "driverId": "emerson-fittipaldi",
+  "givenName": "Emerson",
+  "familyName": "Fittipaldi",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f2",
+      "position": "18",
+      "points": "28",
+      "wins": "0",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "AIX Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 14,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 14
+      }
+    }
+  }
+}

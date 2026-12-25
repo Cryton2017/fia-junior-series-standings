@@ -1,0 +1,72 @@
+{
+  "driverId": "sergio-sette-camara",
+  "givenName": "Sérgio",
+  "familyName": "Sette Câmara",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2019",
+      "series": "f2",
+      "position": "4",
+      "points": "204",
+      "wins": "2",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "dams",
+          "name": "DAMS"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2018",
+      "series": "f2",
+      "position": "6",
+      "points": "164",
+      "wins": "0",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Carlin"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2017",
+      "series": "f2",
+      "position": "12",
+      "points": "47",
+      "wins": "1",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 3,
+    "titles": 0,
+    "rounds": 34,
+    "bySeries": {
+      "f2": {
+        "seasons": 3,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 34
+      }
+    }
+  }
+}

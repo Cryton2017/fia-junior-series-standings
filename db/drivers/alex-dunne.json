@@ -1,0 +1,79 @@
+{
+  "driverId": "alex-dunne",
+  "givenName": "Alex",
+  "familyName": "Dunne",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f2",
+      "position": "1",
+      "points": "242",
+      "wins": "3",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Rodin Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "2025",
+      "series": "f2",
+      "position": "5",
+      "points": "150",
+      "wins": "2",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Rodin Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f3",
+      "position": "14",
+      "points": "50",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 5,
+    "titles": 1,
+    "rounds": 37,
+    "bySeries": {
+      "f2": {
+        "seasons": 2,
+        "wins": 5,
+        "titles": 1,
+        "rounds": 27
+      },
+      "f3": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 10
+      }
+    }
+  }
+}

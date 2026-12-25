@@ -1,0 +1,127 @@
+{
+  "driverId": "latifi",
+  "givenName": "Nicholas",
+  "familyName": "Latifi",
+  "series": [
+    "f2",
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2022",
+      "series": "f1",
+      "position": "20",
+      "points": "2",
+      "wins": "0",
+      "rounds": 22,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f1",
+      "position": "17",
+      "points": "7",
+      "wins": "0",
+      "rounds": 22,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2020",
+      "series": "f1",
+      "position": "21",
+      "points": "0",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2019",
+      "series": "f2",
+      "position": "2",
+      "points": "214",
+      "wins": "4",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "dams",
+          "name": "DAMS"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2018",
+      "series": "f2",
+      "position": "9",
+      "points": "91",
+      "wins": "1",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "dams",
+          "name": "DAMS"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2017",
+      "series": "f2",
+      "position": "5",
+      "points": "178",
+      "wins": "1",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "dams",
+          "name": "DAMS"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 6,
+    "wins": 6,
+    "titles": 0,
+    "rounds": 95,
+    "bySeries": {
+      "f1": {
+        "seasons": 3,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 61
+      },
+      "f2": {
+        "seasons": 3,
+        "wins": 6,
+        "titles": 0,
+        "rounds": 34
+      }
+    }
+  }
+}

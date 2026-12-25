@@ -1,0 +1,40 @@
+{
+  "driverId": "joseph-loake",
+  "givenName": "Joseph",
+  "familyName": "Loake",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2024",
+      "series": "f3",
+      "position": "25",
+      "points": "8",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Rodin Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 10,
+    "bySeries": {
+      "f3": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 10
+      }
+    }
+  }
+}

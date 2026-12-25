@@ -1,0 +1,56 @@
+{
+  "driverId": "brendon_hartley",
+  "givenName": "Brendon",
+  "familyName": "Hartley",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2018",
+      "series": "f1",
+      "position": "19",
+      "points": "4",
+      "wins": "0",
+      "rounds": 21,
+      "teams": [
+        {
+          "constructorId": "toro_rosso",
+          "name": "Toro Rosso"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2017",
+      "series": "f1",
+      "position": "23",
+      "points": "0",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "toro_rosso",
+          "name": "Toro Rosso"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 25,
+    "bySeries": {
+      "f1": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 25
+      }
+    }
+  }
+}

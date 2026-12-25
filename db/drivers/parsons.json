@@ -1,0 +1,152 @@
+{
+  "driverId": "parsons",
+  "givenName": "Johnnie",
+  "familyName": "Parsons",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1958",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "kurtis_kraft",
+          "name": "Kurtis Kraft"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1957",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "kurtis_kraft",
+          "name": "Kurtis Kraft"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1956",
+      "series": "f1",
+      "position": "18",
+      "points": "3",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "kurtis_kraft",
+          "name": "Kurtis Kraft"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1955",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "kurtis_kraft",
+          "name": "Kurtis Kraft"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1954",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "kurtis_kraft",
+          "name": "Kurtis Kraft"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1952",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "kurtis_kraft",
+          "name": "Kurtis Kraft"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1951",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "kurtis_kraft",
+          "name": "Kurtis Kraft"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1950",
+      "series": "f1",
+      "position": "6",
+      "points": "9",
+      "wins": "1",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "kurtis_kraft",
+          "name": "Kurtis Kraft"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 8,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 8,
+    "bySeries": {
+      "f1": {
+        "seasons": 8,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 8
+      }
+    }
+  }
+}

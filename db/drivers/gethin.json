@@ -1,0 +1,108 @@
+{
+  "driverId": "gethin",
+  "givenName": "Peter",
+  "familyName": "Gethin",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1974",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "lola",
+          "name": "Lola"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1973",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1972",
+      "series": "f1",
+      "position": "21",
+      "points": "1",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1971",
+      "series": "f1",
+      "position": "9",
+      "points": "9",
+      "wins": "1",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        },
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1970",
+      "series": "f1",
+      "position": "23",
+      "points": "1",
+      "wins": "0",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "mclaren-ford",
+          "name": "McLaren-Ford"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 5,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 30,
+    "bySeries": {
+      "f1": {
+        "seasons": 5,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 30
+      }
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "driverId": "mari-boya",
+  "givenName": "Mari",
+  "familyName": "Boya",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f2",
+      "position": "20",
+      "points": "21",
+      "wins": "0",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f3",
+      "position": "3",
+      "points": "116",
+      "wins": "1",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "campos",
+          "name": "Campos Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f3",
+      "position": "15",
+      "points": "45",
+      "wins": "1",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "campos",
+          "name": "Campos Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f3",
+      "position": "17",
+      "points": "29",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 4,
+    "wins": 2,
+    "titles": 0,
+    "rounds": 43,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 14
+      },
+      "f3": {
+        "seasons": 3,
+        "wins": 2,
+        "titles": 0,
+        "rounds": 29
+      }
+    }
+  }
+}

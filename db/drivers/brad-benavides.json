@@ -1,0 +1,95 @@
+{
+  "driverId": "brad-benavides",
+  "givenName": "Brad",
+  "familyName": "Benavides",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f3",
+      "position": "25",
+      "points": "6",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "AIX Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f3",
+      "position": "19",
+      "points": "18",
+      "wins": "1",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "AIX Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f2",
+      "position": "22",
+      "points": "0",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "PHM Racing by Charouz"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f3",
+      "position": "23",
+      "points": "3",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Carlin"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 4,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 28,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 9
+      },
+      "f3": {
+        "seasons": 3,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 19
+      }
+    }
+  }
+}

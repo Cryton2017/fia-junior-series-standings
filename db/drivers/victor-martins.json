@@ -1,0 +1,111 @@
+{
+  "driverId": "victor-martins",
+  "givenName": "Victor",
+  "familyName": "Martins",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2025",
+      "series": "f2",
+      "position": "11",
+      "points": "97",
+      "wins": "1",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "art_grand_prix",
+          "name": "ART Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f2",
+      "position": "7",
+      "points": "107",
+      "wins": "1",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "art_grand_prix",
+          "name": "ART Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f2",
+      "position": "5",
+      "points": "150",
+      "wins": "1",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "art_grand_prix",
+          "name": "ART Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f3",
+      "position": "1",
+      "points": "139",
+      "wins": "2",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "art_grand_prix",
+          "name": "ART Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "2021",
+      "series": "f3",
+      "position": "5",
+      "points": "131",
+      "wins": "1",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 5,
+    "wins": 6,
+    "titles": 1,
+    "rounds": 56,
+    "bySeries": {
+      "f2": {
+        "seasons": 3,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 40
+      },
+      "f3": {
+        "seasons": 2,
+        "wins": 3,
+        "titles": 1,
+        "rounds": 16
+      }
+    }
+  }
+}

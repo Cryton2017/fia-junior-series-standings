@@ -1,0 +1,111 @@
+{
+  "driverId": "gabriele-mini",
+  "givenName": "Gabriele",
+  "familyName": "Mini",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f2",
+      "position": "4",
+      "points": "183",
+      "wins": "2",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f2",
+      "position": "13",
+      "points": "72",
+      "wins": "0",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f2",
+      "position": "27",
+      "points": "6",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f3",
+      "position": "2",
+      "points": "130",
+      "wins": "1",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f3",
+      "position": "7",
+      "points": "92",
+      "wins": "2",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech Pulse-Eight"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 4,
+    "wins": 5,
+    "titles": 0,
+    "rounds": 47,
+    "bySeries": {
+      "f2": {
+        "seasons": 3,
+        "wins": 2,
+        "titles": 0,
+        "rounds": 28
+      },
+      "f3": {
+        "seasons": 2,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 19
+      }
+    }
+  }
+}

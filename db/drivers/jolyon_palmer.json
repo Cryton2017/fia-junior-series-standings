@@ -1,0 +1,56 @@
+{
+  "driverId": "jolyon_palmer",
+  "givenName": "Jolyon",
+  "familyName": "Palmer",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2017",
+      "series": "f1",
+      "position": "17",
+      "points": "8",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "renault",
+          "name": "Renault"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2016",
+      "series": "f1",
+      "position": "18",
+      "points": "1",
+      "wins": "0",
+      "rounds": 21,
+      "teams": [
+        {
+          "constructorId": "renault",
+          "name": "Renault"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 37,
+    "bySeries": {
+      "f1": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 37
+      }
+    }
+  }
+}

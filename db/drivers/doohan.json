@@ -1,0 +1,150 @@
+{
+  "driverId": "doohan",
+  "givenName": "Jack",
+  "familyName": "Doohan",
+  "series": [
+    "f3",
+    "f2",
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2025",
+      "series": "f1",
+      "position": "21",
+      "points": "0",
+      "wins": "0",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "alpine",
+          "name": "Alpine F1 Team"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f1",
+      "position": "24",
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "alpine",
+          "name": "Alpine F1 Team"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f2",
+      "position": "3",
+      "points": "168",
+      "wins": "3",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "invicta",
+          "name": "Invicta Virtuosi Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f2",
+      "position": "6",
+      "points": "128",
+      "wins": "3",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "invicta",
+          "name": "Virtuosi Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f2",
+      "position": "19",
+      "points": "7",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f3",
+      "position": "2",
+      "points": "179",
+      "wins": "4",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "trident",
+          "name": "Trident"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2020",
+      "series": "f3",
+      "position": "26",
+      "points": "0",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "hwa",
+          "name": "HWA Racelab"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 6,
+    "wins": 10,
+    "titles": 0,
+    "rounds": 52,
+    "bySeries": {
+      "f1": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 7
+      },
+      "f2": {
+        "seasons": 3,
+        "wins": 6,
+        "titles": 0,
+        "rounds": 29
+      },
+      "f3": {
+        "seasons": 2,
+        "wins": 4,
+        "titles": 0,
+        "rounds": 16
+      }
+    }
+  }
+}

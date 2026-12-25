@@ -1,0 +1,56 @@
+{
+  "driverId": "theophile-nael",
+  "givenName": "Théophile",
+  "familyName": "Naël",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f3",
+      "position": "5",
+      "points": "88",
+      "wins": "3",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "campos",
+          "name": "Campos Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f3",
+      "position": "8",
+      "points": "72",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "van_amersfoort",
+          "name": "Van Amersfoort Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 3,
+    "titles": 0,
+    "rounds": 19,
+    "bySeries": {
+      "f3": {
+        "seasons": 2,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 19
+      }
+    }
+  }
+}

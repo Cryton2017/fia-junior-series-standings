@@ -1,0 +1,56 @@
+{
+  "driverId": "tommy-smith",
+  "givenName": "Tommy",
+  "familyName": "Smith",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2024",
+      "series": "f3",
+      "position": "20",
+      "points": "12",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "van_amersfoort",
+          "name": "Van Amersfoort Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f3",
+      "position": "27",
+      "points": "0",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "van_amersfoort",
+          "name": "Van Amersfoort Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 19,
+    "bySeries": {
+      "f3": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 19
+      }
+    }
+  }
+}

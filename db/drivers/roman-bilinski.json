@@ -1,0 +1,67 @@
+{
+  "driverId": "roman-bilinski",
+  "givenName": "Roman",
+  "familyName": "Bilinski",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f2",
+      "position": "16",
+      "points": "36",
+      "wins": "0",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "dams",
+          "name": "DAMS Lucas Oil"
+        },
+        {
+          "constructorId": "hitech",
+          "name": "Hitech"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f3",
+      "position": "11",
+      "points": "65",
+      "wins": "1",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Rodin Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 24,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 14
+      },
+      "f3": {
+        "seasons": 1,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 10
+      }
+    }
+  }
+}

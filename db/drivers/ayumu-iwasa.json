@@ -1,0 +1,79 @@
+{
+  "driverId": "ayumu-iwasa",
+  "givenName": "Ayumu",
+  "familyName": "Iwasa",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2023",
+      "series": "f2",
+      "position": "4",
+      "points": "165",
+      "wins": "3",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "dams",
+          "name": "DAMS"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f2",
+      "position": "5",
+      "points": "141",
+      "wins": "2",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "dams",
+          "name": "DAMS"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f3",
+      "position": "12",
+      "points": "52",
+      "wins": "1",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 6,
+    "titles": 0,
+    "rounds": 34,
+    "bySeries": {
+      "f2": {
+        "seasons": 2,
+        "wins": 5,
+        "titles": 0,
+        "rounds": 27
+      },
+      "f3": {
+        "seasons": 1,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 7
+      }
+    }
+  }
+}

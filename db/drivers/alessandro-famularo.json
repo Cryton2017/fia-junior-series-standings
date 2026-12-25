@@ -1,0 +1,40 @@
+{
+  "driverId": "alessandro-famularo",
+  "givenName": "Alessandro",
+  "familyName": "Famularo",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2022",
+      "series": "f3",
+      "position": "39",
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "Charouz Racing System"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 1,
+    "bySeries": {
+      "f3": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 1
+      }
+    }
+  }
+}

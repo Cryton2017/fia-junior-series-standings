@@ -1,0 +1,40 @@
+{
+  "driverId": "ivan-domingues",
+  "givenName": "Ivan",
+  "familyName": "Domingues",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2025",
+      "series": "f3",
+      "position": "20",
+      "points": "18",
+      "wins": "1",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "van_amersfoort",
+          "name": "Van Amersfoort Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 10,
+    "bySeries": {
+      "f3": {
+        "seasons": 1,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 10
+      }
+    }
+  }
+}

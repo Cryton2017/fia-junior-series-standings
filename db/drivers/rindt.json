@@ -1,0 +1,136 @@
+{
+  "driverId": "rindt",
+  "givenName": "Jochen",
+  "familyName": "Rindt",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1970",
+      "series": "f1",
+      "position": "1",
+      "points": "45",
+      "wins": "5",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "team_lotus",
+          "name": "Team Lotus"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1969",
+      "series": "f1",
+      "position": "4",
+      "points": "22",
+      "wins": "1",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "lotus-ford",
+          "name": "Lotus-Ford"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1968",
+      "series": "f1",
+      "position": "12",
+      "points": "8",
+      "wins": "0",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "brabham-repco",
+          "name": "Brabham-Repco"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1967",
+      "series": "f1",
+      "position": "13",
+      "points": "6",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "cooper-maserati",
+          "name": "Cooper-Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1966",
+      "series": "f1",
+      "position": "3",
+      "points": "22",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "cooper-maserati",
+          "name": "Cooper-Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1965",
+      "series": "f1",
+      "position": "13",
+      "points": "4",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "cooper-climax",
+          "name": "Cooper-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1964",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "brabham-brm",
+          "name": "Brabham-BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 7,
+    "wins": 6,
+    "titles": 1,
+    "rounds": 61,
+    "bySeries": {
+      "f1": {
+        "seasons": 7,
+        "wins": 6,
+        "titles": 1,
+        "rounds": 61
+      }
+    }
+  }
+}

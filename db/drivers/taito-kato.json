@@ -1,0 +1,40 @@
+{
+  "driverId": "taito-kato",
+  "givenName": "Taito",
+  "familyName": "Kato",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f3",
+      "position": "4",
+      "points": "105",
+      "wins": "1",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "art_grand_prix",
+          "name": "ART Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 9,
+    "bySeries": {
+      "f3": {
+        "seasons": 1,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 9
+      }
+    }
+  }
+}

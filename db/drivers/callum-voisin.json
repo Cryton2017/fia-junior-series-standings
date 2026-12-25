@@ -1,0 +1,56 @@
+{
+  "driverId": "callum-voisin",
+  "givenName": "Callum",
+  "familyName": "Voisin",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2025",
+      "series": "f3",
+      "position": "14",
+      "points": "52",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Rodin Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f3",
+      "position": "12",
+      "points": "67",
+      "wins": "1",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Rodin Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 20,
+    "bySeries": {
+      "f3": {
+        "seasons": 2,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 20
+      }
+    }
+  }
+}

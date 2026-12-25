@@ -1,0 +1,332 @@
+{
+  "driverId": "michael_schumacher",
+  "givenName": "Michael",
+  "familyName": "Schumacher",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2012",
+      "series": "f1",
+      "position": "13",
+      "points": "49",
+      "wins": "0",
+      "rounds": 20,
+      "teams": [
+        {
+          "constructorId": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2011",
+      "series": "f1",
+      "position": "8",
+      "points": "76",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2010",
+      "series": "f1",
+      "position": "9",
+      "points": "72",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2006",
+      "series": "f1",
+      "position": "2",
+      "points": "121",
+      "wins": "7",
+      "rounds": 18,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2005",
+      "series": "f1",
+      "position": "3",
+      "points": "62",
+      "wins": "1",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2004",
+      "series": "f1",
+      "position": "1",
+      "points": "148",
+      "wins": "13",
+      "rounds": 18,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "2003",
+      "series": "f1",
+      "position": "1",
+      "points": "93",
+      "wins": "6",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "2002",
+      "series": "f1",
+      "position": "1",
+      "points": "144",
+      "wins": "11",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "2001",
+      "series": "f1",
+      "position": "1",
+      "points": "123",
+      "wins": "9",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "2000",
+      "series": "f1",
+      "position": "1",
+      "points": "108",
+      "wins": "9",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1999",
+      "series": "f1",
+      "position": "5",
+      "points": "44",
+      "wins": "2",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1998",
+      "series": "f1",
+      "position": "2",
+      "points": "86",
+      "wins": "6",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1997",
+      "series": "f1",
+      "position": null,
+      "points": "78",
+      "wins": "5",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1996",
+      "series": "f1",
+      "position": "3",
+      "points": "59",
+      "wins": "3",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1995",
+      "series": "f1",
+      "position": "1",
+      "points": "102",
+      "wins": "9",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "benetton",
+          "name": "Benetton"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1994",
+      "series": "f1",
+      "position": "1",
+      "points": "92",
+      "wins": "8",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "benetton",
+          "name": "Benetton"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1993",
+      "series": "f1",
+      "position": "4",
+      "points": "52",
+      "wins": "1",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "benetton",
+          "name": "Benetton"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1992",
+      "series": "f1",
+      "position": "3",
+      "points": "53",
+      "wins": "1",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "benetton",
+          "name": "Benetton"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1991",
+      "series": "f1",
+      "position": "14",
+      "points": "4",
+      "wins": "0",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "jordan",
+          "name": "Jordan"
+        },
+        {
+          "constructorId": "benetton",
+          "name": "Benetton"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 19,
+    "wins": 91,
+    "titles": 7,
+    "rounds": 308,
+    "bySeries": {
+      "f1": {
+        "seasons": 19,
+        "wins": 91,
+        "titles": 7,
+        "rounds": 308
+      }
+    }
+  }
+}

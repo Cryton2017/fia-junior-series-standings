@@ -1,0 +1,79 @@
+{
+  "driverId": "nicola-lacorte",
+  "givenName": "Nicola",
+  "familyName": "Lacorte",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f2",
+      "position": "26",
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2026",
+      "series": "f3",
+      "position": "19",
+      "points": "33",
+      "wins": "1",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "dams",
+          "name": "DAMS Lucas Oil"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f3",
+      "position": "31",
+      "points": "0",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "dams",
+          "name": "DAMS Lucas Oil"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 20,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 2
+      },
+      "f3": {
+        "seasons": 2,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 18
+      }
+    }
+  }
+}

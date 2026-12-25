@@ -1,0 +1,104 @@
+{
+  "driverId": "vukovich",
+  "givenName": "Bill",
+  "familyName": "Vukovich",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1955",
+      "series": "f1",
+      "position": "25",
+      "points": "1",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "kurtis_kraft",
+          "name": "Kurtis Kraft"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1954",
+      "series": "f1",
+      "position": "6",
+      "points": "8",
+      "wins": "1",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "kurtis_kraft",
+          "name": "Kurtis Kraft"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1953",
+      "series": "f1",
+      "position": "7",
+      "points": "9",
+      "wins": "1",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "kurtis_kraft",
+          "name": "Kurtis Kraft"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1952",
+      "series": "f1",
+      "position": "22",
+      "points": "1",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "kurtis_kraft",
+          "name": "Kurtis Kraft"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1951",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "trevis",
+          "name": "Trevis"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 5,
+    "wins": 2,
+    "titles": 0,
+    "rounds": 5,
+    "bySeries": {
+      "f1": {
+        "seasons": 5,
+        "wins": 2,
+        "titles": 0,
+        "rounds": 5
+      }
+    }
+  }
+}

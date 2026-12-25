@@ -1,0 +1,136 @@
+{
+  "driverId": "kubica",
+  "givenName": "Robert",
+  "familyName": "Kubica",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2021",
+      "series": "f1",
+      "position": "20",
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "alfa",
+          "name": "Alfa Romeo"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2019",
+      "series": "f1",
+      "position": "19",
+      "points": "1",
+      "wins": "0",
+      "rounds": 21,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2010",
+      "series": "f1",
+      "position": "8",
+      "points": "136",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "renault",
+          "name": "Renault"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2009",
+      "series": "f1",
+      "position": "14",
+      "points": "17",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "bmw_sauber",
+          "name": "BMW Sauber"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2008",
+      "series": "f1",
+      "position": "4",
+      "points": "75",
+      "wins": "1",
+      "rounds": 18,
+      "teams": [
+        {
+          "constructorId": "bmw_sauber",
+          "name": "BMW Sauber"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2007",
+      "series": "f1",
+      "position": "6",
+      "points": "39",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "bmw_sauber",
+          "name": "BMW Sauber"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2006",
+      "series": "f1",
+      "position": "16",
+      "points": "6",
+      "wins": "0",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "bmw_sauber",
+          "name": "BMW Sauber"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 7,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 99,
+    "bySeries": {
+      "f1": {
+        "seasons": 7,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 99
+      }
+    }
+  }
+}

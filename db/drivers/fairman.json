@@ -1,0 +1,168 @@
+{
+  "driverId": "fairman",
+  "givenName": "Jack",
+  "familyName": "Fairman",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1961",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "ferguson",
+          "name": "Ferguson"
+        },
+        {
+          "constructorId": "cooper-climax",
+          "name": "Cooper-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1960",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "cooper-climax",
+          "name": "Cooper-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1959",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "cooper-climax",
+          "name": "Cooper-Climax"
+        },
+        {
+          "constructorId": "cooper-maserati",
+          "name": "Cooper-Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1958",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "connaught",
+          "name": "Connaught"
+        },
+        {
+          "constructorId": "cooper",
+          "name": "Cooper"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1957",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1956",
+      "series": "f1",
+      "position": "10",
+      "points": "5",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "connaught",
+          "name": "Connaught"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1955",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "connaught",
+          "name": "Connaught"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1953",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "hwm",
+          "name": "HWM"
+        },
+        {
+          "constructorId": "connaught",
+          "name": "Connaught"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 8,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 13,
+    "bySeries": {
+      "f1": {
+        "seasons": 8,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 13
+      }
+    }
+  }
+}

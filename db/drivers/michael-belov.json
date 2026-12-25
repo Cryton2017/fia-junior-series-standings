@@ -1,0 +1,40 @@
+{
+  "driverId": "michael-belov",
+  "givenName": "Michael",
+  "familyName": "Belov",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2020",
+      "series": "f3",
+      "position": "23",
+      "points": "1",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "Charouz Racing System"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 3,
+    "bySeries": {
+      "f3": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 3
+      }
+    }
+  }
+}

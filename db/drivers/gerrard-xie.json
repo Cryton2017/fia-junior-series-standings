@@ -1,0 +1,56 @@
+{
+  "driverId": "gerrard-xie",
+  "givenName": "Gerrard",
+  "familyName": "Xie",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f3",
+      "position": "22",
+      "points": "20",
+      "wins": "1",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "dams",
+          "name": "DAMS Lucas Oil"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f3",
+      "position": "29",
+      "points": "1",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech TGR"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 18,
+    "bySeries": {
+      "f3": {
+        "seasons": 2,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 18
+      }
+    }
+  }
+}

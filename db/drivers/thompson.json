@@ -1,0 +1,40 @@
+{
+  "driverId": "thompson",
+  "givenName": "Eric",
+  "familyName": "Thompson",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1952",
+      "series": "f1",
+      "position": "21",
+      "points": "2",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "connaught",
+          "name": "Connaught"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 1,
+    "bySeries": {
+      "f1": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 1
+      }
+    }
+  }
+}

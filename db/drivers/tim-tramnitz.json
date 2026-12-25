@@ -1,0 +1,56 @@
+{
+  "driverId": "tim-tramnitz",
+  "givenName": "Tim",
+  "familyName": "Tramnitz",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2025",
+      "series": "f3",
+      "position": "4",
+      "points": "94",
+      "wins": "1",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f3",
+      "position": "9",
+      "points": "81",
+      "wins": "1",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 2,
+    "titles": 0,
+    "rounds": 20,
+    "bySeries": {
+      "f3": {
+        "seasons": 2,
+        "wins": 2,
+        "titles": 0,
+        "rounds": 20
+      }
+    }
+  }
+}

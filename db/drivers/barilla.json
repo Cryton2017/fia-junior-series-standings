@@ -1,0 +1,56 @@
+{
+  "driverId": "barilla",
+  "givenName": "Paolo",
+  "familyName": "Barilla",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1990",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "minardi",
+          "name": "Minardi"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1989",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "minardi",
+          "name": "Minardi"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 9,
+    "bySeries": {
+      "f1": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 9
+      }
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "driverId": "hall",
+  "givenName": "Jim",
+  "familyName": "Hall",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1963",
+      "series": "f1",
+      "position": "13",
+      "points": "3",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "lotus-brm",
+          "name": "Lotus-BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1962",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "lotus-climax",
+          "name": "Lotus-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1961",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "lotus-climax",
+          "name": "Lotus-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1960",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "team_lotus",
+          "name": "Team Lotus"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 4,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 12,
+    "bySeries": {
+      "f1": {
+        "seasons": 4,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 12
+      }
+    }
+  }
+}

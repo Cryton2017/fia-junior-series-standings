@@ -1,0 +1,56 @@
+{
+  "driverId": "antonio-fuoco",
+  "givenName": "Antonio",
+  "familyName": "Fuoco",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2018",
+      "series": "f2",
+      "position": "7",
+      "points": "141",
+      "wins": "2",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "Charouz Racing System"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2017",
+      "series": "f2",
+      "position": "8",
+      "points": "98",
+      "wins": "1",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 3,
+    "titles": 0,
+    "rounds": 23,
+    "bySeries": {
+      "f2": {
+        "seasons": 2,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 23
+      }
+    }
+  }
+}

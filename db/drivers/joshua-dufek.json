@@ -1,0 +1,72 @@
+{
+  "driverId": "joshua-dufek",
+  "givenName": "Joshua",
+  "familyName": "Dufek",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2025",
+      "series": "f3",
+      "position": "30",
+      "points": "0",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech TGR"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f3",
+      "position": "28",
+      "points": "1",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "AIX Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f3",
+      "position": "29",
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "campos",
+          "name": "Campos Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 15,
+    "bySeries": {
+      "f3": {
+        "seasons": 3,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 15
+      }
+    }
+  }
+}

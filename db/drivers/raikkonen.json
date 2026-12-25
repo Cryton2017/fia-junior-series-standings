@@ -1,0 +1,328 @@
+{
+  "driverId": "raikkonen",
+  "givenName": "Kimi",
+  "familyName": "Räikkönen",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2021",
+      "series": "f1",
+      "position": "16",
+      "points": "10",
+      "wins": "0",
+      "rounds": 20,
+      "teams": [
+        {
+          "constructorId": "alfa",
+          "name": "Alfa Romeo"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2020",
+      "series": "f1",
+      "position": "16",
+      "points": "4",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "alfa",
+          "name": "Alfa Romeo"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2019",
+      "series": "f1",
+      "position": "12",
+      "points": "43",
+      "wins": "0",
+      "rounds": 21,
+      "teams": [
+        {
+          "constructorId": "alfa",
+          "name": "Alfa Romeo"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2018",
+      "series": "f1",
+      "position": "3",
+      "points": "251",
+      "wins": "1",
+      "rounds": 21,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2017",
+      "series": "f1",
+      "position": "4",
+      "points": "205",
+      "wins": "0",
+      "rounds": 20,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2016",
+      "series": "f1",
+      "position": "6",
+      "points": "186",
+      "wins": "0",
+      "rounds": 21,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2015",
+      "series": "f1",
+      "position": "4",
+      "points": "150",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2014",
+      "series": "f1",
+      "position": "12",
+      "points": "55",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2013",
+      "series": "f1",
+      "position": "5",
+      "points": "183",
+      "wins": "1",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "lotus_f1",
+          "name": "Lotus F1"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2012",
+      "series": "f1",
+      "position": "3",
+      "points": "207",
+      "wins": "1",
+      "rounds": 20,
+      "teams": [
+        {
+          "constructorId": "lotus_f1",
+          "name": "Lotus F1"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2009",
+      "series": "f1",
+      "position": "6",
+      "points": "48",
+      "wins": "1",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2008",
+      "series": "f1",
+      "position": "3",
+      "points": "75",
+      "wins": "2",
+      "rounds": 18,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2007",
+      "series": "f1",
+      "position": "1",
+      "points": "110",
+      "wins": "6",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "2006",
+      "series": "f1",
+      "position": "5",
+      "points": "65",
+      "wins": "0",
+      "rounds": 18,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2005",
+      "series": "f1",
+      "position": "2",
+      "points": "112",
+      "wins": "7",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2004",
+      "series": "f1",
+      "position": "7",
+      "points": "45",
+      "wins": "1",
+      "rounds": 18,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2003",
+      "series": "f1",
+      "position": "2",
+      "points": "91",
+      "wins": "1",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2002",
+      "series": "f1",
+      "position": "6",
+      "points": "24",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2001",
+      "series": "f1",
+      "position": "10",
+      "points": "9",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "sauber",
+          "name": "Sauber"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 19,
+    "wins": 21,
+    "titles": 1,
+    "rounds": 352,
+    "bySeries": {
+      "f1": {
+        "seasons": 19,
+        "wins": 21,
+        "titles": 1,
+        "rounds": 352
+      }
+    }
+  }
+}

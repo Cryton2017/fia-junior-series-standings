@@ -1,0 +1,79 @@
+{
+  "driverId": "robert-shwartzman",
+  "givenName": "Robert",
+  "familyName": "Shwartzman",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2021",
+      "series": "f2",
+      "position": "2",
+      "points": "192",
+      "wins": "2",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2020",
+      "series": "f2",
+      "position": "4",
+      "points": "177",
+      "wins": "4",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2019",
+      "series": "f3",
+      "position": "1",
+      "points": "212",
+      "wins": "3",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "Prema Racing"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 9,
+    "titles": 1,
+    "rounds": 28,
+    "bySeries": {
+      "f2": {
+        "seasons": 2,
+        "wins": 6,
+        "titles": 0,
+        "rounds": 20
+      },
+      "f3": {
+        "seasons": 1,
+        "wins": 3,
+        "titles": 1,
+        "rounds": 8
+      }
+    }
+  }
+}

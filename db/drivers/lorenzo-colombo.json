@@ -1,0 +1,40 @@
+{
+  "driverId": "lorenzo-colombo",
+  "givenName": "Lorenzo",
+  "familyName": "Colombo",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2021",
+      "series": "f3",
+      "position": "15",
+      "points": "32",
+      "wins": "1",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "campos",
+          "name": "Campos Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 7,
+    "bySeries": {
+      "f3": {
+        "seasons": 1,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 7
+      }
+    }
+  }
+}

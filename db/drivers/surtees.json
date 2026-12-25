@@ -1,0 +1,240 @@
+{
+  "driverId": "surtees",
+  "givenName": "John",
+  "familyName": "Surtees",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1972",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "surtees",
+          "name": "Surtees"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1971",
+      "series": "f1",
+      "position": "19",
+      "points": "3",
+      "wins": "0",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "surtees",
+          "name": "Surtees"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1970",
+      "series": "f1",
+      "position": "18",
+      "points": "3",
+      "wins": "0",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "mclaren-ford",
+          "name": "McLaren-Ford"
+        },
+        {
+          "constructorId": "surtees",
+          "name": "Surtees"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1969",
+      "series": "f1",
+      "position": "11",
+      "points": "6",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1968",
+      "series": "f1",
+      "position": "8",
+      "points": "12",
+      "wins": "0",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "honda",
+          "name": "Honda"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1967",
+      "series": "f1",
+      "position": "4",
+      "points": "20",
+      "wins": "1",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "honda",
+          "name": "Honda"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1966",
+      "series": "f1",
+      "position": "2",
+      "points": "28",
+      "wins": "2",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        },
+        {
+          "constructorId": "cooper-maserati",
+          "name": "Cooper-Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1965",
+      "series": "f1",
+      "position": "5",
+      "points": "17",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1964",
+      "series": "f1",
+      "position": "1",
+      "points": "40",
+      "wins": "2",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1963",
+      "series": "f1",
+      "position": "4",
+      "points": "22",
+      "wins": "1",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1962",
+      "series": "f1",
+      "position": "4",
+      "points": "19",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "lola",
+          "name": "Lola"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1961",
+      "series": "f1",
+      "position": "12",
+      "points": "4",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "cooper-climax",
+          "name": "Cooper-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1960",
+      "series": "f1",
+      "position": "12",
+      "points": "6",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "team_lotus",
+          "name": "Team Lotus"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 13,
+    "wins": 6,
+    "titles": 1,
+    "rounds": 112,
+    "bySeries": {
+      "f1": {
+        "seasons": 13,
+        "wins": 6,
+        "titles": 1,
+        "rounds": 112
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "driverId": "reshad-de-gerus",
+  "givenName": "Reshad",
+  "familyName": "de Gerus",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2021",
+      "series": "f3",
+      "position": "28",
+      "points": "0",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "Charouz Racing System"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 4,
+    "bySeries": {
+      "f3": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 4
+      }
+    }
+  }
+}

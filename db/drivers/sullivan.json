@@ -1,0 +1,40 @@
+{
+  "driverId": "sullivan",
+  "givenName": "Danny",
+  "familyName": "Sullivan",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1983",
+      "series": "f1",
+      "position": "17",
+      "points": "2",
+      "wins": "0",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "tyrrell",
+          "name": "Tyrrell"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 15,
+    "bySeries": {
+      "f1": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 15
+      }
+    }
+  }
+}

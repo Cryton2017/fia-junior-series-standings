@@ -1,0 +1,56 @@
+{
+  "driverId": "charlie-wurz",
+  "givenName": "Charlie",
+  "familyName": "Wurz",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2025",
+      "series": "f3",
+      "position": "13",
+      "points": "53",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "trident",
+          "name": "TRIDENT"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f3",
+      "position": "22",
+      "points": "10",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "jenzer",
+          "name": "Jenzer Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 20,
+    "bySeries": {
+      "f3": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 20
+      }
+    }
+  }
+}

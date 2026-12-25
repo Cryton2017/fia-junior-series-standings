@@ -1,0 +1,127 @@
+{
+  "driverId": "enzo-fittipaldi",
+  "givenName": "Enzo",
+  "familyName": "Fittipaldi",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2024",
+      "series": "f2",
+      "position": "15",
+      "points": "61",
+      "wins": "1",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "van_amersfoort",
+          "name": "Van Amersfoort Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f2",
+      "position": "7",
+      "points": "124",
+      "wins": "1",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Carlin"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f2",
+      "position": "8",
+      "points": "126",
+      "wins": "0",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "Charouz Racing System"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f2",
+      "position": "20",
+      "points": "2",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "Charouz Racing System"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f3",
+      "position": "17",
+      "points": "25",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "Charouz Racing System"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2020",
+      "series": "f3",
+      "position": "15",
+      "points": "27",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "hwa",
+          "name": "HWA Racelab"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 5,
+    "wins": 2,
+    "titles": 0,
+    "rounds": 55,
+    "bySeries": {
+      "f2": {
+        "seasons": 4,
+        "wins": 2,
+        "titles": 0,
+        "rounds": 42
+      },
+      "f3": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 13
+      }
+    }
+  }
+}

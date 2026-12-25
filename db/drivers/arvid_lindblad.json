@@ -1,0 +1,86 @@
+{
+  "driverId": "arvid_lindblad",
+  "givenName": "Arvid",
+  "familyName": "Lindblad",
+  "series": [
+    "f3",
+    "f2",
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f1",
+      "position": "11",
+      "points": "38",
+      "wins": "0",
+      "rounds": 23,
+      "teams": [
+        {
+          "constructorId": "rb",
+          "name": "RB F1 Team"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f2",
+      "position": "6",
+      "points": "134",
+      "wins": "3",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "campos",
+          "name": "Campos Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f3",
+      "position": "4",
+      "points": "113",
+      "wins": "4",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 7,
+    "titles": 0,
+    "rounds": 46,
+    "bySeries": {
+      "f1": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 23
+      },
+      "f2": {
+        "seasons": 1,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 13
+      },
+      "f3": {
+        "seasons": 1,
+        "wins": 4,
+        "titles": 0,
+        "rounds": 10
+      }
+    }
+  }
+}

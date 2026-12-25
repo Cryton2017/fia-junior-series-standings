@@ -1,0 +1,95 @@
+{
+  "driverId": "max-esterson",
+  "givenName": "Max",
+  "familyName": "Esterson",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2025",
+      "series": "f2",
+      "position": "23",
+      "points": "0",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "trident",
+          "name": "TRIDENT"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f2",
+      "position": "31",
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "trident",
+          "name": "Trident"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f3",
+      "position": "21",
+      "points": "11",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "jenzer",
+          "name": "Jenzer Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f3",
+      "position": "35",
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Carlin"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 24,
+    "bySeries": {
+      "f2": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 12
+      },
+      "f3": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 12
+      }
+    }
+  }
+}

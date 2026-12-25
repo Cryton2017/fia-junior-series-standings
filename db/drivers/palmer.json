@@ -1,0 +1,136 @@
+{
+  "driverId": "palmer",
+  "givenName": "Jonathan",
+  "familyName": "Palmer",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1989",
+      "series": "f1",
+      "position": "25",
+      "points": "2",
+      "wins": "0",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "tyrrell",
+          "name": "Tyrrell"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1988",
+      "series": "f1",
+      "position": "14",
+      "points": "5",
+      "wins": "0",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "tyrrell",
+          "name": "Tyrrell"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1987",
+      "series": "f1",
+      "position": "11",
+      "points": "7",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "tyrrell",
+          "name": "Tyrrell"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1986",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "zakspeed",
+          "name": "Zakspeed"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1985",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "zakspeed",
+          "name": "Zakspeed"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1984",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "ram",
+          "name": "RAM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1983",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 7,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 84,
+    "bySeries": {
+      "f1": {
+        "seasons": 7,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 84
+      }
+    }
+  }
+}

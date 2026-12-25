@@ -1,0 +1,184 @@
+{
+  "driverId": "ocon",
+  "givenName": "Esteban",
+  "familyName": "Ocon",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f1",
+      "position": "17",
+      "points": "7",
+      "wins": "0",
+      "rounds": 18,
+      "teams": [
+        {
+          "constructorId": "haas",
+          "name": "Haas F1 Team"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f1",
+      "position": "15",
+      "points": "38",
+      "wins": "0",
+      "rounds": 24,
+      "teams": [
+        {
+          "constructorId": "haas",
+          "name": "Haas F1 Team"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f1",
+      "position": "14",
+      "points": "23",
+      "wins": "0",
+      "rounds": 23,
+      "teams": [
+        {
+          "constructorId": "alpine",
+          "name": "Alpine F1 Team"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f1",
+      "position": "12",
+      "points": "58",
+      "wins": "0",
+      "rounds": 22,
+      "teams": [
+        {
+          "constructorId": "alpine",
+          "name": "Alpine F1 Team"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f1",
+      "position": "8",
+      "points": "92",
+      "wins": "0",
+      "rounds": 22,
+      "teams": [
+        {
+          "constructorId": "alpine",
+          "name": "Alpine F1 Team"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f1",
+      "position": "11",
+      "points": "74",
+      "wins": "1",
+      "rounds": 22,
+      "teams": [
+        {
+          "constructorId": "alpine",
+          "name": "Alpine F1 Team"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2020",
+      "series": "f1",
+      "position": "12",
+      "points": "62",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "renault",
+          "name": "Renault"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2018",
+      "series": "f1",
+      "position": "12",
+      "points": "49",
+      "wins": "0",
+      "rounds": 21,
+      "teams": [
+        {
+          "constructorId": "force_india",
+          "name": "Force India"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2017",
+      "series": "f1",
+      "position": "8",
+      "points": "87",
+      "wins": "0",
+      "rounds": 20,
+      "teams": [
+        {
+          "constructorId": "force_india",
+          "name": "Force India"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2016",
+      "series": "f1",
+      "position": "23",
+      "points": "0",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "manor",
+          "name": "Manor Marussia"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 10,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 198,
+    "bySeries": {
+      "f1": {
+        "seasons": 10,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 198
+      }
+    }
+  }
+}

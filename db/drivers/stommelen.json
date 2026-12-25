@@ -1,0 +1,160 @@
+{
+  "driverId": "stommelen",
+  "givenName": "Rolf",
+  "familyName": "Stommelen",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1978",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "arrows",
+          "name": "Arrows"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1976",
+      "series": "f1",
+      "position": "20",
+      "points": "1",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "brabham-alfa_romeo",
+          "name": "Brabham-Alfa Romeo"
+        },
+        {
+          "constructorId": "hesketh",
+          "name": "Hesketh"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1975",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "lola",
+          "name": "Lola"
+        },
+        {
+          "constructorId": "hill",
+          "name": "Embassy Hill"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1974",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "lola",
+          "name": "Lola"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1973",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "brabham",
+          "name": "Brabham"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1972",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "march",
+          "name": "March"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1971",
+      "series": "f1",
+      "position": "20",
+      "points": "3",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "surtees",
+          "name": "Surtees"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1970",
+      "series": "f1",
+      "position": "11",
+      "points": "10",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "brabham",
+          "name": "Brabham"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 8,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 54,
+    "bySeries": {
+      "f1": {
+        "seasons": 8,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 54
+      }
+    }
+  }
+}

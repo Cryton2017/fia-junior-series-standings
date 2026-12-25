@@ -1,0 +1,56 @@
+{
+  "driverId": "fagioli",
+  "givenName": "Luigi",
+  "familyName": "Fagioli",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1951",
+      "series": "f1",
+      "position": "11",
+      "points": "4",
+      "wins": "1",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "alfa",
+          "name": "Alfa Romeo"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1950",
+      "series": "f1",
+      "position": "3",
+      "points": "24",
+      "wins": "0",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "alfa",
+          "name": "Alfa Romeo"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 7,
+    "bySeries": {
+      "f1": {
+        "seasons": 2,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 7
+      }
+    }
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "driverId": "tarquini",
+  "givenName": "Gabriele",
+  "familyName": "Tarquini",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1995",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "tyrrell",
+          "name": "Tyrrell"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1992",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "fondmetal",
+          "name": "Fondmetal"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1991",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 5,
+      "teams": [
+        {
+          "constructorId": "ags",
+          "name": "AGS"
+        },
+        {
+          "constructorId": "fondmetal",
+          "name": "Fondmetal"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1990",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "ags",
+          "name": "AGS"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1989",
+      "series": "f1",
+      "position": "27",
+      "points": "1",
+      "wins": "0",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "ags",
+          "name": "AGS"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1988",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "coloni",
+          "name": "Coloni"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1987",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "osella",
+          "name": "Osella"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 7,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 38,
+    "bySeries": {
+      "f1": {
+        "seasons": 7,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 38
+      }
+    }
+  }
+}

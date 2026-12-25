@@ -1,0 +1,170 @@
+{
+  "driverId": "tsunoda",
+  "givenName": "Yuki",
+  "familyName": "Tsunoda",
+  "series": [
+    "f3",
+    "f2",
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f1",
+      "position": "20",
+      "points": "1",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "rb",
+          "name": "RB F1 Team"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f1",
+      "position": "17",
+      "points": "33",
+      "wins": "0",
+      "rounds": 24,
+      "teams": [
+        {
+          "constructorId": "rb",
+          "name": "RB F1 Team"
+        },
+        {
+          "constructorId": "red_bull",
+          "name": "Red Bull"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f1",
+      "position": "12",
+      "points": "30",
+      "wins": "0",
+      "rounds": 24,
+      "teams": [
+        {
+          "constructorId": "rb",
+          "name": "RB F1 Team"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f1",
+      "position": "14",
+      "points": "17",
+      "wins": "0",
+      "rounds": 22,
+      "teams": [
+        {
+          "constructorId": "alphatauri",
+          "name": "AlphaTauri"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f1",
+      "position": "17",
+      "points": "12",
+      "wins": "0",
+      "rounds": 22,
+      "teams": [
+        {
+          "constructorId": "alphatauri",
+          "name": "AlphaTauri"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f1",
+      "position": "14",
+      "points": "32",
+      "wins": "0",
+      "rounds": 22,
+      "teams": [
+        {
+          "constructorId": "alphatauri",
+          "name": "AlphaTauri"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2020",
+      "series": "f2",
+      "position": "3",
+      "points": "200",
+      "wins": "3",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Carlin"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2019",
+      "series": "f3",
+      "position": "9",
+      "points": "67",
+      "wins": "1",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "jenzer",
+          "name": "Jenzer Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 8,
+    "wins": 4,
+    "titles": 0,
+    "rounds": 137,
+    "bySeries": {
+      "f1": {
+        "seasons": 6,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 117
+      },
+      "f2": {
+        "seasons": 1,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 12
+      },
+      "f3": {
+        "seasons": 1,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 8
+      }
+    }
+  }
+}

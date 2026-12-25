@@ -1,0 +1,72 @@
+{
+  "driverId": "dan-ticktum",
+  "givenName": "Dan",
+  "familyName": "Ticktum",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2021",
+      "series": "f2",
+      "position": "4",
+      "points": "159.5",
+      "wins": "2",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Carlin Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2020",
+      "series": "f2",
+      "position": "11",
+      "points": "96.5",
+      "wins": "1",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "dams",
+          "name": "DAMS"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2018",
+      "series": "f2",
+      "position": "23",
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "arden",
+          "name": "BWT Arden"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 3,
+    "titles": 0,
+    "rounds": 21,
+    "bySeries": {
+      "f2": {
+        "seasons": 3,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 21
+      }
+    }
+  }
+}

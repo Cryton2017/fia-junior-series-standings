@@ -1,0 +1,40 @@
+{
+  "driverId": "scherrer",
+  "givenName": "Albert",
+  "familyName": "Scherrer",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1953",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "hwm",
+          "name": "HWM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 1,
+    "bySeries": {
+      "f1": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "driverId": "gaillard",
+  "givenName": "Patrick",
+  "familyName": "Gaillard",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1979",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "ensign",
+          "name": "Ensign"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 2,
+    "bySeries": {
+      "f1": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 2
+      }
+    }
+  }
+}

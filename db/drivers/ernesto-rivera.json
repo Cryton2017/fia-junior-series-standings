@@ -1,0 +1,40 @@
+{
+  "driverId": "ernesto-rivera",
+  "givenName": "Ernesto",
+  "familyName": "Rivera",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f3",
+      "position": "7",
+      "points": "87",
+      "wins": "1",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "campos",
+          "name": "Campos Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 8,
+    "bySeries": {
+      "f3": {
+        "seasons": 1,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 8
+      }
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "driverId": "luke-browning",
+  "givenName": "Luke",
+  "familyName": "Browning",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2025",
+      "series": "f2",
+      "position": "4",
+      "points": "162",
+      "wins": "1",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f2",
+      "position": "26",
+      "points": "7",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "art_grand_prix",
+          "name": "ART Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f3",
+      "position": "3",
+      "points": "128",
+      "wins": "2",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech Pulse-Eight"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f3",
+      "position": "15",
+      "points": "41",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech Pulse-Eight"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 3,
+    "titles": 0,
+    "rounds": 35,
+    "bySeries": {
+      "f2": {
+        "seasons": 2,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 16
+      },
+      "f3": {
+        "seasons": 2,
+        "wins": 2,
+        "titles": 0,
+        "rounds": 19
+      }
+    }
+  }
+}

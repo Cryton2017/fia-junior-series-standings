@@ -1,0 +1,124 @@
+{
+  "driverId": "stuck",
+  "givenName": "Hans-Joachim",
+  "familyName": "Stuck",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1979",
+      "series": "f1",
+      "position": "19",
+      "points": "2",
+      "wins": "0",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "ats",
+          "name": "ATS"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1978",
+      "series": "f1",
+      "position": "18",
+      "points": "2",
+      "wins": "0",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "shadow",
+          "name": "Shadow"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1977",
+      "series": "f1",
+      "position": "11",
+      "points": "12",
+      "wins": "0",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "march",
+          "name": "March"
+        },
+        {
+          "constructorId": "brabham",
+          "name": "Brabham"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1976",
+      "series": "f1",
+      "position": "13",
+      "points": "8",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "march",
+          "name": "March"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1975",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 5,
+      "teams": [
+        {
+          "constructorId": "march",
+          "name": "March"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1974",
+      "series": "f1",
+      "position": "16",
+      "points": "5",
+      "wins": "0",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "march",
+          "name": "March"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 6,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 76,
+    "bySeries": {
+      "f1": {
+        "seasons": 6,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 76
+      }
+    }
+  }
+}

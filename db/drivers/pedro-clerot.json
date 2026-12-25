@@ -1,0 +1,40 @@
+{
+  "driverId": "pedro-clerot",
+  "givenName": "Pedro",
+  "familyName": "Clerot",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f3",
+      "position": "6",
+      "points": "88",
+      "wins": "2",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Rodin Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 2,
+    "titles": 0,
+    "rounds": 9,
+    "bySeries": {
+      "f3": {
+        "seasons": 1,
+        "wins": 2,
+        "titles": 0,
+        "rounds": 9
+      }
+    }
+  }
+}

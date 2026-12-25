@@ -1,0 +1,40 @@
+{
+  "driverId": "nirei-fukuzumi",
+  "givenName": "Nirei",
+  "familyName": "Fukuzumi",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2018",
+      "series": "f2",
+      "position": "18",
+      "points": "17",
+      "wins": "0",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "arden",
+          "name": "BWT Arden"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 12,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 12
+      }
+    }
+  }
+}

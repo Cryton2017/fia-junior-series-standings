@@ -1,0 +1,40 @@
+{
+  "driverId": "ryo_hirakawa",
+  "givenName": "Ryo",
+  "familyName": "Hirakawa",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f1",
+      "position": "21",
+      "points": "1",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "haas",
+          "name": "Haas F1 Team"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 1,
+    "bySeries": {
+      "f1": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 1
+      }
+    }
+  }
+}

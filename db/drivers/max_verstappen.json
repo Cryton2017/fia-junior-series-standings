@@ -1,0 +1,220 @@
+{
+  "driverId": "max_verstappen",
+  "givenName": "Max",
+  "familyName": "Verstappen",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f1",
+      "position": "2",
+      "points": "341",
+      "wins": "5",
+      "rounds": 23,
+      "teams": [
+        {
+          "constructorId": "red_bull",
+          "name": "Red Bull"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f1",
+      "position": "2",
+      "points": "421",
+      "wins": "8",
+      "rounds": 24,
+      "teams": [
+        {
+          "constructorId": "red_bull",
+          "name": "Red Bull"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f1",
+      "position": "1",
+      "points": "437",
+      "wins": "9",
+      "rounds": 24,
+      "teams": [
+        {
+          "constructorId": "red_bull",
+          "name": "Red Bull"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "2023",
+      "series": "f1",
+      "position": "1",
+      "points": "575",
+      "wins": "19",
+      "rounds": 22,
+      "teams": [
+        {
+          "constructorId": "red_bull",
+          "name": "Red Bull"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "2022",
+      "series": "f1",
+      "position": "1",
+      "points": "454",
+      "wins": "15",
+      "rounds": 22,
+      "teams": [
+        {
+          "constructorId": "red_bull",
+          "name": "Red Bull"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "2021",
+      "series": "f1",
+      "position": "1",
+      "points": "395.5",
+      "wins": "10",
+      "rounds": 22,
+      "teams": [
+        {
+          "constructorId": "red_bull",
+          "name": "Red Bull"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "2020",
+      "series": "f1",
+      "position": "3",
+      "points": "214",
+      "wins": "2",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "red_bull",
+          "name": "Red Bull"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2019",
+      "series": "f1",
+      "position": "3",
+      "points": "278",
+      "wins": "3",
+      "rounds": 21,
+      "teams": [
+        {
+          "constructorId": "red_bull",
+          "name": "Red Bull"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2018",
+      "series": "f1",
+      "position": "4",
+      "points": "249",
+      "wins": "2",
+      "rounds": 21,
+      "teams": [
+        {
+          "constructorId": "red_bull",
+          "name": "Red Bull"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2017",
+      "series": "f1",
+      "position": "6",
+      "points": "168",
+      "wins": "2",
+      "rounds": 20,
+      "teams": [
+        {
+          "constructorId": "red_bull",
+          "name": "Red Bull"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2016",
+      "series": "f1",
+      "position": "5",
+      "points": "204",
+      "wins": "1",
+      "rounds": 21,
+      "teams": [
+        {
+          "constructorId": "toro_rosso",
+          "name": "Toro Rosso"
+        },
+        {
+          "constructorId": "red_bull",
+          "name": "Red Bull"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2015",
+      "series": "f1",
+      "position": "12",
+      "points": "49",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "toro_rosso",
+          "name": "Toro Rosso"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 12,
+    "wins": 76,
+    "titles": 4,
+    "rounds": 256,
+    "bySeries": {
+      "f1": {
+        "seasons": 12,
+        "wins": 76,
+        "titles": 4,
+        "rounds": 256
+      }
+    }
+  }
+}

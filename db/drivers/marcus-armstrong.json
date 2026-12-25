@@ -1,0 +1,95 @@
+{
+  "driverId": "marcus-armstrong",
+  "givenName": "Marcus",
+  "familyName": "Armstrong",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2022",
+      "series": "f2",
+      "position": "13",
+      "points": "93",
+      "wins": "3",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f2",
+      "position": "13",
+      "points": "49",
+      "wins": "1",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "dams",
+          "name": "DAMS"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2020",
+      "series": "f2",
+      "position": "13",
+      "points": "52",
+      "wins": "0",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "art_grand_prix",
+          "name": "ART Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2019",
+      "series": "f3",
+      "position": "2",
+      "points": "158",
+      "wins": "3",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "Prema Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 4,
+    "wins": 7,
+    "titles": 0,
+    "rounds": 42,
+    "bySeries": {
+      "f2": {
+        "seasons": 3,
+        "wins": 4,
+        "titles": 0,
+        "rounds": 34
+      },
+      "f3": {
+        "seasons": 1,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 8
+      }
+    }
+  }
+}

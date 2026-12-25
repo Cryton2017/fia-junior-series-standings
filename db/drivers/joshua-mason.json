@@ -1,0 +1,40 @@
+{
+  "driverId": "joshua-mason",
+  "givenName": "Joshua",
+  "familyName": "Mason",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2023",
+      "series": "f2",
+      "position": "23",
+      "points": "0",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "PHM Racing by Charouz"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 4,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 4
+      }
+    }
+  }
+}

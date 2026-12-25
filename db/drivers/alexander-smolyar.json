@@ -1,0 +1,72 @@
+{
+  "driverId": "alexander-smolyar",
+  "givenName": "Alexander",
+  "familyName": "Smolyar",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2022",
+      "series": "f3",
+      "position": "9",
+      "points": "76",
+      "wins": "1",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f3",
+      "position": "6",
+      "points": "107",
+      "wins": "2",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "art_grand_prix",
+          "name": "ART Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2020",
+      "series": "f3",
+      "position": "11",
+      "points": "59",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "art_grand_prix",
+          "name": "ART Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 3,
+    "titles": 0,
+    "rounds": 24,
+    "bySeries": {
+      "f3": {
+        "seasons": 3,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 24
+      }
+    }
+  }
+}

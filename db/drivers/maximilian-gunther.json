@@ -1,0 +1,40 @@
+{
+  "driverId": "maximilian-gunther",
+  "givenName": "Maximilian",
+  "familyName": "Günther",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2018",
+      "series": "f2",
+      "position": "14",
+      "points": "41",
+      "wins": "1",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "arden",
+          "name": "BWT Arden"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 11,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 11
+      }
+    }
+  }
+}

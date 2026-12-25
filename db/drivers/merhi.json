@@ -1,0 +1,103 @@
+{
+  "driverId": "merhi",
+  "givenName": "Roberto",
+  "familyName": "Merhi",
+  "series": [
+    "f1",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2022",
+      "series": "f2",
+      "position": "20",
+      "points": "15",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "campos",
+          "name": "Campos Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2018",
+      "series": "f2",
+      "position": "12",
+      "points": "61",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        },
+        {
+          "constructorId": "campos",
+          "name": "Campos Vexatec Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2017",
+      "series": "f2",
+      "position": "18",
+      "points": "16",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "campos",
+          "name": "Campos Racing"
+        },
+        {
+          "constructorId": "rapax",
+          "name": "Rapax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2015",
+      "series": "f1",
+      "position": "19",
+      "points": "0",
+      "wins": "0",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "manor",
+          "name": "Manor Marussia"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 4,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 30,
+    "bySeries": {
+      "f1": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 13
+      },
+      "f2": {
+        "seasons": 3,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 17
+      }
+    }
+  }
+}

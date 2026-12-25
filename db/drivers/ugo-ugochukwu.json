@@ -1,0 +1,79 @@
+{
+  "driverId": "ugo-ugochukwu",
+  "givenName": "Ugo",
+  "familyName": "Ugochukwu",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f2",
+      "position": "25",
+      "points": "2",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "van_amersfoort",
+          "name": "Van Amersfoort Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2026",
+      "series": "f3",
+      "position": "1",
+      "points": "159",
+      "wins": "2",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "campos",
+          "name": "Campos Racing"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "2025",
+      "series": "f3",
+      "position": "16",
+      "points": "43",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 2,
+    "titles": 1,
+    "rounds": 21,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 2
+      },
+      "f3": {
+        "seasons": 2,
+        "wins": 2,
+        "titles": 1,
+        "rounds": 19
+      }
+    }
+  }
+}

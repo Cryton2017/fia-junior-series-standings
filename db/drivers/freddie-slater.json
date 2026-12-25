@@ -1,0 +1,83 @@
+{
+  "driverId": "freddie-slater",
+  "givenName": "Freddie",
+  "familyName": "Slater",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f2",
+      "position": "23",
+      "points": "7",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "invicta",
+          "name": "Invicta Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2026",
+      "series": "f3",
+      "position": "2",
+      "points": "145",
+      "wins": "1",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "trident",
+          "name": "TRIDENT"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f3",
+      "position": "27",
+      "points": "10",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "AIX Racing"
+        },
+        {
+          "constructorId": "hitech",
+          "name": "Hitech TGR"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 13,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 2
+      },
+      "f3": {
+        "seasons": 2,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 11
+      }
+    }
+  }
+}

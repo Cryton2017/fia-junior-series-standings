@@ -1,0 +1,95 @@
+{
+  "driverId": "frederik-vesti",
+  "givenName": "Frederik",
+  "familyName": "Vesti",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2023",
+      "series": "f2",
+      "position": "2",
+      "points": "192",
+      "wins": "6",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f2",
+      "position": "9",
+      "points": "117",
+      "wins": "1",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "art_grand_prix",
+          "name": "ART Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f3",
+      "position": "4",
+      "points": "138",
+      "wins": "1",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "art_grand_prix",
+          "name": "ART Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2020",
+      "series": "f3",
+      "position": "4",
+      "points": "146.5",
+      "wins": "3",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 4,
+    "wins": 11,
+    "titles": 0,
+    "rounds": 43,
+    "bySeries": {
+      "f2": {
+        "seasons": 2,
+        "wins": 7,
+        "titles": 0,
+        "rounds": 27
+      },
+      "f3": {
+        "seasons": 2,
+        "wins": 4,
+        "titles": 0,
+        "rounds": 16
+      }
+    }
+  }
+}

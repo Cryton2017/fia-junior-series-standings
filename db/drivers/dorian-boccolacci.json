@@ -1,0 +1,60 @@
+{
+  "driverId": "dorian-boccolacci",
+  "givenName": "Dorian",
+  "familyName": "Boccolacci",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2019",
+      "series": "f2",
+      "position": "14",
+      "points": "30",
+      "wins": "0",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "campos",
+          "name": "Campos Racing"
+        },
+        {
+          "constructorId": "trident",
+          "name": "Trident"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2018",
+      "series": "f2",
+      "position": "21",
+      "points": "3",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 10,
+    "bySeries": {
+      "f2": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 10
+      }
+    }
+  }
+}

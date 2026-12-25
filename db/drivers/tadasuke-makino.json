@@ -1,0 +1,40 @@
+{
+  "driverId": "tadasuke-makino",
+  "givenName": "Tadasuke",
+  "familyName": "Makino",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2018",
+      "series": "f2",
+      "position": "13",
+      "points": "48",
+      "wins": "1",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "invicta",
+          "name": "Russian Time"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 12,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 12
+      }
+    }
+  }
+}

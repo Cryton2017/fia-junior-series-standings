@@ -1,0 +1,72 @@
+{
+  "driverId": "john-bennett",
+  "givenName": "John",
+  "familyName": "Bennett",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f2",
+      "position": "14",
+      "points": "50",
+      "wins": "1",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "trident",
+          "name": "TRIDENT"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f2",
+      "position": "22",
+      "points": "1",
+      "wins": "0",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "van_amersfoort",
+          "name": "Van Amersfoort Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f2",
+      "position": "28",
+      "points": "4",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "van_amersfoort",
+          "name": "Van Amersfoort Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 29,
+    "bySeries": {
+      "f2": {
+        "seasons": 3,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 29
+      }
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "driverId": "hadjar",
+  "givenName": "Isack",
+  "familyName": "Hadjar",
+  "series": [
+    "f3",
+    "f2",
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f1",
+      "position": "8",
+      "points": "130",
+      "wins": "0",
+      "rounds": 20,
+      "teams": [
+        {
+          "constructorId": "red_bull",
+          "name": "Red Bull"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f1",
+      "position": "12",
+      "points": "51",
+      "wins": "0",
+      "rounds": 24,
+      "teams": [
+        {
+          "constructorId": "rb",
+          "name": "RB F1 Team"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f2",
+      "position": "2",
+      "points": "192",
+      "wins": "4",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "campos",
+          "name": "Campos Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f2",
+      "position": "14",
+      "points": "55",
+      "wins": "1",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech Pulse-Eight"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f3",
+      "position": "4",
+      "points": "123",
+      "wins": "3",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 5,
+    "wins": 8,
+    "titles": 0,
+    "rounds": 80,
+    "bySeries": {
+      "f1": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 44
+      },
+      "f2": {
+        "seasons": 2,
+        "wins": 5,
+        "titles": 0,
+        "rounds": 27
+      },
+      "f3": {
+        "seasons": 1,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 9
+      }
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "driverId": "ascari",
+  "givenName": "Alberto",
+  "familyName": "Ascari",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1955",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "lancia",
+          "name": "Lancia"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1954",
+      "series": "f1",
+      "position": "25",
+      "points": "1.1400000000000001",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        },
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        },
+        {
+          "constructorId": "lancia",
+          "name": "Lancia"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1953",
+      "series": "f1",
+      "position": "1",
+      "points": "34.5",
+      "wins": "5",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1952",
+      "series": "f1",
+      "position": "1",
+      "points": "36",
+      "wins": "6",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1951",
+      "series": "f1",
+      "position": "2",
+      "points": "25",
+      "wins": "2",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1950",
+      "series": "f1",
+      "position": "5",
+      "points": "11",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 6,
+    "wins": 13,
+    "titles": 2,
+    "rounds": 31,
+    "bySeries": {
+      "f1": {
+        "seasons": 6,
+        "wins": 13,
+        "titles": 2,
+        "rounds": 31
+      }
+    }
+  }
+}

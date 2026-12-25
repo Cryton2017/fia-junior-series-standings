@@ -1,0 +1,40 @@
+{
+  "driverId": "andretti",
+  "givenName": "Michael",
+  "familyName": "Andretti",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1993",
+      "series": "f1",
+      "position": "11",
+      "points": "7",
+      "wins": "0",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 13,
+    "bySeries": {
+      "f1": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 13
+      }
+    }
+  }
+}

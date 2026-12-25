@@ -1,0 +1,252 @@
+{
+  "driverId": "fisichella",
+  "givenName": "Giancarlo",
+  "familyName": "Fisichella",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2009",
+      "series": "f1",
+      "position": "15",
+      "points": "8",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "force_india",
+          "name": "Force India"
+        },
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2008",
+      "series": "f1",
+      "position": "19",
+      "points": "0",
+      "wins": "0",
+      "rounds": 18,
+      "teams": [
+        {
+          "constructorId": "force_india",
+          "name": "Force India"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2007",
+      "series": "f1",
+      "position": "8",
+      "points": "21",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "renault",
+          "name": "Renault"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2006",
+      "series": "f1",
+      "position": "4",
+      "points": "72",
+      "wins": "1",
+      "rounds": 18,
+      "teams": [
+        {
+          "constructorId": "renault",
+          "name": "Renault"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2005",
+      "series": "f1",
+      "position": "5",
+      "points": "58",
+      "wins": "1",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "renault",
+          "name": "Renault"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2004",
+      "series": "f1",
+      "position": "11",
+      "points": "22",
+      "wins": "0",
+      "rounds": 18,
+      "teams": [
+        {
+          "constructorId": "sauber",
+          "name": "Sauber"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2003",
+      "series": "f1",
+      "position": "12",
+      "points": "12",
+      "wins": "1",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "jordan",
+          "name": "Jordan"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2002",
+      "series": "f1",
+      "position": "11",
+      "points": "7",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "jordan",
+          "name": "Jordan"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2001",
+      "series": "f1",
+      "position": "11",
+      "points": "8",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "benetton",
+          "name": "Benetton"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2000",
+      "series": "f1",
+      "position": "6",
+      "points": "18",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "benetton",
+          "name": "Benetton"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1999",
+      "series": "f1",
+      "position": "9",
+      "points": "13",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "benetton",
+          "name": "Benetton"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1998",
+      "series": "f1",
+      "position": "9",
+      "points": "16",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "benetton",
+          "name": "Benetton"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1997",
+      "series": "f1",
+      "position": "8",
+      "points": "20",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "jordan",
+          "name": "Jordan"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1996",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "minardi",
+          "name": "Minardi"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 14,
+    "wins": 3,
+    "titles": 0,
+    "rounds": 231,
+    "bySeries": {
+      "f1": {
+        "seasons": 14,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 231
+      }
+    }
+  }
+}

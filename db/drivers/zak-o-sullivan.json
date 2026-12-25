@@ -1,0 +1,79 @@
+{
+  "driverId": "zak-o-sullivan",
+  "givenName": "Zak",
+  "familyName": "O'Sullivan",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2024",
+      "series": "f2",
+      "position": "16",
+      "points": "59",
+      "wins": "2",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "art_grand_prix",
+          "name": "ART Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f3",
+      "position": "2",
+      "points": "119",
+      "wins": "4",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f3",
+      "position": "11",
+      "points": "54",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Carlin"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 6,
+    "titles": 0,
+    "rounds": 29,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 2,
+        "titles": 0,
+        "rounds": 11
+      },
+      "f3": {
+        "seasons": 2,
+        "wins": 4,
+        "titles": 0,
+        "rounds": 18
+      }
+    }
+  }
+}

@@ -37,6 +37,7 @@ There is almost no code: one Python script, `generate_season_rules.py`.
 db/
   circuits.json                     circuit facts, keyed by circuit ID, with each layout and its years (decision 18)
   drivers.json                      { drivers: { <driver ID>: { givenName, familyName, otherIds } } }   (decision 16)
+  drivers/<driver ID>.json          one driver's career: seasons, totals, and later facts and a photo (decision 27)
   <year>/
     season_rules.json               laps and distances: circuit ID → series → rules
     <series>/                       f1, f2 or f3

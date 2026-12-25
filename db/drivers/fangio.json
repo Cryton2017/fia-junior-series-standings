@@ -1,0 +1,156 @@
+{
+  "driverId": "fangio",
+  "givenName": "Juan",
+  "familyName": "Fangio",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1958",
+      "series": "f1",
+      "position": "14",
+      "points": "7",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1957",
+      "series": "f1",
+      "position": "1",
+      "points": "40",
+      "wins": "4",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1956",
+      "series": "f1",
+      "position": "1",
+      "points": "30",
+      "wins": "3",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1955",
+      "series": "f1",
+      "position": "1",
+      "points": "40",
+      "wins": "4",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1954",
+      "series": "f1",
+      "position": "1",
+      "points": "42",
+      "wins": "6",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        },
+        {
+          "constructorId": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1953",
+      "series": "f1",
+      "position": "2",
+      "points": "28",
+      "wins": "1",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1951",
+      "series": "f1",
+      "position": "1",
+      "points": "31",
+      "wins": "3",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "alfa",
+          "name": "Alfa Romeo"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1950",
+      "series": "f1",
+      "position": "2",
+      "points": "27",
+      "wins": "3",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "alfa",
+          "name": "Alfa Romeo"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 8,
+    "wins": 24,
+    "titles": 5,
+    "rounds": 51,
+    "bySeries": {
+      "f1": {
+        "seasons": 8,
+        "wins": 24,
+        "titles": 5,
+        "rounds": 51
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "driverId": "nikita-bedrin",
+  "givenName": "Nikita",
+  "familyName": "Bedrin",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2025",
+      "series": "f3",
+      "position": "21",
+      "points": "17",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "AIX Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f3",
+      "position": "19",
+      "points": "25",
+      "wins": "1",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "AIX Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f3",
+      "position": "18",
+      "points": "24",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "jenzer",
+          "name": "Jenzer Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 20,
+    "bySeries": {
+      "f3": {
+        "seasons": 3,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 20
+      }
+    }
+  }
+}

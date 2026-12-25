@@ -1,0 +1,40 @@
+{
+  "driverId": "boullion",
+  "givenName": "Jean-Christophe",
+  "familyName": "Boullion",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1995",
+      "series": "f1",
+      "position": "16",
+      "points": "3",
+      "wins": "0",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "sauber",
+          "name": "Sauber"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 11,
+    "bySeries": {
+      "f1": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 11
+      }
+    }
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "driverId": "gurney",
+  "givenName": "Dan",
+  "familyName": "Gurney",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1970",
+      "series": "f1",
+      "position": "24",
+      "points": "1",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "mclaren-ford",
+          "name": "McLaren-Ford"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1968",
+      "series": "f1",
+      "position": "21",
+      "points": "3",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "eagle-weslake",
+          "name": "Eagle-Weslake"
+        },
+        {
+          "constructorId": "brabham-repco",
+          "name": "Brabham-Repco"
+        },
+        {
+          "constructorId": "mclaren-ford",
+          "name": "McLaren-Ford"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1967",
+      "series": "f1",
+      "position": "8",
+      "points": "13",
+      "wins": "1",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "eagle-climax",
+          "name": "Eagle-Climax"
+        },
+        {
+          "constructorId": "eagle-weslake",
+          "name": "Eagle-Weslake"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1966",
+      "series": "f1",
+      "position": "12",
+      "points": "4",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "eagle-climax",
+          "name": "Eagle-Climax"
+        },
+        {
+          "constructorId": "eagle-weslake",
+          "name": "Eagle-Weslake"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1965",
+      "series": "f1",
+      "position": "4",
+      "points": "25",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "brabham-climax",
+          "name": "Brabham-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1964",
+      "series": "f1",
+      "position": "6",
+      "points": "19",
+      "wins": "2",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "brabham-climax",
+          "name": "Brabham-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1963",
+      "series": "f1",
+      "position": "5",
+      "points": "19",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "brabham",
+          "name": "Brabham"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1962",
+      "series": "f1",
+      "position": "5",
+      "points": "15",
+      "wins": "1",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "porsche",
+          "name": "Porsche"
+        },
+        {
+          "constructorId": "lotus-brm",
+          "name": "Lotus-BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1961",
+      "series": "f1",
+      "position": "4",
+      "points": "21",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "porsche",
+          "name": "Porsche"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1960",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1959",
+      "series": "f1",
+      "position": "7",
+      "points": "13",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 11,
+    "wins": 4,
+    "titles": 0,
+    "rounds": 87,
+    "bySeries": {
+      "f1": {
+        "seasons": 11,
+        "wins": 4,
+        "titles": 0,
+        "rounds": 87
+      }
+    }
+  }
+}

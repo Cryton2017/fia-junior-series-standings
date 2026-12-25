@@ -1,0 +1,120 @@
+{
+  "driverId": "farina",
+  "givenName": "Nino",
+  "familyName": "Farina",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1955",
+      "series": "f1",
+      "position": "5",
+      "points": "9",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1954",
+      "series": "f1",
+      "position": "8",
+      "points": "6",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1953",
+      "series": "f1",
+      "position": "3",
+      "points": "26",
+      "wins": "1",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1952",
+      "series": "f1",
+      "position": "2",
+      "points": "24",
+      "wins": "0",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1951",
+      "series": "f1",
+      "position": "4",
+      "points": "19",
+      "wins": "1",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "alfa",
+          "name": "Alfa Romeo"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1950",
+      "series": "f1",
+      "position": "1",
+      "points": "30",
+      "wins": "3",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "alfa",
+          "name": "Alfa Romeo"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    }
+  ],
+  "totals": {
+    "seasons": 6,
+    "wins": 5,
+    "titles": 1,
+    "rounds": 34,
+    "bySeries": {
+      "f1": {
+        "seasons": 6,
+        "wins": 5,
+        "titles": 1,
+        "rounds": 34
+      }
+    }
+  }
+}

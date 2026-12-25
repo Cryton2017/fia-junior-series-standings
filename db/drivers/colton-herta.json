@@ -1,0 +1,40 @@
+{
+  "driverId": "colton-herta",
+  "givenName": "Colton",
+  "familyName": "Herta",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f2",
+      "position": "19",
+      "points": "26",
+      "wins": "0",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 12,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 12
+      }
+    }
+  }
+}

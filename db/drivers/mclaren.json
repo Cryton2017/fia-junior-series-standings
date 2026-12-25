@@ -1,0 +1,244 @@
+{
+  "driverId": "mclaren",
+  "givenName": "Bruce",
+  "familyName": "McLaren",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1970",
+      "series": "f1",
+      "position": "14",
+      "points": "6",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "mclaren-ford",
+          "name": "McLaren-Ford"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1969",
+      "series": "f1",
+      "position": "3",
+      "points": "26",
+      "wins": "0",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "mclaren-ford",
+          "name": "McLaren-Ford"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1968",
+      "series": "f1",
+      "position": "5",
+      "points": "22",
+      "wins": "1",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "mclaren-ford",
+          "name": "McLaren-Ford"
+        },
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1967",
+      "series": "f1",
+      "position": "14",
+      "points": "3",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "mclaren-brm",
+          "name": "McLaren-BRM"
+        },
+        {
+          "constructorId": "eagle-weslake",
+          "name": "Eagle-Weslake"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1966",
+      "series": "f1",
+      "position": "16",
+      "points": "3",
+      "wins": "0",
+      "rounds": 5,
+      "teams": [
+        {
+          "constructorId": "mclaren-ford",
+          "name": "McLaren-Ford"
+        },
+        {
+          "constructorId": "mclaren-seren",
+          "name": "McLaren-Serenissima"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1965",
+      "series": "f1",
+      "position": "9",
+      "points": "10",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "cooper-climax",
+          "name": "Cooper-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1964",
+      "series": "f1",
+      "position": "7",
+      "points": "13",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "cooper-climax",
+          "name": "Cooper-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1963",
+      "series": "f1",
+      "position": "6",
+      "points": "17",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "cooper-climax",
+          "name": "Cooper-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1962",
+      "series": "f1",
+      "position": "3",
+      "points": "27",
+      "wins": "1",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "cooper-climax",
+          "name": "Cooper-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1961",
+      "series": "f1",
+      "position": "8",
+      "points": "11",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "cooper-climax",
+          "name": "Cooper-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1960",
+      "series": "f1",
+      "position": "2",
+      "points": "34",
+      "wins": "1",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "cooper-climax",
+          "name": "Cooper-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1959",
+      "series": "f1",
+      "position": "6",
+      "points": "16.5",
+      "wins": "1",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "cooper-climax",
+          "name": "Cooper-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1958",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "cooper",
+          "name": "Cooper"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 13,
+    "wins": 4,
+    "titles": 0,
+    "rounds": 103,
+    "bySeries": {
+      "f1": {
+        "seasons": 13,
+        "wins": 4,
+        "titles": 0,
+        "rounds": 103
+      }
+    }
+  }
+}

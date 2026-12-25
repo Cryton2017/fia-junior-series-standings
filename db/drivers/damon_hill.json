@@ -1,0 +1,152 @@
+{
+  "driverId": "damon_hill",
+  "givenName": "Damon",
+  "familyName": "Hill",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1999",
+      "series": "f1",
+      "position": "12",
+      "points": "7",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "jordan",
+          "name": "Jordan"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1998",
+      "series": "f1",
+      "position": "6",
+      "points": "20",
+      "wins": "1",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "jordan",
+          "name": "Jordan"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1997",
+      "series": "f1",
+      "position": "12",
+      "points": "7",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "arrows",
+          "name": "Arrows"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1996",
+      "series": "f1",
+      "position": "1",
+      "points": "97",
+      "wins": "8",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1995",
+      "series": "f1",
+      "position": "2",
+      "points": "69",
+      "wins": "4",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1994",
+      "series": "f1",
+      "position": "2",
+      "points": "91",
+      "wins": "6",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1993",
+      "series": "f1",
+      "position": "3",
+      "points": "69",
+      "wins": "3",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1992",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "brabham",
+          "name": "Brabham"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 8,
+    "wins": 22,
+    "titles": 1,
+    "rounds": 116,
+    "bySeries": {
+      "f1": {
+        "seasons": 8,
+        "wins": 22,
+        "titles": 1,
+        "rounds": 116
+      }
+    }
+  }
+}

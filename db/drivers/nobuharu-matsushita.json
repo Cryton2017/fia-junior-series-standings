@@ -1,0 +1,72 @@
+{
+  "driverId": "nobuharu-matsushita",
+  "givenName": "Nobuharu",
+  "familyName": "Matsushita",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2020",
+      "series": "f2",
+      "position": "15",
+      "points": "42",
+      "wins": "1",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2019",
+      "series": "f2",
+      "position": "6",
+      "points": "144",
+      "wins": "2",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Carlin"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2017",
+      "series": "f2",
+      "position": "6",
+      "points": "131",
+      "wins": "2",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "art_grand_prix",
+          "name": "ART Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 5,
+    "titles": 0,
+    "rounds": 31,
+    "bySeries": {
+      "f2": {
+        "seasons": 3,
+        "wins": 5,
+        "titles": 0,
+        "rounds": 31
+      }
+    }
+  }
+}

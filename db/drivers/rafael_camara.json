@@ -1,0 +1,86 @@
+{
+  "driverId": "rafael_camara",
+  "givenName": "Rafael",
+  "familyName": "Câmara",
+  "series": [
+    "f3",
+    "f2",
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f1",
+      "position": "25",
+      "points": "0",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "haas",
+          "name": "Haas F1 Team"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2026",
+      "series": "f2",
+      "position": "3",
+      "points": "207",
+      "wins": "3",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "invicta",
+          "name": "Invicta Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f3",
+      "position": "1",
+      "points": "166",
+      "wins": "4",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "trident",
+          "name": "TRIDENT"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 7,
+    "titles": 1,
+    "rounds": 26,
+    "bySeries": {
+      "f1": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 4
+      },
+      "f2": {
+        "seasons": 1,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 12
+      },
+      "f3": {
+        "seasons": 1,
+        "wins": 4,
+        "titles": 1,
+        "rounds": 10
+      }
+    }
+  }
+}

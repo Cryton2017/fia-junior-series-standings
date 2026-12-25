@@ -1,0 +1,232 @@
+{
+  "driverId": "moss",
+  "givenName": "Stirling",
+  "familyName": "Moss",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1961",
+      "series": "f1",
+      "position": "3",
+      "points": "21",
+      "wins": "2",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "lotus-climax",
+          "name": "Lotus-Climax"
+        },
+        {
+          "constructorId": "ferguson",
+          "name": "Ferguson"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1960",
+      "series": "f1",
+      "position": "3",
+      "points": "19",
+      "wins": "2",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "cooper-climax",
+          "name": "Cooper-Climax"
+        },
+        {
+          "constructorId": "team_lotus",
+          "name": "Team Lotus"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1959",
+      "series": "f1",
+      "position": "3",
+      "points": "25.5",
+      "wins": "2",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "cooper-climax",
+          "name": "Cooper-Climax"
+        },
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1958",
+      "series": "f1",
+      "position": "2",
+      "points": "41",
+      "wins": "4",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "cooper",
+          "name": "Cooper"
+        },
+        {
+          "constructorId": "vanwall",
+          "name": "Vanwall"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1957",
+      "series": "f1",
+      "position": "2",
+      "points": "25",
+      "wins": "3",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        },
+        {
+          "constructorId": "vanwall",
+          "name": "Vanwall"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1956",
+      "series": "f1",
+      "position": "2",
+      "points": "27",
+      "wins": "2",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1955",
+      "series": "f1",
+      "position": "2",
+      "points": "23",
+      "wins": "1",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1954",
+      "series": "f1",
+      "position": "13",
+      "points": "4.14",
+      "wins": "0",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1953",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "connaught",
+          "name": "Connaught"
+        },
+        {
+          "constructorId": "cooper",
+          "name": "Cooper"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1952",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 5,
+      "teams": [
+        {
+          "constructorId": "hwm",
+          "name": "HWM"
+        },
+        {
+          "constructorId": "era",
+          "name": "ERA"
+        },
+        {
+          "constructorId": "connaught",
+          "name": "Connaught"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1951",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "hwm",
+          "name": "HWM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 11,
+    "wins": 16,
+    "titles": 0,
+    "rounds": 67,
+    "bySeries": {
+      "f1": {
+        "seasons": 11,
+        "wins": 16,
+        "titles": 0,
+        "rounds": 67
+      }
+    }
+  }
+}

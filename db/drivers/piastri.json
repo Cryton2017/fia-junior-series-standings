@@ -1,0 +1,134 @@
+{
+  "driverId": "piastri",
+  "givenName": "Oscar",
+  "familyName": "Piastri",
+  "series": [
+    "f3",
+    "f2",
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f1",
+      "position": "7",
+      "points": "200",
+      "wins": "0",
+      "rounds": 23,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f1",
+      "position": "3",
+      "points": "410",
+      "wins": "7",
+      "rounds": 24,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f1",
+      "position": "4",
+      "points": "292",
+      "wins": "2",
+      "rounds": 24,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f1",
+      "position": "9",
+      "points": "97",
+      "wins": "0",
+      "rounds": 22,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f2",
+      "position": "1",
+      "points": "252.5",
+      "wins": "6",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "2020",
+      "series": "f3",
+      "position": "1",
+      "points": "164",
+      "wins": "2",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    }
+  ],
+  "totals": {
+    "seasons": 6,
+    "wins": 17,
+    "titles": 2,
+    "rounds": 110,
+    "bySeries": {
+      "f1": {
+        "seasons": 4,
+        "wins": 9,
+        "titles": 0,
+        "rounds": 93
+      },
+      "f2": {
+        "seasons": 1,
+        "wins": 6,
+        "titles": 1,
+        "rounds": 8
+      },
+      "f3": {
+        "seasons": 1,
+        "wins": 2,
+        "titles": 1,
+        "rounds": 9
+      }
+    }
+  }
+}

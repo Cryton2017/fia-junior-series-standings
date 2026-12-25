@@ -1,0 +1,150 @@
+{
+  "driverId": "colapinto",
+  "givenName": "Franco",
+  "familyName": "Colapinto",
+  "series": [
+    "f3",
+    "f2",
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f1",
+      "position": "12",
+      "points": "35",
+      "wins": "0",
+      "rounds": 23,
+      "teams": [
+        {
+          "constructorId": "alpine",
+          "name": "Alpine F1 Team"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f1",
+      "position": "20",
+      "points": "0",
+      "wins": "0",
+      "rounds": 18,
+      "teams": [
+        {
+          "constructorId": "alpine",
+          "name": "Alpine F1 Team"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f1",
+      "position": "19",
+      "points": "5",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f2",
+      "position": "9",
+      "points": "96",
+      "wins": "1",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f2",
+      "position": "25",
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f3",
+      "position": "4",
+      "points": "110",
+      "wins": "2",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f3",
+      "position": "10",
+      "points": "76",
+      "wins": "2",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "van_amersfoort",
+          "name": "Van Amersfoort Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 5,
+    "wins": 5,
+    "titles": 0,
+    "rounds": 79,
+    "bySeries": {
+      "f1": {
+        "seasons": 3,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 50
+      },
+      "f2": {
+        "seasons": 2,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 11
+      },
+      "f3": {
+        "seasons": 2,
+        "wins": 4,
+        "titles": 0,
+        "rounds": 18
+      }
+    }
+  }
+}

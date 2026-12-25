@@ -1,0 +1,99 @@
+{
+  "driverId": "martinius-stenshorne",
+  "givenName": "Martinius",
+  "familyName": "Stenshorne",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f2",
+      "position": "7",
+      "points": "118",
+      "wins": "2",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Rodin Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f2",
+      "position": "20",
+      "points": "2",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "trident",
+          "name": "TRIDENT"
+        },
+        {
+          "constructorId": "rodin",
+          "name": "Rodin Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f3",
+      "position": "5",
+      "points": "89",
+      "wins": "2",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech TGR"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f3",
+      "position": "18",
+      "points": "38",
+      "wins": "1",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech Pulse-Eight"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 5,
+    "titles": 0,
+    "rounds": 36,
+    "bySeries": {
+      "f2": {
+        "seasons": 2,
+        "wins": 2,
+        "titles": 0,
+        "rounds": 17
+      },
+      "f3": {
+        "seasons": 2,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 19
+      }
+    }
+  }
+}
