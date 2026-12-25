@@ -41,7 +41,6 @@
     "dateOfBirth": "1926-05-15",
     "dateOfDeath": "1980-11-04",
     "nationality": "Canadian",
-    "birthplace": "Germany",
     "birthCountry": "Germany",
     "sources": [
       {
@@ -56,7 +55,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
