@@ -89,7 +89,7 @@
     "dateOfBirth": "1920-02-12",
     "dateOfDeath": "2004-09-12",
     "nationality": "American",
-    "birthplace": "Seattle",
+    "birthplace": "Seattle, Washington",
     "birthCountry": "United States",
     "sources": [
       {
@@ -113,7 +113,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jack_Turner_(racing_driver)"

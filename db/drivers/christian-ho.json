@@ -56,6 +56,9 @@
   "about": {
     "dateOfBirth": "2006-10-31",
     "nationality": "Singaporean",
+    "otherNationalities": [
+      "South Korean"
+    ],
     "birthplace": "Singapore",
     "birthCountry": "Singapore",
     "bio": "Raced in FIA F3 with DAMS in 2025 and Rodin Motorsport in 2026.",
@@ -63,9 +66,10 @@
       {
         "facts": [
           "dateOfBirth",
+          "nationality",
+          "otherNationalities",
           "birthplace",
-          "birthCountry",
-          "nationality"
+          "birthCountry"
         ],
         "name": "Wikidata",
         "url": "https://www.wikidata.org/wiki/Q113861496"

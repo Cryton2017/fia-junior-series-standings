@@ -104,7 +104,7 @@
   "about": {
     "dateOfBirth": "1985-03-09",
     "nationality": "Venezuelan",
-    "birthplace": "Maracay",
+    "birthplace": "Maracay, Aragua",
     "birthCountry": "Venezuela",
     "bio": "Won the 2012 Spanish Grand Prix for Williams, the team's first win in eight years. Raced in F1 from 2011 to 2015, the last two seasons with Lotus.",
     "sources": [
@@ -128,6 +128,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

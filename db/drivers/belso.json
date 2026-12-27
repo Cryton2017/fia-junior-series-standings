@@ -41,7 +41,7 @@
     "dateOfBirth": "1942-08-27",
     "dateOfDeath": "2020-01-11",
     "nationality": "Danish",
-    "birthplace": "Copenhagen",
+    "birthplace": "Gladsaxe",
     "birthCountry": "Denmark",
     "sources": [
       {
@@ -56,7 +56,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -64,7 +63,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Tom_Belsø"

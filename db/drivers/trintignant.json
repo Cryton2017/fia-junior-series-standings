@@ -297,7 +297,7 @@
     "dateOfBirth": "1917-10-30",
     "dateOfDeath": "2005-02-13",
     "nationality": "French",
-    "birthplace": "Sainte-Cécile-les-Vignes",
+    "birthplace": "Sainte-Cécile-les-Vignes, Vaucluse",
     "birthCountry": "France",
     "bio": "Won the Monaco Grand Prix twice, for Ferrari in 1955 and in Rob Walker's Cooper in 1958, and also won the Le Mans 24 Hours in 1954. Raced in the world championship for 15 seasons.",
     "sources": [
@@ -321,6 +321,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

@@ -56,7 +56,7 @@
   "about": {
     "dateOfBirth": "2002-06-06",
     "nationality": "Australian",
-    "birthplace": "Melbourne",
+    "birthplace": "Melbourne, Victoria",
     "birthCountry": "Australia",
     "sources": [
       {
@@ -71,7 +71,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Tommy_Smith_(racing_driver)"

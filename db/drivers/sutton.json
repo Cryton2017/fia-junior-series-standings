@@ -41,7 +41,7 @@
     "dateOfBirth": "1925-08-09",
     "dateOfDeath": "2006-12-04",
     "nationality": "American",
-    "birthplace": "Oregon",
+    "birthplace": "Aims, Oregon",
     "birthCountry": "United States",
     "sources": [
       {
@@ -64,7 +64,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Len_Sutton"

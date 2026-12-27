@@ -56,7 +56,7 @@
   "about": {
     "dateOfBirth": "1957-11-27",
     "nationality": "British",
-    "birthplace": "Cookstown",
+    "birthplace": "Cookstown, Northern Ireland",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -78,7 +78,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Kenny_Acheson"

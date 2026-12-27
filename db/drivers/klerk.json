@@ -89,7 +89,7 @@
     "dateOfBirth": "1935-03-16",
     "dateOfDeath": "2015-07-11",
     "nationality": "South African",
-    "birthplace": "Pilgrim's Rest",
+    "birthplace": "Pilgrim's Rest, Transvaal",
     "birthCountry": "South Africa",
     "sources": [
       {
@@ -113,7 +113,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Peter_de_Klerk"

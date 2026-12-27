@@ -109,7 +109,7 @@
     "dateOfBirth": "1936-12-26",
     "dateOfDeath": "2010-09-27",
     "nationality": "British",
-    "birthplace": "Sheffield",
+    "birthplace": "Gleadless, Sheffield, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -133,7 +133,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Trevor_Taylor_(racing_driver)"

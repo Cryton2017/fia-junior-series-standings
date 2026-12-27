@@ -73,7 +73,7 @@
     "dateOfBirth": "1913-05-13",
     "dateOfDeath": "1978-04-29",
     "nationality": "German",
-    "birthplace": "Frankfurt",
+    "birthplace": "Frankfurt am Main, Hesse",
     "birthCountry": "Germany",
     "sources": [
       {
@@ -97,7 +97,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Theo_Helfrich"

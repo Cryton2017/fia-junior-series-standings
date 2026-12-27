@@ -93,7 +93,7 @@
     "dateOfBirth": "1951-10-06",
     "dateOfDeath": "1985-08-12",
     "nationality": "German",
-    "birthplace": "Waiblingen",
+    "birthplace": "Waiblingen, Württemberg-Baden",
     "birthCountry": "Germany",
     "sources": [
       {
@@ -117,7 +117,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Manfred_Winkelhock"

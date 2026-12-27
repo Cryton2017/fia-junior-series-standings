@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "1953-01-10",
     "nationality": "American",
-    "birthplace": "Medina",
+    "birthplace": "Medina, Ohio",
     "birthCountry": "United States",
     "sources": [
       {
@@ -62,7 +62,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bobby_Rahal"

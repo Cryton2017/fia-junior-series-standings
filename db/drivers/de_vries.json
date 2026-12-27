@@ -115,7 +115,7 @@
   "about": {
     "dateOfBirth": "1995-02-06",
     "nationality": "Dutch",
-    "birthplace": "Uitwellingerga",
+    "birthplace": "Uitwellingerga, Friesland",
     "birthCountry": "Netherlands",
     "bio": "Won the 2019 F2 title with ART Grand Prix, and the Formula E title two years later. Scored points on his surprise F1 debut for Williams at Monza in 2022, and raced ten times for AlphaTauri in 2023.",
     "sources": [
@@ -139,6 +139,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

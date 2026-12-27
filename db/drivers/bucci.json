@@ -57,7 +57,7 @@
     "dateOfBirth": "1920-09-04",
     "dateOfDeath": "2011-01-12",
     "nationality": "Argentine",
-    "birthplace": "Santa Fe Province",
+    "birthplace": "Zenón Pereyra, Santa Fe",
     "birthCountry": "Argentina",
     "sources": [
       {
@@ -72,7 +72,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -81,7 +80,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Clemar_Bucci"

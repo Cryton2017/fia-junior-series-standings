@@ -73,7 +73,7 @@
     "dateOfBirth": "1923-12-19",
     "dateOfDeath": "1954-07-31",
     "nationality": "Argentine",
-    "birthplace": "Zárate",
+    "birthplace": "Zárate, Buenos Aires",
     "birthCountry": "Argentina",
     "sources": [
       {
@@ -96,7 +96,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Onofre_Marimón"

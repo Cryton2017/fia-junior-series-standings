@@ -41,7 +41,7 @@
     "dateOfBirth": "1950-04-01",
     "dateOfDeath": "2010-05-15",
     "nationality": "Swiss",
-    "birthplace": "Lugano",
+    "birthplace": "Lugano, Ticino",
     "birthCountry": "Switzerland",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Loris_Kessel"

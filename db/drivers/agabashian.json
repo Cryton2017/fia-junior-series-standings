@@ -137,7 +137,7 @@
     "dateOfBirth": "1913-08-21",
     "dateOfDeath": "1989-10-13",
     "nationality": "American",
-    "birthplace": "Modesto",
+    "birthplace": "Modesto, California",
     "birthCountry": "United States",
     "sources": [
       {
@@ -161,7 +161,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Fred_Agabashian"

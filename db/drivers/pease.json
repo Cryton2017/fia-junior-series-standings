@@ -57,7 +57,7 @@
     "dateOfBirth": "1921-10-15",
     "dateOfDeath": "2014-05-04",
     "nationality": "Canadian",
-    "birthplace": "Darlington",
+    "birthplace": "Darlington, County Durham, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Al_Pease"

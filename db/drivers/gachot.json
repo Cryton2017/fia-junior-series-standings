@@ -104,7 +104,7 @@
   "about": {
     "dateOfBirth": "1962-12-23",
     "nationality": "Belgian",
-    "birthplace": "Luxembourg",
+    "birthplace": "Luxembourg City",
     "birthCountry": "Luxembourg",
     "sources": [
       {
@@ -126,7 +126,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bertrand_Gachot"

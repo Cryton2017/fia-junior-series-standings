@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "1994-03-07",
     "nationality": "Japanese",
-    "birthplace": "Kure",
+    "birthplace": "Kure, Hiroshima",
     "birthCountry": "Japan",
     "bio": "A Le Mans winner with Toyota, he raced in F1 with Haas in 2026.",
     "sources": [
@@ -62,6 +62,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

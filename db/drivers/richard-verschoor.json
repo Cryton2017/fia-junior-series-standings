@@ -151,22 +151,23 @@
   "about": {
     "dateOfBirth": "2000-12-16",
     "nationality": "Dutch",
-    "birthplace": "Benschop",
+    "birthplace": "Benschop, Utrecht",
     "birthCountry": "Netherlands",
     "bio": "Raced two seasons of FIA F3 with MP Motorsport, then won races in each of his five F2 seasons, finishing third with MP Motorsport in 2025.",
     "sources": [
       {
         "facts": [
           "dateOfBirth",
+          "nationality",
           "birthplace",
-          "birthCountry",
-          "nationality"
+          "birthCountry"
         ],
         "name": "Wikidata",
         "url": "https://www.wikidata.org/wiki/Q24717015"
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

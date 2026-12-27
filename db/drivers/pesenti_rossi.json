@@ -41,7 +41,7 @@
     "dateOfBirth": "1942-08-31",
     "dateOfDeath": "2026-02-21",
     "nationality": "Italian",
-    "birthplace": "Bergamo",
+    "birthplace": "Bergamo, Lombardy",
     "birthCountry": "Italy",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Alessandro_Pesenti-Rossi"

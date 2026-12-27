@@ -92,7 +92,7 @@
   "about": {
     "dateOfBirth": "1939-06-09",
     "nationality": "British",
-    "birthplace": "Leamington Spa",
+    "birthplace": "Royal Leamington Spa, Warwickshire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -114,7 +114,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/David_Hobbs_(racing_driver)"

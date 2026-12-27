@@ -41,7 +41,7 @@
     "dateOfBirth": "1944-08-07",
     "dateOfDeath": "2018-11-06",
     "nationality": "British",
-    "birthplace": "Cranmore",
+    "birthplace": "Cranmore, Somerset, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Dave_Morgan_(racing_driver)"

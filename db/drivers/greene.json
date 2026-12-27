@@ -77,7 +77,7 @@
     "dateOfBirth": "1938-01-05",
     "dateOfDeath": "2021-03-08",
     "nationality": "British",
-    "birthplace": "Leytonstone",
+    "birthplace": "Leytonstone, Essex, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -101,7 +101,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Keith_Greene"

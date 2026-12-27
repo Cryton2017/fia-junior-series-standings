@@ -127,7 +127,7 @@
   "about": {
     "dateOfBirth": "2001-07-18",
     "nationality": "Brazilian",
-    "birthplace": "Miami",
+    "birthplace": "Miami, Florida",
     "birthCountry": "United States",
     "bio": "A grandson of Emerson Fittipaldi, he raced four seasons of F2, winning for Carlin in 2023 and Van Amersfoort Racing in 2024.",
     "sources": [
@@ -144,6 +144,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

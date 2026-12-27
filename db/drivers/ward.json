@@ -189,7 +189,7 @@
     "dateOfBirth": "1921-01-10",
     "dateOfDeath": "2004-07-05",
     "nationality": "American",
-    "birthplace": "Beloit",
+    "birthplace": "Beloit, Kansas",
     "birthCountry": "United States",
     "bio": "Won the Indianapolis 500 in 1959, when it counted towards the world championship, and again in 1962. Also started the 1959 United States Grand Prix in a midget car.",
     "sources": [
@@ -215,6 +215,7 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

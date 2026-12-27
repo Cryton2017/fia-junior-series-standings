@@ -89,7 +89,7 @@
     "dateOfBirth": "1928-01-01",
     "dateOfDeath": "1993-05-07",
     "nationality": "American",
-    "birthplace": "Tulsa",
+    "birthplace": "Tulsa, Oklahoma",
     "birthCountry": "United States",
     "sources": [
       {
@@ -113,7 +113,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Hap_Sharp"

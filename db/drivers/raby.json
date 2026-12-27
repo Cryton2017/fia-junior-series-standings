@@ -73,7 +73,7 @@
     "dateOfBirth": "1921-09-22",
     "dateOfDeath": "1967-11-07",
     "nationality": "British",
-    "birthplace": "Woolwich",
+    "birthplace": "Woolwich, London, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -97,7 +97,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Ian_Raby"

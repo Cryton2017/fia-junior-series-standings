@@ -41,7 +41,7 @@
     "dateOfBirth": "1948-02-02",
     "dateOfDeath": "1973-07-29",
     "nationality": "British",
-    "birthplace": "Ashby-de-la-Zouch",
+    "birthplace": "Ashby-de-la-Zouch, Leicestershire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Roger_Williamson"

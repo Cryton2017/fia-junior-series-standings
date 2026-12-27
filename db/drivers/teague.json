@@ -73,7 +73,7 @@
     "dateOfBirth": "1921-02-22",
     "dateOfDeath": "1959-02-11",
     "nationality": "American",
-    "birthplace": "Daytona Beach",
+    "birthplace": "Daytona Beach, Florida",
     "birthCountry": "United States",
     "sources": [
       {
@@ -96,7 +96,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Marshall_Teague_(racing_driver)"

@@ -105,7 +105,7 @@
     "dateOfBirth": "1918-12-13",
     "dateOfDeath": "1955-05-30",
     "nationality": "American",
-    "birthplace": "Fresno",
+    "birthplace": "Alameda, California",
     "birthCountry": "United States",
     "bio": "Won the Indianapolis 500 in 1953 and 1954, when it counted towards the world championship. Was killed while leading the 1955 race.",
     "sources": [
@@ -121,7 +121,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -131,6 +130,7 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

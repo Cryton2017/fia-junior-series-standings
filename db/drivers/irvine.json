@@ -184,7 +184,7 @@
   "about": {
     "dateOfBirth": "1965-11-10",
     "nationality": "British",
-    "birthplace": "Newtownards",
+    "birthplace": "Newtownards, County Down, Northern Ireland",
     "birthCountry": "United Kingdom",
     "bio": "Spent four seasons as Michael Schumacher's team-mate at Ferrari. When Schumacher broke his leg in 1999, Irvine led the team's title challenge, winning four races and finishing two points behind Mika Häkkinen. Ended his career with Jaguar.",
     "sources": [
@@ -208,6 +208,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

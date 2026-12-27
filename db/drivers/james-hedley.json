@@ -60,22 +60,23 @@
   "about": {
     "dateOfBirth": "2003-09-01",
     "nationality": "British",
-    "birthplace": "Poole",
+    "birthplace": "Poole, Dorset, England",
     "birthCountry": "United Kingdom",
     "bio": "Raced in FIA F3 with Jenzer Motorsport in 2024 and with AIX Racing and Van Amersfoort Racing in 2025.",
     "sources": [
       {
         "facts": [
           "dateOfBirth",
+          "nationality",
           "birthplace",
-          "birthCountry",
-          "nationality"
+          "birthCountry"
         ],
         "name": "Wikidata",
         "url": "https://www.wikidata.org/wiki/Q126179749"
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

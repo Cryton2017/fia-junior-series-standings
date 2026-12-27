@@ -41,7 +41,7 @@
     "dateOfBirth": "1924-01-17",
     "dateOfDeath": "1993-07-08",
     "nationality": "British",
-    "birthplace": "Hereford",
+    "birthplace": "Hereford, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/John_Riseley-Prichard"

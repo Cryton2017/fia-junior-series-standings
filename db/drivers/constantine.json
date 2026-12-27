@@ -41,7 +41,7 @@
     "dateOfBirth": "1918-02-22",
     "dateOfDeath": "1968-01-07",
     "nationality": "American",
-    "birthplace": "Southbridge",
+    "birthplace": "Southbridge, Massachusetts",
     "birthCountry": "United States",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/George_Constantine_(racing_driver)"

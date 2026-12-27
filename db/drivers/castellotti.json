@@ -77,7 +77,7 @@
     "dateOfBirth": "1930-10-10",
     "dateOfDeath": "1957-03-14",
     "nationality": "Italian",
-    "birthplace": "Lodi",
+    "birthplace": "Lodi, Lombardy",
     "birthCountry": "Italy",
     "sources": [
       {
@@ -101,7 +101,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Eugenio_Castellotti"

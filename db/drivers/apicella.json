@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "1965-10-07",
     "nationality": "Italian",
-    "birthplace": "Bologna",
+    "birthplace": "near Bologna",
     "birthCountry": "Italy",
     "sources": [
       {
@@ -62,7 +62,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Marco_Apicella"

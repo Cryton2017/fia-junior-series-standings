@@ -145,7 +145,7 @@
     "dateOfBirth": "1930-08-05",
     "dateOfDeath": "1989-09-20",
     "nationality": "American",
-    "birthplace": "Hollywood",
+    "birthplace": "Los Angeles, California",
     "birthCountry": "United States",
     "bio": "Gave Honda its first Grand Prix win, in Mexico in 1965, the last race of the 1.5-litre era. Earlier raced for Ferrari and BRM, finishing third in 1963.",
     "sources": [
@@ -161,7 +161,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -171,6 +170,7 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

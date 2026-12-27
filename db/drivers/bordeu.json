@@ -41,7 +41,7 @@
     "dateOfBirth": "1934-01-28",
     "dateOfDeath": "1990-11-24",
     "nationality": "Argentine",
-    "birthplace": "Balcarce",
+    "birthplace": "Balcarce, Buenos Aires",
     "birthCountry": "Argentina",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Juan_Manuel_Bordeu"

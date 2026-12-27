@@ -57,7 +57,7 @@
     "dateOfBirth": "1917-08-04",
     "dateOfDeath": "2012-10-31",
     "nationality": "American",
-    "birthplace": "Indianapolis",
+    "birthplace": "Indianapolis, Indiana",
     "birthCountry": "United States",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/John_Fitch_(racing_driver)"

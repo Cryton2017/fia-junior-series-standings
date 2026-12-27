@@ -41,7 +41,7 @@
     "dateOfBirth": "1912-04-14",
     "dateOfDeath": "1988-01-03",
     "nationality": "American",
-    "birthplace": "Denison",
+    "birthplace": "Denison, Texas",
     "birthCountry": "United States",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Joie_Chitwood"

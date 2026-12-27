@@ -41,7 +41,7 @@
     "dateOfBirth": "1900-03-29",
     "dateOfDeath": "1974-03-04",
     "nationality": "British",
-    "birthplace": "Hopton",
+    "birthplace": "Hopton, Staffordshire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bill_Aston"

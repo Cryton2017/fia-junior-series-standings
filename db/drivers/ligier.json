@@ -61,7 +61,7 @@
     "dateOfBirth": "1930-07-12",
     "dateOfDeath": "2015-08-23",
     "nationality": "French",
-    "birthplace": "Vichy",
+    "birthplace": "Vichy, Allier",
     "birthCountry": "France",
     "sources": [
       {
@@ -85,7 +85,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Guy_Ligier"

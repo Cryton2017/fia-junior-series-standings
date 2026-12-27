@@ -56,7 +56,7 @@
   "about": {
     "dateOfBirth": "1963-04-23",
     "nationality": "French",
-    "birthplace": "Boulogne-Billancourt",
+    "birthplace": "Boulogne-Billancourt, Hauts-de-Seine",
     "birthCountry": "France",
     "sources": [
       {
@@ -78,7 +78,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Paul_Belmondo_(racing_driver)"

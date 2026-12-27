@@ -157,7 +157,7 @@
     "dateOfBirth": "1928-02-23",
     "dateOfDeath": "2026-01-09",
     "nationality": "German",
-    "birthplace": "Stuttgart",
+    "birthplace": "Stuttgart, Württemberg",
     "birthCountry": "Germany",
     "sources": [
       {
@@ -181,7 +181,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Hans_Herrmann"

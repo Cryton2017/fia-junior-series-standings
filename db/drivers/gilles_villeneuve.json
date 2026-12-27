@@ -125,7 +125,7 @@
     "dateOfBirth": "1950-01-18",
     "dateOfDeath": "1982-05-08",
     "nationality": "Canadian",
-    "birthplace": "Saint-Jean-sur-Richelieu",
+    "birthplace": "Saint-Jean-sur-Richelieu, Quebec",
     "birthCountry": "Canada",
     "bio": "Joined Ferrari late in 1977 and won his first race at his home Grand Prix in Montreal the next year. Finished runner-up to team-mate Jody Scheckter in 1979, and was killed in qualifying for the 1982 Belgian Grand Prix. The Montreal circuit now carries his name.",
     "sources": [
@@ -151,6 +151,7 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

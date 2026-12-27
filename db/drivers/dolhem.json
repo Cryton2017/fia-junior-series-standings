@@ -41,7 +41,7 @@
     "dateOfBirth": "1944-04-26",
     "dateOfDeath": "1988-04-16",
     "nationality": "French",
-    "birthplace": "12th arrondissement of Paris",
+    "birthplace": "Paris",
     "birthCountry": "France",
     "sources": [
       {
@@ -56,7 +56,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -65,7 +64,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/José_Dolhem"

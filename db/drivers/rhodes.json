@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "1927-08-18",
     "nationality": "British",
-    "birthplace": "Wolverhampton",
+    "birthplace": "Wolverhampton, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -62,7 +62,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/John_Rhodes_(racing_driver)"

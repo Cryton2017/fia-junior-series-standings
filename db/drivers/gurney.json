@@ -221,7 +221,7 @@
     "dateOfBirth": "1931-04-13",
     "dateOfDeath": "2018-01-14",
     "nationality": "American",
-    "birthplace": "Port Jefferson",
+    "birthplace": "Port Jefferson, New York",
     "birthCountry": "United States",
     "bio": "Won Porsche's only Grand Prix as a constructor in 1962 and gave Brabham its first win two years later. In 1967 he won the Belgian Grand Prix in an Eagle built by his own team, and the Le Mans 24 Hours.",
     "sources": [
@@ -247,6 +247,7 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

@@ -41,7 +41,7 @@
     "dateOfBirth": "1940-06-10",
     "dateOfDeath": "1962-07-02",
     "nationality": "Canadian",
-    "birthplace": "Philadelphia",
+    "birthplace": "Philadelphia, Pennsylvania",
     "birthCountry": "United States",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Peter_Ryan_(racing_driver)"

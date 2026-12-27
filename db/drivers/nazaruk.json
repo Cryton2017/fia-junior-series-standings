@@ -57,7 +57,7 @@
     "dateOfBirth": "1921-10-02",
     "dateOfDeath": "1955-05-01",
     "nationality": "American",
-    "birthplace": "Newark",
+    "birthplace": "Newark, New Jersey",
     "birthCountry": "United States",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Mike_Nazaruk"

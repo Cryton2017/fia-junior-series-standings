@@ -41,7 +41,7 @@
     "dateOfBirth": "1933-07-27",
     "dateOfDeath": "2011-08-13",
     "nationality": "British",
-    "birthplace": "Ealing",
+    "birthplace": "Ealing, London, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Chris_Lawrence_(racing_driver)"

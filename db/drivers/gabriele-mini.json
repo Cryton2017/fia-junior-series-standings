@@ -111,7 +111,7 @@
   "about": {
     "dateOfBirth": "2005-03-20",
     "nationality": "Italian",
-    "birthplace": "Palermo",
+    "birthplace": "Palermo, Sicily",
     "birthCountry": "Italy",
     "bio": "Runner-up in FIA F3 with PREMA Racing in 2024, then moved up to F2. Finished fourth with MP Motorsport in 2026, winning twice.",
     "sources": [
@@ -133,6 +133,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

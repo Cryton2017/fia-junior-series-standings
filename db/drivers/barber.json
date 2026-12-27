@@ -56,7 +56,7 @@
   "about": {
     "dateOfBirth": "1936-11-16",
     "nationality": "American",
-    "birthplace": "Philadelphia",
+    "birthplace": "Philadelphia, Pennsylvania",
     "birthCountry": "United States",
     "sources": [
       {
@@ -78,7 +78,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Skip_Barber"

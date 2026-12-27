@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "1948-09-12",
     "nationality": "French",
-    "birthplace": "Nancy",
+    "birthplace": "Nancy, Meurthe-et-Moselle",
     "birthCountry": "France",
     "sources": [
       {
@@ -62,7 +62,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jean-Louis_Schlesser"

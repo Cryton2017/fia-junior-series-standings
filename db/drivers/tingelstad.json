@@ -41,7 +41,7 @@
     "dateOfBirth": "1928-04-04",
     "dateOfDeath": "1981-07-30",
     "nationality": "American",
-    "birthplace": "Frazee",
+    "birthplace": "Frazee, Minnesota",
     "birthCountry": "United States",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bud_Tingelstad"

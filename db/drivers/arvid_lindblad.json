@@ -86,7 +86,7 @@
   "about": {
     "dateOfBirth": "2007-08-08",
     "nationality": "British",
-    "birthplace": "London",
+    "birthplace": "Virginia Water, Surrey, England",
     "birthCountry": "United Kingdom",
     "bio": "Fourth in FIA F3 with PREMA Racing in 2024 and sixth in F2 with Campos Racing in 2025, winning races in both. Stepped up to F1 with Racing Bulls in 2026.",
     "sources": [
@@ -100,7 +100,6 @@
       },
       {
         "facts": [
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -108,6 +107,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

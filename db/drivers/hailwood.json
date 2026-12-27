@@ -141,7 +141,7 @@
     "dateOfBirth": "1940-04-02",
     "dateOfDeath": "1981-03-23",
     "nationality": "British",
-    "birthplace": "Great Milton",
+    "birthplace": "Great Milton, Oxfordshire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -165,7 +165,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Mike_Hailwood"

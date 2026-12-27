@@ -41,7 +41,7 @@
     "dateOfBirth": "1912-03-22",
     "dateOfDeath": "1959-06-08",
     "nationality": "British",
-    "birthplace": "Walthamstow",
+    "birthplace": "Walthamstow, London",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Leslie_Johnson_(racing_driver)"

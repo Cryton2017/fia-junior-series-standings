@@ -89,7 +89,7 @@
     "dateOfBirth": "1948-08-31",
     "dateOfDeath": "1982-04-07",
     "nationality": "Austrian",
-    "birthplace": "Zell am See",
+    "birthplace": "Zell am See, Salzburg",
     "birthCountry": "Austria",
     "sources": [
       {
@@ -113,7 +113,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Harald_Ertl"

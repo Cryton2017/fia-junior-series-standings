@@ -89,7 +89,7 @@
     "dateOfBirth": "1926-12-09",
     "dateOfDeath": "1959-08-30",
     "nationality": "American",
-    "birthplace": "Oakland",
+    "birthplace": "Oakland, California",
     "birthCountry": "United States",
     "sources": [
       {
@@ -113,7 +113,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Ed_Elisian"

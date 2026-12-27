@@ -284,7 +284,7 @@
   "about": {
     "dateOfBirth": "1987-07-03",
     "nationality": "German",
-    "birthplace": "Heppenheim",
+    "birthplace": "Heppenheim, Hesse",
     "birthCountry": "Germany",
     "bio": "Won his first Grand Prix for Toro Rosso at Monza in 2008. Won four world titles in a row with Red Bull, from 2010 to 2013, then raced for Ferrari and Aston Martin until 2022.",
     "sources": [
@@ -306,6 +306,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

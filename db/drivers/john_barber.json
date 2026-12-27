@@ -41,7 +41,7 @@
     "dateOfBirth": "1929-07-22",
     "dateOfDeath": "2015-02-04",
     "nationality": "British",
-    "birthplace": "Little Marlow",
+    "birthplace": "Little Marlow, Buckinghamshire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/John_Barber_(racing_driver)"

@@ -138,7 +138,7 @@
   "about": {
     "dateOfBirth": "2005-05-08",
     "nationality": "British",
-    "birthplace": "Chelmsford",
+    "birthplace": "Chelmsford, Essex, England",
     "birthCountry": "United Kingdom",
     "bio": "Third in FIA F3 in 2022, then raced two F2 seasons with PREMA Racing. Made his F1 debut standing in for Ferrari in Saudi Arabia in 2024 and scored points, and has raced for Haas since 2025.",
     "sources": [
@@ -160,6 +160,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

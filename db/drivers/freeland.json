@@ -137,7 +137,7 @@
     "dateOfBirth": "1925-03-25",
     "dateOfDeath": "2007-11-02",
     "nationality": "American",
-    "birthplace": "Los Angeles",
+    "birthplace": "Los Angeles, California",
     "birthCountry": "United States",
     "sources": [
       {
@@ -161,7 +161,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Don_Freeland"

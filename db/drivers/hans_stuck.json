@@ -57,7 +57,7 @@
     "dateOfBirth": "1900-12-27",
     "dateOfDeath": "1978-02-09",
     "nationality": "German",
-    "birthplace": "Warsaw",
+    "birthplace": "Warsaw, Congress Poland",
     "birthCountry": "Poland",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Hans_Stuck"

@@ -57,7 +57,7 @@
     "dateOfBirth": "1923-01-21",
     "dateOfDeath": "1966-06-11",
     "nationality": "American",
-    "birthplace": "Grand Prairie",
+    "birthplace": "Grand Prairie, Texas",
     "birthCountry": "United States",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jud_Larson"

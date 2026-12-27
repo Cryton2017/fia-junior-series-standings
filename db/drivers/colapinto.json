@@ -150,7 +150,7 @@
   "about": {
     "dateOfBirth": "2003-05-27",
     "nationality": "Argentine",
-    "birthplace": "Pilar",
+    "birthplace": "Pilar, Buenos Aires",
     "birthCountry": "Argentina",
     "bio": "Fourth in FIA F3 with MP Motorsport in 2023, then raced in F2 before Williams brought him into F1 midway through 2024. Has raced for Alpine since 2025.",
     "sources": [
@@ -172,6 +172,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

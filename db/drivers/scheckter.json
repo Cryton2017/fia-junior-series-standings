@@ -168,7 +168,7 @@
   "about": {
     "dateOfBirth": "1950-01-29",
     "nationality": "South African",
-    "birthplace": "East London",
+    "birthplace": "East London, Eastern Cape",
     "birthCountry": "South Africa",
     "bio": "Won races for Tyrrell and the new Wolf team, then won the 1979 world title with Ferrari.",
     "sources": [
@@ -190,6 +190,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

@@ -57,7 +57,7 @@
     "dateOfBirth": "1907-04-12",
     "dateOfDeath": "1983-12-28",
     "nationality": "French",
-    "birthplace": "3rd arrondissement of Lyon",
+    "birthplace": "Lyon",
     "birthCountry": "France",
     "sources": [
       {
@@ -72,7 +72,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -81,7 +80,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Eugène_Chaboud"

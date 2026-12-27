@@ -40,14 +40,13 @@
   "about": {
     "dateOfBirth": "1998-09-08",
     "nationality": "Italian",
-    "birthplace": "Brescia",
+    "birthplace": "Salò",
     "birthCountry": "Italy",
     "sources": [
       {
         "facts": [
           "dateOfBirth",
           "nationality",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -55,7 +54,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Alessio_Lorandi"

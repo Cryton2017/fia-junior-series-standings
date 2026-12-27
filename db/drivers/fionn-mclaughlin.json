@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "2007-10-29",
     "nationality": "Irish",
-    "birthplace": "Magherafelt",
+    "birthplace": "Magherafelt, Northern Ireland",
     "birthCountry": "United Kingdom",
     "bio": "Joined FIA F3 with Hitech in 2026.",
     "sources": [
@@ -62,6 +62,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

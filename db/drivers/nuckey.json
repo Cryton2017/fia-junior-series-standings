@@ -41,7 +41,7 @@
     "dateOfBirth": "1929-06-26",
     "dateOfDeath": "2000-06-29",
     "nationality": "British",
-    "birthplace": "London",
+    "birthplace": "Wood Green, London, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Rodney_Nuckey"

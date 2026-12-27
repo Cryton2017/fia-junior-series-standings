@@ -41,7 +41,7 @@
     "dateOfBirth": "1926-05-30",
     "dateOfDeath": "1997-09-04",
     "nationality": "American",
-    "birthplace": "Stamford",
+    "birthplace": "Stamford, Connecticut",
     "birthCountry": "United States",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Chuck_Arnold_(racing_driver)"

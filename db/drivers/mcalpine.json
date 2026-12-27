@@ -73,7 +73,7 @@
     "dateOfBirth": "1920-09-21",
     "dateOfDeath": "2023-04-08",
     "nationality": "British",
-    "birthplace": "Cobham",
+    "birthplace": "Cobham, Surrey, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -97,7 +97,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Kenneth_McAlpine"

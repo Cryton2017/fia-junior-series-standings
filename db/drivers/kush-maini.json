@@ -111,7 +111,7 @@
   "about": {
     "dateOfBirth": "2000-09-22",
     "nationality": "Indian",
-    "birthplace": "Bengaluru",
+    "birthplace": "Bengaluru, Karnataka",
     "birthCountry": "India",
     "bio": "Raced in FIA F3 with MP Motorsport in 2022, then moved up to F2, winning races with Invicta Racing, DAMS and ART Grand Prix.",
     "sources": [
@@ -126,8 +126,9 @@
       },
       {
         "facts": [
-          "bio",
-          "nationality"
+          "nationality",
+          "birthplace",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Kush_Maini"

@@ -121,7 +121,7 @@
     "dateOfBirth": "1942-10-01",
     "dateOfDeath": "2023-02-02",
     "nationality": "French",
-    "birthplace": "5th arrondissement of Paris",
+    "birthplace": "Paris",
     "birthCountry": "France",
     "bio": "Developed and raced Renault's turbocharged car, and gave it its first win at the 1979 French Grand Prix, the first by a turbo engine. Won again in Austria in 1980 before breaking his legs in Canada that year.",
     "sources": [
@@ -137,7 +137,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -147,6 +146,7 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

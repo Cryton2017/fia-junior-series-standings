@@ -56,6 +56,9 @@
   "about": {
     "dateOfBirth": "2000-07-12",
     "nationality": "Spanish",
+    "otherNationalities": [
+      "Venezuelan"
+    ],
     "birthplace": "Caracas",
     "birthCountry": "Venezuela",
     "sources": [
@@ -63,6 +66,7 @@
         "facts": [
           "dateOfBirth",
           "nationality",
+          "otherNationalities",
           "birthplace",
           "birthCountry"
         ],
@@ -71,7 +75,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "otherNationalities"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Sebastián_Fernández_(racing_driver)"

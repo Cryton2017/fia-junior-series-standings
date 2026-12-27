@@ -220,7 +220,7 @@
   "about": {
     "dateOfBirth": "1997-09-30",
     "nationality": "Dutch",
-    "birthplace": "Hasselt",
+    "birthplace": "Hasselt, Limburg",
     "birthCountry": "Belgium",
     "bio": "Joined F1 with Toro Rosso in 2015, aged 17, and won his first race for Red Bull in Spain in 2016, the youngest Grand Prix winner. Won four world titles in a row with Red Bull, from 2021 to 2024.",
     "sources": [
@@ -242,6 +242,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

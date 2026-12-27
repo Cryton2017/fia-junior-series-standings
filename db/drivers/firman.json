@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "1975-05-20",
     "nationality": "Irish",
-    "birthplace": "Norwich",
+    "birthplace": "Norwich, Norfolk, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -62,7 +62,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Ralph_Firman"

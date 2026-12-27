@@ -73,7 +73,7 @@
     "dateOfBirth": "1925-11-19",
     "dateOfDeath": "2012-10-14",
     "nationality": "American",
-    "birthplace": "Chicago",
+    "birthplace": "Chicago, Illinois",
     "birthCountry": "United States",
     "sources": [
       {
@@ -96,7 +96,8 @@
       },
       {
         "facts": [
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Eddie_Russo"

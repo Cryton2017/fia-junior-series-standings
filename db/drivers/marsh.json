@@ -89,7 +89,7 @@
     "dateOfBirth": "1931-07-20",
     "dateOfDeath": "2009-05-07",
     "nationality": "British",
-    "birthplace": "Stourbridge",
+    "birthplace": "Stourbridge, Worcestershire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -113,7 +113,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Tony_Marsh_(racing_driver)"

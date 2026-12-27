@@ -41,7 +41,7 @@
     "dateOfBirth": "1927-05-13",
     "dateOfDeath": "1958-05-19",
     "nationality": "British",
-    "birthplace": "Paisley",
+    "birthplace": "Paisley, Renfrewshire",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Archie_Scott_Brown"

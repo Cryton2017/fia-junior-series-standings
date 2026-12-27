@@ -41,7 +41,7 @@
     "dateOfBirth": "1934-12-09",
     "dateOfDeath": "2005-10-13",
     "nationality": "American",
-    "birthplace": "Phoenix",
+    "birthplace": "Phoenix, Arizona",
     "birthCountry": "United States",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Wayne_Weiler"

@@ -161,7 +161,7 @@
     "dateOfBirth": "1930-06-12",
     "dateOfDeath": "1993-10-22",
     "nationality": "British",
-    "birthplace": "Mytholmroyd",
+    "birthplace": "Mytholmroyd, West Riding of Yorkshire, England",
     "birthCountry": "United Kingdom",
     "bio": "Gave Team Lotus its first world championship win, at Watkins Glen in 1961, but was dropped by the team soon afterwards.",
     "sources": [
@@ -187,6 +187,7 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

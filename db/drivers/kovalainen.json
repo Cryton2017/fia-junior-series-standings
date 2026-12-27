@@ -136,7 +136,7 @@
   "about": {
     "dateOfBirth": "1981-10-19",
     "nationality": "Finnish",
-    "birthplace": "Suomussalmi",
+    "birthplace": "Suomussalmi, Kainuu",
     "birthCountry": "Finland",
     "bio": "Won the 2008 Hungarian Grand Prix as Lewis Hamilton's team-mate at McLaren. Then spent three seasons with the new Lotus team, later Caterham, and returned for two races with Lotus F1 in 2013.",
     "sources": [
@@ -160,6 +160,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

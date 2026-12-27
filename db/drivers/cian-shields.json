@@ -95,22 +95,23 @@
   "about": {
     "dateOfBirth": "2005-03-07",
     "nationality": "British",
-    "birthplace": "Glasgow",
+    "birthplace": "Glasgow, Scotland",
     "birthCountry": "United Kingdom",
     "bio": "Moved from FIA F3 to F2 with AIX Racing late in 2024 and has raced there since.",
     "sources": [
       {
         "facts": [
           "dateOfBirth",
+          "nationality",
           "birthplace",
-          "birthCountry",
-          "nationality"
+          "birthCountry"
         ],
         "name": "Wikidata",
         "url": "https://www.wikidata.org/wiki/Q123382916"
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

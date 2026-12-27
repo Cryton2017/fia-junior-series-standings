@@ -57,7 +57,7 @@
     "dateOfBirth": "1933-03-23",
     "dateOfDeath": "1966-09-08",
     "nationality": "British",
-    "birthplace": "Anstey",
+    "birthplace": "Anstey, Leicestershire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/John_Taylor_(racing_driver)"

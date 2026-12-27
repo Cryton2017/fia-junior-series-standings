@@ -232,7 +232,7 @@
   "about": {
     "dateOfBirth": "1989-08-28",
     "nationality": "Finnish",
-    "birthplace": "Nastola",
+    "birthplace": "Nastola, Päijät-Häme",
     "birthCountry": "Finland",
     "bio": "Joined F1 with Williams in 2013 and moved to Mercedes in 2017, where he won ten races alongside Lewis Hamilton. Raced for Alfa Romeo and Sauber before returning with the new Cadillac team in 2026.",
     "sources": [
@@ -254,6 +254,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

@@ -41,7 +41,7 @@
     "dateOfBirth": "1938-02-22",
     "dateOfDeath": "1964-02-28",
     "nationality": "American",
-    "birthplace": "Dalton",
+    "birthplace": "Dalton, Pennsylvania",
     "birthCountry": "United States",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Timmy_Mayer"

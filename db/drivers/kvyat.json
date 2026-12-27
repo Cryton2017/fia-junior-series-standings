@@ -124,7 +124,7 @@
   "about": {
     "dateOfBirth": "1994-04-26",
     "nationality": "Russian",
-    "birthplace": "Ufa",
+    "birthplace": "Ufa, Bashkortostan",
     "birthCountry": "Russia",
     "sources": [
       {
@@ -146,7 +146,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Daniil_Kvyat"

@@ -141,7 +141,7 @@
     "dateOfBirth": "1947-08-29",
     "dateOfDeath": "1993-06-15",
     "nationality": "British",
-    "birthplace": "Belmont",
+    "birthplace": "Belmont, Surrey, England",
     "birthCountry": "United Kingdom",
     "bio": "Made his name with the Hesketh team, winning for them in 1975. Moved to McLaren and won the 1976 world title by a single point from Niki Lauda.",
     "sources": [
@@ -164,6 +164,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

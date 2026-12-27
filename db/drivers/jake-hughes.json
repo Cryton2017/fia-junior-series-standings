@@ -127,7 +127,7 @@
   "about": {
     "dateOfBirth": "1994-05-30",
     "nationality": "British",
-    "birthplace": "Birmingham",
+    "birthplace": "Birmingham, England",
     "birthCountry": "United Kingdom",
     "bio": "Won three FIA F3 races for HWA Racelab in 2019 and 2020. Later raced in F2 and then in Formula E.",
     "sources": [
@@ -144,6 +144,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

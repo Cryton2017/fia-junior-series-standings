@@ -41,7 +41,7 @@
     "dateOfBirth": "1925-05-23",
     "dateOfDeath": "1952-11-05",
     "nationality": "American",
-    "birthplace": "Saucier",
+    "birthplace": "Saucier, Mississippi",
     "birthCountry": "United States",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Joe_James_(racing_driver)"

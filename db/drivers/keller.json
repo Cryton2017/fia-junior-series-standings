@@ -105,7 +105,7 @@
     "dateOfBirth": "1920-04-11",
     "dateOfDeath": "1961-11-19",
     "nationality": "American",
-    "birthplace": "Alexander",
+    "birthplace": "Alexander, New York",
     "birthCountry": "United States",
     "sources": [
       {
@@ -129,7 +129,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Al_Keller"

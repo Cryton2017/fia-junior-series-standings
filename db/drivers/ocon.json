@@ -184,9 +184,9 @@
   "about": {
     "dateOfBirth": "1996-09-17",
     "nationality": "French",
-    "birthplace": "Évreux",
+    "birthplace": "Évreux, Eure",
     "birthCountry": "France",
-    "bio": "Made his F1 debut with Manor in 2016 and raced for Force India, then Renault and Alpine, winning the 2021 Hungarian Grand Prix. Has raced for Haas since 2025.",
+    "bio": "Made his F1 debut with Manor in 2016 and raced for Force India, then Renault and Alpine, winning the 2021 Hungarian Grand Prix. Raced for Haas from 2025 until he left the team four rounds before the end of the 2026 season.",
     "sources": [
       {
         "facts": [
@@ -206,6 +206,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",
@@ -217,6 +218,13 @@
         ],
         "name": "The Pitwall's results",
         "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/ocon.json"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Formula 1",
+        "url": "https://www.formula1.com/en/latest/article/ocon-confirms-he-will-leave-haas-at-end-of-2026-season.cJjg9W9Om5ZW6Mn9GZ75v"
       }
     ]
   },

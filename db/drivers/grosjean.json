@@ -184,6 +184,9 @@
   "about": {
     "dateOfBirth": "1986-04-17",
     "nationality": "French",
+    "otherNationalities": [
+      "Swiss"
+    ],
     "birthplace": "Geneva",
     "birthCountry": "Switzerland",
     "sources": [
@@ -198,6 +201,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "otherNationalities",
           "birthplace",
           "birthCountry"
         ],
@@ -206,7 +210,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "otherNationalities"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Romain_Grosjean"

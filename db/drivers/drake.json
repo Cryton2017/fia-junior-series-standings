@@ -41,7 +41,7 @@
     "dateOfBirth": "1919-12-14",
     "dateOfDeath": "1990-04-18",
     "nationality": "American",
-    "birthplace": "San Francisco",
+    "birthplace": "San Francisco, California",
     "birthCountry": "United States",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bob_Drake_(racing_driver)"

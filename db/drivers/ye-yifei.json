@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "2000-06-16",
     "nationality": "Chinese",
-    "birthplace": "Xi'an",
+    "birthplace": "Xi'an, Shaanxi",
     "birthCountry": "China",
     "sources": [
       {
@@ -55,7 +55,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Yifei_Ye"

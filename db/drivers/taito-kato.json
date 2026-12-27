@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "2007-11-25",
     "nationality": "Japanese",
-    "birthplace": "Taki",
+    "birthplace": "Taki, Mie",
     "birthCountry": "Japan",
     "bio": "Joined FIA F3 with ART Grand Prix in 2026 and finished fourth, with a win.",
     "sources": [
@@ -62,6 +62,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

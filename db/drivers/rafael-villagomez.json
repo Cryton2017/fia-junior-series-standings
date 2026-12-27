@@ -127,7 +127,7 @@
   "about": {
     "dateOfBirth": "2001-11-10",
     "nationality": "Mexican",
-    "birthplace": "León",
+    "birthplace": "León, Guanajuato",
     "birthCountry": "Mexico",
     "bio": "Raced three seasons of FIA F3, then has raced in F2 with Van Amersfoort Racing since 2024.",
     "sources": [
@@ -149,6 +149,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

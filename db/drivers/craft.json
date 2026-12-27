@@ -41,7 +41,7 @@
     "dateOfBirth": "1939-11-17",
     "dateOfDeath": "2021-02-20",
     "nationality": "British",
-    "birthplace": "Porthleven",
+    "birthplace": "Porthleven, Cornwall, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Chris_Craft_(racing_driver)"

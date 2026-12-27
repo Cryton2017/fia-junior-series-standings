@@ -40,6 +40,7 @@
   "about": {
     "dateOfBirth": "1945-09-03",
     "nationality": "American",
+    "birthCountry": "United States",
     "sources": [
       {
         "facts": [
@@ -48,6 +49,13 @@
         ],
         "name": "Jolpica",
         "url": "https://api.jolpi.ca/ergast/f1/drivers/monarch/"
+      },
+      {
+        "facts": [
+          "birthCountry"
+        ],
+        "name": "F1-Fansite",
+        "url": "https://www.f1-fansite.com/f1-drivers/thomas-monarch/"
       }
     ]
   }

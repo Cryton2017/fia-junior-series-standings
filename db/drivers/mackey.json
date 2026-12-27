@@ -41,7 +41,7 @@
     "dateOfBirth": "1927-12-15",
     "dateOfDeath": "1951-07-29",
     "nationality": "American",
-    "birthplace": "Dayton",
+    "birthplace": "Dayton, Ohio",
     "birthCountry": "United States",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bill_Mackey"

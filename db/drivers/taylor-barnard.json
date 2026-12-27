@@ -63,7 +63,7 @@
   "about": {
     "dateOfBirth": "2004-06-01",
     "nationality": "British",
-    "birthplace": "Norwich",
+    "birthplace": "Norwich, Norfolk, England",
     "birthCountry": "United Kingdom",
     "bio": "Won a race in each of his two seasons, with Jenzer in FIA F3 in 2023 and AIX Racing in F2 in 2024. Then moved to Formula E.",
     "sources": [
@@ -80,6 +80,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

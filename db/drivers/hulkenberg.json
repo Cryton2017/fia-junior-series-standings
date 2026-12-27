@@ -264,7 +264,7 @@
   "about": {
     "dateOfBirth": "1987-08-19",
     "nationality": "German",
-    "birthplace": "Emmerich am Rhein",
+    "birthplace": "Emmerich am Rhein, North Rhine-Westphalia",
     "birthCountry": "Germany",
     "bio": "Took pole position in his first F1 season, with Williams in 2010, and has since raced for Force India, Sauber, Renault and Haas. Took his first podium with Sauber in 2025 and stayed on as the team became Audi.",
     "sources": [
@@ -286,6 +286,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

@@ -45,7 +45,7 @@
     "dateOfBirth": "1938-01-12",
     "dateOfDeath": "2024-09-06",
     "nationality": "British",
-    "birthplace": "Newport",
+    "birthplace": "Langstone, Newport, Monmouthshire, Wales",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -69,7 +69,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Alan_Rees_(racing_driver)"

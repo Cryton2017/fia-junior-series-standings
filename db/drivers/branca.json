@@ -57,7 +57,7 @@
     "dateOfBirth": "1916-09-15",
     "dateOfDeath": "1985-05-10",
     "nationality": "Swiss",
-    "birthplace": "Sion",
+    "birthplace": "Sion, Valais",
     "birthCountry": "Switzerland",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Toni_Branca"

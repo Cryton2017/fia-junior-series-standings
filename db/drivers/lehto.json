@@ -124,7 +124,7 @@
   "about": {
     "dateOfBirth": "1966-01-31",
     "nationality": "Finnish",
-    "birthplace": "Espoo",
+    "birthplace": "Espoo, Uusimaa",
     "birthCountry": "Finland",
     "sources": [
       {
@@ -146,7 +146,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/JJ_Lehto"

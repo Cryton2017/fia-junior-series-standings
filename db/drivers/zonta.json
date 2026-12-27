@@ -104,7 +104,7 @@
   "about": {
     "dateOfBirth": "1976-03-23",
     "nationality": "Brazilian",
-    "birthplace": "Curitiba",
+    "birthplace": "Curitiba, Paraná",
     "birthCountry": "Brazil",
     "sources": [
       {
@@ -126,7 +126,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Ricardo_Zonta"

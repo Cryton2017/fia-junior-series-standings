@@ -73,7 +73,7 @@
     "dateOfBirth": "1913-06-14",
     "dateOfDeath": "1994-12-18",
     "nationality": "American",
-    "birthplace": "Surrey",
+    "birthplace": "Croydon, Surrey, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -97,7 +97,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Henry_Banks"

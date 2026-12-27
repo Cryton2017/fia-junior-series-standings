@@ -392,7 +392,7 @@
   "about": {
     "dateOfBirth": "1981-07-29",
     "nationality": "Spanish",
-    "birthplace": "Oviedo",
+    "birthplace": "Oviedo, Asturias",
     "birthCountry": "Spain",
     "bio": "Started in F1 with Minardi in 2001 and won back-to-back world titles with Renault in 2005 and 2006, the youngest champion at the time. Has since raced for McLaren, Ferrari, Alpine and, from 2023, Aston Martin, in one of the longest careers in the sport.",
     "sources": [
@@ -414,6 +414,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

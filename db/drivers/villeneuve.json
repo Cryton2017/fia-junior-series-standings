@@ -200,7 +200,7 @@
   "about": {
     "dateOfBirth": "1971-04-09",
     "nationality": "Canadian",
-    "birthplace": "Saint-Jean-sur-Richelieu",
+    "birthplace": "Saint-Jean-sur-Richelieu, Quebec",
     "birthCountry": "Canada",
     "bio": "Came to F1 as the reigning IndyCar champion and Indianapolis 500 winner, and won the world title with Williams in 1997, his second season. Later raced for BAR, Renault, Sauber and BMW Sauber.",
     "sources": [
@@ -222,6 +222,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

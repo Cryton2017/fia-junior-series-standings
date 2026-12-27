@@ -44,22 +44,22 @@
   "about": {
     "dateOfBirth": "2008-05-25",
     "nationality": "American",
-    "birthplace": "St. Petersburg",
+    "birthplace": "Saint Petersburg, Florida",
     "birthCountry": "United States",
     "bio": "Raced in FIA F3 with DAMS and Hitech in 2025.",
     "sources": [
       {
         "facts": [
           "dateOfBirth",
-          "birthplace",
-          "birthCountry",
-          "nationality"
+          "nationality",
+          "birthCountry"
         ],
         "name": "Wikidata",
         "url": "https://www.wikidata.org/wiki/Q121916512"
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

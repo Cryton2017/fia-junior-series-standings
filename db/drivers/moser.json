@@ -105,7 +105,7 @@
     "dateOfBirth": "1941-04-24",
     "dateOfDeath": "1974-05-26",
     "nationality": "Swiss",
-    "birthplace": "Zurich",
+    "birthplace": "Zürich",
     "birthCountry": "Switzerland",
     "sources": [
       {
@@ -120,7 +120,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -129,7 +128,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Silvio_Moser"

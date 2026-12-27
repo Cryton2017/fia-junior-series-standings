@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "1937-04-26",
     "nationality": "American",
-    "birthplace": "Atlanta",
+    "birthplace": "Atlanta, Georgia",
     "birthCountry": "United States",
     "sources": [
       {
@@ -62,7 +62,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Gus_Hutchison"

@@ -41,7 +41,7 @@
     "dateOfBirth": "1909-08-27",
     "dateOfDeath": "2001-02-28",
     "nationality": "French",
-    "birthplace": "18th arrondissement of Paris",
+    "birthplace": "Paris",
     "birthCountry": "France",
     "sources": [
       {
@@ -56,7 +56,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -65,7 +64,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Charles_Pozzi"

@@ -236,7 +236,7 @@
   "about": {
     "dateOfBirth": "1964-06-11",
     "nationality": "French",
-    "birthplace": "Avignon",
+    "birthplace": "Avignon, Vaucluse",
     "birthCountry": "France",
     "bio": "Made his name at Tyrrell, famously racing Ayrton Senna for the lead at Phoenix in 1990, then spent five seasons at Ferrari. His one win came in Canada in 1995, on his 31st birthday.",
     "sources": [
@@ -260,6 +260,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

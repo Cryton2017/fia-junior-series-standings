@@ -200,7 +200,7 @@
   "about": {
     "dateOfBirth": "1958-01-10",
     "nationality": "American",
-    "birthplace": "Phoenix",
+    "birthplace": "Phoenix, Arizona",
     "birthCountry": "United States",
     "sources": [
       {
@@ -222,7 +222,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Eddie_Cheever"

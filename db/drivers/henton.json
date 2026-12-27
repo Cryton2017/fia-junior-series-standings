@@ -96,7 +96,7 @@
   "about": {
     "dateOfBirth": "1946-09-19",
     "nationality": "British",
-    "birthplace": "Castle Donington",
+    "birthplace": "Chaddesden, Derbyshire",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -110,7 +110,6 @@
       {
         "facts": [
           "dateOfBirth",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -118,7 +117,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Brian_Henton"

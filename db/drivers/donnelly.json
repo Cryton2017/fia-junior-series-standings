@@ -56,7 +56,7 @@
   "about": {
     "dateOfBirth": "1964-03-26",
     "nationality": "British",
-    "birthplace": "Belfast",
+    "birthplace": "Belfast, Northern Ireland",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -78,7 +78,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Martin_Donnelly_(racing_driver)"

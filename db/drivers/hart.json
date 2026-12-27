@@ -41,7 +41,7 @@
     "dateOfBirth": "1936-09-07",
     "dateOfDeath": "2014-01-05",
     "nationality": "British",
-    "birthplace": "Enfield",
+    "birthplace": "Enfield, London",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Brian_Hart"

@@ -79,6 +79,9 @@
   "about": {
     "dateOfBirth": "1999-09-16",
     "nationality": "Russian",
+    "otherNationalities": [
+      "Israeli"
+    ],
     "birthplace": "Tel Aviv",
     "birthCountry": "Israel",
     "bio": "Won the first FIA F3 title, in 2019, with PREMA Racing. Stayed with the team in F2, finishing fourth in 2020 and runner-up in 2021.",
@@ -86,6 +89,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "otherNationalities",
           "birthplace",
           "birthCountry"
         ],
@@ -96,6 +100,7 @@
         "facts": [
           "dateOfBirth",
           "nationality",
+          "otherNationalities",
           "bio"
         ],
         "name": "Wikipedia",

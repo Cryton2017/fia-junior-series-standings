@@ -40,22 +40,23 @@
   "about": {
     "dateOfBirth": "2007-04-27",
     "nationality": "Mexican",
-    "birthplace": "León",
+    "birthplace": "León, Guanajuato",
     "birthCountry": "Mexico",
     "bio": "Raced in FIA F3 with Hitech in 2025.",
     "sources": [
       {
         "facts": [
           "dateOfBirth",
+          "nationality",
           "birthplace",
-          "birthCountry",
-          "nationality"
+          "birthCountry"
         ],
         "name": "Wikidata",
         "url": "https://www.wikidata.org/wiki/Q113693282"
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

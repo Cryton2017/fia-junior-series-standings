@@ -105,7 +105,7 @@
     "dateOfBirth": "1926-11-01",
     "dateOfDeath": "2006-03-29",
     "nationality": "American",
-    "birthplace": "Tulare",
+    "birthplace": "Tulare, California",
     "birthCountry": "United States",
     "sources": [
       {
@@ -128,7 +128,8 @@
       },
       {
         "facts": [
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bob_Veith"

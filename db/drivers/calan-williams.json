@@ -79,7 +79,7 @@
   "about": {
     "dateOfBirth": "2000-06-30",
     "nationality": "Australian",
-    "birthplace": "Perth",
+    "birthplace": "Perth, Western Australia",
     "birthCountry": "Australia",
     "sources": [
       {
@@ -94,7 +94,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Calan_Williams"

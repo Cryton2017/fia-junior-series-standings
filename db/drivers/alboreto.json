@@ -253,7 +253,7 @@
     "dateOfBirth": "1956-12-23",
     "dateOfDeath": "2001-04-25",
     "nationality": "Italian",
-    "birthplace": "Milan",
+    "birthplace": "Milan, Lombardy",
     "birthCountry": "Italy",
     "bio": "Won twice for Tyrrell, the second in Detroit in 1983, the team's last victory, then joined Ferrari and finished runner-up to Alain Prost in 1985. Later won the Le Mans 24 Hours in 1997.",
     "sources": [
@@ -279,6 +279,7 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

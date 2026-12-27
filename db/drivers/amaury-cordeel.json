@@ -111,20 +111,22 @@
   "about": {
     "dateOfBirth": "2002-07-09",
     "nationality": "Belgian",
+    "birthplace": "Temse, East Flanders",
     "birthCountry": "Belgium",
     "bio": "Raced in FIA F3 with Campos Racing in 2021, then spent four seasons in F2 with Van Amersfoort Racing, Invicta Virtuosi, Hitech and Rodin Motorsport.",
     "sources": [
       {
         "facts": [
           "dateOfBirth",
-          "birthCountry",
-          "nationality"
+          "nationality",
+          "birthCountry"
         ],
         "name": "Wikidata",
         "url": "https://www.wikidata.org/wiki/Q105311478"
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

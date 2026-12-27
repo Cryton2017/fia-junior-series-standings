@@ -41,7 +41,7 @@
     "dateOfBirth": "1926-10-23",
     "dateOfDeath": "1955-03-20",
     "nationality": "American",
-    "birthplace": "Cambridge City",
+    "birthplace": "Cambridge City, Indiana",
     "birthCountry": "United States",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Larry_Crockett"

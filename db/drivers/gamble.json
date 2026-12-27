@@ -41,7 +41,7 @@
     "dateOfBirth": "1932-03-17",
     "dateOfDeath": "2024-03-30",
     "nationality": "American",
-    "birthplace": "Pittsburgh",
+    "birthplace": "Pittsburgh, Pennsylvania",
     "birthCountry": "United States",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Fred_Gamble_(racing_driver)"

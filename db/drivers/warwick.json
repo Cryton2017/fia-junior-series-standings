@@ -200,7 +200,7 @@
   "about": {
     "dateOfBirth": "1954-08-27",
     "nationality": "British",
-    "birthplace": "New Alresford",
+    "birthplace": "New Alresford, Hampshire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -222,7 +222,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Derek_Warwick"

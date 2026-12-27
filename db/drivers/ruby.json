@@ -57,7 +57,7 @@
     "dateOfBirth": "1928-01-12",
     "dateOfDeath": "2009-03-23",
     "nationality": "American",
-    "birthplace": "Wichita Falls",
+    "birthplace": "Wichita Falls, Texas",
     "birthCountry": "United States",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Lloyd_Ruby"

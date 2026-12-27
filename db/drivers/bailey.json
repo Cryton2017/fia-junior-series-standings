@@ -56,7 +56,7 @@
   "about": {
     "dateOfBirth": "1961-10-09",
     "nationality": "British",
-    "birthplace": "Woolwich",
+    "birthplace": "Woolwich, London, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -78,7 +78,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Julian_Bailey_(racing_driver)"

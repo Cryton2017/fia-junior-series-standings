@@ -40,14 +40,13 @@
   "about": {
     "dateOfBirth": "1994-12-17",
     "nationality": "Italian",
-    "birthplace": "Zurich",
+    "birthplace": "Zürich",
     "birthCountry": "Switzerland",
     "sources": [
       {
         "facts": [
           "dateOfBirth",
           "nationality",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -55,7 +54,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Raffaele_Marciello"

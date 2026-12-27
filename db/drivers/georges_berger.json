@@ -57,7 +57,7 @@
     "dateOfBirth": "1918-09-14",
     "dateOfDeath": "1967-08-23",
     "nationality": "Belgian",
-    "birthplace": "Brussels",
+    "birthplace": "Molenbeek-Saint-Jean, Brussels",
     "birthCountry": "Belgium",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Georges_Berger_(racing_driver)"

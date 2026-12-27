@@ -121,7 +121,7 @@
     "dateOfBirth": "1930-03-11",
     "dateOfDeath": "1997-05-19",
     "nationality": "American",
-    "birthplace": "Mooreland",
+    "birthplace": "Mooreland, Oklahoma",
     "birthCountry": "United States",
     "bio": "Won the 1952 Indianapolis 500 at 22, the youngest winner of the race. In 1958 he became the first Indianapolis regular of the era to start a European round of the championship, the French Grand Prix, in a Maserati.",
     "sources": [
@@ -147,6 +147,7 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

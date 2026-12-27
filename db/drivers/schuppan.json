@@ -72,7 +72,7 @@
   "about": {
     "dateOfBirth": "1943-03-19",
     "nationality": "Australian",
-    "birthplace": "Whyalla",
+    "birthplace": "Booleroo Centre, South Australia",
     "birthCountry": "Australia",
     "sources": [
       {
@@ -86,7 +86,6 @@
       {
         "facts": [
           "dateOfBirth",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -94,7 +93,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Vern_Schuppan"

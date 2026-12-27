@@ -127,7 +127,7 @@
   "about": {
     "dateOfBirth": "2004-10-14",
     "nationality": "German",
-    "birthplace": "London",
+    "birthplace": "London, England",
     "birthCountry": "United Kingdom",
     "bio": "Raced three seasons of FIA F3, winning races with Trident and Campos Racing, then moved up to F2 with MP Motorsport.",
     "sources": [
@@ -149,6 +149,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

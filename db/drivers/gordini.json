@@ -41,7 +41,7 @@
     "dateOfBirth": "1921-05-20",
     "dateOfDeath": "1995-01-28",
     "nationality": "French",
-    "birthplace": "Bologna",
+    "birthplace": "Bologna, Emilia-Romagna",
     "birthCountry": "Italy",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Aldo_Gordini"

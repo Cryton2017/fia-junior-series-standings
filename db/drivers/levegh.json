@@ -57,7 +57,7 @@
     "dateOfBirth": "1905-12-22",
     "dateOfDeath": "1955-06-11",
     "nationality": "French",
-    "birthplace": "9th arrondissement of Paris",
+    "birthplace": "Paris",
     "birthCountry": "France",
     "sources": [
       {
@@ -72,7 +72,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -81,7 +80,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Pierre_Levegh"

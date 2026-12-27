@@ -41,7 +41,7 @@
     "dateOfBirth": "1932-12-05",
     "dateOfDeath": "1989-01-06",
     "nationality": "American",
-    "birthplace": "North Tonawanda",
+    "birthplace": "North Tonawanda, New York",
     "birthCountry": "United States",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jim_Hurtubise"

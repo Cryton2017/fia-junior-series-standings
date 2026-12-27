@@ -80,6 +80,8 @@
   "about": {
     "dateOfBirth": "1951-05-01",
     "nationality": "British",
+    "birthplace": "Warwickshire, England",
+    "birthCountry": "United Kingdom",
     "sources": [
       {
         "facts": [
@@ -88,6 +90,14 @@
         ],
         "name": "Jolpica",
         "url": "https://api.jolpi.ca/ergast/f1/drivers/lees/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Geoffrey_Lees"
       }
     ]
   }

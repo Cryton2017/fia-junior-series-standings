@@ -57,7 +57,7 @@
     "dateOfBirth": "1989-08-03",
     "dateOfDeath": "2015-07-17",
     "nationality": "French",
-    "birthplace": "Nice",
+    "birthplace": "Nice, Alpes-Maritimes",
     "birthCountry": "France",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jules_Bianchi"

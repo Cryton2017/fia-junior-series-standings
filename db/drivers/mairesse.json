@@ -93,7 +93,7 @@
     "dateOfBirth": "1928-10-01",
     "dateOfDeath": "1969-09-02",
     "nationality": "Belgian",
-    "birthplace": "Momignies",
+    "birthplace": "Momignies, Hainaut",
     "birthCountry": "Belgium",
     "sources": [
       {
@@ -117,7 +117,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Willy_Mairesse"

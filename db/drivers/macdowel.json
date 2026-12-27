@@ -41,7 +41,7 @@
     "dateOfBirth": "1932-09-13",
     "dateOfDeath": "2016-01-18",
     "nationality": "British",
-    "birthplace": "Great Yarmouth",
+    "birthplace": "Great Yarmouth, Norfolk, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -64,7 +64,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Mike_MacDowel"

@@ -77,7 +77,7 @@
     "dateOfBirth": "1912-10-07",
     "dateOfDeath": "1984-03-01",
     "nationality": "British",
-    "birthplace": "Leeds",
+    "birthplace": "Huby, Yorkshire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -92,7 +92,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -101,7 +100,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Peter_Walker_(racing_driver)"

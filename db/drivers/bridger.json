@@ -41,7 +41,7 @@
     "dateOfBirth": "1934-06-24",
     "dateOfDeath": "1991-07-30",
     "nationality": "British",
-    "birthplace": "Woolmer Green",
+    "birthplace": "Woolmer Green, Hertfordshire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Tom_Bridger"

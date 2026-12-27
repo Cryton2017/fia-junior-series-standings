@@ -136,7 +136,7 @@
   "about": {
     "dateOfBirth": "1983-01-11",
     "nationality": "German",
-    "birthplace": "Starnberg",
+    "birthplace": "Starnberg, Bavaria",
     "birthCountry": "Germany",
     "sources": [
       {
@@ -158,7 +158,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Adrian_Sutil"

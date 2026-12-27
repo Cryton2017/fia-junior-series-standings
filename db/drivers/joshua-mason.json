@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "2002-03-19",
     "nationality": "British",
-    "birthplace": "Birmingham",
+    "birthplace": "Birmingham, West Midlands, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -55,7 +55,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "nationality"
+          "nationality",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Josh_Mason"

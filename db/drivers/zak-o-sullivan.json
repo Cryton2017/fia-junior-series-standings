@@ -79,7 +79,7 @@
   "about": {
     "dateOfBirth": "2005-02-06",
     "nationality": "British",
-    "birthplace": "Cheltenham",
+    "birthplace": "Chelsea, London, England",
     "birthCountry": "United Kingdom",
     "bio": "Was runner-up in FIA F3 in 2023 with PREMA Racing. Moved up to F2 with ART Grand Prix in 2024 and won two races.",
     "sources": [
@@ -87,7 +87,6 @@
         "facts": [
           "dateOfBirth",
           "nationality",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -96,6 +95,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

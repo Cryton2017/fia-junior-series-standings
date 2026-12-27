@@ -73,7 +73,7 @@
     "dateOfBirth": "1932-12-16",
     "dateOfDeath": "2013-10-24",
     "nationality": "British",
-    "birthplace": "Biggleswade",
+    "birthplace": "Shefford, Bedfordshire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -88,7 +88,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -97,7 +96,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Henry_Taylor_(racing_driver)"

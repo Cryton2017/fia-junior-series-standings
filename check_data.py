@@ -261,8 +261,10 @@ def check_credits(problems):
 
 # The facts a driver's `about` may hold; anything else (where they live, for
 # one) is a mistake. under18 drivers may hold only UNDER_18_FACTS.
-ABOUT_FACTS = {"dateOfBirth", "birthYear", "dateOfDeath", "under18", "nationality", "birthplace", "birthCountry", "bio", "sources"}
-UNDER_18_FACTS = {"under18", "nationality", "birthCountry", "sources"}
+# otherNationalities lists a driver's other nationalities after the main one (decision 28).
+ABOUT_FACTS = {"dateOfBirth", "birthYear", "dateOfDeath", "under18", "nationality", "otherNationalities", "birthplace",
+               "birthCountry", "bio", "sources"}
+UNDER_18_FACTS = {"under18", "nationality", "otherNationalities", "birthCountry", "sources"}
 
 
 def age_on(born, today):
@@ -296,6 +298,11 @@ def check_career(path, career, images, problems, today=None):
             unsourced = set(about) - {"sources", "under18"} - sourced
             if unsourced:
                 problems.append(f"{where}: no source for {sorted(unsourced)}")
+        others = about.get("otherNationalities")
+        if others is not None and (not isinstance(others, list) or not others
+                                   or not all(isinstance(o, str) and o.strip() for o in others)
+                                   or about.get("nationality") in others or len(set(others)) != len(others)):
+            problems.append(f"{where}: otherNationalities must be a list of other nationalities, each once, without the main one")
         if about.get("under18"):
             extra = set(about) - UNDER_18_FACTS
             if extra:

@@ -153,7 +153,7 @@
     "dateOfBirth": "1926-01-28",
     "dateOfDeath": "1960-06-19",
     "nationality": "American",
-    "birthplace": "Phoenix",
+    "birthplace": "Phoenix, Arizona",
     "birthCountry": "United States",
     "bio": "Won the Indianapolis 500 in 1958, when it counted towards the world championship, and was a three-time American national champion.",
     "sources": [
@@ -179,6 +179,7 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

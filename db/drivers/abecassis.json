@@ -57,7 +57,7 @@
     "dateOfBirth": "1913-03-21",
     "dateOfDeath": "1991-12-18",
     "nationality": "British",
-    "birthplace": "Walton-on-Thames",
+    "birthplace": "Oatlands, Surrey, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -72,7 +72,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -81,7 +80,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/George_Abecassis"

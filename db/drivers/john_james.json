@@ -41,7 +41,7 @@
     "dateOfBirth": "1914-05-10",
     "dateOfDeath": "2002-01-27",
     "nationality": "British",
-    "birthplace": "Packwood",
+    "birthplace": "Packwood, Warwickshire",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/John_James_(racing_driver)"

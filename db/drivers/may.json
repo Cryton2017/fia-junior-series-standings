@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "1934-08-18",
     "nationality": "Swiss",
-    "birthplace": "Stuttgart",
+    "birthplace": "Stuttgart, Württemberg",
     "birthCountry": "Germany",
     "sources": [
       {
@@ -62,7 +62,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Michael_May_(racing_driver)"

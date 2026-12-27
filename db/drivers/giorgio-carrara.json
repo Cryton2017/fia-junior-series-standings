@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "2001-02-16",
     "nationality": "Argentine",
-    "birthplace": "Las Breñas",
+    "birthplace": "Las Breñas, Chaco",
     "birthCountry": "Argentina",
     "sources": [
       {
@@ -55,7 +55,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Giorgio_Carrara"

@@ -45,7 +45,7 @@
     "dateOfBirth": "1936-02-24",
     "dateOfDeath": "1972-07-24",
     "nationality": "American",
-    "birthplace": "London",
+    "birthplace": "London, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -69,7 +69,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Lance_Reventlow"

@@ -41,7 +41,7 @@
     "dateOfBirth": "1958-04-26",
     "dateOfDeath": "2021-03-22",
     "nationality": "British",
-    "birthplace": "Rothesay",
+    "birthplace": "Rothesay, Buteshire, Scotland",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/John_Crichton-Stuart,_7th_Marquess_of_Bute"

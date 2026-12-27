@@ -73,7 +73,7 @@
     "dateOfBirth": "1910-03-30",
     "dateOfDeath": "1992-06-28",
     "nationality": "Swiss",
-    "birthplace": "Küsnacht",
+    "birthplace": "Lenzburg",
     "birthCountry": "Switzerland",
     "sources": [
       {
@@ -88,7 +88,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -97,7 +96,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Peter_Hirt"

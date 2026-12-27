@@ -57,7 +57,7 @@
     "dateOfBirth": "1942-12-30",
     "dateOfDeath": "2026-06-19",
     "nationality": "British",
-    "birthplace": "Macclesfield",
+    "birthplace": "Macclesfield, Cheshire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Guy_Edwards"

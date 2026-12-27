@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "2005-09-15",
     "nationality": "Australian",
-    "birthplace": "Nagoya",
+    "birthplace": "Nagoya, Aichi",
     "birthCountry": "Japan",
     "sources": [
       {
@@ -55,7 +55,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Hugh_Barter"

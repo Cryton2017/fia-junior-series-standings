@@ -129,7 +129,7 @@
     "dateOfBirth": "1928-05-04",
     "dateOfDeath": "1961-09-10",
     "nationality": "German",
-    "birthplace": "Cologne",
+    "birthplace": "Cologne, Rhineland, Prussia",
     "birthCountry": "Germany",
     "bio": "Won the Dutch and British Grands Prix for Ferrari in 1961 and led the championship going into Monza, where he was killed in a crash that also killed spectators. Team-mate Phil Hill won the title by a point.",
     "sources": [
@@ -155,6 +155,7 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

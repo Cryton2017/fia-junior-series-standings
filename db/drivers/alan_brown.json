@@ -57,7 +57,7 @@
     "dateOfBirth": "1919-11-20",
     "dateOfDeath": "2004-01-20",
     "nationality": "British",
-    "birthplace": "Yorkshire",
+    "birthplace": "Malton, Yorkshire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Alan_Brown_(racing_driver)"

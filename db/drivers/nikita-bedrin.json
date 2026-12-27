@@ -87,8 +87,8 @@
       },
       {
         "facts": [
-          "bio",
-          "nationality"
+          "nationality",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Nikita_Bedrin"

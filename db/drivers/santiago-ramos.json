@@ -56,22 +56,22 @@
   "about": {
     "dateOfBirth": "2004-01-26",
     "nationality": "Mexican",
-    "birthplace": "Zapopan",
+    "birthplace": "Guadalajara, Jalisco",
     "birthCountry": "Mexico",
     "bio": "Raced in FIA F3 with Trident in 2024, then won twice with Van Amersfoort Racing in 2025.",
     "sources": [
       {
         "facts": [
           "dateOfBirth",
-          "birthplace",
-          "birthCountry",
-          "nationality"
+          "nationality",
+          "birthCountry"
         ],
         "name": "Wikidata",
         "url": "https://www.wikidata.org/wiki/Q110290693"
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

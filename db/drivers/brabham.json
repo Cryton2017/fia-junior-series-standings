@@ -56,7 +56,7 @@
   "about": {
     "dateOfBirth": "1965-09-05",
     "nationality": "Australian",
-    "birthplace": "London",
+    "birthplace": "Wimbledon, London, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -78,7 +78,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/David_Brabham"

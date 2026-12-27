@@ -57,7 +57,7 @@
     "dateOfBirth": "1910-10-08",
     "dateOfDeath": "1990-01-27",
     "nationality": "American",
-    "birthplace": "Joplin",
+    "birthplace": "Joplin, Missouri",
     "birthCountry": "United States",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Travis_Webb"

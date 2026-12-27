@@ -93,7 +93,7 @@
     "dateOfBirth": "1933-11-08",
     "dateOfDeath": "2009-06-16",
     "nationality": "British",
-    "birthplace": "Ilford",
+    "birthplace": "Ilford, Essex, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -117,7 +117,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Peter_Arundell"

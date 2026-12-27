@@ -73,7 +73,7 @@
     "dateOfBirth": "1909-03-06",
     "dateOfDeath": "1952-09-20",
     "nationality": "American",
-    "birthplace": "Middletown",
+    "birthplace": "Middletown, New York",
     "birthCountry": "United States",
     "sources": [
       {
@@ -97,7 +97,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bill_Schindler"

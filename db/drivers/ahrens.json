@@ -56,7 +56,7 @@
   "about": {
     "dateOfBirth": "1940-04-19",
     "nationality": "German",
-    "birthplace": "Brunswick",
+    "birthplace": "Braunschweig",
     "birthCountry": "Germany",
     "sources": [
       {
@@ -70,7 +70,6 @@
       {
         "facts": [
           "dateOfBirth",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -78,7 +77,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Kurt_Ahrens_Jr."

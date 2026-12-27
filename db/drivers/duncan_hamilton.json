@@ -73,7 +73,7 @@
     "dateOfBirth": "1920-04-30",
     "dateOfDeath": "1994-05-13",
     "nationality": "British",
-    "birthplace": "Cork",
+    "birthplace": "Cork, County Cork",
     "birthCountry": "Ireland",
     "sources": [
       {
@@ -97,7 +97,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Duncan_Hamilton_(racing_driver)"

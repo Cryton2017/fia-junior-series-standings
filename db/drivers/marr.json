@@ -57,7 +57,7 @@
     "dateOfBirth": "1922-08-14",
     "dateOfDeath": "2021-05-04",
     "nationality": "British",
-    "birthplace": "Durham",
+    "birthplace": "Durham, County Durham, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Leslie_Marr"

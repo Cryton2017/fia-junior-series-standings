@@ -72,7 +72,7 @@
   "about": {
     "dateOfBirth": "2004-12-13",
     "nationality": "Swiss",
-    "birthplace": "London",
+    "birthplace": "Camden, London, England",
     "birthCountry": "United Kingdom",
     "bio": "Raced three seasons of FIA F3, with Campos Racing, AIX Racing and Hitech.",
     "sources": [
@@ -87,8 +87,9 @@
       },
       {
         "facts": [
-          "bio",
-          "nationality"
+          "nationality",
+          "birthplace",
+          "bio"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Joshua_Dufek"

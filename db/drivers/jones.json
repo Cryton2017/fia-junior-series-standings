@@ -189,7 +189,7 @@
     "dateOfBirth": "1946-11-02",
     "dateOfDeath": "2026-11-05",
     "nationality": "Australian",
-    "birthplace": "Melbourne",
+    "birthplace": "Melbourne, Victoria",
     "birthCountry": "Australia",
     "bio": "Won his first Grand Prix with Shadow in 1977 and joined Williams the next year. Won the 1980 world title with Williams, the team's first drivers' championship.",
     "sources": [
@@ -212,6 +212,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

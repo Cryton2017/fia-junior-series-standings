@@ -81,7 +81,7 @@
     "dateOfBirth": "1923-06-06",
     "dateOfDeath": "1959-08-01",
     "nationality": "British",
-    "birthplace": "East Ham",
+    "birthplace": "East Ham, Essex, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -105,7 +105,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Ivor_Bueb"

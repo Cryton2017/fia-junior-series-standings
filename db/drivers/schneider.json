@@ -72,7 +72,7 @@
   "about": {
     "dateOfBirth": "1964-07-20",
     "nationality": "German",
-    "birthplace": "Sankt Ingbert",
+    "birthplace": "St. Ingbert",
     "birthCountry": "Germany",
     "sources": [
       {
@@ -86,7 +86,6 @@
       {
         "facts": [
           "dateOfBirth",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -94,7 +93,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bernd_Schneider_(racing_driver)"

@@ -216,7 +216,7 @@
   "about": {
     "dateOfBirth": "1976-08-27",
     "nationality": "Australian",
-    "birthplace": "Queanbeyan",
+    "birthplace": "Queanbeyan, New South Wales",
     "birthCountry": "Australia",
     "bio": "Scored points on his debut for Minardi at his home race in 2002. Won nine races for Red Bull, the first in Germany in 2009, and was in the title fight in 2010 before finishing third.",
     "sources": [
@@ -240,6 +240,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

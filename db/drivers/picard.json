@@ -41,7 +41,7 @@
     "dateOfBirth": "1921-04-26",
     "dateOfDeath": "1996-04-29",
     "nationality": "French",
-    "birthplace": "Villefranche-sur-Saône",
+    "birthplace": "Villefranche-sur-Saône, Rhône",
     "birthCountry": "France",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/François_Picard_(racing_driver)"

@@ -72,7 +72,7 @@
   "about": {
     "dateOfBirth": "1935-12-26",
     "nationality": "Canadian",
-    "birthplace": "Toronto",
+    "birthplace": "Toronto, Ontario",
     "birthCountry": "Canada",
     "sources": [
       {
@@ -94,7 +94,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bill_Brack"

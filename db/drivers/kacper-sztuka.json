@@ -40,14 +40,13 @@
   "about": {
     "dateOfBirth": "2006-01-28",
     "nationality": "Polish",
-    "birthplace": "Cieszyn",
+    "birthplace": "Bielsko-Biała",
     "birthCountry": "Poland",
     "sources": [
       {
         "facts": [
           "dateOfBirth",
           "nationality",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -55,7 +54,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Kacper_Sztuka"

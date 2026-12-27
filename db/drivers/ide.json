@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "1975-01-21",
     "nationality": "Japanese",
-    "birthplace": "Saitama",
+    "birthplace": "Saitama, Saitama",
     "birthCountry": "Japan",
     "sources": [
       {
@@ -62,7 +62,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Yuji_Ide"

@@ -41,7 +41,7 @@
     "dateOfBirth": "1909-04-01",
     "dateOfDeath": "1957-07-14",
     "nationality": "British",
-    "birthplace": "London",
+    "birthplace": "Plumstead, London, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bill_Whitehouse"

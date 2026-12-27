@@ -41,7 +41,7 @@
     "dateOfBirth": "1908-01-31",
     "dateOfDeath": "1996-01-22",
     "nationality": "American",
-    "birthplace": "West Point",
+    "birthplace": "West Point, Kentucky",
     "birthCountry": "United States",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/William_Cantrell"

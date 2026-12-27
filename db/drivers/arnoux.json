@@ -220,7 +220,7 @@
   "about": {
     "dateOfBirth": "1948-07-04",
     "nationality": "French",
-    "birthplace": "Pontcharra",
+    "birthplace": "Pontcharra, Isère",
     "birthCountry": "France",
     "bio": "Won four races for Renault and three for Ferrari, finishing third in 1983. Best remembered for his wheel-to-wheel fight with Gilles Villeneuve for second place at Dijon in 1979.",
     "sources": [
@@ -244,6 +244,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

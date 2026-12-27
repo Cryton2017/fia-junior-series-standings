@@ -121,7 +121,7 @@
     "dateOfBirth": "1914-01-19",
     "dateOfDeath": "1990-01-26",
     "nationality": "British",
-    "birthplace": "Leicester",
+    "birthplace": "Leicester, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -145,7 +145,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bob_Gerard"

@@ -137,7 +137,7 @@
     "dateOfBirth": "1931-11-06",
     "dateOfDeath": "1958-08-03",
     "nationality": "British",
-    "birthplace": "Kidderminster",
+    "birthplace": "Kidderminster, Worcestershire, England",
     "birthCountry": "United Kingdom",
     "bio": "Won two races for Ferrari in 1956 and gave his car to team-mate Juan Manuel Fangio at Monza, handing him the title. Won the 1958 British Grand Prix and was killed at the Nürburgring two weeks later.",
     "sources": [
@@ -163,6 +163,7 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

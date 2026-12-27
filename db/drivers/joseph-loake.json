@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "2005-04-17",
     "nationality": "British",
-    "birthplace": "Macclesfield",
+    "birthplace": "Macclesfield, Cheshire",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -55,7 +55,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Joseph_Loake"

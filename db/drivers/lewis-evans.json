@@ -61,7 +61,7 @@
     "dateOfBirth": "1930-04-20",
     "dateOfDeath": "1958-10-25",
     "nationality": "British",
-    "birthplace": "Luton",
+    "birthplace": "Luton, Bedfordshire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -85,7 +85,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Stuart_Lewis-Evans"

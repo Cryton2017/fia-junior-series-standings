@@ -88,7 +88,7 @@
   "about": {
     "dateOfBirth": "1993-12-14",
     "nationality": "Italian",
-    "birthplace": "Martina Franca",
+    "birthplace": "Martina Franca, Taranto",
     "birthCountry": "Italy",
     "sources": [
       {
@@ -110,7 +110,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Antonio_Giovinazzi"

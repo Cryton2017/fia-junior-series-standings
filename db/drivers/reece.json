@@ -105,7 +105,7 @@
     "dateOfBirth": "1929-11-17",
     "dateOfDeath": "1958-09-28",
     "nationality": "American",
-    "birthplace": "Oklahoma City",
+    "birthplace": "Oklahoma City, Oklahoma",
     "birthCountry": "United States",
     "sources": [
       {
@@ -129,7 +129,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jimmy_Reece"

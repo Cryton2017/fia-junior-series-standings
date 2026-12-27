@@ -113,7 +113,7 @@
     "dateOfBirth": "1920-01-05",
     "dateOfDeath": "2012-07-11",
     "nationality": "French",
-    "birthplace": "14th arrondissement of Paris",
+    "birthplace": "Paris",
     "birthCountry": "France",
     "sources": [
       {
@@ -128,7 +128,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -137,7 +136,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/André_Simon_(racing_driver)"

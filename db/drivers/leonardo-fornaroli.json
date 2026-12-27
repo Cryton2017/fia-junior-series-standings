@@ -95,22 +95,23 @@
   "about": {
     "dateOfBirth": "2004-12-03",
     "nationality": "Italian",
-    "birthplace": "Piacenza",
+    "birthplace": "Piacenza, Emilia-Romagna",
     "birthCountry": "Italy",
     "bio": "Won the FIA F3 title with Trident in 2024 without winning a race, then won the F2 title with Invicta Racing in 2025.",
     "sources": [
       {
         "facts": [
           "dateOfBirth",
+          "nationality",
           "birthplace",
-          "birthCountry",
-          "nationality"
+          "birthCountry"
         ],
         "name": "Wikidata",
         "url": "https://www.wikidata.org/wiki/Q112943678"
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

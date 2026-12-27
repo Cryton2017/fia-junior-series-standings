@@ -77,7 +77,7 @@
     "dateOfBirth": "1933-03-04",
     "dateOfDeath": "2021-09-23",
     "nationality": "Italian",
-    "birthplace": "Palermo",
+    "birthplace": "Palermo, Sicily",
     "birthCountry": "Italy",
     "sources": [
       {
@@ -101,7 +101,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Nino_Vaccarella"

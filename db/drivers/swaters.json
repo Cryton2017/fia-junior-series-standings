@@ -73,7 +73,7 @@
     "dateOfBirth": "1926-10-30",
     "dateOfDeath": "2010-12-10",
     "nationality": "Belgian",
-    "birthplace": "Woluwe-Saint-Lambert",
+    "birthplace": "Woluwe-Saint-Lambert, Brussels",
     "birthCountry": "Belgium",
     "sources": [
       {
@@ -97,7 +97,8 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "nationality"
+          "nationality",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jacques_Swaters"

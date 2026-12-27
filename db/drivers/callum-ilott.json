@@ -72,7 +72,7 @@
   "about": {
     "dateOfBirth": "1998-11-11",
     "nationality": "British",
-    "birthplace": "Cambridge",
+    "birthplace": "Cambridge, Cambridgeshire, England",
     "birthCountry": "United Kingdom",
     "bio": "Was runner-up to Mick Schumacher in F2 in 2020 with UNI-Virtuosi, winning three races. Later raced in IndyCar.",
     "sources": [
@@ -89,6 +89,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

@@ -332,7 +332,7 @@
   "about": {
     "dateOfBirth": "1969-01-03",
     "nationality": "German",
-    "birthplace": "Hürth",
+    "birthplace": "Hürth, North Rhine-Westphalia",
     "birthCountry": "Germany",
     "bio": "Made his F1 debut with Jordan in 1991 and won two world titles with Benetton, in 1994 and 1995. Won five more in a row with Ferrari from 2000 to 2004, then came back with Mercedes from 2010 to 2012.",
     "sources": [
@@ -354,6 +354,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

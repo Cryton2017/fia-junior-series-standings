@@ -79,7 +79,7 @@
   "about": {
     "dateOfBirth": "2001-09-22",
     "nationality": "Japanese",
-    "birthplace": "Osaka",
+    "birthplace": "Moriguchi, Osaka",
     "birthCountry": "Japan",
     "bio": "Won a race in his only FIA F3 season, 2021, then moved to F2 with DAMS. Won five races over two seasons there, finishing fourth in 2023.",
     "sources": [
@@ -96,6 +96,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

@@ -41,7 +41,7 @@
     "dateOfBirth": "1925-12-29",
     "dateOfDeath": "2001-08-01",
     "nationality": "American",
-    "birthplace": "Los Angeles",
+    "birthplace": "Los Angeles, California",
     "birthCountry": "United States",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jay_Chamberlain"

@@ -41,7 +41,7 @@
     "dateOfBirth": "1931-05-17",
     "dateOfDeath": "2005-10-22",
     "nationality": "South African",
-    "birthplace": "Rawmarsh",
+    "birthplace": "Rawmarsh, Yorkshire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -64,7 +64,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/David_Clapham"

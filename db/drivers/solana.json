@@ -125,7 +125,7 @@
     "dateOfBirth": "1935-12-26",
     "dateOfDeath": "1969-07-27",
     "nationality": "Mexican",
-    "birthplace": "Mexico City",
+    "birthplace": "Tacubaya, Mexico City",
     "birthCountry": "Mexico",
     "sources": [
       {
@@ -149,7 +149,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Moisés_Solana"

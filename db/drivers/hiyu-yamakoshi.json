@@ -63,7 +63,7 @@
   "about": {
     "dateOfBirth": "2006-10-13",
     "nationality": "Japanese",
-    "birthplace": "Tokyo",
+    "birthplace": "Itabashi, Tokyo",
     "birthCountry": "Japan",
     "bio": "Raced in FIA F3 with Van Amersfoort Racing in 2026, finishing ninth, and stepped up to F2 with the team the same year.",
     "sources": [
@@ -85,6 +85,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

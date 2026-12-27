@@ -56,7 +56,7 @@
   "about": {
     "dateOfBirth": "1996-05-20",
     "nationality": "Italian",
-    "birthplace": "Cariati",
+    "birthplace": "Cariati, Cosenza",
     "birthCountry": "Italy",
     "bio": "Won three F2 races, for PREMA Racing in 2017 and Charouz in 2018. Later became a Ferrari sports car driver and won the Le Mans 24 Hours in 2024.",
     "sources": [
@@ -73,6 +73,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

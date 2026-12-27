@@ -95,7 +95,7 @@
   "about": {
     "dateOfBirth": "2004-04-13",
     "nationality": "Spanish",
-    "birthplace": "Les",
+    "birthplace": "Les, Catalonia",
     "birthCountry": "Spain",
     "bio": "Third in FIA F3 with Campos Racing in 2025, then moved up to F2 with PREMA Racing in 2026.",
     "sources": [
@@ -117,6 +117,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "1997-04-01",
     "nationality": "Spanish",
-    "birthplace": "Sant Antoni de Vilamajor",
+    "birthplace": "Sant Antoni de Vilamajor, Barcelona, Catalonia",
     "birthCountry": "Spain",
     "sources": [
       {
@@ -55,7 +55,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Álex_Palou"

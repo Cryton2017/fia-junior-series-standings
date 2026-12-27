@@ -89,7 +89,7 @@
     "dateOfBirth": "1918-01-24",
     "dateOfDeath": "2005-04-15",
     "nationality": "American",
-    "birthplace": "Jersey City",
+    "birthplace": "Jersey City, New Jersey",
     "birthCountry": "United States",
     "sources": [
       {
@@ -113,7 +113,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Art_Cross"

@@ -57,7 +57,7 @@
     "dateOfBirth": "1932-11-18",
     "dateOfDeath": "1973-10-21",
     "nationality": "Argentine",
-    "birthplace": "Concepción",
+    "birthplace": "Concepción, Tucumán",
     "birthCountry": "Argentina",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Nasif_Estéfano"

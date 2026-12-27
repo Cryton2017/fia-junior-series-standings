@@ -41,7 +41,7 @@
     "dateOfBirth": "1996-09-22",
     "dateOfDeath": "2019-08-31",
     "nationality": "French",
-    "birthplace": "7th arrondissement of Lyon",
+    "birthplace": "Lyon",
     "birthCountry": "France",
     "bio": "Won two F2 races in his first season, 2019, with BWT Arden, at Monaco and in France. Was killed in a crash during the F2 feature race at Spa that August.",
     "sources": [
@@ -50,7 +50,6 @@
           "dateOfBirth",
           "dateOfDeath",
           "nationality",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -60,6 +59,7 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

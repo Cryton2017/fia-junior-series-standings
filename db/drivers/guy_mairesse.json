@@ -57,7 +57,7 @@
     "dateOfBirth": "1910-08-10",
     "dateOfDeath": "1954-04-24",
     "nationality": "French",
-    "birthplace": "Warmeriville",
+    "birthplace": "Warmeriville, Marne",
     "birthCountry": "France",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Guy_Mairesse"

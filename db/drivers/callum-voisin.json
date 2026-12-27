@@ -56,22 +56,26 @@
   "about": {
     "dateOfBirth": "2006-03-06",
     "nationality": "British",
-    "birthplace": "Bath",
-    "birthCountry": "United Kingdom",
+    "otherNationalities": [
+      "Swiss"
+    ],
+    "birthplace": "Geneva",
+    "birthCountry": "Switzerland",
     "bio": "Raced two seasons of FIA F3 with Rodin Motorsport, winning a race in his first, 2024.",
     "sources": [
       {
         "facts": [
           "dateOfBirth",
-          "birthplace",
-          "birthCountry",
-          "nationality"
+          "nationality",
+          "otherNationalities"
         ],
         "name": "Wikidata",
         "url": "https://www.wikidata.org/wiki/Q115707246"
       },
       {
         "facts": [
+          "birthplace",
+          "birthCountry",
           "bio"
         ],
         "name": "Wikipedia",

@@ -57,7 +57,7 @@
     "dateOfBirth": "1910-09-16",
     "dateOfDeath": "2003-03-18",
     "nationality": "German",
-    "birthplace": "Giessen",
+    "birthplace": "Giessen, Hesse",
     "birthCountry": "Germany",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Karl_Kling"

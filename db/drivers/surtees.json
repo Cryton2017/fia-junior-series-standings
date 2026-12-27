@@ -241,7 +241,7 @@
     "dateOfBirth": "1934-02-11",
     "dateOfDeath": "2017-03-10",
     "nationality": "British",
-    "birthplace": "Tatsfield",
+    "birthplace": "Tatsfield, Surrey, England",
     "birthCountry": "United Kingdom",
     "bio": "A world champion on motorcycles before he moved to cars, he won the 1964 F1 title with Ferrari, the only person to be champion on both. Later ran his own team.",
     "sources": [
@@ -264,6 +264,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

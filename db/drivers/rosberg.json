@@ -200,7 +200,7 @@
   "about": {
     "dateOfBirth": "1985-06-27",
     "nationality": "German",
-    "birthplace": "Wiesbaden",
+    "birthplace": "Wiesbaden, Hesse",
     "birthCountry": "Germany",
     "bio": "Joined Williams in 2006 and moved to Mercedes in 2010, giving the team its first win in China in 2012. Won the 2016 world title, then retired days later. His father Keke was champion in 1982.",
     "sources": [
@@ -222,6 +222,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

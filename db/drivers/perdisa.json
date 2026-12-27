@@ -73,7 +73,7 @@
     "dateOfBirth": "1932-10-21",
     "dateOfDeath": "1998-05-10",
     "nationality": "Italian",
-    "birthplace": "Bologna",
+    "birthplace": "Bologna, Emilia-Romagna",
     "birthCountry": "Italy",
     "sources": [
       {
@@ -97,7 +97,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Cesare_Perdisa"

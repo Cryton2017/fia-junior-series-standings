@@ -264,7 +264,7 @@
   "about": {
     "dateOfBirth": "1953-08-08",
     "nationality": "British",
-    "birthplace": "Upton upon Severn",
+    "birthplace": "Upton-upon-Severn, Worcestershire, England",
     "birthCountry": "United Kingdom",
     "bio": "Raced for Lotus, Williams, Ferrari and McLaren, winning 31 Grands Prix. Won the 1992 world title with Williams, winning nine races that year, then won the IndyCar title in his first season in America.",
     "sources": [
@@ -278,7 +278,6 @@
       },
       {
         "facts": [
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -286,6 +285,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

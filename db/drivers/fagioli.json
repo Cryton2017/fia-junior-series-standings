@@ -57,7 +57,7 @@
     "dateOfBirth": "1898-06-09",
     "dateOfDeath": "1952-06-20",
     "nationality": "Italian",
-    "birthplace": "Osimo",
+    "birthplace": "Osimo, Ancona",
     "birthCountry": "Italy",
     "bio": "Finished third in the first world championship, in 1950, with Alfa Romeo. Shared the 1951 French Grand Prix win with Juan Manuel Fangio, who took over his car, and remains the oldest driver to win a championship Grand Prix.",
     "sources": [
@@ -83,6 +83,7 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

@@ -40,22 +40,23 @@
   "about": {
     "dateOfBirth": "2005-11-17",
     "nationality": "Australian",
-    "birthplace": "Sydney",
+    "birthplace": "Sydney, New South Wales",
     "birthCountry": "Australia",
     "bio": "Joined FIA F3 with Campos Racing in 2026.",
     "sources": [
       {
         "facts": [
           "dateOfBirth",
+          "nationality",
           "birthplace",
-          "birthCountry",
-          "nationality"
+          "birthCountry"
         ],
         "name": "Wikidata",
         "url": "https://www.wikidata.org/wiki/Q131471395"
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

@@ -61,7 +61,10 @@
     "dateOfBirth": "1925-12-07",
     "dateOfDeath": "2026-05-04",
     "nationality": "Brazilian",
-    "birthplace": "16th arrondissement of Paris",
+    "otherNationalities": [
+      "French"
+    ],
+    "birthplace": "Paris",
     "birthCountry": "France",
     "sources": [
       {
@@ -76,7 +79,7 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
+          "otherNationalities",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -85,7 +88,9 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "otherNationalities",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Hermano_da_Silva_Ramos"

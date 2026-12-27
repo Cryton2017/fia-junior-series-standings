@@ -41,7 +41,7 @@
     "dateOfBirth": "1929-01-19",
     "dateOfDeath": "1995-05-16",
     "nationality": "American",
-    "birthplace": "Kansas City",
+    "birthplace": "Kansas City, Missouri",
     "birthCountry": "United States",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Red_Amick"

@@ -79,7 +79,7 @@
   "about": {
     "dateOfBirth": "2006-08-25",
     "nationality": "Italian",
-    "birthplace": "Bologna",
+    "birthplace": "Bologna, Emilia-Romagna",
     "birthCountry": "Italy",
     "bio": "Spent a single season in F2 with PREMA Racing in 2024, winning twice, before taking Lewis Hamilton's seat at Mercedes for 2025, aged 18. Won the world title in his second season, 2026.",
     "sources": [
@@ -101,6 +101,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

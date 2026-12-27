@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "2000-03-17",
     "nationality": "American",
-    "birthplace": "Baltimore",
+    "birthplace": "Baltimore, Maryland",
     "birthCountry": "United States",
     "sources": [
       {
@@ -55,7 +55,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Cameron_Das"

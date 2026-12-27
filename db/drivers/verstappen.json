@@ -152,7 +152,7 @@
   "about": {
     "dateOfBirth": "1972-03-04",
     "nationality": "Dutch",
-    "birthplace": "Montfort",
+    "birthplace": "Montfort, Limburg",
     "birthCountry": "Netherlands",
     "sources": [
       {
@@ -171,6 +171,13 @@
         ],
         "name": "Wikidata",
         "url": "https://www.wikidata.org/wiki/Q173145"
+      },
+      {
+        "facts": [
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jos_Verstappen"
       }
     ]
   }

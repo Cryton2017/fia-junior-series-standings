@@ -41,7 +41,7 @@
     "dateOfBirth": "1908-04-11",
     "dateOfDeath": "1987-02-10",
     "nationality": "American",
-    "birthplace": "Lyndhurst",
+    "birthplace": "Lyndhurst, New Jersey",
     "birthCountry": "United States",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Robert_O'Brien_(racing_driver)"

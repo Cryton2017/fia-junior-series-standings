@@ -89,7 +89,7 @@
     "dateOfBirth": "1926-04-11",
     "dateOfDeath": "2011-05-15",
     "nationality": "American",
-    "birthplace": "Livingston",
+    "birthplace": "Livingston, Montana",
     "birthCountry": "United States",
     "sources": [
       {
@@ -113,7 +113,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Pete_Lovely"

@@ -95,7 +95,7 @@
   "about": {
     "dateOfBirth": "2000-05-23",
     "nationality": "Brazilian",
-    "birthplace": "Maringá",
+    "birthplace": "Maringá, Paraná",
     "birthCountry": "Brazil",
     "bio": "Won three races in his first F2 season with MP Motorsport in 2020, and the title with the team in 2022. Then became Aston Martin's reserve driver in F1.",
     "sources": [
@@ -112,6 +112,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

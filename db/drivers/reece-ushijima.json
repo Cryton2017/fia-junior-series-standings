@@ -40,12 +40,16 @@
   "about": {
     "dateOfBirth": "2003-01-13",
     "nationality": "American",
-    "birthplace": "Laguna Hills",
+    "otherNationalities": [
+      "Japanese"
+    ],
+    "birthplace": "Laguna Hills, California",
     "birthCountry": "United States",
     "sources": [
       {
         "facts": [
           "dateOfBirth",
+          "otherNationalities",
           "birthplace",
           "birthCountry"
         ],
@@ -55,7 +59,9 @@
       {
         "facts": [
           "dateOfBirth",
-          "nationality"
+          "nationality",
+          "otherNationalities",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Reece_Ushijima"

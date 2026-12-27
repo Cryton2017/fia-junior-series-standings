@@ -120,7 +120,7 @@
   "about": {
     "dateOfBirth": "1974-02-15",
     "nationality": "Austrian",
-    "birthplace": "Waidhofen an der Thaya",
+    "birthplace": "Waidhofen an der Thaya, Lower Austria",
     "birthCountry": "Austria",
     "sources": [
       {
@@ -142,7 +142,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Alexander_Wurz"

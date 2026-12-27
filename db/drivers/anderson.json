@@ -105,7 +105,7 @@
     "dateOfBirth": "1931-05-19",
     "dateOfDeath": "1967-08-14",
     "nationality": "British",
-    "birthplace": "Hendon",
+    "birthplace": "Hendon, London",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -129,7 +129,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bob_Anderson_(racing_driver)"

@@ -73,7 +73,7 @@
     "dateOfBirth": "1916-02-06",
     "dateOfDeath": "1996-01-23",
     "nationality": "American",
-    "birthplace": "Nineveh",
+    "birthplace": "Nineveh, Indiana",
     "birthCountry": "United States",
     "sources": [
       {
@@ -97,7 +97,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Cliff_Griffith"

@@ -93,7 +93,7 @@
     "dateOfBirth": "1932-02-08",
     "dateOfDeath": "2005-04-07",
     "nationality": "British",
-    "birthplace": "Brough",
+    "birthplace": "Brough, Westmorland, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -117,7 +117,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Cliff_Allison"

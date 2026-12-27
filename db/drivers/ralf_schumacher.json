@@ -200,7 +200,7 @@
   "about": {
     "dateOfBirth": "1975-06-30",
     "nationality": "German",
-    "birthplace": "Hürth",
+    "birthplace": "Hürth, North Rhine-Westphalia",
     "birthCountry": "Germany",
     "bio": "Michael Schumacher's younger brother, he made his debut with Jordan in 1997. Won six races for Williams, the first at Imola in 2001, and spent his last three seasons with Toyota.",
     "sources": [
@@ -224,6 +224,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "1928-12-09",
     "nationality": "Belgian",
-    "birthplace": "Bressoux",
+    "birthplace": "Bressoux, Liège",
     "birthCountry": "Belgium",
     "sources": [
       {
@@ -62,7 +62,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/André_Milhoux"

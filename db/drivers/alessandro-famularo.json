@@ -40,13 +40,12 @@
   "about": {
     "dateOfBirth": "2003-02-11",
     "nationality": "Venezuelan",
-    "birthplace": "Maturín",
+    "birthplace": "Caracas",
     "birthCountry": "Venezuela",
     "sources": [
       {
         "facts": [
           "nationality",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -54,7 +53,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Alessandro_Famularo"

@@ -121,7 +121,7 @@
     "dateOfBirth": "1921-09-20",
     "dateOfDeath": "1968-11-04",
     "nationality": "British",
-    "birthplace": "Bristol",
+    "birthplace": "Clifton, Bristol, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -144,7 +144,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Horace_Gould"

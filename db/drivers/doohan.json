@@ -150,7 +150,7 @@
   "about": {
     "dateOfBirth": "2003-01-20",
     "nationality": "Australian",
-    "birthplace": "Gold Coast",
+    "birthplace": "Gold Coast, Queensland",
     "birthCountry": "Australia",
     "bio": "Runner-up in FIA F3 with Trident in 2021 and third in F2 in 2023. Made his F1 debut with Alpine at the end of 2024 and started the 2025 season with the team.",
     "sources": [
@@ -172,6 +172,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

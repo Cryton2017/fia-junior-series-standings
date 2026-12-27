@@ -72,7 +72,7 @@
   "about": {
     "dateOfBirth": "2004-02-13",
     "nationality": "British",
-    "birthplace": "Whitehaven",
+    "birthplace": "Whitehaven, Cumbria, England",
     "birthCountry": "United Kingdom",
     "bio": "Raced three seasons of FIA F3 and won for MP Motorsport in 2023.",
     "sources": [
@@ -89,6 +89,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

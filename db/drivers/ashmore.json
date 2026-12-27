@@ -57,7 +57,7 @@
     "dateOfBirth": "1936-07-25",
     "dateOfDeath": "2021-08-25",
     "nationality": "British",
-    "birthplace": "West Bromwich",
+    "birthplace": "West Bromwich, Staffordshire, England, U.K",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Gerry_Ashmore"

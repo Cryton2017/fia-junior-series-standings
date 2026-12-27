@@ -216,7 +216,7 @@
   "about": {
     "dateOfBirth": "1977-05-10",
     "nationality": "German",
-    "birthplace": "Mönchengladbach",
+    "birthplace": "Mönchengladbach, North Rhine-Westphalia",
     "birthCountry": "Germany",
     "sources": [
       {
@@ -238,7 +238,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Nick_Heidfeld"

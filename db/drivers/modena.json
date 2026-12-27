@@ -120,7 +120,7 @@
   "about": {
     "dateOfBirth": "1963-05-12",
     "nationality": "Italian",
-    "birthplace": "Modena",
+    "birthplace": "Modena, Emilia-Romagna",
     "birthCountry": "Italy",
     "sources": [
       {
@@ -142,7 +142,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Stefano_Modena"

@@ -40,22 +40,23 @@
   "about": {
     "dateOfBirth": "2003-05-14",
     "nationality": "Italian",
-    "birthplace": "Foligno",
+    "birthplace": "Foligno, Umbria",
     "birthCountry": "Italy",
     "bio": "Raced in FIA F3 with AIX Racing in 2025.",
     "sources": [
       {
         "facts": [
           "dateOfBirth",
+          "nationality",
           "birthplace",
-          "birthCountry",
-          "nationality"
+          "birthCountry"
         ],
         "name": "Wikidata",
         "url": "https://www.wikidata.org/wiki/Q99237181"
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

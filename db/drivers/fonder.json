@@ -41,7 +41,7 @@
     "dateOfBirth": "1917-06-22",
     "dateOfDeath": "1958-06-14",
     "nationality": "American",
-    "birthplace": "Elmhurst Township",
+    "birthplace": "Elmhurst, Pennsylvania",
     "birthCountry": "United States",
     "sources": [
       {
@@ -56,7 +56,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -65,7 +64,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/George_Fonder"

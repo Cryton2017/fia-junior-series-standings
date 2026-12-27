@@ -104,7 +104,7 @@
   "about": {
     "dateOfBirth": "1971-01-25",
     "nationality": "Italian",
-    "birthplace": "Montebelluna",
+    "birthplace": "Montebelluna, Veneto",
     "birthCountry": "Italy",
     "sources": [
       {
@@ -126,7 +126,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Luca_Badoer"

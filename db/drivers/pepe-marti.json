@@ -95,22 +95,23 @@
   "about": {
     "dateOfBirth": "2005-06-13",
     "nationality": "Spanish",
-    "birthplace": "Sabadell",
+    "birthplace": "Sabadell, Catalonia",
     "birthCountry": "Spain",
     "bio": "Fifth in FIA F3 with Campos Racing in 2023, then raced in F2 with Campos, winning three races in 2025.",
     "sources": [
       {
         "facts": [
           "dateOfBirth",
+          "nationality",
           "birthplace",
-          "birthCountry",
-          "nationality"
+          "birthCountry"
         ],
         "name": "Wikidata",
         "url": "https://www.wikidata.org/wiki/Q110698592"
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

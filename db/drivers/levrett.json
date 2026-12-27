@@ -41,7 +41,7 @@
     "dateOfBirth": "1914-02-14",
     "dateOfDeath": "2002-03-13",
     "nationality": "American",
-    "birthplace": "Jacksonville",
+    "birthplace": "Jacksonville, Florida",
     "birthCountry": "United States",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bayliss_Levrett"

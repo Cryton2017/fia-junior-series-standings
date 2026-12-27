@@ -73,7 +73,7 @@
     "dateOfBirth": "1918-10-16",
     "dateOfDeath": "2008-02-06",
     "nationality": "British",
-    "birthplace": "Bordon",
+    "birthplace": "Bordon, Hampshire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -97,7 +97,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Tony_Rolt"

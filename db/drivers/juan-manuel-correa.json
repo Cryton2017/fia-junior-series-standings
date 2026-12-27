@@ -127,13 +127,12 @@
   "about": {
     "dateOfBirth": "1999-08-09",
     "nationality": "American",
-    "birthplace": "Ibarra",
+    "birthplace": "Quito",
     "birthCountry": "Ecuador",
     "sources": [
       {
         "facts": [
           "dateOfBirth",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -142,7 +141,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "nationality"
+          "nationality",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Juan_Manuel_Correa"

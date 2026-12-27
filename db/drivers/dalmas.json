@@ -104,7 +104,7 @@
   "about": {
     "dateOfBirth": "1961-07-28",
     "nationality": "French",
-    "birthplace": "Le Beausset",
+    "birthplace": "Le Beausset, Var",
     "birthCountry": "France",
     "sources": [
       {
@@ -126,7 +126,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Yannick_Dalmas"

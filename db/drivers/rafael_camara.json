@@ -86,7 +86,7 @@
   "about": {
     "dateOfBirth": "2005-05-05",
     "nationality": "Brazilian",
-    "birthplace": "Recife",
+    "birthplace": "Recife, Pernambuco",
     "birthCountry": "Brazil",
     "bio": "Won the FIA F3 title with Trident in 2025, then finished third in F2 with Invicta Racing in 2026, his first season. Made his F1 debut with Haas the same year.",
     "sources": [
@@ -108,6 +108,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

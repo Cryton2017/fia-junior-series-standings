@@ -157,7 +157,7 @@
     "dateOfBirth": "1934-04-10",
     "dateOfDeath": "1964-08-02",
     "nationality": "Dutch",
-    "birthplace": "Maarsbergen",
+    "birthplace": "Maarsbergen, Utrecht",
     "birthCountry": "Netherlands",
     "sources": [
       {
@@ -181,7 +181,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Carel_Godin_de_Beaufort"

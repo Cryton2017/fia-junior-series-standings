@@ -109,7 +109,7 @@
     "dateOfBirth": "1940-02-21",
     "dateOfDeath": "2011-12-05",
     "nationality": "British",
-    "birthplace": "Ewell",
+    "birthplace": "Ewell, Surrey, England",
     "birthCountry": "United Kingdom",
     "bio": "Won the 1971 Italian Grand Prix for BRM by one hundredth of a second, the closest finish of the time; it stood as the fastest Grand Prix win for more than 30 years. It was his only win.",
     "sources": [
@@ -135,6 +135,7 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

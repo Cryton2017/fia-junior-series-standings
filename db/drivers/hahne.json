@@ -57,7 +57,7 @@
     "dateOfBirth": "1935-03-28",
     "dateOfDeath": "2019-04-24",
     "nationality": "German",
-    "birthplace": "Moers",
+    "birthplace": "Moers, North Rhine-Westphalia",
     "birthCountry": "Germany",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Hubert_Hahne"

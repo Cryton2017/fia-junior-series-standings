@@ -144,7 +144,7 @@
   "about": {
     "dateOfBirth": "1942-09-25",
     "nationality": "French",
-    "birthplace": "10th arrondissement of Paris",
+    "birthplace": "Montfermeil, Seine-Saint-Denis",
     "birthCountry": "France",
     "sources": [
       {
@@ -158,7 +158,6 @@
       {
         "facts": [
           "dateOfBirth",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -166,7 +165,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Henri_Pescarolo"

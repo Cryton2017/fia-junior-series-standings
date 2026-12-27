@@ -40,14 +40,13 @@
   "about": {
     "dateOfBirth": "2000-09-11",
     "nationality": "Japanese",
-    "birthplace": "Tokyo",
+    "birthplace": "Shōwa, Yamanashi",
     "birthCountry": "Japan",
     "sources": [
       {
         "facts": [
           "dateOfBirth",
           "nationality",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -55,7 +54,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Teppei_Natori"

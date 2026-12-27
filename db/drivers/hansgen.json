@@ -77,7 +77,7 @@
     "dateOfBirth": "1919-10-28",
     "dateOfDeath": "1966-04-07",
     "nationality": "American",
-    "birthplace": "Westfield",
+    "birthplace": "Westfield, New Jersey",
     "birthCountry": "United States",
     "sources": [
       {
@@ -101,7 +101,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Walt_Hansgen"

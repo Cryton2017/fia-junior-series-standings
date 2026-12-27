@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "1961-08-01",
     "nationality": "Canadian",
-    "birthplace": "Vancouver",
+    "birthplace": "Vancouver, British Columbia",
     "birthCountry": "Canada",
     "sources": [
       {
@@ -62,7 +62,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Allen_Berg"

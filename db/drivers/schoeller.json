@@ -41,7 +41,7 @@
     "dateOfBirth": "1902-04-27",
     "dateOfDeath": "1978-03-07",
     "nationality": "Swiss",
-    "birthplace": "Düren",
+    "birthplace": "Düren, Rhine Province",
     "birthCountry": "Germany",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Rudolf_Schoeller"

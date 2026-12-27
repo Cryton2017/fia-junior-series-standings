@@ -77,7 +77,7 @@
     "dateOfBirth": "1935-06-10",
     "dateOfDeath": "2022-03-13",
     "nationality": "British",
-    "birthplace": "London",
+    "birthplace": "Peckham, London, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -101,7 +101,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Vic_Elford"

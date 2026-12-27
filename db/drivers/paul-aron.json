@@ -79,7 +79,7 @@
   "about": {
     "dateOfBirth": "2004-02-04",
     "nationality": "Estonian",
-    "birthplace": "Tallinn",
+    "birthplace": "Tallinn, Harju",
     "birthCountry": "Estonia",
     "bio": "Finished third in FIA F3 with PREMA Racing in 2023, and third again in F2 with Hitech in 2024.",
     "sources": [
@@ -96,6 +96,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

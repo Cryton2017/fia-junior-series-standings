@@ -89,7 +89,7 @@
     "dateOfBirth": "1927-05-28",
     "dateOfDeath": "1964-05-30",
     "nationality": "American",
-    "birthplace": "Allentown",
+    "birthplace": "Allentown, Pennsylvania",
     "birthCountry": "United States",
     "sources": [
       {
@@ -113,7 +113,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Eddie_Sachs"

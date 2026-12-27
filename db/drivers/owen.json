@@ -41,7 +41,7 @@
     "dateOfBirth": "1915-03-23",
     "dateOfDeath": "2002-04-27",
     "nationality": "British",
-    "birthplace": "London",
+    "birthplace": "Lambeth, London, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Arthur_Owen_(racing_driver)"

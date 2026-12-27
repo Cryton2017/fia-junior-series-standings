@@ -41,7 +41,10 @@
     "dateOfBirth": "1920-04-05",
     "dateOfDeath": "1986-07-15",
     "nationality": "Italian",
-    "birthplace": "Constantinople",
+    "otherNationalities": [
+      "American"
+    ],
+    "birthplace": "Istanbul",
     "birthCountry": "Turkey",
     "sources": [
       {
@@ -56,7 +59,7 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
+          "otherNationalities",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -65,7 +68,9 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "otherNationalities",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Alfonso_Thiele"

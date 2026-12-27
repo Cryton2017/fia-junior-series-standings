@@ -79,7 +79,7 @@
   "about": {
     "dateOfBirth": "2005-11-11",
     "nationality": "Irish",
-    "birthplace": "Clonbullogue",
+    "birthplace": "Clonbullogue, County Offaly",
     "birthCountry": "Ireland",
     "bio": "Came up through FIA F3 with MP Motorsport in 2024, then won twice in his first F2 season with Rodin Motorsport in 2025. Won the F2 title with Rodin in 2026.",
     "sources": [
@@ -101,6 +101,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

@@ -152,7 +152,7 @@
   "about": {
     "dateOfBirth": "1964-03-19",
     "nationality": "Italian",
-    "birthplace": "Camaiore",
+    "birthplace": "Lido di Camaiore, Tuscany",
     "birthCountry": "Italy",
     "sources": [
       {
@@ -174,7 +174,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Nicola_Larini"

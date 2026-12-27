@@ -121,7 +121,7 @@
     "dateOfBirth": "1921-08-24",
     "dateOfDeath": "2008-12-19",
     "nationality": "Rhodesian",
-    "birthplace": "Manchester",
+    "birthplace": "Manchester, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -145,7 +145,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Sam_Tingle"

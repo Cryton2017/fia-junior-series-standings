@@ -57,7 +57,7 @@
     "dateOfBirth": "1945-01-26",
     "dateOfDeath": "1985-07-02",
     "nationality": "British",
-    "birthplace": "Bognor Regis",
+    "birthplace": "Bognor Regis, Sussex",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/David_Purley"

@@ -141,7 +141,7 @@
     "dateOfBirth": "1905-11-05",
     "dateOfDeath": "1956-10-29",
     "nationality": "French",
-    "birthplace": "Chapdes-Beaufort",
+    "birthplace": "Chapdes-Beaufort, Puy-de-Dôme",
     "birthCountry": "France",
     "sources": [
       {
@@ -165,7 +165,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Louis_Rosier"

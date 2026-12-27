@@ -57,7 +57,7 @@
     "dateOfBirth": "1942-05-21",
     "dateOfDeath": "2022-02-26",
     "nationality": "American",
-    "birthplace": "Kahului",
+    "birthplace": "Kahului, Hawaii",
     "birthCountry": "United States",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Danny_Ongais"

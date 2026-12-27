@@ -149,7 +149,7 @@
     "dateOfBirth": "1929-04-10",
     "dateOfDeath": "1959-01-22",
     "nationality": "British",
-    "birthplace": "Mexborough",
+    "birthplace": "Mexborough, West Riding of Yorkshire, England",
     "birthCountry": "United Kingdom",
     "bio": "Joined Ferrari in 1953 and won his first Grand Prix in France that year. Won the 1958 world title for Ferrari by a single point, then retired.",
     "sources": [
@@ -172,6 +172,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

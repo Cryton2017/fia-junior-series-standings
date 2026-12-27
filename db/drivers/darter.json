@@ -153,7 +153,7 @@
     "dateOfBirth": "1913-05-05",
     "dateOfDeath": "1993-03-07",
     "nationality": "American",
-    "birthplace": "Fresno",
+    "birthplace": "Fresno, California",
     "birthCountry": "United States",
     "sources": [
       {
@@ -177,7 +177,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Duane_Carter"

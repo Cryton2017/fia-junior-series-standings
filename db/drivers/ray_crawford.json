@@ -73,7 +73,7 @@
     "dateOfBirth": "1915-10-26",
     "dateOfDeath": "1996-02-01",
     "nationality": "American",
-    "birthplace": "Roswell",
+    "birthplace": "Roswell, New Mexico",
     "birthCountry": "United States",
     "sources": [
       {
@@ -97,7 +97,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Ray_Crawford_(racing_driver)"

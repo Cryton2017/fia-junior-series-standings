@@ -65,7 +65,7 @@
     "dateOfBirth": "1941-03-26",
     "dateOfDeath": "1992-03-03",
     "nationality": "Italian",
-    "birthplace": "Frugarolo",
+    "birthplace": "Frugarolo, Piedmont",
     "birthCountry": "Italy",
     "sources": [
       {
@@ -89,7 +89,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Lella_Lombardi"

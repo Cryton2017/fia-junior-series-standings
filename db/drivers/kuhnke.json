@@ -41,7 +41,7 @@
     "dateOfBirth": "1910-04-30",
     "dateOfDeath": "1969-02-08",
     "nationality": "German",
-    "birthplace": "Szczecin",
+    "birthplace": "Szczecin, Pomerania",
     "birthCountry": "Poland",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Kurt_Kuhnke"

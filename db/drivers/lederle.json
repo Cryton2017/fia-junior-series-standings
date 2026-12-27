@@ -57,7 +57,7 @@
     "dateOfBirth": "1938-09-25",
     "dateOfDeath": "2019-05-17",
     "nationality": "South African",
-    "birthplace": "Theunissen",
+    "birthplace": "Theunissen, Winburg",
     "birthCountry": "South Africa",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Neville_Lederle"

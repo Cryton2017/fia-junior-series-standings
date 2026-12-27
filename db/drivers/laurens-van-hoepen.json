@@ -95,7 +95,7 @@
   "about": {
     "dateOfBirth": "2005-09-06",
     "nationality": "Dutch",
-    "birthplace": "Wassenaar",
+    "birthplace": "Wassenaar, South Holland",
     "birthCountry": "Netherlands",
     "bio": "Raced two seasons of FIA F3 with ART Grand Prix, then moved up to F2 with Trident, finishing eighth in 2026.",
     "sources": [
@@ -117,6 +117,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

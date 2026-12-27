@@ -89,7 +89,7 @@
     "dateOfBirth": "1926-05-20",
     "dateOfDeath": "1956-06-17",
     "nationality": "American",
-    "birthplace": "Los Angeles",
+    "birthplace": "Los Angeles, California",
     "birthCountry": "United States",
     "bio": "Won the 1955 Indianapolis 500 and that year's American national championship. Was killed in a sprint car race in 1956.",
     "sources": [
@@ -115,6 +115,7 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

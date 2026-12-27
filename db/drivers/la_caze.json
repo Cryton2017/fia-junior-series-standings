@@ -41,7 +41,7 @@
     "dateOfBirth": "1917-02-26",
     "dateOfDeath": "2015-07-01",
     "nationality": "French",
-    "birthplace": "8th arrondissement of Paris",
+    "birthplace": "Paris",
     "birthCountry": "France",
     "sources": [
       {
@@ -56,7 +56,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -65,7 +64,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Robert_La_Caze"

@@ -57,7 +57,7 @@
     "dateOfBirth": "1918-07-10",
     "dateOfDeath": "1998-06-16",
     "nationality": "American",
-    "birthplace": "Chicago",
+    "birthplace": "Chicago, Illinois",
     "birthCountry": "United States",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Fred_Wacker"

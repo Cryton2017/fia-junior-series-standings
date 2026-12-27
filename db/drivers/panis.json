@@ -184,7 +184,7 @@
   "about": {
     "dateOfBirth": "1966-09-02",
     "nationality": "French",
-    "birthplace": "Lyon",
+    "birthplace": "Oullins, Lyon",
     "birthCountry": "France",
     "bio": "Won the 1996 Monaco Grand Prix for Ligier in a race in which only three cars took the chequered flag. Broke both legs in Canada the next year, and later raced for BAR and Toyota.",
     "sources": [
@@ -208,6 +208,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

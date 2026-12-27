@@ -95,7 +95,7 @@
   "about": {
     "dateOfBirth": "2005-02-09",
     "nationality": "Australian",
-    "birthplace": "Maitland",
+    "birthplace": "Maitland, New South Wales",
     "birthCountry": "Australia",
     "sources": [
       {
@@ -110,7 +110,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Christian_Mansell"

@@ -111,22 +111,23 @@
   "about": {
     "dateOfBirth": "2005-05-02",
     "nationality": "American",
-    "birthplace": "Charlotte",
+    "birthplace": "Charlotte, North Carolina",
     "birthCountry": "United States",
     "bio": "Raced in FIA F3 with Hitech and PREMA Racing, then spent three seasons in F2, finishing runner-up with DAMS in 2025.",
     "sources": [
       {
         "facts": [
           "dateOfBirth",
+          "nationality",
           "birthplace",
-          "birthCountry",
-          "nationality"
+          "birthCountry"
         ],
         "name": "Wikidata",
         "url": "https://www.wikidata.org/wiki/Q104558496"
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

@@ -89,7 +89,7 @@
     "dateOfBirth": "1923-04-03",
     "dateOfDeath": "2017-01-24",
     "nationality": "American",
-    "birthplace": "St. Marys",
+    "birthplace": "St. Mary's, Ohio",
     "birthCountry": "United States",
     "sources": [
       {
@@ -104,7 +104,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -112,7 +111,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Chuck_Weyant"

@@ -153,7 +153,7 @@
     "dateOfBirth": "1914-04-10",
     "dateOfDeath": "1976-02-13",
     "nationality": "American",
-    "birthplace": "Kenosha",
+    "birthplace": "Kenosha, Wisconsin",
     "birthCountry": "United States",
     "sources": [
       {
@@ -177,7 +177,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Paul_Russo"

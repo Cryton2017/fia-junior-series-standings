@@ -56,7 +56,7 @@
   "about": {
     "dateOfBirth": "2006-09-10",
     "nationality": "French",
-    "birthplace": "Bièvres",
+    "birthplace": "Bièvres, Essonne",
     "birthCountry": "France",
     "bio": "Raced in FIA F3 with MP Motorsport in 2025 and 2026, finishing tenth in his first season.",
     "sources": [
@@ -78,6 +78,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

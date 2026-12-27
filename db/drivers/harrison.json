@@ -41,7 +41,7 @@
     "dateOfBirth": "1906-07-06",
     "dateOfDeath": "1981-01-21",
     "nationality": "British",
-    "birthplace": "Sheffield",
+    "birthplace": "Ecclesall, Sheffield, West Riding of Yorkshire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Cuth_Harrison"

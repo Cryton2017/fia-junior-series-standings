@@ -169,7 +169,7 @@
     "dateOfBirth": "1928-07-16",
     "dateOfDeath": "2011-11-23",
     "nationality": "American",
-    "birthplace": "Valparaiso",
+    "birthplace": "Alhambra, California",
     "birthCountry": "United States",
     "bio": "Won the 1960 Indianapolis 500 after a race-long duel with Rodger Ward, a race fans and historians later voted the greatest 500 of all.",
     "sources": [
@@ -185,7 +185,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -195,6 +194,7 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

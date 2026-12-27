@@ -57,7 +57,7 @@
     "dateOfBirth": "1928-10-11",
     "dateOfDeath": "1957-05-12",
     "nationality": "Spanish",
-    "birthplace": "London",
+    "birthplace": "London, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Alfonso_de_Portago"

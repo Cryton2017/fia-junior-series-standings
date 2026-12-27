@@ -88,7 +88,7 @@
   "about": {
     "dateOfBirth": "1963-09-28",
     "nationality": "French",
-    "birthplace": "Romans-sur-Isère",
+    "birthplace": "Romans-sur-Isère, Drôme",
     "birthCountry": "France",
     "sources": [
       {
@@ -110,7 +110,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Érik_Comas"

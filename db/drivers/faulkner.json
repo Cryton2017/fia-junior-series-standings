@@ -102,10 +102,10 @@
     }
   },
   "about": {
-    "dateOfBirth": "1918-02-06",
+    "dateOfBirth": "1918-02-16",
     "dateOfDeath": "1956-04-22",
     "nationality": "American",
-    "birthplace": "Tell",
+    "birthplace": "Tell, Texas",
     "birthCountry": "United States",
     "sources": [
       {
@@ -117,6 +117,7 @@
       },
       {
         "facts": [
+          "dateOfBirth",
           "dateOfDeath",
           "birthplace",
           "birthCountry"
@@ -126,11 +127,18 @@
       },
       {
         "facts": [
-          "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Walt_Faulkner"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "OldRacingCars",
+        "url": "https://oldracingcars.com/driver/Walt_Faulkner"
       }
     ]
   }

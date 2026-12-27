@@ -77,7 +77,7 @@
     "dateOfBirth": "1937-03-18",
     "dateOfDeath": "1975-08-19",
     "nationality": "American",
-    "birthplace": "Summit",
+    "birthplace": "Haddon Township, New Jersey",
     "birthCountry": "United States",
     "sources": [
       {
@@ -92,7 +92,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -101,7 +100,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Mark_Donohue"

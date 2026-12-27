@@ -170,7 +170,7 @@
   "about": {
     "dateOfBirth": "2000-05-11",
     "nationality": "Japanese",
-    "birthplace": "Sagamihara",
+    "birthplace": "Sagamihara, Kanagawa",
     "birthCountry": "Japan",
     "bio": "Third in F2 with Carlin in 2020, then joined AlphaTauri in 2021. Has raced for the team ever since, with a spell at Red Bull in 2025.",
     "sources": [
@@ -192,6 +192,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

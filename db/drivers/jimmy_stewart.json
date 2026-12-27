@@ -41,7 +41,7 @@
     "dateOfBirth": "1931-03-06",
     "dateOfDeath": "2008-01-03",
     "nationality": "British",
-    "birthplace": "Milton",
+    "birthplace": "Milton, West Dunbartonshire, Scotland",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jimmy_Stewart_(racing_driver)"

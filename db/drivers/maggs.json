@@ -105,7 +105,7 @@
     "dateOfBirth": "1937-02-09",
     "dateOfDeath": "2009-06-02",
     "nationality": "South African",
-    "birthplace": "Pretoria",
+    "birthplace": "Pretoria, Transvaal",
     "birthCountry": "South Africa",
     "sources": [
       {
@@ -129,7 +129,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Tony_Maggs"

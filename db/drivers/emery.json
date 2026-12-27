@@ -41,7 +41,7 @@
     "dateOfBirth": "1916-11-12",
     "dateOfDeath": "1993-02-03",
     "nationality": "British",
-    "birthplace": "Chiswick",
+    "birthplace": "Chiswick, London, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Paul_Emery"

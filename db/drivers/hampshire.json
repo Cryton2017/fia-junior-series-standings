@@ -41,7 +41,7 @@
     "dateOfBirth": "1917-12-29",
     "dateOfDeath": "1990-08-25",
     "nationality": "British",
-    "birthplace": "Derby",
+    "birthplace": "Mickleover, Derbyshire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/David_Hampshire"

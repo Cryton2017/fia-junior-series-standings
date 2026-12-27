@@ -57,7 +57,7 @@
     "dateOfBirth": "1920-06-02",
     "dateOfDeath": "1966-11-12",
     "nationality": "American",
-    "birthplace": "Rantoul",
+    "birthplace": "Rantoul, Illinois",
     "birthCountry": "United States",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Don_Branson"

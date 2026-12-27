@@ -57,7 +57,7 @@
     "dateOfBirth": "1920-02-16",
     "dateOfDeath": "2014-01-21",
     "nationality": "British",
-    "birthplace": "Manchester",
+    "birthplace": "Rusholme, Manchester, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Tony_Crook_(racing_driver)"

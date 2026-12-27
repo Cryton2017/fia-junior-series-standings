@@ -328,7 +328,7 @@
   "about": {
     "dateOfBirth": "1979-10-17",
     "nationality": "Finnish",
-    "birthplace": "Espoo",
+    "birthplace": "Espoo, Uusimaa",
     "birthCountry": "Finland",
     "bio": "Went straight from junior racing to F1 with Sauber in 2001, then won races for McLaren. Won the 2007 world title with Ferrari by a single point, and raced on until 2021.",
     "sources": [
@@ -350,6 +350,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

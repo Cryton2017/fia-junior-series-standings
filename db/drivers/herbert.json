@@ -228,7 +228,7 @@
   "about": {
     "dateOfBirth": "1964-06-25",
     "nationality": "British",
-    "birthplace": "Brentwood",
+    "birthplace": "Brentwood, Essex, England",
     "birthCountry": "United Kingdom",
     "bio": "Overcame serious leg injuries from a 1988 crash to start his F1 career with Benetton in 1989. Won the British and Italian Grands Prix for Benetton in 1995, and gave Stewart its only win, at the Nürburgring in 1999.",
     "sources": [
@@ -252,6 +252,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

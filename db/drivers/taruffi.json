@@ -125,7 +125,7 @@
     "dateOfBirth": "1906-10-12",
     "dateOfDeath": "1988-01-12",
     "nationality": "Italian",
-    "birthplace": "Albano Laziale",
+    "birthplace": "Albano Laziale, Rome",
     "birthCountry": "Italy",
     "bio": "Won the 1952 Swiss Grand Prix for Ferrari and finished third that year. Won the last Mille Miglia, in 1957, and retired straight afterwards.",
     "sources": [
@@ -151,6 +151,7 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

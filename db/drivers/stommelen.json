@@ -161,7 +161,7 @@
     "dateOfBirth": "1943-07-11",
     "dateOfDeath": "1983-04-24",
     "nationality": "German",
-    "birthplace": "Siegen",
+    "birthplace": "Siegen, North Rhine-Westphalia",
     "birthCountry": "Germany",
     "sources": [
       {
@@ -185,7 +185,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Rolf_Stommelen"

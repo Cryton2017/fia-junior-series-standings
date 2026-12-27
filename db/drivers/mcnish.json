@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "1969-12-29",
     "nationality": "British",
-    "birthplace": "Dumfries",
+    "birthplace": "Dumfries, Dumfriesshire, Scotland",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -62,7 +62,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Allan_McNish"

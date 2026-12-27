@@ -124,7 +124,7 @@
   "about": {
     "dateOfBirth": "1951-01-01",
     "nationality": "German",
-    "birthplace": "Grainau",
+    "birthplace": "Garmisch-Partenkirchen, Bavaria",
     "birthCountry": "Germany",
     "sources": [
       {
@@ -138,7 +138,6 @@
       {
         "facts": [
           "dateOfBirth",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -146,7 +145,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Hans-Joachim_Stuck"

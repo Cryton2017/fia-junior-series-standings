@@ -109,7 +109,7 @@
     "dateOfBirth": "1914-11-12",
     "dateOfDeath": "1958-09-21",
     "nationality": "British",
-    "birthplace": "Yorkshire",
+    "birthplace": "Menston, Yorkshire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -133,7 +133,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Peter_Whitehead_(racing_driver)"

@@ -40,8 +40,8 @@
   "about": {
     "dateOfBirth": "2007-07-11",
     "nationality": "Sri Lankan",
-    "birthplace": "Colombo",
-    "birthCountry": "Sri Lanka",
+    "birthplace": "Romford, London, England",
+    "birthCountry": "United Kingdom",
     "bio": "Joined FIA F3 with AIX Racing in 2026.",
     "sources": [
       {
@@ -53,15 +53,15 @@
       },
       {
         "facts": [
-          "dateOfBirth",
-          "birthplace",
-          "birthCountry"
+          "dateOfBirth"
         ],
         "name": "Wikidata",
         "url": "https://www.wikidata.org/wiki/Q135527676"
       },
       {
         "facts": [
+          "birthplace",
+          "birthCountry",
           "bio"
         ],
         "name": "Wikipedia",

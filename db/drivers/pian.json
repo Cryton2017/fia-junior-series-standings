@@ -41,7 +41,7 @@
     "dateOfBirth": "1912-10-21",
     "dateOfDeath": "1990-07-25",
     "nationality": "Argentine",
-    "birthplace": "Las Rosas",
+    "birthplace": "Las Rosas, Santa Fe",
     "birthCountry": "Argentina",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Alfredo_Pián"

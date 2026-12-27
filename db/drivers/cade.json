@@ -41,7 +41,7 @@
     "dateOfBirth": "1916-06-12",
     "dateOfDeath": "2001-08-28",
     "nationality": "American",
-    "birthplace": "Charles City",
+    "birthplace": "Charles City, Iowa",
     "birthCountry": "United States",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Phil_Cade"

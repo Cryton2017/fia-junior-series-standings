@@ -41,7 +41,7 @@
     "dateOfBirth": "1917-12-05",
     "dateOfDeath": "2004-05-03",
     "nationality": "British",
-    "birthplace": "Chesterton",
+    "birthplace": "Chesterton, Staffordshire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Ken_Downing"

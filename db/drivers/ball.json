@@ -41,7 +41,7 @@
     "dateOfBirth": "1925-08-26",
     "dateOfDeath": "1954-02-27",
     "nationality": "American",
-    "birthplace": "Phoenix",
+    "birthplace": "Phoenix, Arizona",
     "birthCountry": "United States",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bobby_Ball_(racing_driver)"

@@ -72,7 +72,7 @@
   "about": {
     "dateOfBirth": "1982-07-09",
     "nationality": "Japanese",
-    "birthplace": "Toyohashi",
+    "birthplace": "Toyohashi, Aichi",
     "birthCountry": "Japan",
     "sources": [
       {
@@ -94,7 +94,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Sakon_Yamamoto"

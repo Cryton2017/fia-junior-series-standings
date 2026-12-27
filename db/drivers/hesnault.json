@@ -60,7 +60,7 @@
   "about": {
     "dateOfBirth": "1956-12-30",
     "nationality": "French",
-    "birthplace": "Neuilly-sur-Seine",
+    "birthplace": "Neuilly-sur-Seine, Hauts-de-Seine",
     "birthCountry": "France",
     "sources": [
       {
@@ -82,7 +82,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/François_Hesnault"

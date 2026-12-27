@@ -41,7 +41,7 @@
     "dateOfBirth": "1903-11-23",
     "dateOfDeath": "1960-06-28",
     "nationality": "Spanish",
-    "birthplace": "Barcelona",
+    "birthplace": "Barcelona, Catalonia",
     "birthCountry": "Spain",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Juan_Jover"

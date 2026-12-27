@@ -41,7 +41,7 @@
     "dateOfBirth": "1915-06-23",
     "dateOfDeath": "2007-04-03",
     "nationality": "British",
-    "birthplace": "London",
+    "birthplace": "Mayfair, London, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Robin_Montgomerie-Charrington"

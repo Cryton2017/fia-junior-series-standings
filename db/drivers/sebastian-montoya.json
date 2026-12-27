@@ -115,7 +115,7 @@
   "about": {
     "dateOfBirth": "2005-04-11",
     "nationality": "Colombian",
-    "birthplace": "Miami",
+    "birthplace": "Miami, Florida",
     "birthCountry": "United States",
     "bio": "Raced three seasons of FIA F3, then moved up to F2 with PREMA Racing in 2025.",
     "sources": [
@@ -137,6 +137,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

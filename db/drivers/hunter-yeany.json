@@ -72,13 +72,12 @@
   "about": {
     "dateOfBirth": "2005-05-11",
     "nationality": "American",
-    "birthplace": "Virginia Beach",
+    "birthplace": "Charlottesville, Virginia",
     "birthCountry": "United States",
     "sources": [
       {
         "facts": [
           "dateOfBirth",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -87,7 +86,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "nationality"
+          "nationality",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Hunter_Yeany"

@@ -121,7 +121,7 @@
     "dateOfBirth": "1936-12-30",
     "dateOfDeath": "1968-05-07",
     "nationality": "British",
-    "birthplace": "Croydon",
+    "birthplace": "Purley, Surrey, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -136,7 +136,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -145,7 +144,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Mike_Spence"

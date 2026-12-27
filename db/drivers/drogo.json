@@ -41,7 +41,7 @@
     "dateOfBirth": "1926-08-08",
     "dateOfDeath": "1973-04-28",
     "nationality": "Italian",
-    "birthplace": "Vignale Monferrato",
+    "birthplace": "Vignale Monferrato, Alessandria",
     "birthCountry": "Italy",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Piero_Drogo"

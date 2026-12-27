@@ -41,7 +41,7 @@
     "dateOfBirth": "1922-02-22",
     "dateOfDeath": "2005-07-11",
     "nationality": "Argentine",
-    "birthplace": "Pergamino",
+    "birthplace": "Pergamino, Buenos Aires",
     "birthCountry": "Argentina",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jesús_Iglesias_(racing_driver)"

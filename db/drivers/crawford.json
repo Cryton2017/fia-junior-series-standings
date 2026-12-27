@@ -41,7 +41,7 @@
     "dateOfBirth": "1948-02-13",
     "dateOfDeath": "2002-08-06",
     "nationality": "British",
-    "birthplace": "Dunfermline",
+    "birthplace": "Dunfermline, Fife, Scotland",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jim_Crawford_(racing_driver)"

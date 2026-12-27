@@ -102,6 +102,7 @@
   "about": {
     "dateOfBirth": "2004-10-14",
     "nationality": "Brazilian",
+    "birthplace": "Osasco, São Paulo",
     "birthCountry": "Brazil",
     "bio": "Won the FIA F3 title with Trident in 2023 and the F2 title with Invicta Racing in 2024, each in his first season in the series. Moved up to F1 with Sauber in 2025 and stayed on as the team became Audi.",
     "sources": [
@@ -122,6 +123,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

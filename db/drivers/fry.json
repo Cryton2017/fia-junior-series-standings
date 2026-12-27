@@ -41,7 +41,7 @@
     "dateOfBirth": "1915-10-26",
     "dateOfDeath": "1950-07-29",
     "nationality": "British",
-    "birthplace": "Chipping Sodbury",
+    "birthplace": "Winterbourne, Gloucestershire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -56,7 +56,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -65,7 +64,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Joe_Fry"

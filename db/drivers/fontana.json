@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "1975-01-20",
     "nationality": "Argentine",
-    "birthplace": "Arrecifes",
+    "birthplace": "Arrecifes, Buenos Aires",
     "birthCountry": "Argentina",
     "sources": [
       {
@@ -62,7 +62,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Norberto_Fontana"

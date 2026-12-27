@@ -233,7 +233,7 @@
     "dateOfBirth": "1929-09-17",
     "dateOfDeath": "2020-04-12",
     "nationality": "British",
-    "birthplace": "West Kensington",
+    "birthplace": "West Kensington, London, England",
     "birthCountry": "United Kingdom",
     "bio": "Finished runner-up in the world championship four years running, from 1955 to 1958, and third in each of the next three, without ever taking the title. Won 16 Grands Prix for Mercedes, Maserati, Vanwall, and Rob Walker's privately entered Cooper and Lotus. A crash at Goodwood in 1962 ended his top-level career.",
     "sources": [
@@ -259,6 +259,7 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

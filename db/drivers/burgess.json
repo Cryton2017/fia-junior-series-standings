@@ -125,7 +125,7 @@
     "dateOfBirth": "1930-07-06",
     "dateOfDeath": "2012-05-19",
     "nationality": "British",
-    "birthplace": "London",
+    "birthplace": "St Pancras, London, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -149,7 +149,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Ian_Burgess"

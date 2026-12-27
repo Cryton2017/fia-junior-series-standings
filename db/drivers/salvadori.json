@@ -213,7 +213,7 @@
     "dateOfBirth": "1922-05-12",
     "dateOfDeath": "2012-06-03",
     "nationality": "British",
-    "birthplace": "Dovercourt",
+    "birthplace": "Dovercourt, Essex, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -237,7 +237,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Roy_Salvadori"

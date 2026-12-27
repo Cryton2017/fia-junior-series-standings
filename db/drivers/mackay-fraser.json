@@ -41,7 +41,7 @@
     "dateOfBirth": "1927-06-23",
     "dateOfDeath": "1957-07-14",
     "nationality": "American",
-    "birthplace": "Recife",
+    "birthplace": "Recife, Pernambuco",
     "birthCountry": "Brazil",
     "sources": [
       {
@@ -64,7 +64,8 @@
       },
       {
         "facts": [
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Herbert_MacKay-Fraser"

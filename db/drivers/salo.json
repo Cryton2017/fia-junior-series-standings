@@ -156,7 +156,7 @@
   "about": {
     "dateOfBirth": "1966-11-30",
     "nationality": "Finnish",
-    "birthplace": "Helsinki",
+    "birthplace": "Helsinki, Uusimaa",
     "birthCountry": "Finland",
     "sources": [
       {
@@ -178,7 +178,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Mika_Salo"

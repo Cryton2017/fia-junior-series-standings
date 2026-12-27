@@ -41,7 +41,7 @@
     "dateOfBirth": "1917-04-25",
     "dateOfDeath": "2003-09-27",
     "nationality": "French",
-    "birthplace": "Le Mans",
+    "birthplace": "Le Mans, Sarthe",
     "birthCountry": "France",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jean_Lucas_(racing_driver)"

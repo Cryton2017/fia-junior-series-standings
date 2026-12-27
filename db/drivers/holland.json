@@ -57,7 +57,7 @@
     "dateOfBirth": "1907-12-18",
     "dateOfDeath": "1984-05-20",
     "nationality": "American",
-    "birthplace": "Philadelphia",
+    "birthplace": "Philadelphia, Pennsylvania",
     "birthCountry": "United States",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bill_Holland"

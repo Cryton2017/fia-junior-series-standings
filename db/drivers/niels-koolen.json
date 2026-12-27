@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "2001-05-25",
     "nationality": "Dutch",
-    "birthplace": "Vorden",
+    "birthplace": "Vorden, Gelderland",
     "birthCountry": "Netherlands",
     "sources": [
       {
@@ -54,7 +54,8 @@
       },
       {
         "facts": [
-          "nationality"
+          "nationality",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Niels_Koolen"

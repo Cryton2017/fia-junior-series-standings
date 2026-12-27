@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "1950-03-09",
     "nationality": "American",
-    "birthplace": "Louisville",
+    "birthplace": "Louisville, Kentucky",
     "birthCountry": "United States",
     "sources": [
       {
@@ -62,7 +62,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Danny_Sullivan"

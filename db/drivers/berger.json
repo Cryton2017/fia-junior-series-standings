@@ -248,7 +248,7 @@
   "about": {
     "dateOfBirth": "1959-08-27",
     "nationality": "Austrian",
-    "birthplace": "Wörgl",
+    "birthplace": "Wörgl, Tyrol",
     "birthCountry": "Austria",
     "bio": "Gave Benetton its first win, in Mexico in 1986, then won for Ferrari and, alongside Ayrton Senna, for McLaren. Took his tenth and last win back at Benetton in Germany in 1997, his final season.",
     "sources": [
@@ -272,6 +272,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

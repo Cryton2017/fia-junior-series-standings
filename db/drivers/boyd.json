@@ -89,7 +89,7 @@
     "dateOfBirth": "1926-08-19",
     "dateOfDeath": "2003-10-26",
     "nationality": "American",
-    "birthplace": "Fresno",
+    "birthplace": "Fresno, California",
     "birthCountry": "United States",
     "sources": [
       {
@@ -113,7 +113,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Johnny_Boyd"

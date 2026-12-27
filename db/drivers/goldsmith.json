@@ -73,7 +73,7 @@
     "dateOfBirth": "1925-10-02",
     "dateOfDeath": "2024-09-06",
     "nationality": "American",
-    "birthplace": "Parkersburg",
+    "birthplace": "Parkersburg, West Virginia",
     "birthCountry": "United States",
     "sources": [
       {
@@ -97,7 +97,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Paul_Goldsmith_(racing_driver)"

@@ -41,7 +41,7 @@
     "dateOfBirth": "1932-06-25",
     "dateOfDeath": "2017-04-05",
     "nationality": "British",
-    "birthplace": "Derby",
+    "birthplace": "Derby, Derbyshire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Tim_Parnell"

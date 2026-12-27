@@ -111,7 +111,7 @@
   "about": {
     "dateOfBirth": "2003-08-20",
     "nationality": "French",
-    "birthplace": "Grasse",
+    "birthplace": "Grasse, Alpes-Maritimes",
     "birthCountry": "France",
     "bio": "Runner-up in FIA F3 in 2020, he moved up to F2 with ART Grand Prix and finished second in 2022. Won the title with the team in 2023.",
     "sources": [
@@ -128,6 +128,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

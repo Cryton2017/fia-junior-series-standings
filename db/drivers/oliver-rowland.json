@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "1992-08-10",
     "nationality": "British",
-    "birthplace": "Sheffield",
+    "birthplace": "Barnsley, South Yorkshire, England",
     "birthCountry": "United Kingdom",
     "bio": "Finished third in the first F2 season, in 2017, with DAMS, winning twice. Later won the Formula E title in 2025.",
     "sources": [
@@ -48,7 +48,6 @@
         "facts": [
           "dateOfBirth",
           "nationality",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -57,6 +56,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

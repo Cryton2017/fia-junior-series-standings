@@ -120,7 +120,7 @@
   "about": {
     "dateOfBirth": "1982-03-18",
     "nationality": "German",
-    "birthplace": "Lindenfels",
+    "birthplace": "Lindenfels, Hesse",
     "birthCountry": "Germany",
     "sources": [
       {
@@ -142,7 +142,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Timo_Glock"

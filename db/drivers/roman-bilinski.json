@@ -67,7 +67,7 @@
   "about": {
     "birthYear": 2004,
     "nationality": "Polish",
-    "birthplace": "Lechlade-on-Thames",
+    "birthplace": "Lechlade, Gloucestershire, England",
     "birthCountry": "United Kingdom",
     "bio": "Won a race in FIA F3 with Rodin Motorsport in 2025, then moved up to F2 in 2026.",
     "sources": [
@@ -81,7 +81,6 @@
       {
         "facts": [
           "birthYear",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -89,6 +88,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

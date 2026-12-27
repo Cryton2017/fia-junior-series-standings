@@ -99,7 +99,7 @@
   "about": {
     "dateOfBirth": "2006-02-02",
     "nationality": "Norwegian",
-    "birthplace": "Hokksund",
+    "birthplace": "Hokksund, Buskerud",
     "birthCountry": "Norway",
     "bio": "Fifth in FIA F3 with Hitech in 2025, then moved up to F2, winning twice with Rodin Motorsport in 2026.",
     "sources": [
@@ -121,6 +121,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

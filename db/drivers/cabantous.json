@@ -86,7 +86,7 @@
     }
   },
   "about": {
-    "dateOfBirth": "1903-10-08",
+    "dateOfBirth": "1904-10-08",
     "dateOfDeath": "1973-03-30",
     "nationality": "French",
     "birthplace": "14th arrondissement of Paris",
@@ -94,6 +94,7 @@
     "sources": [
       {
         "facts": [
+          "dateOfBirth",
           "nationality"
         ],
         "name": "Jolpica",
@@ -111,7 +112,6 @@
       },
       {
         "facts": [
-          "dateOfBirth",
           "dateOfDeath"
         ],
         "name": "Wikipedia",

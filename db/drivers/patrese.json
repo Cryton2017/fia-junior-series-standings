@@ -300,7 +300,7 @@
   "about": {
     "dateOfBirth": "1954-04-17",
     "nationality": "Italian",
-    "birthplace": "Padua",
+    "birthplace": "Padua, Veneto",
     "birthCountry": "Italy",
     "bio": "Won at Monaco in 1982 for Brabham and was runner-up to Nigel Mansell at Williams in 1992. The first driver to start 200 Grands Prix, he raced in F1 for 17 seasons.",
     "sources": [
@@ -324,6 +324,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

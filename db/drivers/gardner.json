@@ -57,7 +57,7 @@
     "dateOfBirth": "1931-10-01",
     "dateOfDeath": "2009-08-29",
     "nationality": "Australian",
-    "birthplace": "Sydney",
+    "birthplace": "Sydney, New South Wales",
     "birthCountry": "Australia",
     "sources": [
       {
@@ -80,7 +80,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Frank_Gardner_(racing_driver)"

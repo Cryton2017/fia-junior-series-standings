@@ -169,7 +169,7 @@
     "dateOfBirth": "1932-02-29",
     "dateOfDeath": "1985-11-08",
     "nationality": "American",
-    "birthplace": "Kansas City",
+    "birthplace": "Kansas City, Missouri",
     "birthCountry": "United States",
     "sources": [
       {
@@ -193,7 +193,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Masten_Gregory"

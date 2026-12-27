@@ -41,7 +41,7 @@
     "dateOfBirth": "1934-02-20",
     "dateOfDeath": "2021-05-02",
     "nationality": "American",
-    "birthplace": "Colorado Springs",
+    "birthplace": "Colorado Springs, Colorado",
     "birthCountry": "United States",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bobby_Unser"

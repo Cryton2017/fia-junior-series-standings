@@ -40,7 +40,10 @@
   "about": {
     "dateOfBirth": "2007-09-18",
     "nationality": "American",
-    "birthplace": "Miami",
+    "otherNationalities": [
+      "Jamaican"
+    ],
+    "birthplace": "Miami, Florida",
     "birthCountry": "United States",
     "bio": "Joined FIA F3 with PREMA Racing in 2026.",
     "sources": [
@@ -54,6 +57,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "otherNationalities",
           "birthplace",
           "birthCountry"
         ],
@@ -62,6 +66,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

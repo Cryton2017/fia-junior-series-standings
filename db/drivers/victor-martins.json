@@ -111,22 +111,22 @@
   "about": {
     "dateOfBirth": "2001-06-16",
     "nationality": "French",
-    "birthplace": "Varennes-Jarcy",
+    "birthplace": "Quincy-sous-Sénart, Essone",
     "birthCountry": "France",
     "bio": "Won the FIA F3 title with ART Grand Prix in 2022, then raced three seasons of F2 with ART, winning a race in each.",
     "sources": [
       {
         "facts": [
           "dateOfBirth",
-          "birthplace",
-          "birthCountry",
-          "nationality"
+          "nationality",
+          "birthCountry"
         ],
         "name": "Wikidata",
         "url": "https://www.wikidata.org/wiki/Q28043364"
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

@@ -45,7 +45,7 @@
     "dateOfBirth": "1937-10-12",
     "dateOfDeath": "1969-05-26",
     "nationality": "Australian",
-    "birthplace": "Melbourne",
+    "birthplace": "Richmond, Melbourne, Victoria",
     "birthCountry": "Australia",
     "sources": [
       {
@@ -69,7 +69,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Paul_Hawkins_(racing_driver)"

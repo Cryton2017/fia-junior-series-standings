@@ -56,7 +56,7 @@
   "about": {
     "dateOfBirth": "1989-11-10",
     "nationality": "New Zealander",
-    "birthplace": "Palmerston North",
+    "birthplace": "Palmerston North, Manawatū-Whanganui",
     "birthCountry": "New Zealand",
     "sources": [
       {
@@ -78,7 +78,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Brendon_Hartley"

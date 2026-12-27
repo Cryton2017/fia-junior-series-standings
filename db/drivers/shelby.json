@@ -57,7 +57,7 @@
     "dateOfBirth": "1923-01-11",
     "dateOfDeath": "2012-05-10",
     "nationality": "American",
-    "birthplace": "Leesburg",
+    "birthplace": "Leesburg, Texas",
     "birthCountry": "United States",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Carroll_Shelby"

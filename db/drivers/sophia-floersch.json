@@ -72,14 +72,13 @@
   "about": {
     "dateOfBirth": "2000-12-01",
     "nationality": "German",
-    "birthplace": "Munich",
+    "birthplace": "Grünwald",
     "birthCountry": "Germany",
     "sources": [
       {
         "facts": [
           "dateOfBirth",
           "nationality",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -87,7 +86,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Sophia_Flörsch"

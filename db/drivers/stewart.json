@@ -172,7 +172,7 @@
   "about": {
     "dateOfBirth": "1939-06-11",
     "nationality": "British",
-    "birthplace": "Dumbarton",
+    "birthplace": "Milton, West Dunbartonshire, Scotland",
     "birthCountry": "United Kingdom",
     "bio": "Won three world titles: in 1969 with Matra, and in 1971 and 1973 with Tyrrell. Retired at the end of 1973, and campaigned for safer circuits and cars.",
     "sources": [
@@ -186,7 +186,6 @@
       },
       {
         "facts": [
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -194,6 +193,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

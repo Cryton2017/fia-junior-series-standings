@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "1999-05-06",
     "nationality": "Mexican",
-    "birthplace": "Monterrey",
+    "birthplace": "Monterrey, Nuevo León",
     "birthCountry": "Mexico",
     "sources": [
       {
@@ -55,7 +55,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Pato_O'Ward"

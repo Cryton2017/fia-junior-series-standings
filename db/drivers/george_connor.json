@@ -57,7 +57,7 @@
     "dateOfBirth": "1906-08-16",
     "dateOfDeath": "2001-03-28",
     "nationality": "American",
-    "birthplace": "Rialto",
+    "birthplace": "Rialto, California",
     "birthCountry": "United States",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/George_Connor_(racing_driver)"

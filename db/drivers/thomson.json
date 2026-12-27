@@ -121,7 +121,7 @@
     "dateOfBirth": "1922-04-09",
     "dateOfDeath": "1960-09-24",
     "nationality": "American",
-    "birthplace": "Lowell",
+    "birthplace": "Lowell, Massachusetts",
     "birthCountry": "United States",
     "sources": [
       {
@@ -145,7 +145,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Johnny_Thomson"

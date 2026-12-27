@@ -40,22 +40,23 @@
   "about": {
     "dateOfBirth": "2000-03-30",
     "nationality": "American",
-    "birthplace": "Valencia",
+    "birthplace": "Valencia, Santa Clarita, California",
     "birthCountry": "United States",
     "bio": "A race winner in IndyCar in the United States, he switched to F2 with Hitech in 2026.",
     "sources": [
       {
         "facts": [
           "dateOfBirth",
+          "nationality",
           "birthplace",
-          "birthCountry",
-          "nationality"
+          "birthCountry"
         ],
         "name": "Wikidata",
         "url": "https://www.wikidata.org/wiki/Q21259182"
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

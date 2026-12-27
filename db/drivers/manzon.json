@@ -137,7 +137,7 @@
     "dateOfBirth": "1917-04-12",
     "dateOfDeath": "2015-01-19",
     "nationality": "French",
-    "birthplace": "Marseille",
+    "birthplace": "Marseille, Bouches-du-Rhône",
     "birthCountry": "France",
     "sources": [
       {
@@ -161,7 +161,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Robert_Manzon"

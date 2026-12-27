@@ -93,7 +93,7 @@
     "dateOfBirth": "1942-05-27",
     "dateOfDeath": "1970-06-21",
     "nationality": "British",
-    "birthplace": "Colchester",
+    "birthplace": "Colchester, Essex, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -117,7 +117,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Piers_Courage"

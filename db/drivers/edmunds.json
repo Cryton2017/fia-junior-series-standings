@@ -41,7 +41,7 @@
     "dateOfBirth": "1930-09-23",
     "dateOfDeath": "2020-08-12",
     "nationality": "American",
-    "birthplace": "Santa Ana",
+    "birthplace": "Santa Ana, California",
     "birthCountry": "United States",
     "sources": [
       {
@@ -64,7 +64,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Don_Edmunds"

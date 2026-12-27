@@ -248,7 +248,7 @@
   "about": {
     "dateOfBirth": "1989-07-01",
     "nationality": "Australian",
-    "birthplace": "Perth",
+    "birthplace": "Perth, Western Australia",
     "birthCountry": "Australia",
     "bio": "Won three races in his first season at Red Bull in 2014, the first in Canada, and seven for the team in all. Gave McLaren its first win in nine years at Monza in 2021, and ended his F1 career with RB in 2024.",
     "sources": [
@@ -272,6 +272,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

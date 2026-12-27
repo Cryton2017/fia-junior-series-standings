@@ -156,7 +156,7 @@
   "about": {
     "dateOfBirth": "1942-08-14",
     "nationality": "British",
-    "birthplace": "Chadwell Heath",
+    "birthplace": "Chadwell Heath, Essex, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -178,7 +178,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jackie_Oliver"

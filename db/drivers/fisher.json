@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "1943-03-13",
     "nationality": "American",
-    "birthplace": "Hollywood",
+    "birthplace": "Hollywood, California",
     "birthCountry": "United States",
     "sources": [
       {
@@ -62,7 +62,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Mike_Fisher_(racing_driver)"

@@ -317,7 +317,7 @@
     "dateOfBirth": "1929-02-15",
     "dateOfDeath": "1975-11-29",
     "nationality": "British",
-    "birthplace": "Hampstead",
+    "birthplace": "Hampstead, London, England",
     "birthCountry": "United Kingdom",
     "bio": "Won the world title with BRM in 1962 and with Lotus in 1968, and won at Monaco five times. Also won the Indianapolis 500 and Le Mans, and later ran his own team.",
     "sources": [
@@ -340,6 +340,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

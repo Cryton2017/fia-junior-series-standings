@@ -56,7 +56,7 @@
   "about": {
     "dateOfBirth": "1991-06-28",
     "nationality": "British",
-    "birthplace": "Rochford",
+    "birthplace": "Rochford, Essex, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -78,7 +78,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Will_Stevens"

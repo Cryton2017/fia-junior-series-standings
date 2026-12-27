@@ -57,7 +57,7 @@
     "dateOfBirth": "1931-04-14",
     "dateOfDeath": "2001-01-14",
     "nationality": "British",
-    "birthplace": "Kingston upon Hull",
+    "birthplace": "Drypool, Hull, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -72,7 +72,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -81,7 +80,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Vic_Wilson_(racing_driver)"

@@ -113,7 +113,7 @@
     "dateOfBirth": "1914-07-15",
     "dateOfDeath": "1985-12-23",
     "nationality": "Thai",
-    "birthplace": "Bangkok",
+    "birthplace": "Grand Palace, Bangkok",
     "birthCountry": "Thailand",
     "sources": [
       {
@@ -137,7 +137,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Birabongse_Bhanudej"

@@ -56,7 +56,7 @@
   "about": {
     "dateOfBirth": "1999-07-29",
     "nationality": "British",
-    "birthplace": "Birmingham",
+    "birthplace": "Birmingham, West Midlands, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -71,7 +71,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Max_Fewtrell"

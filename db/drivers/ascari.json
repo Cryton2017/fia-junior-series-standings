@@ -129,7 +129,7 @@
     "dateOfBirth": "1918-07-13",
     "dateOfDeath": "1955-05-26",
     "nationality": "Italian",
-    "birthplace": "Milan",
+    "birthplace": "Milan, Lombardy",
     "birthCountry": "Italy",
     "bio": "Won back-to-back world titles with Ferrari in 1952 and 1953, taking nine Grand Prix wins in a row along the way. Moved to Lancia for 1954 and was killed testing a sports car at Monza in 1955.",
     "sources": [
@@ -152,6 +152,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

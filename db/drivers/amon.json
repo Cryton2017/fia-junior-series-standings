@@ -269,7 +269,7 @@
     "dateOfBirth": "1943-07-20",
     "dateOfDeath": "2016-08-03",
     "nationality": "New Zealander",
-    "birthplace": "Bulls",
+    "birthplace": "Bulls, Rangitikei",
     "birthCountry": "New Zealand",
     "sources": [
       {
@@ -293,7 +293,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Chris_Amon"

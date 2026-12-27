@@ -41,7 +41,7 @@
     "dateOfBirth": "1924-10-24",
     "dateOfDeath": "1959-04-04",
     "nationality": "American",
-    "birthplace": "Vernonia",
+    "birthplace": "Vernonia, Oregon",
     "birthCountry": "United States",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/George_Amick"

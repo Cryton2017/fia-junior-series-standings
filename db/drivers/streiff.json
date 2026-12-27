@@ -109,7 +109,7 @@
     "dateOfBirth": "1955-06-26",
     "dateOfDeath": "2022-12-23",
     "nationality": "French",
-    "birthplace": "La Tronche",
+    "birthplace": "La Tronche, Isère",
     "birthCountry": "France",
     "sources": [
       {
@@ -133,7 +133,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Philippe_Streiff"

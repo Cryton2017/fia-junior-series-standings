@@ -184,7 +184,7 @@
   "about": {
     "dateOfBirth": "1998-10-29",
     "nationality": "Canadian",
-    "birthplace": "Montreal",
+    "birthplace": "Montreal, Quebec",
     "birthCountry": "Canada",
     "bio": "Joined F1 with Williams in 2017 and took a podium in his first season. Has raced for the team now called Aston Martin since 2019.",
     "sources": [
@@ -206,6 +206,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

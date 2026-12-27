@@ -56,7 +56,7 @@
   "about": {
     "dateOfBirth": "2007-06-22",
     "nationality": "French",
-    "birthplace": "Saint-Étienne",
+    "birthplace": "Saint-Étienne, Loire",
     "birthCountry": "France",
     "bio": "Raced in FIA F3 with Van Amersfoort Racing in 2025, then finished fifth with Campos Racing in 2026, winning three races.",
     "sources": [
@@ -78,6 +78,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

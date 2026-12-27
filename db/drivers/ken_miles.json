@@ -41,7 +41,7 @@
     "dateOfBirth": "1918-11-01",
     "dateOfDeath": "1966-08-17",
     "nationality": "British",
-    "birthplace": "Sutton Coldfield",
+    "birthplace": "Sutton Coldfield, Warwickshire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Ken_Miles"

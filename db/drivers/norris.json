@@ -191,7 +191,7 @@
   "about": {
     "dateOfBirth": "1999-11-13",
     "nationality": "British",
-    "birthplace": "Bristol",
+    "birthplace": "Bristol, England",
     "birthCountry": "United Kingdom",
     "bio": "Runner-up in F2 with Carlin in 2018, then joined McLaren in 2019. Won his first Grand Prix in Miami in 2024 and the world title with McLaren in 2025.",
     "sources": [
@@ -213,6 +213,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

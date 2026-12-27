@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "1993-01-22",
     "nationality": "Indonesian",
-    "birthplace": "Surakarta",
+    "birthplace": "Surakarta, Central Java",
     "birthCountry": "Indonesia",
     "sources": [
       {
@@ -62,7 +62,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Rio_Haryanto"

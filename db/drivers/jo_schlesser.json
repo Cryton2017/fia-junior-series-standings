@@ -57,7 +57,7 @@
     "dateOfBirth": "1928-05-18",
     "dateOfDeath": "1968-07-07",
     "nationality": "French",
-    "birthplace": "Liouville",
+    "birthplace": "Liouville, Meuse",
     "birthCountry": "France",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jo_Schlesser"

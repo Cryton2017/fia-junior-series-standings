@@ -104,7 +104,7 @@
   "about": {
     "dateOfBirth": "1995-02-24",
     "nationality": "Italian",
-    "birthplace": "Arzignano",
+    "birthplace": "Arzignano, Veneto",
     "birthCountry": "Italy",
     "bio": "Raced four full seasons of F2, finishing third with UNI-Virtuosi in 2019. Won six races in the series.",
     "sources": [
@@ -121,6 +121,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

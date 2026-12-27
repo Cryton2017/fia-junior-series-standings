@@ -264,7 +264,7 @@
   "about": {
     "dateOfBirth": "1971-03-27",
     "nationality": "British",
-    "birthplace": "Twynholm",
+    "birthplace": "Twynholm, Scotland",
     "birthCountry": "United Kingdom",
     "bio": "Stepped into the Williams team in 1994 and won his first Grand Prix in Portugal in 1995. Spent nine seasons at McLaren, finishing runner-up to Michael Schumacher in 2001, then helped establish Red Bull, giving the team its first podium at Monaco in 2006.",
     "sources": [
@@ -288,6 +288,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

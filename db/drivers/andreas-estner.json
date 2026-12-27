@@ -56,7 +56,7 @@
   "about": {
     "dateOfBirth": "2000-07-03",
     "nationality": "German",
-    "birthplace": "Munich",
+    "birthplace": "Munich, Bavaria",
     "birthCountry": "Germany",
     "sources": [
       {
@@ -71,7 +71,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Andreas_Estner"

@@ -40,7 +40,10 @@
   "about": {
     "dateOfBirth": "1996-06-25",
     "nationality": "Brazilian",
-    "birthplace": "Miami",
+    "otherNationalities": [
+      "American"
+    ],
+    "birthplace": "Miami, Florida",
     "birthCountry": "United States",
     "sources": [
       {
@@ -54,6 +57,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "otherNationalities",
           "birthplace",
           "birthCountry"
         ],
@@ -62,7 +66,9 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "otherNationalities",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Pietro_Fittipaldi"

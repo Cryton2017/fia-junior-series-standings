@@ -56,7 +56,7 @@
   "about": {
     "dateOfBirth": "1963-09-05",
     "nationality": "Japanese",
-    "birthplace": "Kobe",
+    "birthplace": "Kobe, Hyōgo",
     "birthCountry": "Japan",
     "sources": [
       {
@@ -78,7 +78,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Taki_Inoue"

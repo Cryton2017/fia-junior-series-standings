@@ -111,6 +111,9 @@
   "about": {
     "dateOfBirth": "2004-01-19",
     "nationality": "Swedish",
+    "otherNationalities": [
+      "Bosnian"
+    ],
     "birthplace": "Linköping",
     "birthCountry": "Sweden",
     "bio": "Raced two seasons of FIA F3 with PREMA Racing, then moved up to F2, winning races with Hitech in 2025 and DAMS in 2026.",
@@ -125,6 +128,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "otherNationalities",
           "birthplace",
           "birthCountry"
         ],

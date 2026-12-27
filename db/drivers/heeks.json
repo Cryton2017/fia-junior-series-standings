@@ -57,7 +57,7 @@
     "dateOfBirth": "1922-02-13",
     "dateOfDeath": "1996-08-13",
     "nationality": "German",
-    "birthplace": "Emsbüren",
+    "birthplace": "Moorlage, Lower Saxony",
     "birthCountry": "Germany",
     "sources": [
       {
@@ -72,7 +72,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -81,7 +80,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Willi_Heeks"

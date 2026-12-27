@@ -168,7 +168,7 @@
   "about": {
     "dateOfBirth": "1961-04-23",
     "nationality": "Italian",
-    "birthplace": "Lugo",
+    "birthplace": "Lugo, Emilia-Romagna",
     "birthCountry": "Italy",
     "sources": [
       {
@@ -190,7 +190,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Pierluigi_Martini"

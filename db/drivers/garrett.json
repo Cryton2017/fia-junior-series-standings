@@ -57,7 +57,7 @@
     "dateOfBirth": "1933-04-24",
     "dateOfDeath": "1999-02-15",
     "nationality": "American",
-    "birthplace": "Princeton",
+    "birthplace": "Princeton, Illinois",
     "birthCountry": "United States",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Billy_Garrett"

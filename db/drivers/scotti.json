@@ -41,7 +41,7 @@
     "dateOfBirth": "1909-11-11",
     "dateOfDeath": "1976-02-14",
     "nationality": "Italian",
-    "birthplace": "Florence",
+    "birthplace": "Florence, Tuscany",
     "birthCountry": "Italy",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Piero_Scotti"

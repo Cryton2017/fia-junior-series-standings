@@ -89,7 +89,7 @@
     "dateOfBirth": "1926-01-06",
     "dateOfDeath": "2002-04-09",
     "nationality": "American",
-    "birthplace": "Glendale",
+    "birthplace": "Glendale, California",
     "birthCountry": "United States",
     "bio": "Won the Indianapolis 500 in 1956, when it counted towards the world championship.",
     "sources": [
@@ -115,6 +115,7 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

@@ -89,7 +89,7 @@
     "dateOfBirth": "1931-05-18",
     "dateOfDeath": "2001-12-02",
     "nationality": "British",
-    "birthplace": "Hampton in Arden",
+    "birthplace": "Hampton in Arden, Warwickshire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -113,7 +113,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bruce_Halford"

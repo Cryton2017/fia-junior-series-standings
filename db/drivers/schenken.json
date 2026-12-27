@@ -108,7 +108,7 @@
   "about": {
     "dateOfBirth": "1943-09-26",
     "nationality": "Australian",
-    "birthplace": "Sydney",
+    "birthplace": "Gordon, New South Wales",
     "birthCountry": "Australia",
     "sources": [
       {
@@ -122,7 +122,6 @@
       {
         "facts": [
           "dateOfBirth",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -130,7 +129,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Tim_Schenken"

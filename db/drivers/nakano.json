@@ -56,7 +56,7 @@
   "about": {
     "dateOfBirth": "1971-04-01",
     "nationality": "Japanese",
-    "birthplace": "Osaka",
+    "birthplace": "Takatsuki, Osaka",
     "birthCountry": "Japan",
     "sources": [
       {
@@ -78,7 +78,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Shinji_Nakano"

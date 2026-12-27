@@ -136,7 +136,7 @@
   "about": {
     "dateOfBirth": "1952-09-10",
     "nationality": "Italian",
-    "birthplace": "Poncarale",
+    "birthplace": "Poncarale, Brescia",
     "birthCountry": "Italy",
     "sources": [
       {
@@ -158,7 +158,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bruno_Giacomelli"

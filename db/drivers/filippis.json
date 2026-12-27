@@ -41,7 +41,7 @@
     "dateOfBirth": "1926-11-11",
     "dateOfDeath": "2016-01-08",
     "nationality": "Italian",
-    "birthplace": "Marigliano",
+    "birthplace": "Naples, Campania",
     "birthCountry": "Italy",
     "sources": [
       {
@@ -56,7 +56,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -64,7 +63,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Maria_Teresa_de_Filippis"

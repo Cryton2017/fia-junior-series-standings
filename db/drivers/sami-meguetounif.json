@@ -63,22 +63,23 @@
   "about": {
     "dateOfBirth": "2004-05-24",
     "nationality": "French",
-    "birthplace": "Marseille",
+    "birthplace": "Marseille, Bouches-du-Rhône",
     "birthCountry": "France",
     "bio": "Eighth in FIA F3 with Trident in 2024, winning twice, then moved up to F2 with Trident in 2025.",
     "sources": [
       {
         "facts": [
           "dateOfBirth",
+          "nationality",
           "birthplace",
-          "birthCountry",
-          "nationality"
+          "birthCountry"
         ],
         "name": "Wikidata",
         "url": "https://www.wikidata.org/wiki/Q108799958"
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

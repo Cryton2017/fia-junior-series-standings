@@ -41,7 +41,7 @@
     "dateOfBirth": "1935-11-30",
     "dateOfDeath": "1995-03-19",
     "nationality": "South African",
-    "birthplace": "Krugersdorp",
+    "birthplace": "Krugersdorp, Transvaal",
     "birthCountry": "South Africa",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Trevor_Blokdyk"

@@ -79,7 +79,7 @@
   "about": {
     "dateOfBirth": "1999-09-18",
     "nationality": "Dutch",
-    "birthplace": "Albergen",
+    "birthplace": "Almelo, Overijssel",
     "birthCountry": "Netherlands",
     "bio": "Won a FIA F3 race for MP Motorsport in 2020, then raced a season of F2 with Trident.",
     "sources": [
@@ -87,7 +87,6 @@
         "facts": [
           "dateOfBirth",
           "nationality",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -96,6 +95,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

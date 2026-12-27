@@ -57,7 +57,7 @@
     "dateOfBirth": "1960-06-17",
     "dateOfDeath": "2021-01-27",
     "nationality": "Spanish",
-    "birthplace": "Alzira",
+    "birthplace": "Alzira, Valencia",
     "birthCountry": "Spain",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Adrián_Campos"

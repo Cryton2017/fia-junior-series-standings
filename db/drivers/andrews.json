@@ -57,7 +57,7 @@
     "dateOfBirth": "1920-06-15",
     "dateOfDeath": "1957-05-15",
     "nationality": "American",
-    "birthplace": "Denver",
+    "birthplace": "Denver, Colorado",
     "birthCountry": "United States",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Keith_Andrews_(racing_driver)"

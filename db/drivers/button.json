@@ -312,7 +312,7 @@
   "about": {
     "dateOfBirth": "1980-01-19",
     "nationality": "British",
-    "birthplace": "Frome",
+    "birthplace": "Frome, Somerset, England",
     "birthCountry": "United Kingdom",
     "bio": "Made his F1 debut with Williams in 2000 and won his first Grand Prix in Hungary in 2006. Won the 2009 world title with Brawn GP, then raced for McLaren until 2017.",
     "sources": [
@@ -334,6 +334,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

@@ -47,9 +47,9 @@
       {
         "facts": [
           "birthYear",
+          "nationality",
           "birthplace",
-          "birthCountry",
-          "nationality"
+          "birthCountry"
         ],
         "name": "Wikidata",
         "url": "https://www.wikidata.org/wiki/Q113141083"

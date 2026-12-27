@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "2007-03-07",
     "nationality": "Brazilian",
-    "birthplace": "Miami",
+    "birthplace": "Miami, Florida",
     "birthCountry": "United States",
     "bio": "Raced in F2 with AIX Racing in 2026. Not to be confused with his grandfather, the two-time F1 world champion of the same name.",
     "sources": [
@@ -62,6 +62,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

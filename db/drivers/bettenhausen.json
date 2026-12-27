@@ -201,7 +201,7 @@
     "dateOfBirth": "1916-09-12",
     "dateOfDeath": "1961-05-12",
     "nationality": "American",
-    "birthplace": "Tinley Park",
+    "birthplace": "Tinley Park, Illinois",
     "birthCountry": "United States",
     "sources": [
       {
@@ -225,7 +225,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Tony_Bettenhausen"

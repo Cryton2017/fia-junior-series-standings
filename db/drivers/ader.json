@@ -41,7 +41,7 @@
     "dateOfBirth": "1912-12-15",
     "dateOfDeath": "1982-11-25",
     "nationality": "American",
-    "birthplace": "Long Valley",
+    "birthplace": "Long Valley, New Jersey",
     "birthCountry": "United States",
     "sources": [
       {
@@ -64,7 +64,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Walt_Ader"

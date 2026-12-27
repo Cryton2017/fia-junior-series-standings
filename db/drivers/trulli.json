@@ -272,7 +272,7 @@
   "about": {
     "dateOfBirth": "1974-07-13",
     "nationality": "Italian",
-    "birthplace": "Pescara",
+    "birthplace": "Pescara, Abruzzo",
     "birthCountry": "Italy",
     "bio": "Won the 2004 Monaco Grand Prix from pole for Renault, then spent five seasons at Toyota. Ended his F1 career with two seasons at the new Lotus team, in 2010 and 2011.",
     "sources": [
@@ -296,6 +296,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

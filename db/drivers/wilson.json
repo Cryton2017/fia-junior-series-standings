@@ -45,7 +45,7 @@
     "dateOfBirth": "1978-07-31",
     "dateOfDeath": "2015-08-24",
     "nationality": "British",
-    "birthplace": "Sheffield",
+    "birthplace": "Moorgate, Rotherham, South Yorkshire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -60,7 +60,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -69,7 +68,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Justin_Wilson_(racing_driver)"

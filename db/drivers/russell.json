@@ -179,7 +179,7 @@
   "about": {
     "dateOfBirth": "1998-02-15",
     "nationality": "British",
-    "birthplace": "King's Lynn",
+    "birthplace": "King's Lynn, Norfolk, England",
     "birthCountry": "United Kingdom",
     "bio": "Won the F2 title with ART Grand Prix in 2018, his first season. Raced three seasons for Williams before joining Mercedes in 2022.",
     "sources": [
@@ -201,6 +201,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

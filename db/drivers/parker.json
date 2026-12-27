@@ -41,7 +41,7 @@
     "dateOfBirth": "1907-09-22",
     "dateOfDeath": "1981-10-15",
     "nationality": "British",
-    "birthplace": "Beckenham",
+    "birthplace": "Beckenham, Kent, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Philip_Fotheringham-Parker"

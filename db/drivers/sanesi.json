@@ -57,7 +57,7 @@
     "dateOfBirth": "1911-03-28",
     "dateOfDeath": "1998-07-28",
     "nationality": "Italian",
-    "birthplace": "Terranuova Bracciolini",
+    "birthplace": "Terranuova Bracciolini, Arezzo, Tuscany",
     "birthCountry": "Italy",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Consalvo_Sanesi"

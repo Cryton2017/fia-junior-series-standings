@@ -105,7 +105,7 @@
     "dateOfBirth": "1924-08-28",
     "dateOfDeath": "1966-04-04",
     "nationality": "American",
-    "birthplace": "Wabash",
+    "birthplace": "Wabash, Indiana",
     "birthCountry": "United States",
     "sources": [
       {
@@ -129,7 +129,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jimmy_Daywalt"

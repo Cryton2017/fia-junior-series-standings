@@ -173,7 +173,7 @@
     "dateOfBirth": "1949-06-25",
     "dateOfDeath": "2022-12-04",
     "nationality": "French",
-    "birthplace": "14th arrondissement of Paris",
+    "birthplace": "Paris",
     "birthCountry": "France",
     "bio": "Joined Ferrari in 1982 in place of his friend Gilles Villeneuve and won the German Grand Prix that year. Won again at Imola in 1983, and later drove for Renault and Lola.",
     "sources": [
@@ -189,7 +189,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -199,6 +198,7 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

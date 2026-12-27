@@ -236,7 +236,7 @@
   "about": {
     "dateOfBirth": "1946-07-10",
     "nationality": "French",
-    "birthplace": "Charenton-le-Pont",
+    "birthplace": "Charenton-le-Pont, Paris",
     "birthCountry": "France",
     "sources": [
       {
@@ -258,7 +258,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jean-Pierre_Jarier"

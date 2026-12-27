@@ -56,7 +56,7 @@
   "about": {
     "dateOfBirth": "2006-09-15",
     "nationality": "Italian",
-    "birthplace": "Montebelluna",
+    "birthplace": "Montebelluna, Veneto",
     "birthCountry": "Italy",
     "bio": "Started in FIA F3 with PREMA Racing in 2025, then moved to Rodin Motorsport for 2026 and took his first win.",
     "sources": [
@@ -78,6 +78,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

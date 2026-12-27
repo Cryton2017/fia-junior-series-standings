@@ -95,7 +95,7 @@
   "about": {
     "dateOfBirth": "2006-10-26",
     "nationality": "Finnish",
-    "birthplace": "Lohja",
+    "birthplace": "Lohja, Uusimaa",
     "birthCountry": "Finland",
     "bio": "Third in FIA F3 with MP Motorsport in 2026, after two seasons with ART Grand Prix, and made his F2 debut the same year.",
     "sources": [
@@ -117,6 +117,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

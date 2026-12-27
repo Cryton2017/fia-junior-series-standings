@@ -41,7 +41,7 @@
     "dateOfBirth": "1928-08-04",
     "dateOfDeath": "2003-02-26",
     "nationality": "Belgian",
-    "birthplace": "Kortrijk",
+    "birthplace": "Heule, Kortrijk",
     "birthCountry": "Belgium",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Christian_Goethals"

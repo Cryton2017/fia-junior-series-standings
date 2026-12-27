@@ -73,7 +73,7 @@
     "dateOfBirth": "1909-12-28",
     "dateOfDeath": "1973-04-05",
     "nationality": "British",
-    "birthplace": "Edinburgh",
+    "birthplace": "Edinburgh, Scotland",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -97,7 +97,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/David_Murray_(racing_driver)"

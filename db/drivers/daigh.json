@@ -45,7 +45,7 @@
     "dateOfBirth": "1923-11-29",
     "dateOfDeath": "2008-04-29",
     "nationality": "American",
-    "birthplace": "Long Beach",
+    "birthplace": "Long Beach, California",
     "birthCountry": "United States",
     "sources": [
       {
@@ -69,7 +69,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Chuck_Daigh"

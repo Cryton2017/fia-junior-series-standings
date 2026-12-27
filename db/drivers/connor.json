@@ -89,7 +89,7 @@
     "dateOfBirth": "1928-10-09",
     "dateOfDeath": "1958-05-30",
     "nationality": "American",
-    "birthplace": "North Vernon",
+    "birthplace": "North Vernon, Indiana",
     "birthCountry": "United States",
     "sources": [
       {
@@ -113,7 +113,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Pat_O'Connor_(racing_driver)"

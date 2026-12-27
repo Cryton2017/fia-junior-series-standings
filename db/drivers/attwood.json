@@ -104,7 +104,7 @@
   "about": {
     "dateOfBirth": "1940-04-04",
     "nationality": "British",
-    "birthplace": "Wolverhampton",
+    "birthplace": "Wolverhampton, Staffordshire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -126,7 +126,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Richard_Attwood"

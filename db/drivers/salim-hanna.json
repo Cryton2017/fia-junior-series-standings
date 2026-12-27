@@ -44,8 +44,8 @@
     "sources": [
       {
         "facts": [
-          "birthCountry",
-          "nationality"
+          "nationality",
+          "birthCountry"
         ],
         "name": "Wikidata",
         "url": "https://www.wikidata.org/wiki/Q136410926"

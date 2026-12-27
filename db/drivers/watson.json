@@ -224,7 +224,7 @@
   "about": {
     "dateOfBirth": "1946-05-04",
     "nationality": "British",
-    "birthplace": "Belfast",
+    "birthplace": "Belfast, Northern Ireland",
     "birthCountry": "United Kingdom",
     "bio": "Gave Penske its only F1 win, in Austria in 1976. Won four more for McLaren, finishing third in 1982, and took the 1983 Long Beach race from 22nd on the grid.",
     "sources": [
@@ -248,6 +248,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

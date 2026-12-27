@@ -45,7 +45,7 @@
     "dateOfBirth": "1928-04-02",
     "dateOfDeath": "2009-11-22",
     "nationality": "Italian",
-    "birthplace": "Turin",
+    "birthplace": "Turin, Piedmont",
     "birthCountry": "Italy",
     "sources": [
       {
@@ -69,7 +69,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Gino_Munaron"

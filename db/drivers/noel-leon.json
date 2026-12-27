@@ -79,7 +79,7 @@
   "about": {
     "dateOfBirth": "2004-12-21",
     "nationality": "Mexican",
-    "birthplace": "Monterrey",
+    "birthplace": "Monterrey, Nuevo León",
     "birthCountry": "Mexico",
     "bio": "Raced two seasons of FIA F3, then moved up to F2 with Campos Racing in 2026 and won three races.",
     "sources": [
@@ -101,6 +101,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

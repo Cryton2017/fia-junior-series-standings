@@ -41,7 +41,7 @@
     "dateOfBirth": "1926-05-11",
     "dateOfDeath": "2011-12-03",
     "nationality": "American",
-    "birthplace": "El Dorado",
+    "birthplace": "El Dorado, Arkansas",
     "birthCountry": "United States",
     "sources": [
       {
@@ -65,7 +65,8 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "nationality"
+          "nationality",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Rob_Schroeder"

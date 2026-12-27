@@ -57,7 +57,7 @@
     "dateOfBirth": "1907-03-30",
     "dateOfDeath": "1987-04-11",
     "nationality": "East German",
-    "birthplace": "Reichenbach im Vogtland",
+    "birthplace": "Oberreichenbach, Reichenbach im Vogtland",
     "birthCountry": "Germany",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Rudolf_Krause"

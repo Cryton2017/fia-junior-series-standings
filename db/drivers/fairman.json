@@ -169,7 +169,7 @@
     "dateOfBirth": "1913-03-15",
     "dateOfDeath": "2002-02-07",
     "nationality": "British",
-    "birthplace": "Horley",
+    "birthplace": "Horley, Surrey, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -193,7 +193,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jack_Fairman"

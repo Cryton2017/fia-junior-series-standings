@@ -111,7 +111,7 @@
   "about": {
     "dateOfBirth": "1998-10-01",
     "nationality": "Indian",
-    "birthplace": "Mumbai",
+    "birthplace": "Mumbai, Maharashtra",
     "birthCountry": "India",
     "bio": "Finished third in the first FIA F3 season, in 2019, then raced four seasons of F2. Won four races there, the first Indian driver to win in the series.",
     "sources": [
@@ -128,6 +128,7 @@
       {
         "facts": [
           "dateOfBirth",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

@@ -89,7 +89,7 @@
     "dateOfBirth": "1921-10-20",
     "dateOfDeath": "1955-05-17",
     "nationality": "American",
-    "birthplace": "Los Angeles",
+    "birthplace": "Burbank, California",
     "birthCountry": "United States",
     "sources": [
       {
@@ -104,7 +104,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -113,7 +112,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Manny_Ayulo"

@@ -181,7 +181,7 @@
     "dateOfBirth": "1936-03-04",
     "dateOfDeath": "1968-04-07",
     "nationality": "British",
-    "birthplace": "Kilmany",
+    "birthplace": "Kilmany, Fife, Scotland",
     "birthCountry": "United Kingdom",
     "bio": "Spent his whole F1 career with Lotus and won the world title in 1963 and 1965, the year he also won the Indianapolis 500. Was killed in a Formula 2 race at Hockenheim in 1968.",
     "sources": [
@@ -204,6 +204,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

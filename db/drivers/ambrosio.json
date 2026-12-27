@@ -56,7 +56,7 @@
   "about": {
     "dateOfBirth": "1985-12-27",
     "nationality": "Belgian",
-    "birthplace": "Etterbeek",
+    "birthplace": "Etterbeek, Brussels",
     "birthCountry": "Belgium",
     "sources": [
       {
@@ -78,7 +78,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jérôme_d'Ambrosio"

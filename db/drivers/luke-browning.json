@@ -95,22 +95,23 @@
   "about": {
     "dateOfBirth": "2002-01-31",
     "nationality": "British",
-    "birthplace": "Kingsley",
+    "birthplace": "Kingsley, Cheshire, England",
     "birthCountry": "United Kingdom",
     "bio": "Third in FIA F3 with Hitech in 2024, then fourth in F2 with Hitech in 2025, his first full season.",
     "sources": [
       {
         "facts": [
           "dateOfBirth",
+          "nationality",
           "birthplace",
-          "birthCountry",
-          "nationality"
+          "birthCountry"
         ],
         "name": "Wikidata",
         "url": "https://www.wikidata.org/wiki/Q108545692"
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

@@ -157,7 +157,7 @@
     "dateOfBirth": "1911-06-24",
     "dateOfDeath": "1995-07-17",
     "nationality": "Argentine",
-    "birthplace": "Balcarce",
+    "birthplace": "Balcarce, Buenos Aires",
     "birthCountry": "Argentina",
     "bio": "Won five world titles in the 1950s, with Alfa Romeo, Maserati, Mercedes and Ferrari, a record that stood for almost half a century. Retired early in 1958.",
     "sources": [
@@ -180,6 +180,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

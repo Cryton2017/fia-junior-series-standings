@@ -41,7 +41,7 @@
     "dateOfBirth": "1928-05-01",
     "dateOfDeath": "2002-04-13",
     "nationality": "British",
-    "birthplace": "Cultra",
+    "birthplace": "Cultra, County Down, Northern Ireland",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Desmond_Titterington"

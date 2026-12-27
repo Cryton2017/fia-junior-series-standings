@@ -105,7 +105,7 @@
     "dateOfBirth": "1952-03-26",
     "dateOfDeath": "1987-08-23",
     "nationality": "French",
-    "birthplace": "Villecresnes",
+    "birthplace": "Villecresnes, Val-de-Marne",
     "birthCountry": "France",
     "bio": "Won for Ligier in 1980 and moved to Ferrari. Was leading the 1982 championship when a practice crash at Hockenheim ended his career; he still finished runner-up, five points behind Keke Rosberg.",
     "sources": [
@@ -131,6 +131,7 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

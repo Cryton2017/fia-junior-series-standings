@@ -57,7 +57,7 @@
     "dateOfBirth": "1934-04-24",
     "dateOfDeath": "2017-04-04",
     "nationality": "British",
-    "birthplace": "London",
+    "birthplace": "Westminster, London, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Mike_Taylor_(racing_driver)"

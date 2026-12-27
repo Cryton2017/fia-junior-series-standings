@@ -57,7 +57,7 @@
     "dateOfBirth": "1938-07-04",
     "dateOfDeath": "2017-11-01",
     "nationality": "South African",
-    "birthplace": "Parow",
+    "birthplace": "Parow, Cape Town",
     "birthCountry": "South Africa",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Ernie_Pieterse"

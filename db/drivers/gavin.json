@@ -93,7 +93,7 @@
     "dateOfBirth": "1942-01-18",
     "dateOfDeath": "2006-05-29",
     "nationality": "French",
-    "birthplace": "Grenoble",
+    "birthplace": "Grenoble, Rhône-Alpes",
     "birthCountry": "France",
     "sources": [
       {
@@ -117,7 +117,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Johnny_Servoz-Gavin"

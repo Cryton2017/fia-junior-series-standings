@@ -344,7 +344,7 @@
   "about": {
     "dateOfBirth": "1985-01-07",
     "nationality": "British",
-    "birthplace": "Stevenage",
+    "birthplace": "Stevenage, Hertfordshire, England",
     "birthCountry": "United Kingdom",
     "bio": "Joined McLaren in 2007 and won the world title in his second season. Six more titles followed with Mercedes, matching Michael Schumacher's record of seven, and he moved to Ferrari in 2025.",
     "sources": [
@@ -366,6 +366,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

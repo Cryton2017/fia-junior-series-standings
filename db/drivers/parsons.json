@@ -153,7 +153,7 @@
     "dateOfBirth": "1918-07-04",
     "dateOfDeath": "1984-09-08",
     "nationality": "American",
-    "birthplace": "Los Angeles",
+    "birthplace": "Los Angeles, California",
     "birthCountry": "United States",
     "bio": "Won the rain-shortened 1950 Indianapolis 500, part of the first world championship. Was American national champion the year before.",
     "sources": [
@@ -179,6 +179,7 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

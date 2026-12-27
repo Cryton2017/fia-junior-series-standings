@@ -57,7 +57,7 @@
     "dateOfBirth": "1924-09-04",
     "dateOfDeath": "1995-06-14",
     "nationality": "American",
-    "birthplace": "Coal City",
+    "birthplace": "Coal City, Indiana",
     "birthCountry": "United States",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bobby_Grim"

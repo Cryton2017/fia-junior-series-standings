@@ -156,7 +156,7 @@
   "about": {
     "dateOfBirth": "1952-01-16",
     "nationality": "Italian",
-    "birthplace": "Riviera d'Adda",
+    "birthplace": "Riviera d'Adda, Lombardy",
     "birthCountry": "Italy",
     "sources": [
       {
@@ -178,7 +178,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Piercarlo_Ghinzani"

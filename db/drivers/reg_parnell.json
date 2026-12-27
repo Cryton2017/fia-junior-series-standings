@@ -97,7 +97,7 @@
     "dateOfBirth": "1911-07-02",
     "dateOfDeath": "1964-01-07",
     "nationality": "British",
-    "birthplace": "Derby",
+    "birthplace": "Derby, Derbyshire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -121,7 +121,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Reg_Parnell"

@@ -105,7 +105,7 @@
     "dateOfBirth": "1929-08-08",
     "dateOfDeath": "1966-06-11",
     "nationality": "American",
-    "birthplace": "Glendale",
+    "birthplace": "Glendale, California",
     "birthCountry": "United States",
     "sources": [
       {
@@ -128,7 +128,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jimmy_Davies_(racing_driver)"

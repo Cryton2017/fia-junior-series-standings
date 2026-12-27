@@ -121,7 +121,7 @@
     "dateOfBirth": "1916-08-11",
     "dateOfDeath": "1956-02-03",
     "nationality": "Belgian",
-    "birthplace": "London",
+    "birthplace": "Fulham, London, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -145,7 +145,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Johnny_Claes"

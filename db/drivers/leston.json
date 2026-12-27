@@ -57,7 +57,7 @@
     "dateOfBirth": "1920-12-16",
     "dateOfDeath": "2012-05-13",
     "nationality": "British",
-    "birthplace": "Bulwell",
+    "birthplace": "Bulwell, Nottinghamshire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Les_Leston"

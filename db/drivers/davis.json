@@ -57,7 +57,7 @@
     "dateOfBirth": "1933-07-29",
     "dateOfDeath": "2012-12-19",
     "nationality": "British",
-    "birthplace": "Marylebone",
+    "birthplace": "Marylebone, London, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Colin_Davis_(racing_driver)"

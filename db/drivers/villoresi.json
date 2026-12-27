@@ -145,7 +145,7 @@
     "dateOfBirth": "1909-05-16",
     "dateOfDeath": "1997-08-24",
     "nationality": "Italian",
-    "birthplace": "Milan",
+    "birthplace": "Milan, Lombardy",
     "birthCountry": "Italy",
     "sources": [
       {
@@ -169,7 +169,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Luigi_Villoresi"

@@ -129,7 +129,7 @@
     "dateOfBirth": "1923-06-16",
     "dateOfDeath": "1962-04-12",
     "nationality": "British",
-    "birthplace": "Edinburgh",
+    "birthplace": "Edinburgh, Scotland",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -153,7 +153,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Ron_Flockhart_(racing_driver)"

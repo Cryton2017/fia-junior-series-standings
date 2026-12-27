@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "2003-07-01",
     "nationality": "French",
-    "birthplace": "Sainte-Marie",
+    "birthplace": "Sainte-Marie, Réunion",
     "birthCountry": "France",
     "sources": [
       {
@@ -55,7 +55,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Reshad_de_Gerus"

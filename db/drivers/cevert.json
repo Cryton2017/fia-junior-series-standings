@@ -89,7 +89,7 @@
     "dateOfBirth": "1944-02-25",
     "dateOfDeath": "1973-10-06",
     "nationality": "French",
-    "birthplace": "13th arrondissement of Paris",
+    "birthplace": "Paris",
     "birthCountry": "France",
     "bio": "Was Jackie Stewart's team-mate at Tyrrell and won the 1971 United States Grand Prix. Was killed in qualifying at the same circuit, Watkins Glen, in 1973, the race that was to have been Stewart's last.",
     "sources": [
@@ -105,7 +105,6 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -115,6 +114,7 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

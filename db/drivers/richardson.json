@@ -41,7 +41,7 @@
     "dateOfBirth": "1911-08-21",
     "dateOfDeath": "1997-06-27",
     "nationality": "British",
-    "birthplace": "Bourne",
+    "birthplace": "Bourne, Lincolnshire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Ken_Richardson_(racing_driver)"

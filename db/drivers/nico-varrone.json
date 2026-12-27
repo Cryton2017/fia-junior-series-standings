@@ -40,22 +40,23 @@
   "about": {
     "dateOfBirth": "2000-12-06",
     "nationality": "Argentine",
-    "birthplace": "Ingeniero Maschwitz",
+    "birthplace": "Ingeniero Maschwitz, Buenos Aires",
     "birthCountry": "Argentina",
     "bio": "Raced in F2 with Van Amersfoort Racing in 2026.",
     "sources": [
       {
         "facts": [
           "dateOfBirth",
+          "nationality",
           "birthplace",
-          "birthCountry",
-          "nationality"
+          "birthCountry"
         ],
         "name": "Wikidata",
         "url": "https://www.wikidata.org/wiki/Q112947069"
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

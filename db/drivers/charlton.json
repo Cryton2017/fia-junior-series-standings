@@ -157,7 +157,7 @@
     "dateOfBirth": "1936-10-27",
     "dateOfDeath": "2013-02-24",
     "nationality": "South African",
-    "birthplace": "Brotton",
+    "birthplace": "Brotton, Yorkshire",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -181,7 +181,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Dave_Charlton"

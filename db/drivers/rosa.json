@@ -168,7 +168,7 @@
   "about": {
     "dateOfBirth": "1971-02-24",
     "nationality": "Spanish",
-    "birthplace": "Barcelona",
+    "birthplace": "Barcelona, Catalonia",
     "birthCountry": "Spain",
     "sources": [
       {
@@ -190,7 +190,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Pedro_de_la_Rosa"

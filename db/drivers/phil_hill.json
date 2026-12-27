@@ -149,7 +149,7 @@
     "dateOfBirth": "1927-04-20",
     "dateOfDeath": "2008-08-28",
     "nationality": "American",
-    "birthplace": "Miami",
+    "birthplace": "Miami, Florida",
     "birthCountry": "United States",
     "bio": "Raced for Ferrari from 1958 and won the 1961 world title with them, the first American champion.",
     "sources": [
@@ -172,6 +172,7 @@
       },
       {
         "facts": [
+          "birthplace",
           "bio"
         ],
         "name": "Wikipedia",

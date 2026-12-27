@@ -93,7 +93,7 @@
     "dateOfBirth": "1916-03-21",
     "dateOfDeath": "1957-01-12",
     "nationality": "British",
-    "birthplace": "Smethwick",
+    "birthplace": "Smethwick, Staffordshire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -117,7 +117,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Ken_Wharton"

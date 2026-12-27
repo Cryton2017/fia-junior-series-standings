@@ -57,7 +57,7 @@
     "dateOfBirth": "1902-07-19",
     "dateOfDeath": "1953-05-15",
     "nationality": "American",
-    "birthplace": "Detroit",
+    "birthplace": "Detroit, Michigan",
     "birthCountry": "United States",
     "sources": [
       {
@@ -81,7 +81,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Chet_Miller"

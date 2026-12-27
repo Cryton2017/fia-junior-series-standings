@@ -109,7 +109,7 @@
     "dateOfBirth": "1923-03-24",
     "dateOfDeath": "1989-08-08",
     "nationality": "British",
-    "birthplace": "Salford",
+    "birthplace": "Salford, Lancashire, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -133,7 +133,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Brian_Naylor_(racing_driver)"

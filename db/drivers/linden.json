@@ -121,7 +121,7 @@
     "dateOfBirth": "1922-04-05",
     "dateOfDeath": "1987-02-10",
     "nationality": "American",
-    "birthplace": "Brownsville",
+    "birthplace": "Brownsville, Pennsylvania",
     "birthCountry": "United States",
     "sources": [
       {
@@ -144,7 +144,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Andy_Linden_(racing_driver)"

@@ -88,7 +88,7 @@
   "about": {
     "dateOfBirth": "1954-01-31",
     "nationality": "Italian",
-    "birthplace": "Reggio Emilia",
+    "birthplace": "Reggio Emilia, Emilia-Romagna",
     "birthCountry": "Italy",
     "sources": [
       {
@@ -110,7 +110,8 @@
       },
       {
         "facts": [
-          "dateOfBirth"
+          "dateOfBirth",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Mauro_Baldi"

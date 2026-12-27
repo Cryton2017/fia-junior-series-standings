@@ -41,7 +41,7 @@
     "dateOfBirth": "1937-09-30",
     "dateOfDeath": "1962-12-21",
     "nationality": "Rhodesian",
-    "birthplace": "Caerleon",
+    "birthplace": "Caerleon, Wales",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -65,7 +65,8 @@
       {
         "facts": [
           "dateOfBirth",
-          "dateOfDeath"
+          "dateOfDeath",
+          "birthplace"
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Gary_Hocking"
