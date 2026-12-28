@@ -1,0 +1,375 @@
+{
+  "driverId": "barrichello",
+  "givenName": "Rubens",
+  "familyName": "Barrichello",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2011",
+      "series": "f1",
+      "position": "17",
+      "points": "4",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2010",
+      "series": "f1",
+      "position": "10",
+      "points": "47",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2009",
+      "series": "f1",
+      "position": "3",
+      "points": "77",
+      "wins": "2",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "brawn",
+          "name": "Brawn"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2008",
+      "series": "f1",
+      "position": "14",
+      "points": "11",
+      "wins": "0",
+      "rounds": 18,
+      "teams": [
+        {
+          "constructorId": "honda",
+          "name": "Honda"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2007",
+      "series": "f1",
+      "position": "20",
+      "points": "0",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "honda",
+          "name": "Honda"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2006",
+      "series": "f1",
+      "position": "7",
+      "points": "30",
+      "wins": "0",
+      "rounds": 18,
+      "teams": [
+        {
+          "constructorId": "honda",
+          "name": "Honda"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2005",
+      "series": "f1",
+      "position": "8",
+      "points": "38",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2004",
+      "series": "f1",
+      "position": "2",
+      "points": "114",
+      "wins": "2",
+      "rounds": 18,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2003",
+      "series": "f1",
+      "position": "4",
+      "points": "65",
+      "wins": "2",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2002",
+      "series": "f1",
+      "position": "2",
+      "points": "77",
+      "wins": "4",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2001",
+      "series": "f1",
+      "position": "3",
+      "points": "56",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2000",
+      "series": "f1",
+      "position": "4",
+      "points": "62",
+      "wins": "1",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1999",
+      "series": "f1",
+      "position": "7",
+      "points": "21",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "stewart",
+          "name": "Stewart"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1998",
+      "series": "f1",
+      "position": "12",
+      "points": "4",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "stewart",
+          "name": "Stewart"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1997",
+      "series": "f1",
+      "position": "13",
+      "points": "6",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "stewart",
+          "name": "Stewart"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1996",
+      "series": "f1",
+      "position": "8",
+      "points": "14",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "jordan",
+          "name": "Jordan"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1995",
+      "series": "f1",
+      "position": "11",
+      "points": "11",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "jordan",
+          "name": "Jordan"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1994",
+      "series": "f1",
+      "position": "6",
+      "points": "19",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "jordan",
+          "name": "Jordan"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1993",
+      "series": "f1",
+      "position": "18",
+      "points": "2",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "jordan",
+          "name": "Jordan"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 19,
+    "wins": 11,
+    "titles": 0,
+    "rounds": 326,
+    "bySeries": {
+      "f1": {
+        "seasons": 19,
+        "wins": 11,
+        "titles": 0,
+        "rounds": 326
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1972-05-23",
+    "nationality": "Brazilian",
+    "birthplace": "São Paulo",
+    "birthCountry": "Brazil",
+    "bio": "Raced in F1 for 19 seasons, starting with Jordan in 1993. Won nine races as Michael Schumacher's team-mate at Ferrari, finishing runner-up in 2002 and 2004, and two more with Brawn in 2009. Ended his F1 career with Williams in 2011.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/barrichello/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q169846"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rubens_Barrichello"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/barrichello.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/barrichello.webp",
+    "author": "Bahia Notícias from Salvador, Brasil",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stock_Car_2013_Etapa_Bahia_Fotos_Max_Ag_Haack_Bahia_Noticias_(7)_(8756442927)_(cropped).jpg"
+  }
+}

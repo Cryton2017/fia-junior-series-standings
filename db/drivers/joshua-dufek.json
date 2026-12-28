@@ -1,0 +1,106 @@
+{
+  "driverId": "joshua-dufek",
+  "givenName": "Joshua",
+  "familyName": "Dufek",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2025",
+      "series": "f3",
+      "position": "30",
+      "points": "0",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech TGR"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f3",
+      "position": "28",
+      "points": "1",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "AIX Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f3",
+      "position": "29",
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "campos",
+          "name": "Campos Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 15,
+    "bySeries": {
+      "f3": {
+        "seasons": 3,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 15
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2004-12-13",
+    "nationality": "Swiss",
+    "birthplace": "Camden, London, England",
+    "birthCountry": "United Kingdom",
+    "bio": "Raced three seasons of FIA F3, with Campos Racing, AIX Racing and Hitech.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q115585044"
+      },
+      {
+        "facts": [
+          "nationality",
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Joshua_Dufek"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/joshua-dufek.json"
+      }
+    ]
+  }
+}

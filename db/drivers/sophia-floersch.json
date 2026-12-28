@@ -1,0 +1,97 @@
+{
+  "driverId": "sophia-floersch",
+  "givenName": "Sophia",
+  "familyName": "Floersch",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2024",
+      "series": "f3",
+      "position": "29",
+      "points": "0",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "van_amersfoort",
+          "name": "Van Amersfoort Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f3",
+      "position": "22",
+      "points": "6",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "PHM Racing by Charouz"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2020",
+      "series": "f3",
+      "position": "29",
+      "points": "0",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "campos",
+          "name": "Campos Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 27,
+    "bySeries": {
+      "f3": {
+        "seasons": 3,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 27
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2000-12-01",
+    "nationality": "German",
+    "birthplace": "Grünwald",
+    "birthCountry": "Germany",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q20973715"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sophia_Flörsch"
+      }
+    ]
+  }
+}

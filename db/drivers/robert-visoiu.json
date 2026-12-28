@@ -1,0 +1,65 @@
+{
+  "driverId": "robert-visoiu",
+  "givenName": "Robert",
+  "familyName": "Visoiu",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2017",
+      "series": "f2",
+      "position": "24",
+      "points": "1",
+      "wins": "0",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "campos",
+          "name": "Campos Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 7,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 7
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1996-02-10",
+    "nationality": "Romanian",
+    "birthplace": "Pitești",
+    "birthCountry": "Romania",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q1335780"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Robert_Vișoiu"
+      }
+    ]
+  }
+}

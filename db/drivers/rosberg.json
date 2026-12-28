@@ -1,0 +1,246 @@
+{
+  "driverId": "rosberg",
+  "givenName": "Nico",
+  "familyName": "Rosberg",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2016",
+      "series": "f1",
+      "position": "1",
+      "points": "385",
+      "wins": "9",
+      "rounds": 21,
+      "teams": [
+        {
+          "constructorId": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "2015",
+      "series": "f1",
+      "position": "2",
+      "points": "322",
+      "wins": "6",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2014",
+      "series": "f1",
+      "position": "2",
+      "points": "317",
+      "wins": "5",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2013",
+      "series": "f1",
+      "position": "6",
+      "points": "171",
+      "wins": "2",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2012",
+      "series": "f1",
+      "position": "9",
+      "points": "93",
+      "wins": "1",
+      "rounds": 20,
+      "teams": [
+        {
+          "constructorId": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2011",
+      "series": "f1",
+      "position": "7",
+      "points": "89",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2010",
+      "series": "f1",
+      "position": "7",
+      "points": "142",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2009",
+      "series": "f1",
+      "position": "7",
+      "points": "34.5",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2008",
+      "series": "f1",
+      "position": "13",
+      "points": "17",
+      "wins": "0",
+      "rounds": 18,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2007",
+      "series": "f1",
+      "position": "9",
+      "points": "20",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2006",
+      "series": "f1",
+      "position": "17",
+      "points": "4",
+      "wins": "0",
+      "rounds": 18,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 11,
+    "wins": 23,
+    "titles": 1,
+    "rounds": 206,
+    "bySeries": {
+      "f1": {
+        "seasons": 11,
+        "wins": 23,
+        "titles": 1,
+        "rounds": 206
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1985-06-27",
+    "nationality": "German",
+    "birthplace": "Wiesbaden, Hesse",
+    "birthCountry": "Germany",
+    "bio": "Joined Williams in 2006 and moved to Mercedes in 2010, giving the team its first win in China in 2012. Won the 2016 world title, then retired days later. His father Keke was champion in 1982.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/rosberg/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q75820"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nico_Rosberg"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/rosberg.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/rosberg.webp",
+    "author": "Sven Mandel",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nico_Rosberg_2016.jpg"
+  }
+}

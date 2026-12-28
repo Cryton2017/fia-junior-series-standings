@@ -1,0 +1,76 @@
+{
+  "driverId": "jover",
+  "givenName": "Juan",
+  "familyName": "Jover",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1951",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 1,
+    "bySeries": {
+      "f1": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 1
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1903-11-23",
+    "dateOfDeath": "1960-06-28",
+    "nationality": "Spanish",
+    "birthplace": "Barcelona, Catalonia",
+    "birthCountry": "Spain",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/jover/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q290404"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Juan_Jover"
+      }
+    ]
+  }
+}

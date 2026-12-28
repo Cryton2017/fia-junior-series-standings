@@ -1,0 +1,107 @@
+{
+  "driverId": "dick_rathmann",
+  "givenName": "Dick",
+  "familyName": "Rathmann",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1959",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "watson",
+          "name": "Watson"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1958",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "watson",
+          "name": "Watson"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1956",
+      "series": "f1",
+      "position": "24",
+      "points": "2",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "kurtis_kraft",
+          "name": "Kurtis Kraft"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 3,
+    "bySeries": {
+      "f1": {
+        "seasons": 3,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 3
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1924-01-06",
+    "dateOfDeath": "2000-02-01",
+    "nationality": "American",
+    "birthplace": "Los Angeles, California",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/dick_rathmann/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172596"
+      },
+      {
+        "facts": [
+          "dateOfDeath",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dick_Rathmann"
+      }
+    ]
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "driverId": "berger",
+  "givenName": "Gerhard",
+  "familyName": "Berger",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1997",
+      "series": "f1",
+      "position": "5",
+      "points": "27",
+      "wins": "1",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "benetton",
+          "name": "Benetton"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1996",
+      "series": "f1",
+      "position": "6",
+      "points": "21",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "benetton",
+          "name": "Benetton"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1995",
+      "series": "f1",
+      "position": "6",
+      "points": "31",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1994",
+      "series": "f1",
+      "position": "3",
+      "points": "41",
+      "wins": "1",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1993",
+      "series": "f1",
+      "position": "8",
+      "points": "12",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1992",
+      "series": "f1",
+      "position": "5",
+      "points": "49",
+      "wins": "2",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1991",
+      "series": "f1",
+      "position": "4",
+      "points": "43",
+      "wins": "1",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1990",
+      "series": "f1",
+      "position": "4",
+      "points": "43",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1989",
+      "series": "f1",
+      "position": "7",
+      "points": "21",
+      "wins": "1",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1988",
+      "series": "f1",
+      "position": "3",
+      "points": "41",
+      "wins": "1",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1987",
+      "series": "f1",
+      "position": "5",
+      "points": "36",
+      "wins": "2",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1986",
+      "series": "f1",
+      "position": "7",
+      "points": "17",
+      "wins": "1",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "benetton",
+          "name": "Benetton"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1985",
+      "series": "f1",
+      "position": "20",
+      "points": "3",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "arrows",
+          "name": "Arrows"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1984",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "ats",
+          "name": "ATS"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 14,
+    "wins": 10,
+    "titles": 0,
+    "rounds": 210,
+    "bySeries": {
+      "f1": {
+        "seasons": 14,
+        "wins": 10,
+        "titles": 0,
+        "rounds": 210
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1959-08-27",
+    "nationality": "Austrian",
+    "birthplace": "Wörgl, Tyrol",
+    "birthCountry": "Austria",
+    "bio": "Gave Benetton its first win, in Mexico in 1986, then won for Ferrari and, alongside Ayrton Senna, for McLaren. Took his tenth and last win back at Benetton in Germany in 1997, his final season.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/berger/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q78502"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gerhard_Berger"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/berger.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/berger.webp",
+    "author": "StuSeeger",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gerhard_Berger_1991USA.jpg"
+  }
+}

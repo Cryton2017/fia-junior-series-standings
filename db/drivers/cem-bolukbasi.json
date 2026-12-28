@@ -1,0 +1,65 @@
+{
+  "driverId": "cem-bolukbasi",
+  "givenName": "Cem",
+  "familyName": "Bölükbasi",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2022",
+      "series": "f2",
+      "position": "24",
+      "points": "0",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "Charouz Racing System"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 8,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 8
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1998-02-09",
+    "nationality": "Turkish",
+    "birthplace": "Istanbul",
+    "birthCountry": "Turkey",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q97230435"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cem_Bölükbaşı"
+      }
+    ]
+  }
+}

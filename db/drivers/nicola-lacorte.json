@@ -1,0 +1,118 @@
+{
+  "driverId": "nicola-lacorte",
+  "givenName": "Nicola",
+  "familyName": "Lacorte",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f2",
+      "position": "26",
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2026",
+      "series": "f3",
+      "position": "19",
+      "points": "33",
+      "wins": "1",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "dams",
+          "name": "DAMS Lucas Oil"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f3",
+      "position": "31",
+      "points": "0",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "dams",
+          "name": "DAMS Lucas Oil"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 20,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 2
+      },
+      "f3": {
+        "seasons": 2,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 18
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2007-06-01",
+    "nationality": "Italian",
+    "birthplace": "Pisa",
+    "birthCountry": "Italy",
+    "bio": "Raced in FIA F3 with DAMS, winning a race in 2026, and made his F2 debut with PREMA Racing the same year.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F3 driver profile",
+        "url": "https://www.fiaformula3.com/en/drivers/nicola-lacorte"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q124040318"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nicola_Lacorte"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/nicola-lacorte.json"
+      }
+    ]
+  }
+}

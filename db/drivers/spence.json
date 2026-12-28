@@ -1,0 +1,162 @@
+{
+  "driverId": "spence",
+  "givenName": "Mike",
+  "familyName": "Spence",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1968",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1967",
+      "series": "f1",
+      "position": "10",
+      "points": "9",
+      "wins": "0",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1966",
+      "series": "f1",
+      "position": "13",
+      "points": "4",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "lotus-brm",
+          "name": "Lotus-BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1965",
+      "series": "f1",
+      "position": "8",
+      "points": "10",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "lotus-climax",
+          "name": "Lotus-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1964",
+      "series": "f1",
+      "position": "12",
+      "points": "4",
+      "wins": "0",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "lotus-climax",
+          "name": "Lotus-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1963",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "lotus-climax",
+          "name": "Lotus-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 6,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 36,
+    "bySeries": {
+      "f1": {
+        "seasons": 6,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 36
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1936-12-30",
+    "dateOfDeath": "1968-05-07",
+    "nationality": "British",
+    "birthplace": "Purley, London, England",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/spence/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171729"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mike_Spence"
+      },
+      {
+        "facts": [
+          "birthplace"
+        ],
+        "name": "Wikipedia (the place)",
+        "url": "https://en.wikipedia.org/wiki/Purley,_London"
+      }
+    ]
+  }
+}

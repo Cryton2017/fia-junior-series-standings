@@ -1,0 +1,96 @@
+{
+  "driverId": "alessandro-giusti",
+  "givenName": "Alessandro",
+  "familyName": "Giusti",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f3",
+      "position": "15",
+      "points": "45",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f3",
+      "position": "10",
+      "points": "67",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 19,
+    "bySeries": {
+      "f3": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 19
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2006-09-10",
+    "nationality": "French",
+    "birthplace": "Bièvres, Essonne",
+    "birthCountry": "France",
+    "bio": "Raced in FIA F3 with MP Motorsport in 2025 and 2026, finishing tenth in his first season.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F3 driver profile",
+        "url": "https://www.fiaformula3.com/en/drivers/alessandro-giusti"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q114708426"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alessandro_Giusti"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/alessandro-giusti.json"
+      }
+    ]
+  }
+}

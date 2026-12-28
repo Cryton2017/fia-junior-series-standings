@@ -1,0 +1,210 @@
+{
+  "driverId": "beltoise",
+  "givenName": "Jean-Pierre",
+  "familyName": "Beltoise",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1974",
+      "series": "f1",
+      "position": "13",
+      "points": "10",
+      "wins": "0",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1973",
+      "series": "f1",
+      "position": "10",
+      "points": "9",
+      "wins": "0",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1972",
+      "series": "f1",
+      "position": "11",
+      "points": "9",
+      "wins": "1",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1971",
+      "series": "f1",
+      "position": "22",
+      "points": "1",
+      "wins": "0",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "matra",
+          "name": "Matra"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1970",
+      "series": "f1",
+      "position": "9",
+      "points": "16",
+      "wins": "0",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "matra",
+          "name": "Matra"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1969",
+      "series": "f1",
+      "position": "5",
+      "points": "21",
+      "wins": "0",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "matra-ford",
+          "name": "Matra-Ford"
+        },
+        {
+          "constructorId": "mclaren-ford",
+          "name": "McLaren-Ford"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1968",
+      "series": "f1",
+      "position": "9",
+      "points": "11",
+      "wins": "0",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "matra-ford",
+          "name": "Matra-Ford"
+        },
+        {
+          "constructorId": "matra",
+          "name": "Matra"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1967",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "mclaren-ford",
+          "name": "McLaren-Ford"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 8,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 85,
+    "bySeries": {
+      "f1": {
+        "seasons": 8,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 85
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1937-04-26",
+    "dateOfDeath": "2015-01-05",
+    "nationality": "French",
+    "birthplace": "Paris",
+    "birthCountry": "France",
+    "bio": "Raced mostly for Matra and BRM, and won the rain-soaked 1972 Monaco Grand Prix for BRM, the team's last victory.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/beltoise/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171526"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jean-Pierre_Beltoise"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/beltoise.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/beltoise.webp",
+    "author": "Raimund Kommer",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jean_Pierre_Beltoise_1969_N%C3%BCrburgring.jpg"
+  }
+}

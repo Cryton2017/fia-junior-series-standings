@@ -1,0 +1,364 @@
+{
+  "driverId": "hill",
+  "givenName": "Graham",
+  "familyName": "Hill",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1975",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "lola",
+          "name": "Lola"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1974",
+      "series": "f1",
+      "position": "18",
+      "points": "1",
+      "wins": "0",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "lola",
+          "name": "Lola"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1973",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "shadow",
+          "name": "Shadow"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1972",
+      "series": "f1",
+      "position": "15",
+      "points": "4",
+      "wins": "0",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "brabham",
+          "name": "Brabham"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1971",
+      "series": "f1",
+      "position": "21",
+      "points": "2",
+      "wins": "0",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "brabham",
+          "name": "Brabham"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1970",
+      "series": "f1",
+      "position": "13",
+      "points": "7",
+      "wins": "0",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "team_lotus",
+          "name": "Team Lotus"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1969",
+      "series": "f1",
+      "position": "7",
+      "points": "19",
+      "wins": "1",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "lotus-ford",
+          "name": "Lotus-Ford"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1968",
+      "series": "f1",
+      "position": "1",
+      "points": "48",
+      "wins": "3",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "lotus-ford",
+          "name": "Lotus-Ford"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1967",
+      "series": "f1",
+      "position": "7",
+      "points": "15",
+      "wins": "0",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "lotus-brm",
+          "name": "Lotus-BRM"
+        },
+        {
+          "constructorId": "lotus-ford",
+          "name": "Lotus-Ford"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1966",
+      "series": "f1",
+      "position": "5",
+      "points": "17",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1965",
+      "series": "f1",
+      "position": "2",
+      "points": "40",
+      "wins": "2",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1964",
+      "series": "f1",
+      "position": "2",
+      "points": "39",
+      "wins": "2",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1963",
+      "series": "f1",
+      "position": "2",
+      "points": "29",
+      "wins": "2",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1962",
+      "series": "f1",
+      "position": "1",
+      "points": "42",
+      "wins": "4",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1961",
+      "series": "f1",
+      "position": "16",
+      "points": "3",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1960",
+      "series": "f1",
+      "position": "15",
+      "points": "4",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1959",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "team_lotus",
+          "name": "Team Lotus"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1958",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "team_lotus",
+          "name": "Team Lotus"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 18,
+    "wins": 14,
+    "titles": 2,
+    "rounds": 177,
+    "bySeries": {
+      "f1": {
+        "seasons": 18,
+        "wins": 14,
+        "titles": 2,
+        "rounds": 177
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1929-02-15",
+    "dateOfDeath": "1975-11-29",
+    "nationality": "British",
+    "birthplace": "Hampstead, London, England",
+    "birthCountry": "United Kingdom",
+    "bio": "Won the world title with BRM in 1962 and with Lotus in 1968, and won at Monaco five times. Also won the Indianapolis 500 and Le Mans, and later ran his own team.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/hill/"
+      },
+      {
+        "facts": [
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q3128"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Graham_Hill"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/hill.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/hill.webp",
+    "author": "Lothar Spurzem",
+    "licence": "CC BY-SA 2.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:HillGraham1969Aug.jpg"
+  }
+}

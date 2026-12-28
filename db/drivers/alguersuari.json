@@ -1,0 +1,104 @@
+{
+  "driverId": "alguersuari",
+  "givenName": "Jaime",
+  "familyName": "Alguersuari",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2011",
+      "series": "f1",
+      "position": "14",
+      "points": "26",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "toro_rosso",
+          "name": "Toro Rosso"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2010",
+      "series": "f1",
+      "position": "19",
+      "points": "5",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "toro_rosso",
+          "name": "Toro Rosso"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2009",
+      "series": "f1",
+      "position": "24",
+      "points": "0",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "toro_rosso",
+          "name": "Toro Rosso"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 46,
+    "bySeries": {
+      "f1": {
+        "seasons": 3,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 46
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1990-03-23",
+    "nationality": "Spanish",
+    "birthplace": "Barcelona",
+    "birthCountry": "Spain",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/alguersuari/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171355"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jaime_Alguersuari"
+      }
+    ]
+  }
+}

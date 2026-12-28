@@ -1,0 +1,226 @@
+{
+  "driverId": "gonzalez",
+  "givenName": "José Froilán",
+  "familyName": "González",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1960",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1957",
+      "series": "f1",
+      "position": "21",
+      "points": "1",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1956",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        },
+        {
+          "constructorId": "vanwall",
+          "name": "Vanwall"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1955",
+      "series": "f1",
+      "position": "17",
+      "points": "2",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1954",
+      "series": "f1",
+      "position": "2",
+      "points": "25.14",
+      "wins": "1",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1953",
+      "series": "f1",
+      "position": "6",
+      "points": "13.5",
+      "wins": "0",
+      "rounds": 5,
+      "teams": [
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1952",
+      "series": "f1",
+      "position": "9",
+      "points": "6.5",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1951",
+      "series": "f1",
+      "position": "3",
+      "points": "24",
+      "wins": "1",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "lago",
+          "name": "Talbot-Lago"
+        },
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1950",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 9,
+    "wins": 2,
+    "titles": 0,
+    "rounds": 26,
+    "bySeries": {
+      "f1": {
+        "seasons": 9,
+        "wins": 2,
+        "titles": 0,
+        "rounds": 26
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1922-10-05",
+    "dateOfDeath": "2013-06-15",
+    "nationality": "Argentine",
+    "birthplace": "Arrecifes",
+    "birthCountry": "Argentina",
+    "bio": "Gave Ferrari its first world championship win, at Silverstone in 1951. Won the British Grand Prix again in 1954, finished runner-up to Juan Manuel Fangio that year, and also won the Le Mans 24 Hours.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/gonzalez/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171447"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/José_Froilán_González"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/gonzalez.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/gonzalez.webp",
+    "author": "Unknown author",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Froil%C3%A1n_Gonz%C3%A1lez_1950.jpg"
+  }
+}

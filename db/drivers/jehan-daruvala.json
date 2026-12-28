@@ -1,0 +1,152 @@
+{
+  "driverId": "jehan-daruvala",
+  "givenName": "Jehan",
+  "familyName": "Daruvala",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2023",
+      "series": "f2",
+      "position": "12",
+      "points": "59",
+      "wins": "0",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f2",
+      "position": "7",
+      "points": "126",
+      "wins": "1",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f2",
+      "position": "7",
+      "points": "113",
+      "wins": "2",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Carlin Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2020",
+      "series": "f2",
+      "position": "12",
+      "points": "72",
+      "wins": "1",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Carlin"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2019",
+      "series": "f3",
+      "position": "3",
+      "points": "157",
+      "wins": "2",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "Prema Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 5,
+    "wins": 6,
+    "titles": 0,
+    "rounds": 54,
+    "bySeries": {
+      "f2": {
+        "seasons": 4,
+        "wins": 4,
+        "titles": 0,
+        "rounds": 46
+      },
+      "f3": {
+        "seasons": 1,
+        "wins": 2,
+        "titles": 0,
+        "rounds": 8
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1998-10-01",
+    "nationality": "Indian",
+    "birthplace": "Mumbai, Maharashtra",
+    "birthCountry": "India",
+    "bio": "Finished third in the first FIA F3 season, in 2019, then raced four seasons of F2. Won four races there, the first Indian driver to win in the series.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q27899139"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jehan_Daruvala"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/jehan-daruvala.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/jehan-daruvala.webp",
+    "author": "KVYTICAL",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jehan_Daruvala_Austria_2022.jpg"
+  }
+}

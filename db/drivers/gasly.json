@@ -1,0 +1,234 @@
+{
+  "driverId": "gasly",
+  "givenName": "Pierre",
+  "familyName": "Gasly",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f1",
+      "position": "10",
+      "points": "54",
+      "wins": "0",
+      "rounds": 23,
+      "teams": [
+        {
+          "constructorId": "alpine",
+          "name": "Alpine F1 Team"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f1",
+      "position": "18",
+      "points": "22",
+      "wins": "0",
+      "rounds": 24,
+      "teams": [
+        {
+          "constructorId": "alpine",
+          "name": "Alpine F1 Team"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f1",
+      "position": "10",
+      "points": "42",
+      "wins": "0",
+      "rounds": 24,
+      "teams": [
+        {
+          "constructorId": "alpine",
+          "name": "Alpine F1 Team"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f1",
+      "position": "11",
+      "points": "62",
+      "wins": "0",
+      "rounds": 22,
+      "teams": [
+        {
+          "constructorId": "alpine",
+          "name": "Alpine F1 Team"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f1",
+      "position": "14",
+      "points": "23",
+      "wins": "0",
+      "rounds": 22,
+      "teams": [
+        {
+          "constructorId": "alphatauri",
+          "name": "AlphaTauri"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f1",
+      "position": "9",
+      "points": "110",
+      "wins": "0",
+      "rounds": 22,
+      "teams": [
+        {
+          "constructorId": "alphatauri",
+          "name": "AlphaTauri"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2020",
+      "series": "f1",
+      "position": "10",
+      "points": "75",
+      "wins": "1",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "alphatauri",
+          "name": "AlphaTauri"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2019",
+      "series": "f1",
+      "position": "7",
+      "points": "95",
+      "wins": "0",
+      "rounds": 21,
+      "teams": [
+        {
+          "constructorId": "red_bull",
+          "name": "Red Bull"
+        },
+        {
+          "constructorId": "toro_rosso",
+          "name": "Toro Rosso"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2018",
+      "series": "f1",
+      "position": "15",
+      "points": "29",
+      "wins": "0",
+      "rounds": 21,
+      "teams": [
+        {
+          "constructorId": "toro_rosso",
+          "name": "Toro Rosso"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2017",
+      "series": "f1",
+      "position": "21",
+      "points": "0",
+      "wins": "0",
+      "rounds": 5,
+      "teams": [
+        {
+          "constructorId": "toro_rosso",
+          "name": "Toro Rosso"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 10,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 201,
+    "bySeries": {
+      "f1": {
+        "seasons": 10,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 201
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1996-02-07",
+    "nationality": "French",
+    "birthplace": "Rouen, Seine-Maritime",
+    "birthCountry": "France",
+    "bio": "Made his F1 debut with Toro Rosso in 2017 and raced for Red Bull in 2019. Won the 2020 Italian Grand Prix for AlphaTauri, and has raced for Alpine since 2023.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/gasly/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q11816647"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pierre_Gasly"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/gasly.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/gasly.webp",
+    "author": "Marc Alvarado",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_Formula_One_tests_Barcelona,_Gasly_(47200027932).jpg"
+  }
+}

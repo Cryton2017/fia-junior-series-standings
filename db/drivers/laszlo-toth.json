@@ -1,0 +1,82 @@
+{
+  "driverId": "laszlo-toth",
+  "givenName": "László",
+  "familyName": "Tóth",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2022",
+      "series": "f3",
+      "position": "37",
+      "points": "0",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "Charouz Racing System"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f3",
+      "position": "32",
+      "points": "0",
+      "wins": "0",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "campos",
+          "name": "Campos Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 15,
+    "bySeries": {
+      "f3": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 15
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2000-06-02",
+    "nationality": "Hungarian",
+    "birthplace": "Telki, Pest County",
+    "birthCountry": "Hungary",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q97192306"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/László_Tóth_(racing_driver)"
+      }
+    ]
+  }
+}

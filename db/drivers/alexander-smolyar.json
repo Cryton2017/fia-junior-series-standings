@@ -1,0 +1,112 @@
+{
+  "driverId": "alexander-smolyar",
+  "givenName": "Alexander",
+  "familyName": "Smolyar",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2022",
+      "series": "f3",
+      "position": "9",
+      "points": "76",
+      "wins": "1",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f3",
+      "position": "6",
+      "points": "107",
+      "wins": "2",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "art_grand_prix",
+          "name": "ART Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2020",
+      "series": "f3",
+      "position": "11",
+      "points": "59",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "art_grand_prix",
+          "name": "ART Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 3,
+    "titles": 0,
+    "rounds": 24,
+    "bySeries": {
+      "f3": {
+        "seasons": 3,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 24
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2001-07-19",
+    "nationality": "Russian",
+    "birthplace": "Yuzhno-Sakhalinsk",
+    "birthCountry": "Russia",
+    "bio": "Raced three seasons of FIA F3, with ART Grand Prix and MP Motorsport, winning three races.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q79488722"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alexander_Smolyar"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/alexander-smolyar.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/alexander-smolyar.webp",
+    "author": "KVYTICAL",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alex_Smolyar_Austria_2022.jpg"
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "driverId": "juri-vips",
+  "givenName": "Jüri",
+  "familyName": "Vips",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2022",
+      "series": "f2",
+      "position": "11",
+      "points": "114",
+      "wins": "1",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f2",
+      "position": "6",
+      "points": "120",
+      "wins": "2",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2020",
+      "series": "f2",
+      "position": "16",
+      "points": "16",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "dams",
+          "name": "DAMS"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2019",
+      "series": "f3",
+      "position": "4",
+      "points": "141",
+      "wins": "3",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 4,
+    "wins": 6,
+    "titles": 0,
+    "rounds": 34,
+    "bySeries": {
+      "f2": {
+        "seasons": 3,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 26
+      },
+      "f3": {
+        "seasons": 1,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 8
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2000-08-10",
+    "nationality": "Estonian",
+    "birthplace": "Tallinn",
+    "birthCountry": "Estonia",
+    "bio": "Finished fourth in the first FIA F3 season, in 2019, with Hitech. Won three F2 races for the team in 2021 and 2022.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q27924792"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jüri_Vips"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/juri-vips.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/juri-vips.webp",
+    "author": "KVYTICAL",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Juri_Vips_Austria_2022.jpg"
+  }
+}

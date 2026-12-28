@@ -1,0 +1,76 @@
+{
+  "driverId": "obrien",
+  "givenName": "Robert",
+  "familyName": "O'Brien",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1952",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "simca",
+          "name": "Simca"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 1,
+    "bySeries": {
+      "f1": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 1
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1908-04-11",
+    "dateOfDeath": "1987-02-10",
+    "nationality": "American",
+    "birthplace": "Lyndhurst, New Jersey",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/obrien/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172352"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Robert_O'Brien_(racing_driver)"
+      }
+    ]
+  }
+}

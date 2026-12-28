@@ -1,0 +1,104 @@
+{
+  "driverId": "zunino",
+  "givenName": "Ricardo",
+  "familyName": "Zunino",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1981",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "tyrrell",
+          "name": "Tyrrell"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1980",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "brabham",
+          "name": "Brabham"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1979",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "brabham-ford",
+          "name": "Brabham-Ford"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 10,
+    "bySeries": {
+      "f1": {
+        "seasons": 3,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 10
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1949-04-13",
+    "nationality": "Argentine",
+    "birthplace": "San Juan",
+    "birthCountry": "Argentina",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/zunino/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172229"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ricardo_Zunino"
+      }
+    ]
+  }
+}

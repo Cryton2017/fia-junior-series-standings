@@ -1,0 +1,104 @@
+{
+  "driverId": "serra",
+  "givenName": "Chico",
+  "familyName": "Serra",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1983",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "arrows",
+          "name": "Arrows"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1982",
+      "series": "f1",
+      "position": "26",
+      "points": "1",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "fittipaldi",
+          "name": "Fittipaldi"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1981",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "fittipaldi",
+          "name": "Fittipaldi"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 19,
+    "bySeries": {
+      "f1": {
+        "seasons": 3,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 19
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1957-02-03",
+    "nationality": "Brazilian",
+    "birthplace": "São Paulo",
+    "birthCountry": "Brazil",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/serra/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171507"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chico_Serra"
+      }
+    ]
+  }
+}

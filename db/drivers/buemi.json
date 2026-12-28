@@ -1,0 +1,105 @@
+{
+  "driverId": "buemi",
+  "givenName": "Sébastien",
+  "familyName": "Buemi",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2011",
+      "series": "f1",
+      "position": "15",
+      "points": "15",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "toro_rosso",
+          "name": "Toro Rosso"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2010",
+      "series": "f1",
+      "position": "16",
+      "points": "8",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "toro_rosso",
+          "name": "Toro Rosso"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2009",
+      "series": "f1",
+      "position": "16",
+      "points": "6",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "toro_rosso",
+          "name": "Toro Rosso"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 55,
+    "bySeries": {
+      "f1": {
+        "seasons": 3,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 55
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1988-10-31",
+    "nationality": "Swiss",
+    "birthplace": "Aigle, Vaud",
+    "birthCountry": "Switzerland",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/buemi/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171310"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sébastien_Buemi"
+      }
+    ]
+  }
+}

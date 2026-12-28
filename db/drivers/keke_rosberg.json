@@ -1,0 +1,221 @@
+{
+  "driverId": "keke_rosberg",
+  "givenName": "Keke",
+  "familyName": "Rosberg",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1986",
+      "series": "f1",
+      "position": "6",
+      "points": "22",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1985",
+      "series": "f1",
+      "position": "3",
+      "points": "40",
+      "wins": "2",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1984",
+      "series": "f1",
+      "position": "8",
+      "points": "20.5",
+      "wins": "1",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1983",
+      "series": "f1",
+      "position": "5",
+      "points": "27",
+      "wins": "1",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1982",
+      "series": "f1",
+      "position": "1",
+      "points": "44",
+      "wins": "1",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1981",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "fittipaldi",
+          "name": "Fittipaldi"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1980",
+      "series": "f1",
+      "position": "10",
+      "points": "6",
+      "wins": "0",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "fittipaldi",
+          "name": "Fittipaldi"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1979",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "wolf",
+          "name": "Wolf"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1978",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "theodore",
+          "name": "Theodore"
+        },
+        {
+          "constructorId": "ats",
+          "name": "ATS"
+        },
+        {
+          "constructorId": "wolf",
+          "name": "Wolf"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 9,
+    "wins": 5,
+    "titles": 1,
+    "rounds": 114,
+    "bySeries": {
+      "f1": {
+        "seasons": 9,
+        "wins": 5,
+        "titles": 1,
+        "rounds": 114
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1948-12-06",
+    "nationality": "Finnish",
+    "birthplace": "Solna",
+    "birthCountry": "Sweden",
+    "bio": "Joined Williams in 1982 and won the world title that year, with a single race win. Raced for Williams until 1985 and for McLaren in 1986.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/keke_rosberg/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171381"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Keke_Rosberg"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/keke_rosberg.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/keke_rosberg.webp",
+    "author": "Hans van Dijk for Anefo",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Anefo_932-2378_Keke_Rosberg,_Zandvoort,_03-07-1982.jpg"
+  }
+}

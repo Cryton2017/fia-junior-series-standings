@@ -1,0 +1,107 @@
+{
+  "driverId": "keizan",
+  "givenName": "Eddie",
+  "familyName": "Keizan",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1975",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "team_lotus",
+          "name": "Team Lotus"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1974",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "tyrrell",
+          "name": "Tyrrell"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1973",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "tyrrell",
+          "name": "Tyrrell"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 3,
+    "bySeries": {
+      "f1": {
+        "seasons": 3,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 3
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1944-09-12",
+    "dateOfDeath": "2016-05-21",
+    "nationality": "South African",
+    "birthplace": "Johannesburg",
+    "birthCountry": "South Africa",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/keizan/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172327"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eddie_Keizan"
+      }
+    ]
+  }
+}

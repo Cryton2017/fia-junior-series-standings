@@ -1,0 +1,151 @@
+{
+  "driverId": "jak-crawford",
+  "givenName": "Jak",
+  "familyName": "Crawford",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2025",
+      "series": "f2",
+      "position": "2",
+      "points": "175",
+      "wins": "4",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "dams",
+          "name": "DAMS Lucas Oil"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f2",
+      "position": "5",
+      "points": "125",
+      "wins": "1",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "dams",
+          "name": "DAMS Lucas Oil"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f2",
+      "position": "13",
+      "points": "57",
+      "wins": "1",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech Pulse-Eight"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f3",
+      "position": "7",
+      "points": "109",
+      "wins": "1",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f3",
+      "position": "13",
+      "points": "45",
+      "wins": "0",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 5,
+    "wins": 7,
+    "titles": 0,
+    "rounds": 56,
+    "bySeries": {
+      "f2": {
+        "seasons": 3,
+        "wins": 6,
+        "titles": 0,
+        "rounds": 40
+      },
+      "f3": {
+        "seasons": 2,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 16
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2005-05-02",
+    "nationality": "American",
+    "birthplace": "Charlotte, North Carolina",
+    "birthCountry": "United States",
+    "bio": "Raced in FIA F3 with Hitech and PREMA Racing, then spent three seasons in F2, finishing runner-up with DAMS in 2025.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q104558496"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jak_Crawford"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/jak-crawford.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/jak-crawford.webp",
+    "author": "Parkasity",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jak_Crawford_2026.png"
+  }
+}

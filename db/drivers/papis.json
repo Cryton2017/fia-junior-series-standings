@@ -1,0 +1,72 @@
+{
+  "driverId": "papis",
+  "givenName": "Massimiliano",
+  "familyName": "Papis",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1995",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "footwork",
+          "name": "Footwork"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 7,
+    "bySeries": {
+      "f1": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 7
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1969-10-03",
+    "nationality": "Italian",
+    "birthplace": "Como",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/papis/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173289"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Max_Papis"
+      }
+    ]
+  }
+}

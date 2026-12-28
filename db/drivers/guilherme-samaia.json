@@ -1,0 +1,81 @@
+{
+  "driverId": "guilherme-samaia",
+  "givenName": "Guilherme",
+  "familyName": "Samaia",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2021",
+      "series": "f2",
+      "position": "24",
+      "points": "0",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "Charouz Racing System"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2020",
+      "series": "f2",
+      "position": "24",
+      "points": "0",
+      "wins": "0",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "campos",
+          "name": "Campos Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 20,
+    "bySeries": {
+      "f2": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 20
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1996-10-02",
+    "nationality": "Brazilian",
+    "birthplace": "São Paulo",
+    "birthCountry": "Brazil",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q23893605"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Guilherme_Samaia"
+      }
+    ]
+  }
+}

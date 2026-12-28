@@ -1,0 +1,91 @@
+{
+  "driverId": "shawe_taylor",
+  "givenName": "Brian",
+  "familyName": "Shawe Taylor",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1951",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "era",
+          "name": "ERA"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1950",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 2,
+    "bySeries": {
+      "f1": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 2
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1915-01-28",
+    "dateOfDeath": "1999-05-01",
+    "nationality": "British",
+    "birthplace": "Dublin",
+    "birthCountry": "Ireland",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/shawe_taylor/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172205"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brian_Shawe-Taylor"
+      }
+    ]
+  }
+}

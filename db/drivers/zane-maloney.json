@@ -1,0 +1,135 @@
+{
+  "driverId": "zane-maloney",
+  "givenName": "Zane",
+  "familyName": "Maloney",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2024",
+      "series": "f2",
+      "position": "4",
+      "points": "140",
+      "wins": "2",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Rodin Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f2",
+      "position": "10",
+      "points": "96",
+      "wins": "0",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Carlin"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f2",
+      "position": "26",
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "trident",
+          "name": "Trident"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f3",
+      "position": "2",
+      "points": "134",
+      "wins": "3",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "trident",
+          "name": "Trident"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 5,
+    "titles": 0,
+    "rounds": 36,
+    "bySeries": {
+      "f2": {
+        "seasons": 3,
+        "wins": 2,
+        "titles": 0,
+        "rounds": 27
+      },
+      "f3": {
+        "seasons": 1,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 9
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2003-10-02",
+    "nationality": "Barbadian",
+    "birthplace": "Bridgetown",
+    "birthCountry": "Barbados",
+    "bio": "Was runner-up in FIA F3 in 2022 with Trident. Finished fourth in F2 with Rodin Motorsport in 2024, winning twice.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q86923950"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Zane_Maloney"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/zane-maloney.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/zane-maloney.webp",
+    "author": "KVYTICAL",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zane_Maloney_Austria_2022.jpg"
+  }
+}

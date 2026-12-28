@@ -1,0 +1,76 @@
+{
+  "driverId": "gordini",
+  "givenName": "Aldo",
+  "familyName": "Gordini",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1951",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "simca",
+          "name": "Simca"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 1,
+    "bySeries": {
+      "f1": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 1
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1921-05-20",
+    "dateOfDeath": "1995-01-28",
+    "nationality": "French",
+    "birthplace": "Bologna, Emilia-Romagna",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/gordini/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172467"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aldo_Gordini"
+      }
+    ]
+  }
+}

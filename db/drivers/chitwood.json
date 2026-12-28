@@ -1,0 +1,76 @@
+{
+  "driverId": "chitwood",
+  "givenName": "Joie",
+  "familyName": "Chitwood",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1950",
+      "series": "f1",
+      "position": "22",
+      "points": "1",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "kurtis_kraft",
+          "name": "Kurtis Kraft"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 1,
+    "bySeries": {
+      "f1": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 1
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1912-04-14",
+    "dateOfDeath": "1988-01-03",
+    "nationality": "American",
+    "birthplace": "Denison, Texas",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/chitwood/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172340"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Joie_Chitwood"
+      }
+    ]
+  }
+}

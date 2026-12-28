@@ -1,0 +1,171 @@
+{
+  "driverId": "ruttman",
+  "givenName": "Troy",
+  "familyName": "Ruttman",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1960",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "watson",
+          "name": "Watson"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1958",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1954",
+      "series": "f1",
+      "position": "24",
+      "points": "1.5",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "kurtis_kraft",
+          "name": "Kurtis Kraft"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1952",
+      "series": "f1",
+      "position": "7",
+      "points": "8",
+      "wins": "1",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "kuzma",
+          "name": "Kuzma"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1951",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "kurtis_kraft",
+          "name": "Kurtis Kraft"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1950",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "lesovsky",
+          "name": "Lesovsky"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 6,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 7,
+    "bySeries": {
+      "f1": {
+        "seasons": 6,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 7
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1930-03-11",
+    "dateOfDeath": "1997-05-19",
+    "nationality": "American",
+    "birthplace": "Mooreland, Oklahoma",
+    "birthCountry": "United States",
+    "bio": "Won the 1952 Indianapolis 500 at 22, the youngest winner of the race. In 1958 he became the first Indianapolis regular of the era to start a European round of the championship, the French Grand Prix, in a Maserati.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/ruttman/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172165"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Troy_Ruttman"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/ruttman.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/ruttman.webp",
+    "author": "Unknown author",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Troy_Ruttman_1951.jpg"
+  }
+}

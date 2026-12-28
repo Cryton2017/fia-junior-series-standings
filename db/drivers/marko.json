@@ -1,0 +1,88 @@
+{
+  "driverId": "marko",
+  "givenName": "Helmut",
+  "familyName": "Marko",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1972",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 5,
+      "teams": [
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1971",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 9,
+    "bySeries": {
+      "f1": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 9
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1943-04-27",
+    "nationality": "Austrian",
+    "birthplace": "Graz",
+    "birthCountry": "Austria",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/marko/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q78545"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Helmut_Marko"
+      }
+    ]
+  }
+}

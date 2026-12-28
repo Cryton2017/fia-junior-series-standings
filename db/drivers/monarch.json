@@ -1,0 +1,62 @@
+{
+  "driverId": "monarch",
+  "givenName": "Thomas",
+  "familyName": "Monarch",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1963",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "lotus-climax",
+          "name": "Lotus-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 1,
+    "bySeries": {
+      "f1": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 1
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1945-09-03",
+    "nationality": "American",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/monarch/"
+      },
+      {
+        "facts": [
+          "birthCountry"
+        ],
+        "name": "F1-Fansite",
+        "url": "https://www.f1-fansite.com/f1-drivers/thomas-monarch/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "driverId": "webber",
+  "givenName": "Mark",
+  "familyName": "Webber",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2013",
+      "series": "f1",
+      "position": "3",
+      "points": "199",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "red_bull",
+          "name": "Red Bull"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2012",
+      "series": "f1",
+      "position": "6",
+      "points": "179",
+      "wins": "2",
+      "rounds": 20,
+      "teams": [
+        {
+          "constructorId": "red_bull",
+          "name": "Red Bull"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2011",
+      "series": "f1",
+      "position": "3",
+      "points": "258",
+      "wins": "1",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "red_bull",
+          "name": "Red Bull"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2010",
+      "series": "f1",
+      "position": "3",
+      "points": "242",
+      "wins": "4",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "red_bull",
+          "name": "Red Bull"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2009",
+      "series": "f1",
+      "position": "4",
+      "points": "69.5",
+      "wins": "2",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "red_bull",
+          "name": "Red Bull"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2008",
+      "series": "f1",
+      "position": "11",
+      "points": "21",
+      "wins": "0",
+      "rounds": 18,
+      "teams": [
+        {
+          "constructorId": "red_bull",
+          "name": "Red Bull"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2007",
+      "series": "f1",
+      "position": "12",
+      "points": "10",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "red_bull",
+          "name": "Red Bull"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2006",
+      "series": "f1",
+      "position": "14",
+      "points": "7",
+      "wins": "0",
+      "rounds": 18,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2005",
+      "series": "f1",
+      "position": "10",
+      "points": "36",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2004",
+      "series": "f1",
+      "position": "13",
+      "points": "7",
+      "wins": "0",
+      "rounds": 18,
+      "teams": [
+        {
+          "constructorId": "jaguar",
+          "name": "Jaguar"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2003",
+      "series": "f1",
+      "position": "10",
+      "points": "17",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "jaguar",
+          "name": "Jaguar"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2002",
+      "series": "f1",
+      "position": "16",
+      "points": "2",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "minardi",
+          "name": "Minardi"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 12,
+    "wins": 9,
+    "titles": 0,
+    "rounds": 217,
+    "bySeries": {
+      "f1": {
+        "seasons": 12,
+        "wins": 9,
+        "titles": 0,
+        "rounds": 217
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1976-08-27",
+    "nationality": "Australian",
+    "birthplace": "Queanbeyan, New South Wales",
+    "birthCountry": "Australia",
+    "bio": "Scored points on his debut for Minardi at his home race in 2002. Won nine races for Red Bull, the first in Germany in 2009, and was in the title fight in 2010 before finishing third.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/webber/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q82667"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mark_Webber_(racing_driver)"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/webber.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/webber.webp",
+    "author": "Yu Chu Chin",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mark_Webber_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8717)_cropped.jpg"
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "driverId": "veith",
+  "givenName": "Bob",
+  "familyName": "Veith",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1960",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "meskowski",
+          "name": "Meskowski"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1959",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "moore",
+          "name": "Moore"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1958",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "kurtis_kraft",
+          "name": "Kurtis Kraft"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1957",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "phillips",
+          "name": "Phillips"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1956",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "kurtis_kraft",
+          "name": "Kurtis Kraft"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 5,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 5,
+    "bySeries": {
+      "f1": {
+        "seasons": 5,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 5
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1926-11-01",
+    "dateOfDeath": "2006-03-29",
+    "nationality": "American",
+    "birthplace": "Tulare, California",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/veith/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172562"
+      },
+      {
+        "facts": [
+          "dateOfDeath",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bob_Veith"
+      }
+    ]
+  }
+}

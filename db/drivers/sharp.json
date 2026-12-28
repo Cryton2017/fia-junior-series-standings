@@ -1,0 +1,124 @@
+{
+  "driverId": "sharp",
+  "givenName": "Hap",
+  "familyName": "Sharp",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1964",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "brabham-brm",
+          "name": "Brabham-BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1963",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "lotus-brm",
+          "name": "Lotus-BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1962",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "cooper-climax",
+          "name": "Cooper-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1961",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "cooper-climax",
+          "name": "Cooper-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 4,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 6,
+    "bySeries": {
+      "f1": {
+        "seasons": 4,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 6
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1928-01-01",
+    "dateOfDeath": "1993-05-07",
+    "nationality": "American",
+    "birthplace": "Tulsa, Oklahoma",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/sharp/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171960"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hap_Sharp"
+      }
+    ]
+  }
+}

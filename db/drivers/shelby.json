@@ -1,0 +1,92 @@
+{
+  "driverId": "shelby",
+  "givenName": "Carroll",
+  "familyName": "Shelby",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1959",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "aston_martin",
+          "name": "Aston Martin"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1958",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 8,
+    "bySeries": {
+      "f1": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 8
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1923-01-11",
+    "dateOfDeath": "2012-05-10",
+    "nationality": "American",
+    "birthplace": "Leesburg, Texas",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/shelby/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q354043"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Carroll_Shelby"
+      }
+    ]
+  }
+}

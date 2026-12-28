@@ -1,0 +1,92 @@
+{
+  "driverId": "webb",
+  "givenName": "Travis",
+  "familyName": "Webb",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1952",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "bromme",
+          "name": "Bromme"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1950",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 2,
+    "bySeries": {
+      "f1": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 2
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1910-10-08",
+    "dateOfDeath": "1990-01-27",
+    "nationality": "American",
+    "birthplace": "Joplin, Missouri",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/webb/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172636"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Travis_Webb"
+      }
+    ]
+  }
+}

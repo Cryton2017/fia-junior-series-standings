@@ -1,0 +1,92 @@
+{
+  "driverId": "wacker",
+  "givenName": "Fred",
+  "familyName": "Wacker",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1954",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "gordini",
+          "name": "Gordini"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1953",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "gordini",
+          "name": "Gordini"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 3,
+    "bySeries": {
+      "f1": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 3
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1918-07-10",
+    "dateOfDeath": "1998-06-16",
+    "nationality": "American",
+    "birthplace": "Chicago, Illinois",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/wacker/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172374"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fred_Wacker"
+      }
+    ]
+  }
+}

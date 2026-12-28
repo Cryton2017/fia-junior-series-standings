@@ -1,0 +1,112 @@
+{
+  "driverId": "elford",
+  "givenName": "Vic",
+  "familyName": "Elford",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1971",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1969",
+      "series": "f1",
+      "position": "14",
+      "points": "3",
+      "wins": "0",
+      "rounds": 5,
+      "teams": [
+        {
+          "constructorId": "cooper-maserati",
+          "name": "Cooper-Maserati"
+        },
+        {
+          "constructorId": "mclaren-ford",
+          "name": "McLaren-Ford"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1968",
+      "series": "f1",
+      "position": "18",
+      "points": "5",
+      "wins": "0",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "cooper-brm",
+          "name": "Cooper-BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 13,
+    "bySeries": {
+      "f1": {
+        "seasons": 3,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 13
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1935-06-10",
+    "dateOfDeath": "2022-03-13",
+    "nationality": "British",
+    "birthplace": "Peckham, London, England",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/elford/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173244"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vic_Elford"
+      }
+    ]
+  }
+}

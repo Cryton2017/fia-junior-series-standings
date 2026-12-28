@@ -1,0 +1,223 @@
+{
+  "driverId": "mass",
+  "givenName": "Jochen",
+  "familyName": "Mass",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1982",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "march",
+          "name": "March"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1980",
+      "series": "f1",
+      "position": "17",
+      "points": "4",
+      "wins": "0",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "arrows",
+          "name": "Arrows"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1979",
+      "series": "f1",
+      "position": "18",
+      "points": "3",
+      "wins": "0",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "arrows",
+          "name": "Arrows"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1978",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "ats",
+          "name": "ATS"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1977",
+      "series": "f1",
+      "position": "6",
+      "points": "25",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1976",
+      "series": "f1",
+      "position": "9",
+      "points": "19",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1975",
+      "series": "f1",
+      "position": "8",
+      "points": "20",
+      "wins": "1",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1974",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "surtees",
+          "name": "Surtees"
+        },
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1973",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "surtees",
+          "name": "Surtees"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 9,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 107,
+    "bySeries": {
+      "f1": {
+        "seasons": 9,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 107
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1946-09-30",
+    "dateOfDeath": "2025-05-04",
+    "nationality": "German",
+    "birthplace": "Dorfen, Bavaria",
+    "birthCountry": "Germany",
+    "bio": "Won the 1975 Spanish Grand Prix for McLaren, a race stopped early after a crash and given half points. Partnered James Hunt in his 1976 title season, and later won the Le Mans 24 Hours in 1989.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/mass/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q57459"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jochen_Mass"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/mass.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/mass.webp",
+    "author": "Hans van Dijk for Anefo / neg. stroken, 1945-1989, 2.24.01.05, item number 932-2376",
+    "licence": "CC BY-SA 3.0 nl",
+    "source": "https://commons.wikimedia.org/wiki/File:Mass_at_1982_Dutch_Grand_Prix.jpg"
+  }
+}

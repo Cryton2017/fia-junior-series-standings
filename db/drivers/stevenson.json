@@ -1,0 +1,140 @@
+{
+  "driverId": "stevenson",
+  "givenName": "Chuck",
+  "familyName": "Stevenson",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1960",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "watson",
+          "name": "Watson"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1954",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "kuzma",
+          "name": "Kuzma"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1953",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "kuzma",
+          "name": "Kuzma"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1952",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "kurtis_kraft",
+          "name": "Kurtis Kraft"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1951",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "marchese",
+          "name": "Marchese"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 5,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 5,
+    "bySeries": {
+      "f1": {
+        "seasons": 5,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 5
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1919-10-15",
+    "dateOfDeath": "1995-08-21",
+    "nationality": "American",
+    "birthplace": "Sidney, Montana",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/stevenson/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172647"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chuck_Stevenson"
+      }
+    ]
+  }
+}

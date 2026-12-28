@@ -1,0 +1,140 @@
+{
+  "driverId": "anderson",
+  "givenName": "Bob",
+  "familyName": "Anderson",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1967",
+      "series": "f1",
+      "position": "17",
+      "points": "2",
+      "wins": "0",
+      "rounds": 5,
+      "teams": [
+        {
+          "constructorId": "brabham-climax",
+          "name": "Brabham-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1966",
+      "series": "f1",
+      "position": "19",
+      "points": "1",
+      "wins": "0",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "brabham-climax",
+          "name": "Brabham-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1965",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 5,
+      "teams": [
+        {
+          "constructorId": "brabham-climax",
+          "name": "Brabham-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1964",
+      "series": "f1",
+      "position": "11",
+      "points": "5",
+      "wins": "0",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "brabham-climax",
+          "name": "Brabham-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1963",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "lola",
+          "name": "Lola"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 5,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 25,
+    "bySeries": {
+      "f1": {
+        "seasons": 5,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 25
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1931-05-19",
+    "dateOfDeath": "1967-08-14",
+    "nationality": "British",
+    "birthplace": "Hendon, London",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/anderson/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173430"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bob_Anderson_(racing_driver)"
+      }
+    ]
+  }
+}

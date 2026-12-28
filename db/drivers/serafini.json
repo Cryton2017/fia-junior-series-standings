@@ -1,0 +1,75 @@
+{
+  "driverId": "serafini",
+  "givenName": "Dorino",
+  "familyName": "Serafini",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1950",
+      "series": "f1",
+      "position": "13",
+      "points": "3",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 1,
+    "bySeries": {
+      "f1": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 1
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1909-07-22",
+    "dateOfDeath": "2000-07-05",
+    "nationality": "Italian",
+    "birthplace": "Pesaro",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/serafini/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172185"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dorino_Serafini"
+      }
+    ]
+  }
+}

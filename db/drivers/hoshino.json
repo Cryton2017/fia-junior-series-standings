@@ -1,0 +1,89 @@
+{
+  "driverId": "hoshino",
+  "givenName": "Kazuyoshi",
+  "familyName": "Hoshino",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1977",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "kojima",
+          "name": "Kojima"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1976",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "tyrrell",
+          "name": "Tyrrell"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 2,
+    "bySeries": {
+      "f1": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 2
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1947-07-01",
+    "nationality": "Japanese",
+    "birthplace": "Shizuoka, Shizuoka Prefecture",
+    "birthCountry": "Japan",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/hoshino/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171739"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kazuyoshi_Hoshino"
+      }
+    ]
+  }
+}

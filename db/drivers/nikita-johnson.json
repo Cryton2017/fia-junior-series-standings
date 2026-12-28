@@ -1,0 +1,77 @@
+{
+  "driverId": "nikita-johnson",
+  "givenName": "Nikita",
+  "familyName": "Johnson",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2025",
+      "series": "f3",
+      "position": "33",
+      "points": "0",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "dams",
+          "name": "DAMS Lucas Oil"
+        },
+        {
+          "constructorId": "hitech",
+          "name": "Hitech TGR"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 4,
+    "bySeries": {
+      "f3": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 4
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2008-05-25",
+    "nationality": "American",
+    "birthplace": "Saint Petersburg, Florida",
+    "birthCountry": "United States",
+    "bio": "Raced in FIA F3 with DAMS and Hitech in 2025.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q121916512"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nikita_Johnson"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/nikita-johnson.json"
+      }
+    ]
+  }
+}

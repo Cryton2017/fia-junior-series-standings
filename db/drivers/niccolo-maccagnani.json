@@ -1,0 +1,61 @@
+{
+  "driverId": "niccolo-maccagnani",
+  "givenName": "Niccolò",
+  "familyName": "Maccagnani",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f3",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Rodin Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 1,
+    "bySeries": {
+      "f3": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 1
+      }
+    }
+  },
+  "about": {
+    "under18": true,
+    "nationality": "Italian",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F3 driver profile",
+        "url": "https://www.fiaformula3.com/en/drivers/niccolo-maccagnani"
+      },
+      {
+        "facts": [
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q140258525"
+      }
+    ]
+  }
+}

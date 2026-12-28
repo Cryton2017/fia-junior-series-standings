@@ -1,0 +1,108 @@
+{
+  "driverId": "duncan_hamilton",
+  "givenName": "Duncan",
+  "familyName": "Hamilton",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1953",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "hwm",
+          "name": "HWM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1952",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "hwm",
+          "name": "HWM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1951",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "lago",
+          "name": "Talbot-Lago"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 5,
+    "bySeries": {
+      "f1": {
+        "seasons": 3,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 5
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1920-04-30",
+    "dateOfDeath": "1994-05-13",
+    "nationality": "British",
+    "birthplace": "Cork, County Cork",
+    "birthCountry": "Ireland",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/duncan_hamilton/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171991"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Duncan_Hamilton_(racing_driver)"
+      }
+    ]
+  }
+}

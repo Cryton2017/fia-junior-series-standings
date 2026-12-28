@@ -1,0 +1,143 @@
+{
+  "driverId": "adamich",
+  "givenName": "Andrea",
+  "familyName": "de Adamich",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1973",
+      "series": "f1",
+      "position": "15",
+      "points": "3",
+      "wins": "0",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "surtees",
+          "name": "Surtees"
+        },
+        {
+          "constructorId": "brabham",
+          "name": "Brabham"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1972",
+      "series": "f1",
+      "position": "17",
+      "points": "3",
+      "wins": "0",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "surtees",
+          "name": "Surtees"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1971",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "march-alfa_romeo",
+          "name": "March-Alfa Romeo"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1970",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 5,
+      "teams": [
+        {
+          "constructorId": "mclaren-alfa_romeo",
+          "name": "McLaren-Alfa Romeo"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1968",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 5,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 31,
+    "bySeries": {
+      "f1": {
+        "seasons": 5,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 31
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1941-10-03",
+    "dateOfDeath": "2025-11-05",
+    "nationality": "Italian",
+    "birthplace": "Trieste",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/adamich/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173250"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Andrea_de_Adamich"
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "driverId": "enzo-trulli",
+  "givenName": "Enzo",
+  "familyName": "Trulli",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2022",
+      "series": "f3",
+      "position": "34",
+      "points": "0",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Carlin"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 9,
+    "bySeries": {
+      "f3": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 9
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2005-04-15",
+    "nationality": "Italian",
+    "birthplace": "Pescara",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q108837796"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Enzo_Trulli"
+      }
+    ]
+  }
+}

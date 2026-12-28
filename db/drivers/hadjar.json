@@ -1,0 +1,163 @@
+{
+  "driverId": "hadjar",
+  "givenName": "Isack",
+  "familyName": "Hadjar",
+  "series": [
+    "f3",
+    "f2",
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f1",
+      "position": "8",
+      "points": "130",
+      "wins": "0",
+      "rounds": 20,
+      "teams": [
+        {
+          "constructorId": "red_bull",
+          "name": "Red Bull"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f1",
+      "position": "12",
+      "points": "51",
+      "wins": "0",
+      "rounds": 24,
+      "teams": [
+        {
+          "constructorId": "rb",
+          "name": "RB F1 Team"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f2",
+      "position": "2",
+      "points": "192",
+      "wins": "4",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "campos",
+          "name": "Campos Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f2",
+      "position": "14",
+      "points": "55",
+      "wins": "1",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech Pulse-Eight"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f3",
+      "position": "4",
+      "points": "123",
+      "wins": "3",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 5,
+    "wins": 8,
+    "titles": 0,
+    "rounds": 80,
+    "bySeries": {
+      "f1": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 44
+      },
+      "f2": {
+        "seasons": 2,
+        "wins": 5,
+        "titles": 0,
+        "rounds": 27
+      },
+      "f3": {
+        "seasons": 1,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 9
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2004-09-28",
+    "nationality": "French",
+    "birthplace": "Paris",
+    "birthCountry": "France",
+    "bio": "Runner-up in F2 with Campos Racing in 2024, after a season with Hitech. Joined F1 with Racing Bulls in 2025 and moved up to Red Bull for 2026.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/hadjar/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q105071364"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Isack_Hadjar"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/hadjar.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/hadjar.webp",
+    "author": "Yu Chu Chin",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Isack_Hadjar_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8753)_cropped.jpg"
+  }
+}

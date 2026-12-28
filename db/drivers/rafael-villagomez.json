@@ -1,0 +1,167 @@
+{
+  "driverId": "rafael-villagomez",
+  "givenName": "Rafael",
+  "familyName": "Villagomez",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f2",
+      "position": "15",
+      "points": "44",
+      "wins": "0",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "van_amersfoort",
+          "name": "Van Amersfoort Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f2",
+      "position": "14",
+      "points": "43",
+      "wins": "0",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "van_amersfoort",
+          "name": "Van Amersfoort Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f2",
+      "position": "24",
+      "points": "13",
+      "wins": "0",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "van_amersfoort",
+          "name": "Van Amersfoort Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f3",
+      "position": "24",
+      "points": "2",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "van_amersfoort",
+          "name": "Van Amersfoort Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f3",
+      "position": "25",
+      "points": "2",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "van_amersfoort",
+          "name": "Van Amersfoort Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f3",
+      "position": "29",
+      "points": "0",
+      "wins": "0",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "hwa",
+          "name": "HWA Racelab"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 6,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 66,
+    "bySeries": {
+      "f2": {
+        "seasons": 3,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 41
+      },
+      "f3": {
+        "seasons": 3,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 25
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2001-11-10",
+    "nationality": "Mexican",
+    "birthplace": "León, Guanajuato",
+    "birthCountry": "Mexico",
+    "bio": "Raced three seasons of FIA F3, then has raced in F2 with Van Amersfoort Racing since 2024.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F2 driver profile",
+        "url": "https://www.fiaformula2.com/en/drivers/rafael-villagomez"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q105336890"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rafael_Villagómez"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/rafael-villagomez.json"
+      }
+    ]
+  }
+}

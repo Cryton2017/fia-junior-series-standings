@@ -1,0 +1,79 @@
+{
+  "driverId": "jin-nakamura",
+  "givenName": "Jin",
+  "familyName": "Nakamura",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f3",
+      "position": "14",
+      "points": "53",
+      "wins": "1",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 9,
+    "bySeries": {
+      "f3": {
+        "seasons": 1,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 9
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2005-02-01",
+    "nationality": "Japanese",
+    "birthplace": "Chiba",
+    "birthCountry": "Japan",
+    "bio": "Joined FIA F3 with Hitech in 2026 and won a race.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F3 driver profile",
+        "url": "https://www.fiaformula3.com/en/drivers/jin-nakamura"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q123757976"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jin_Nakamura"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/jin-nakamura.json"
+      }
+    ]
+  }
+}

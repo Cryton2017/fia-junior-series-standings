@@ -1,0 +1,125 @@
+{
+  "driverId": "alex-dunne",
+  "givenName": "Alex",
+  "familyName": "Dunne",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f2",
+      "position": "1",
+      "points": "242",
+      "wins": "3",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Rodin Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "2025",
+      "series": "f2",
+      "position": "5",
+      "points": "150",
+      "wins": "2",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Rodin Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f3",
+      "position": "14",
+      "points": "50",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 5,
+    "titles": 1,
+    "rounds": 37,
+    "bySeries": {
+      "f2": {
+        "seasons": 2,
+        "wins": 5,
+        "titles": 1,
+        "rounds": 27
+      },
+      "f3": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 10
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2005-11-11",
+    "nationality": "Irish",
+    "birthplace": "Clonbullogue, County Offaly",
+    "birthCountry": "Ireland",
+    "bio": "Came up through FIA F3 with MP Motorsport in 2024, then won twice in his first F2 season with Rodin Motorsport in 2025. Won the F2 title with Rodin in 2026.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F2 driver profile",
+        "url": "https://www.fiaformula2.com/en/drivers/alexander-dunne"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q113227141"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alex_Dunne"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/alex-dunne.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/alex-dunne.webp",
+    "author": "Madball12345",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alex_dunne_zandvoort_2025_(cropped2).jpg"
+  }
+}

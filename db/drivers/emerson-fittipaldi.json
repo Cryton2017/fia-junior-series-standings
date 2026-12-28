@@ -1,0 +1,80 @@
+{
+  "driverId": "emerson-fittipaldi",
+  "givenName": "Emerson",
+  "familyName": "Fittipaldi",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f2",
+      "position": "18",
+      "points": "28",
+      "wins": "0",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "AIX Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 14,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 14
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2007-03-07",
+    "nationality": "Brazilian",
+    "birthplace": "Miami, Florida",
+    "birthCountry": "United States",
+    "bio": "Raced in F2 with AIX Racing in 2026. Not to be confused with his grandfather, the two-time F1 world champion of the same name.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F2 driver profile",
+        "url": "https://www.fiaformula2.com/en/drivers/emerson-fittipaldi-jr"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q108878276"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emerson_Fittipaldi_Jr."
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/emerson-fittipaldi.json"
+      }
+    ]
+  }
+}

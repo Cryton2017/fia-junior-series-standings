@@ -1,0 +1,99 @@
+{
+  "driverId": "lang",
+  "givenName": "Hermann",
+  "familyName": "Lang",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1954",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1953",
+      "series": "f1",
+      "position": "17",
+      "points": "2",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 2,
+    "bySeries": {
+      "f1": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 2
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1909-04-06",
+    "dateOfDeath": "1987-10-19",
+    "nationality": "German",
+    "birthplace": "Bad Cannstatt, Stuttgart",
+    "birthCountry": "Germany",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/lang/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q60409"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hermann_Lang"
+      },
+      {
+        "facts": [
+          "birthplace"
+        ],
+        "name": "Wikipedia (the place)",
+        "url": "https://en.wikipedia.org/wiki/Bad_Cannstatt"
+      }
+    ]
+  }
+}

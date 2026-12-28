@@ -1,0 +1,80 @@
+{
+  "driverId": "norman-nato",
+  "givenName": "Norman",
+  "familyName": "Nato",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2017",
+      "series": "f2",
+      "position": "9",
+      "points": "91",
+      "wins": "1",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "arden",
+          "name": "Pertamina Arden"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 11,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 11
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1992-07-08",
+    "nationality": "French",
+    "birthplace": "Cannes",
+    "birthCountry": "France",
+    "bio": "Won an F2 race for Arden in 2017, the series' first season, and later raced in Formula E.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q495561"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Norman_Nato"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/norman-nato.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/norman-nato.webp",
+    "author": "United Autosports",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Norman_Nato_2019_Monza_4_Hours_podium.jpg"
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "driverId": "collins",
+  "givenName": "Peter",
+  "familyName": "Collins",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1958",
+      "series": "f1",
+      "position": "5",
+      "points": "14",
+      "wins": "1",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1957",
+      "series": "f1",
+      "position": "9",
+      "points": "8",
+      "wins": "0",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1956",
+      "series": "f1",
+      "position": "3",
+      "points": "25",
+      "wins": "2",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1955",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1954",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "vanwall",
+          "name": "Vanwall"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1953",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "hwm",
+          "name": "HWM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1952",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "hwm",
+          "name": "HWM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 7,
+    "wins": 3,
+    "titles": 0,
+    "rounds": 33,
+    "bySeries": {
+      "f1": {
+        "seasons": 7,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 33
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1931-11-06",
+    "dateOfDeath": "1958-08-03",
+    "nationality": "British",
+    "birthplace": "Kidderminster, Worcestershire, England",
+    "birthCountry": "United Kingdom",
+    "bio": "Won two races for Ferrari in 1956 and gave his car to team-mate Juan Manuel Fangio at Monza, handing him the title. Won the 1958 British Grand Prix and was killed at the Nürburgring two weeks later.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/collins/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171483"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peter_Collins_(racing_driver)"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/collins.json"
+      }
+    ]
+  }
+}

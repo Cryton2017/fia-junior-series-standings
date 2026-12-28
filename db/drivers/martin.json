@@ -1,0 +1,76 @@
+{
+  "driverId": "martin",
+  "givenName": "Eugène",
+  "familyName": "Martin",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1950",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "lago",
+          "name": "Talbot-Lago"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 2,
+    "bySeries": {
+      "f1": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 2
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1915-03-24",
+    "dateOfDeath": "2006-10-12",
+    "nationality": "French",
+    "birthplace": "Suresnes, Hauts-de-Seine",
+    "birthCountry": "France",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/martin/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171890"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eugène_Martin"
+      }
+    ]
+  }
+}

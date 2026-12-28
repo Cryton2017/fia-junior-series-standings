@@ -1,0 +1,144 @@
+{
+  "driverId": "amaury-cordeel",
+  "givenName": "Amaury",
+  "familyName": "Cordeel",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2025",
+      "series": "f2",
+      "position": "19",
+      "points": "3",
+      "wins": "0",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Rodin Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f2",
+      "position": "17",
+      "points": "39",
+      "wins": "0",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech Pulse-Eight"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f2",
+      "position": "20",
+      "points": "8",
+      "wins": "0",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "invicta",
+          "name": "Invicta Virtuosi Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f2",
+      "position": "17",
+      "points": "26",
+      "wins": "0",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "van_amersfoort",
+          "name": "Van Amersfoort Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f3",
+      "position": "23",
+      "points": "0",
+      "wins": "0",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "campos",
+          "name": "Campos Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 5,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 58,
+    "bySeries": {
+      "f2": {
+        "seasons": 4,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 51
+      },
+      "f3": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 7
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2002-07-09",
+    "nationality": "Belgian",
+    "birthplace": "Temse, East Flanders",
+    "birthCountry": "Belgium",
+    "bio": "Raced in FIA F3 with Campos Racing in 2021, then spent four seasons in F2 with Van Amersfoort Racing, Invicta Virtuosi, Hitech and Rodin Motorsport.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q105311478"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Amaury_Cordeel"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/amaury-cordeel.json"
+      }
+    ]
+  }
+}

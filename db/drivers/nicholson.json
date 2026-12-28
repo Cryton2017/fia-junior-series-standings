@@ -1,0 +1,74 @@
+{
+  "driverId": "nicholson",
+  "givenName": "John",
+  "familyName": "Nicholson",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1975",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "lyncar",
+          "name": "Lyncar"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 1,
+    "bySeries": {
+      "f1": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 1
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1941-10-06",
+    "dateOfDeath": "2017-09-20",
+    "nationality": "New Zealander",
+    "birthplace": "Auckland",
+    "birthCountry": "New Zealand",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/nicholson/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171986"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/John_Nicholson_(racing_driver)"
+      }
+    ]
+  }
+}

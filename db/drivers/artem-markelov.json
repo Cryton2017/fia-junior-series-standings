@@ -1,0 +1,132 @@
+{
+  "driverId": "artem-markelov",
+  "givenName": "Artem",
+  "familyName": "Markelov",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2020",
+      "series": "f2",
+      "position": "18",
+      "points": "5",
+      "wins": "0",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "hwa",
+          "name": "BWT HWA Racelab"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2019",
+      "series": "f2",
+      "position": "16",
+      "points": "16",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        },
+        {
+          "constructorId": "arden",
+          "name": "BWT Arden"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2018",
+      "series": "f2",
+      "position": "5",
+      "points": "186",
+      "wins": "3",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "invicta",
+          "name": "Russian Time"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2017",
+      "series": "f2",
+      "position": "2",
+      "points": "210",
+      "wins": "5",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "invicta",
+          "name": "Russian Time"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 4,
+    "wins": 8,
+    "titles": 0,
+    "rounds": 38,
+    "bySeries": {
+      "f2": {
+        "seasons": 4,
+        "wins": 8,
+        "titles": 0,
+        "rounds": 38
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1994-09-10",
+    "nationality": "Russian",
+    "birthplace": "Moscow",
+    "birthCountry": "Russia",
+    "bio": "Was runner-up in the first season of F2, in 2017, with Russian Time, winning five races. Raced in the series until 2020.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q14924659"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Artem_Markelov"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/artem-markelov.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/artem-markelov.webp",
+    "author": "Lutz H",
+    "licence": "CC BY 2.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:Artem_Markelov.JPG"
+  }
+}

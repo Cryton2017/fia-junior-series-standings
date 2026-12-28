@@ -1,0 +1,88 @@
+{
+  "driverId": "naspetti",
+  "givenName": "Emanuele",
+  "familyName": "Naspetti",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1993",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "jordan",
+          "name": "Jordan"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1992",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 5,
+      "teams": [
+        {
+          "constructorId": "march",
+          "name": "March"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 6,
+    "bySeries": {
+      "f1": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 6
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1968-02-24",
+    "nationality": "Italian",
+    "birthplace": "Ancona",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/naspetti/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171508"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emanuele_Naspetti"
+      }
+    ]
+  }
+}

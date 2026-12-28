@@ -1,0 +1,225 @@
+{
+  "driverId": "albon",
+  "givenName": "Alexander",
+  "familyName": "Albon",
+  "series": [
+    "f2",
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f1",
+      "position": "19",
+      "points": "5",
+      "wins": "0",
+      "rounds": 23,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f1",
+      "position": "8",
+      "points": "73",
+      "wins": "0",
+      "rounds": 24,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f1",
+      "position": "16",
+      "points": "12",
+      "wins": "0",
+      "rounds": 24,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f1",
+      "position": "13",
+      "points": "27",
+      "wins": "0",
+      "rounds": 22,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f1",
+      "position": "19",
+      "points": "4",
+      "wins": "0",
+      "rounds": 21,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2020",
+      "series": "f1",
+      "position": "7",
+      "points": "105",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "red_bull",
+          "name": "Red Bull"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2019",
+      "series": "f1",
+      "position": "8",
+      "points": "92",
+      "wins": "0",
+      "rounds": 21,
+      "teams": [
+        {
+          "constructorId": "toro_rosso",
+          "name": "Toro Rosso"
+        },
+        {
+          "constructorId": "red_bull",
+          "name": "Red Bull"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2018",
+      "series": "f2",
+      "position": "3",
+      "points": "212",
+      "wins": "4",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "dams",
+          "name": "DAMS"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2017",
+      "series": "f2",
+      "position": "10",
+      "points": "86",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "art_grand_prix",
+          "name": "ART Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 9,
+    "wins": 4,
+    "titles": 0,
+    "rounds": 174,
+    "bySeries": {
+      "f1": {
+        "seasons": 7,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 152
+      },
+      "f2": {
+        "seasons": 2,
+        "wins": 4,
+        "titles": 0,
+        "rounds": 22
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1996-03-23",
+    "nationality": "Thai",
+    "birthplace": "London, England",
+    "birthCountry": "United Kingdom",
+    "bio": "Third in F2 in 2018 with DAMS, winning four races, then went straight to F1 with Toro Rosso in 2019 and moved up to Red Bull halfway through that season. Has raced for Williams since 2022.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/albon/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q16149172"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alex_Albon"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/albon.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/albon.webp",
+    "author": "Yu Chu Chin",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alex_Albon_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8626)_(cropped).jpg"
+  }
+}

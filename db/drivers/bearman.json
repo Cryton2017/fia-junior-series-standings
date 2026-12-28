@@ -1,0 +1,184 @@
+{
+  "driverId": "bearman",
+  "givenName": "Oliver",
+  "familyName": "Bearman",
+  "series": [
+    "f3",
+    "f2",
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f1",
+      "position": "13",
+      "points": "24",
+      "wins": "0",
+      "rounds": 23,
+      "teams": [
+        {
+          "constructorId": "haas",
+          "name": "Haas F1 Team"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f1",
+      "position": "13",
+      "points": "41",
+      "wins": "0",
+      "rounds": 24,
+      "teams": [
+        {
+          "constructorId": "haas",
+          "name": "Haas F1 Team"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f1",
+      "position": "18",
+      "points": "7",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        },
+        {
+          "constructorId": "haas",
+          "name": "Haas F1 Team"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f2",
+      "position": "12",
+      "points": "75",
+      "wins": "3",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f2",
+      "position": "6",
+      "points": "130",
+      "wins": "4",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f3",
+      "position": "3",
+      "points": "132",
+      "wins": "1",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 5,
+    "wins": 8,
+    "titles": 0,
+    "rounds": 84,
+    "bySeries": {
+      "f1": {
+        "seasons": 3,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 50
+      },
+      "f2": {
+        "seasons": 2,
+        "wins": 7,
+        "titles": 0,
+        "rounds": 25
+      },
+      "f3": {
+        "seasons": 1,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 9
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2005-05-08",
+    "nationality": "British",
+    "birthplace": "Chelmsford, Essex, England",
+    "birthCountry": "United Kingdom",
+    "bio": "Third in FIA F3 in 2022, then raced two F2 seasons with PREMA Racing. Made his F1 debut standing in for Ferrari in Saudi Arabia in 2024 and scored points, and has raced for Haas since 2025.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/bearman/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q107023292"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Oliver_Bearman"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/bearman.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/bearman.webp",
+    "author": "Liauzh",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Haas_-_Oliver_Bearman_-_Thursday_(cropped02).jpg"
+  }
+}

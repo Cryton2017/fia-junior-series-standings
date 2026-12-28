@@ -1,0 +1,97 @@
+{
+  "driverId": "antonio-fuoco",
+  "givenName": "Antonio",
+  "familyName": "Fuoco",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2018",
+      "series": "f2",
+      "position": "7",
+      "points": "141",
+      "wins": "2",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "Charouz Racing System"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2017",
+      "series": "f2",
+      "position": "8",
+      "points": "98",
+      "wins": "1",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 3,
+    "titles": 0,
+    "rounds": 23,
+    "bySeries": {
+      "f2": {
+        "seasons": 2,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 23
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1996-05-20",
+    "nationality": "Italian",
+    "birthplace": "Cariati, Cosenza",
+    "birthCountry": "Italy",
+    "bio": "Won three F2 races, for PREMA Racing in 2017 and Charouz in 2018. Later became a Ferrari sports car driver and won the Le Mans 24 Hours in 2024.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q15550466"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Antonio_Fuoco"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/antonio-fuoco.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/antonio-fuoco.webp",
+    "author": "Morio",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Antonio_Fuoco_2024_WEC_Fuji.jpg"
+  }
+}

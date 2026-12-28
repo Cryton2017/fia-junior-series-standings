@@ -1,0 +1,150 @@
+{
+  "driverId": "dennis-hauger",
+  "givenName": "Dennis",
+  "familyName": "Hauger",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2024",
+      "series": "f2",
+      "position": "11",
+      "points": "85.5",
+      "wins": "1",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f2",
+      "position": "8",
+      "points": "113",
+      "wins": "2",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f2",
+      "position": "10",
+      "points": "115",
+      "wins": "2",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f3",
+      "position": "1",
+      "points": "205",
+      "wins": "4",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "2020",
+      "series": "f3",
+      "position": "17",
+      "points": "14",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 5,
+    "wins": 9,
+    "titles": 1,
+    "rounds": 55,
+    "bySeries": {
+      "f2": {
+        "seasons": 3,
+        "wins": 5,
+        "titles": 0,
+        "rounds": 39
+      },
+      "f3": {
+        "seasons": 2,
+        "wins": 4,
+        "titles": 1,
+        "rounds": 16
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2003-03-17",
+    "nationality": "Norwegian",
+    "birthplace": "Oslo",
+    "birthCountry": "Norway",
+    "bio": "Won the FIA F3 title with PREMA Racing in 2021. Spent three seasons in F2 with PREMA and MP Motorsport, winning five races.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q72714072"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dennis_Hauger"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/dennis-hauger.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/dennis-hauger.webp",
+    "author": "KVYTICAL",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dennis_Hauger_Austria_2022.jpg"
+  }
+}

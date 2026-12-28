@@ -1,0 +1,305 @@
+{
+  "driverId": "piquet",
+  "givenName": "Nelson",
+  "familyName": "Piquet",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1991",
+      "series": "f1",
+      "position": "6",
+      "points": "26.5",
+      "wins": "1",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "benetton",
+          "name": "Benetton"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1990",
+      "series": "f1",
+      "position": "3",
+      "points": "43",
+      "wins": "2",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "benetton",
+          "name": "Benetton"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1989",
+      "series": "f1",
+      "position": "8",
+      "points": "12",
+      "wins": "0",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "team_lotus",
+          "name": "Team Lotus"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1988",
+      "series": "f1",
+      "position": "6",
+      "points": "22",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "team_lotus",
+          "name": "Team Lotus"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1987",
+      "series": "f1",
+      "position": "1",
+      "points": "73",
+      "wins": "3",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1986",
+      "series": "f1",
+      "position": "3",
+      "points": "69",
+      "wins": "4",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1985",
+      "series": "f1",
+      "position": "8",
+      "points": "21",
+      "wins": "1",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "brabham",
+          "name": "Brabham"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1984",
+      "series": "f1",
+      "position": "5",
+      "points": "29",
+      "wins": "2",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "brabham",
+          "name": "Brabham"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1983",
+      "series": "f1",
+      "position": "1",
+      "points": "59",
+      "wins": "3",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "brabham",
+          "name": "Brabham"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1982",
+      "series": "f1",
+      "position": "11",
+      "points": "20",
+      "wins": "1",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "brabham",
+          "name": "Brabham"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1981",
+      "series": "f1",
+      "position": "1",
+      "points": "50",
+      "wins": "3",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "brabham",
+          "name": "Brabham"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1980",
+      "series": "f1",
+      "position": "2",
+      "points": "54",
+      "wins": "3",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "brabham",
+          "name": "Brabham"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1979",
+      "series": "f1",
+      "position": "16",
+      "points": "3",
+      "wins": "0",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "brabham-alfa_romeo",
+          "name": "Brabham-Alfa Romeo"
+        },
+        {
+          "constructorId": "brabham-ford",
+          "name": "Brabham-Ford"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1978",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 5,
+      "teams": [
+        {
+          "constructorId": "ensign",
+          "name": "Ensign"
+        },
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        },
+        {
+          "constructorId": "brabham",
+          "name": "Brabham"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 14,
+    "wins": 23,
+    "titles": 3,
+    "rounds": 205,
+    "bySeries": {
+      "f1": {
+        "seasons": 14,
+        "wins": 23,
+        "titles": 3,
+        "rounds": 205
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1952-08-17",
+    "nationality": "Brazilian",
+    "birthplace": "Rio de Janeiro",
+    "birthCountry": "Brazil",
+    "bio": "Won the world title with Brabham in 1981 and 1983, and a third with Williams in 1987. Later raced for Lotus and Benetton.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/piquet/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171346"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nelson_Piquet"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/piquet.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/piquet.webp",
+    "author": "Agência Brasília",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cerimonia_de_entrega_da_medalha_Bras%C3%ADlia_60_anos_-_16.jpg"
+  }
+}

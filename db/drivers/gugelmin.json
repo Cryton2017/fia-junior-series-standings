@@ -1,0 +1,137 @@
+{
+  "driverId": "gugelmin",
+  "givenName": "Maurício",
+  "familyName": "Gugelmin",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1992",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "jordan",
+          "name": "Jordan"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1991",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "leyton",
+          "name": "Leyton House"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1990",
+      "series": "f1",
+      "position": "18",
+      "points": "1",
+      "wins": "0",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "leyton",
+          "name": "Leyton House"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1989",
+      "series": "f1",
+      "position": "16",
+      "points": "4",
+      "wins": "0",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "march",
+          "name": "March"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1988",
+      "series": "f1",
+      "position": "13",
+      "points": "5",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "march",
+          "name": "March"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 5,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 75,
+    "bySeries": {
+      "f1": {
+        "seasons": 5,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 75
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1963-04-20",
+    "nationality": "Brazilian",
+    "birthplace": "Joinville, Santa Catarina",
+    "birthCountry": "Brazil",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/gugelmin/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171471"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurício_Gugelmin"
+      }
+    ]
+  }
+}

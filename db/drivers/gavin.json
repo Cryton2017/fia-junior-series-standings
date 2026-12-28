@@ -1,0 +1,128 @@
+{
+  "driverId": "gavin",
+  "givenName": "Johnny",
+  "familyName": "Servoz-Gavin",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1970",
+      "series": "f1",
+      "position": "21",
+      "points": "2",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "march",
+          "name": "March"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1969",
+      "series": "f1",
+      "position": "18",
+      "points": "1",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "matra-ford",
+          "name": "Matra-Ford"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1968",
+      "series": "f1",
+      "position": "14",
+      "points": "6",
+      "wins": "0",
+      "rounds": 5,
+      "teams": [
+        {
+          "constructorId": "matra-ford",
+          "name": "Matra-Ford"
+        },
+        {
+          "constructorId": "cooper-brm",
+          "name": "Cooper-BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1967",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "matra",
+          "name": "Matra"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 4,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 11,
+    "bySeries": {
+      "f1": {
+        "seasons": 4,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 11
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1942-01-18",
+    "dateOfDeath": "2006-05-29",
+    "nationality": "French",
+    "birthplace": "Grenoble, Rhône-Alpes",
+    "birthCountry": "France",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/gavin/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171767"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Johnny_Servoz-Gavin"
+      }
+    ]
+  }
+}

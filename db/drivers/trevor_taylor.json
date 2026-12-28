@@ -1,0 +1,144 @@
+{
+  "driverId": "trevor_taylor",
+  "givenName": "Trevor",
+  "familyName": "Taylor",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1966",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "shannon",
+          "name": "Shannon"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1964",
+      "series": "f1",
+      "position": "20",
+      "points": "1",
+      "wins": "0",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "brp",
+          "name": "BRP"
+        },
+        {
+          "constructorId": "lotus-brm",
+          "name": "Lotus-BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1963",
+      "series": "f1",
+      "position": "16",
+      "points": "1",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "lotus-climax",
+          "name": "Lotus-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1962",
+      "series": "f1",
+      "position": "10",
+      "points": "6",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "lotus-climax",
+          "name": "Lotus-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1961",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "lotus-climax",
+          "name": "Lotus-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 5,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 27,
+    "bySeries": {
+      "f1": {
+        "seasons": 5,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 27
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1936-12-26",
+    "dateOfDeath": "2010-09-27",
+    "nationality": "British",
+    "birthplace": "Gleadless, Sheffield, England",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/trevor_taylor/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173442"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Trevor_Taylor_(racing_driver)"
+      }
+    ]
+  }
+}

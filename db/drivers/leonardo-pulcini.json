@@ -1,0 +1,90 @@
+{
+  "driverId": "leonardo-pulcini",
+  "givenName": "Leonardo",
+  "familyName": "Pulcini",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2020",
+      "series": "f3",
+      "position": "33",
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Carlin Buzz Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2019",
+      "series": "f3",
+      "position": "8",
+      "points": "78",
+      "wins": "1",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 9,
+    "bySeries": {
+      "f3": {
+        "seasons": 2,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 9
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1998-06-25",
+    "nationality": "Italian",
+    "birthplace": "Rome",
+    "birthCountry": "Italy",
+    "bio": "Won a race in the first FIA F3 season, in 2019, with Hitech, and finished eighth.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q27927282"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Leonardo_Pulcini"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/leonardo-pulcini.json"
+      }
+    ]
+  }
+}

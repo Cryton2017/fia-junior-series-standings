@@ -1,0 +1,89 @@
+{
+  "driverId": "inoue",
+  "givenName": "Taki",
+  "familyName": "Inoue",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1995",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "footwork",
+          "name": "Footwork"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1994",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "simtek",
+          "name": "Simtek"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 18,
+    "bySeries": {
+      "f1": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 18
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1963-09-05",
+    "nationality": "Japanese",
+    "birthplace": "Kobe, Hyōgo",
+    "birthCountry": "Japan",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/inoue/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172985"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Taki_Inoue"
+      }
+    ]
+  }
+}

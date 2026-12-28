@@ -1,0 +1,184 @@
+{
+  "driverId": "kovalainen",
+  "givenName": "Heikki",
+  "familyName": "Kovalainen",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2013",
+      "series": "f1",
+      "position": "22",
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "lotus_f1",
+          "name": "Lotus F1"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2012",
+      "series": "f1",
+      "position": "22",
+      "points": "0",
+      "wins": "0",
+      "rounds": 20,
+      "teams": [
+        {
+          "constructorId": "caterham",
+          "name": "Caterham"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2011",
+      "series": "f1",
+      "position": "22",
+      "points": "0",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "lotus_racing",
+          "name": "Lotus"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2010",
+      "series": "f1",
+      "position": "20",
+      "points": "0",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "lotus_racing",
+          "name": "Lotus"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2009",
+      "series": "f1",
+      "position": "12",
+      "points": "22",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2008",
+      "series": "f1",
+      "position": "7",
+      "points": "53",
+      "wins": "1",
+      "rounds": 18,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2007",
+      "series": "f1",
+      "position": "7",
+      "points": "30",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "renault",
+          "name": "Renault"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 7,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 112,
+    "bySeries": {
+      "f1": {
+        "seasons": 7,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 112
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1981-10-19",
+    "nationality": "Finnish",
+    "birthplace": "Suomussalmi, Kainuu",
+    "birthCountry": "Finland",
+    "bio": "Won the 2008 Hungarian Grand Prix as Lewis Hamilton's team-mate at McLaren. Then spent three seasons with the new Lotus team, later Caterham, and returned for two races with Lotus F1 in 2013.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/kovalainen/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q82891"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Heikki_Kovalainen"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/kovalainen.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/kovalainen.webp",
+    "author": "Morio",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Heikki_Kovalainen_2010_Malaysia.jpg"
+  }
+}

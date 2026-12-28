@@ -1,0 +1,103 @@
+{
+  "driverId": "hiyu-yamakoshi",
+  "givenName": "Hiyu",
+  "familyName": "Yamakoshi",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f2",
+      "position": "24",
+      "points": "2",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "van_amersfoort",
+          "name": "Van Amersfoort Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2026",
+      "series": "f3",
+      "position": "9",
+      "points": "71",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "van_amersfoort",
+          "name": "Van Amersfoort Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 10,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 1
+      },
+      "f3": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 9
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2006-10-13",
+    "nationality": "Japanese",
+    "birthplace": "Itabashi, Tokyo",
+    "birthCountry": "Japan",
+    "bio": "Raced in FIA F3 with Van Amersfoort Racing in 2026, finishing ninth, and stepped up to F2 with the team the same year.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F3 driver profile",
+        "url": "https://www.fiaformula3.com/en/drivers/hiyu-yamakoshi"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q131178901"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hiyu_Yamakoshi"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/hiyu-yamakoshi.json"
+      }
+    ]
+  }
+}

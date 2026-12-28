@@ -1,0 +1,246 @@
+{
+  "driverId": "hakkinen",
+  "givenName": "Mika",
+  "familyName": "Häkkinen",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2001",
+      "series": "f1",
+      "position": "5",
+      "points": "37",
+      "wins": "2",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2000",
+      "series": "f1",
+      "position": "2",
+      "points": "89",
+      "wins": "4",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1999",
+      "series": "f1",
+      "position": "1",
+      "points": "76",
+      "wins": "5",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1998",
+      "series": "f1",
+      "position": "1",
+      "points": "100",
+      "wins": "8",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1997",
+      "series": "f1",
+      "position": "6",
+      "points": "27",
+      "wins": "1",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1996",
+      "series": "f1",
+      "position": "5",
+      "points": "31",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1995",
+      "series": "f1",
+      "position": "7",
+      "points": "17",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1994",
+      "series": "f1",
+      "position": "4",
+      "points": "26",
+      "wins": "0",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1993",
+      "series": "f1",
+      "position": "15",
+      "points": "4",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1992",
+      "series": "f1",
+      "position": "8",
+      "points": "11",
+      "wins": "0",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "team_lotus",
+          "name": "Team Lotus"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1991",
+      "series": "f1",
+      "position": "16",
+      "points": "2",
+      "wins": "0",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "team_lotus",
+          "name": "Team Lotus"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 11,
+    "wins": 20,
+    "titles": 2,
+    "rounds": 163,
+    "bySeries": {
+      "f1": {
+        "seasons": 11,
+        "wins": 20,
+        "titles": 2,
+        "rounds": 163
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1968-09-28",
+    "nationality": "Finnish",
+    "birthplace": "Vantaa, Uusimaa",
+    "birthCountry": "Finland",
+    "bio": "Started in F1 with Lotus in 1991 and moved to McLaren, where he won his first Grand Prix in 1997. Won back-to-back world titles with McLaren in 1998 and 1999.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/hakkinen/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172842"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mika_Häkkinen"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/hakkinen.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/hakkinen.webp",
+    "author": "Yu Chu Chin",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mika_H%C3%A4kkinen_at_the_2026_Adelaide_Motorsport_Festival_(028A7498).jpg"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "driverId": "roy-nissany",
+  "givenName": "Roy",
+  "familyName": "Nissany",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2023",
+      "series": "f2",
+      "position": "21",
+      "points": "0",
+      "wins": "0",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "PHM Racing by Charouz"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f2",
+      "position": "19",
+      "points": "20",
+      "wins": "0",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "dams",
+          "name": "DAMS"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f2",
+      "position": "16",
+      "points": "16",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "dams",
+          "name": "DAMS"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2020",
+      "series": "f2",
+      "position": "19",
+      "points": "5",
+      "wins": "0",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "trident",
+          "name": "Trident"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2018",
+      "series": "f2",
+      "position": "22",
+      "points": "1",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "campos",
+          "name": "Campos Vexatec Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 5,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 56,
+    "bySeries": {
+      "f2": {
+        "seasons": 5,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 56
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1994-11-30",
+    "nationality": "Israeli",
+    "birthplace": "Tel Aviv",
+    "birthCountry": "Israel",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q7373213"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Roy_Nissany"
+      }
+    ]
+  }
+}

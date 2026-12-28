@@ -1,0 +1,69 @@
+{
+  "driverId": "sergio-canamasas",
+  "givenName": "Sergio",
+  "familyName": "Canamasas",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2017",
+      "series": "f2",
+      "position": "14",
+      "points": "21",
+      "wins": "0",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "trident",
+          "name": "Trident"
+        },
+        {
+          "constructorId": "rapax",
+          "name": "Rapax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 7,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 7
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1986-04-30",
+    "nationality": "Spanish",
+    "birthplace": "Barcelona",
+    "birthCountry": "Spain",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q781624"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sergio_Canamasas"
+      }
+    ]
+  }
+}

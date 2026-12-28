@@ -1,0 +1,216 @@
+{
+  "driverId": "tsunoda",
+  "givenName": "Yuki",
+  "familyName": "Tsunoda",
+  "series": [
+    "f3",
+    "f2",
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f1",
+      "position": "20",
+      "points": "1",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "rb",
+          "name": "RB F1 Team"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f1",
+      "position": "17",
+      "points": "33",
+      "wins": "0",
+      "rounds": 24,
+      "teams": [
+        {
+          "constructorId": "rb",
+          "name": "RB F1 Team"
+        },
+        {
+          "constructorId": "red_bull",
+          "name": "Red Bull"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f1",
+      "position": "12",
+      "points": "30",
+      "wins": "0",
+      "rounds": 24,
+      "teams": [
+        {
+          "constructorId": "rb",
+          "name": "RB F1 Team"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f1",
+      "position": "14",
+      "points": "17",
+      "wins": "0",
+      "rounds": 22,
+      "teams": [
+        {
+          "constructorId": "alphatauri",
+          "name": "AlphaTauri"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f1",
+      "position": "17",
+      "points": "12",
+      "wins": "0",
+      "rounds": 22,
+      "teams": [
+        {
+          "constructorId": "alphatauri",
+          "name": "AlphaTauri"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f1",
+      "position": "14",
+      "points": "32",
+      "wins": "0",
+      "rounds": 22,
+      "teams": [
+        {
+          "constructorId": "alphatauri",
+          "name": "AlphaTauri"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2020",
+      "series": "f2",
+      "position": "3",
+      "points": "200",
+      "wins": "3",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Carlin"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2019",
+      "series": "f3",
+      "position": "9",
+      "points": "67",
+      "wins": "1",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "jenzer",
+          "name": "Jenzer Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 8,
+    "wins": 4,
+    "titles": 0,
+    "rounds": 137,
+    "bySeries": {
+      "f1": {
+        "seasons": 6,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 117
+      },
+      "f2": {
+        "seasons": 1,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 12
+      },
+      "f3": {
+        "seasons": 1,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 8
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2000-05-11",
+    "nationality": "Japanese",
+    "birthplace": "Sagamihara, Kanagawa",
+    "birthCountry": "Japan",
+    "bio": "Third in F2 with Carlin in 2020, then joined AlphaTauri in 2021. Has raced for the team ever since, with a spell at Red Bull in 2025.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/tsunoda/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q59209579"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yuki_Tsunoda"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/tsunoda.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/tsunoda.webp",
+    "author": "Yu Chu Chin",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Yuki_Tsunoda_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8096).jpg"
+  }
+}

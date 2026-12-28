@@ -1,0 +1,107 @@
+{
+  "driverId": "mieres",
+  "givenName": "Roberto",
+  "familyName": "Mieres",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1955",
+      "series": "f1",
+      "position": "8",
+      "points": "7",
+      "wins": "0",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1954",
+      "series": "f1",
+      "position": "11",
+      "points": "6",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1953",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "gordini",
+          "name": "Gordini"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 17,
+    "bySeries": {
+      "f1": {
+        "seasons": 3,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 17
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1924-12-03",
+    "dateOfDeath": "2012-01-26",
+    "nationality": "Argentine",
+    "birthplace": "Mar del Plata",
+    "birthCountry": "Argentina",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/mieres/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171777"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Roberto_Mieres"
+      }
+    ]
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "driverId": "maldonado",
+  "givenName": "Pastor",
+  "familyName": "Maldonado",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2015",
+      "series": "f1",
+      "position": "14",
+      "points": "27",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "lotus_f1",
+          "name": "Lotus F1"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2014",
+      "series": "f1",
+      "position": "16",
+      "points": "2",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "lotus_f1",
+          "name": "Lotus F1"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2013",
+      "series": "f1",
+      "position": "18",
+      "points": "1",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2012",
+      "series": "f1",
+      "position": "15",
+      "points": "45",
+      "wins": "1",
+      "rounds": 20,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2011",
+      "series": "f1",
+      "position": "19",
+      "points": "1",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 5,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 96,
+    "bySeries": {
+      "f1": {
+        "seasons": 5,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 96
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1985-03-09",
+    "nationality": "Venezuelan",
+    "birthplace": "Maracay, Aragua",
+    "birthCountry": "Venezuela",
+    "bio": "Won the 2012 Spanish Grand Prix for Williams, the team's first win in eight years. Raced in F1 from 2011 to 2015, the last two seasons with Lotus.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/maldonado/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q82845"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pastor_Maldonado"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/maldonado.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/maldonado.webp",
+    "author": "Morio",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pastor_Maldonado_2015_Malaysia.jpg"
+  }
+}

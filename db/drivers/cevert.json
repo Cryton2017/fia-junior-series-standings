@@ -1,0 +1,138 @@
+{
+  "driverId": "cevert",
+  "givenName": "François",
+  "familyName": "Cevert",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1973",
+      "series": "f1",
+      "position": "4",
+      "points": "47",
+      "wins": "0",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "tyrrell",
+          "name": "Tyrrell"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1972",
+      "series": "f1",
+      "position": "6",
+      "points": "15",
+      "wins": "0",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "tyrrell",
+          "name": "Tyrrell"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1971",
+      "series": "f1",
+      "position": "3",
+      "points": "26",
+      "wins": "1",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "tyrrell",
+          "name": "Tyrrell"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1970",
+      "series": "f1",
+      "position": "22",
+      "points": "1",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "march",
+          "name": "March"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 4,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 47,
+    "bySeries": {
+      "f1": {
+        "seasons": 4,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 47
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1944-02-25",
+    "dateOfDeath": "1973-10-06",
+    "nationality": "French",
+    "birthplace": "Paris",
+    "birthCountry": "France",
+    "bio": "Was Jackie Stewart's team-mate at Tyrrell and won the 1971 United States Grand Prix. Was killed in qualifying at the same circuit, Watkins Glen, in 1973, the race that was to have been Stewart's last.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/cevert/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172773"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/François_Cevert"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/cevert.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/cevert.webp",
+    "author": "Raimund Kommer",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Francois_Cevert_1973.jpg"
+  }
+}

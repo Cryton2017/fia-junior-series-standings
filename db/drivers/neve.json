@@ -1,0 +1,95 @@
+{
+  "driverId": "neve",
+  "givenName": "Patrick",
+  "familyName": "Nève",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1977",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "march",
+          "name": "March"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1976",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "brabham-ford",
+          "name": "Brabham-Ford"
+        },
+        {
+          "constructorId": "ensign",
+          "name": "Ensign"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 10,
+    "bySeries": {
+      "f1": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 10
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1949-10-13",
+    "dateOfDeath": "2017-03-12",
+    "nationality": "Belgian",
+    "birthplace": "Liège",
+    "birthCountry": "Belgium",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/neve/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172187"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Patrick_Nève"
+      }
+    ]
+  }
+}

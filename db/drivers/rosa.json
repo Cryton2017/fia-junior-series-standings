@@ -1,0 +1,201 @@
+{
+  "driverId": "rosa",
+  "givenName": "Pedro",
+  "familyName": "de la Rosa",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2012",
+      "series": "f1",
+      "position": "25",
+      "points": "0",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "hrt",
+          "name": "HRT"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2011",
+      "series": "f1",
+      "position": "20",
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "sauber",
+          "name": "Sauber"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2010",
+      "series": "f1",
+      "position": "17",
+      "points": "6",
+      "wins": "0",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "sauber",
+          "name": "Sauber"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2006",
+      "series": "f1",
+      "position": "11",
+      "points": "19",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2005",
+      "series": "f1",
+      "position": "20",
+      "points": "4",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2002",
+      "series": "f1",
+      "position": "21",
+      "points": "0",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "jaguar",
+          "name": "Jaguar"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2001",
+      "series": "f1",
+      "position": "16",
+      "points": "3",
+      "wins": "0",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "jaguar",
+          "name": "Jaguar"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2000",
+      "series": "f1",
+      "position": "16",
+      "points": "2",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "arrows",
+          "name": "Arrows"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1999",
+      "series": "f1",
+      "position": "18",
+      "points": "1",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "arrows",
+          "name": "Arrows"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 9,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 106,
+    "bySeries": {
+      "f1": {
+        "seasons": 9,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 106
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1971-02-24",
+    "nationality": "Spanish",
+    "birthplace": "Barcelona, Catalonia",
+    "birthCountry": "Spain",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/rosa/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q82924"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pedro_de_la_Rosa"
+      }
+    ]
+  }
+}

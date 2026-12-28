@@ -1,0 +1,66 @@
+{
+  "driverId": "cameron-das",
+  "givenName": "Cameron",
+  "familyName": "Das",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2020",
+      "series": "f3",
+      "position": "25",
+      "points": "0",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Carlin Buzz Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 9,
+    "bySeries": {
+      "f3": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 9
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2000-03-17",
+    "nationality": "American",
+    "birthplace": "Baltimore, Maryland",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q27628163"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cameron_Das"
+      }
+    ]
+  }
+}

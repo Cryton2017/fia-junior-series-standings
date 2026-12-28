@@ -1,0 +1,150 @@
+{
+  "driverId": "nikola-tsolov",
+  "givenName": "Nikola",
+  "familyName": "Tsolov",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f2",
+      "position": "2",
+      "points": "220",
+      "wins": "6",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "campos",
+          "name": "Campos Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f2",
+      "position": "18",
+      "points": "12",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "campos",
+          "name": "Campos Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f3",
+      "position": "2",
+      "points": "124",
+      "wins": "2",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "campos",
+          "name": "Campos Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f3",
+      "position": "11",
+      "points": "75",
+      "wins": "3",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "art_grand_prix",
+          "name": "ART Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f3",
+      "position": "23",
+      "points": "6",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "art_grand_prix",
+          "name": "ART Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 4,
+    "wins": 11,
+    "titles": 0,
+    "rounds": 44,
+    "bySeries": {
+      "f2": {
+        "seasons": 2,
+        "wins": 6,
+        "titles": 0,
+        "rounds": 16
+      },
+      "f3": {
+        "seasons": 3,
+        "wins": 5,
+        "titles": 0,
+        "rounds": 28
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2006-12-21",
+    "nationality": "Bulgarian",
+    "birthplace": "Sofia",
+    "birthCountry": "Bulgaria",
+    "bio": "Runner-up in FIA F3 with Campos Racing in 2025, then runner-up in F2 with Campos in 2026, winning six races.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F2 driver profile",
+        "url": "https://www.fiaformula2.com/en/drivers/nikola-tsolov"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q111797244"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nikola_Tsolov"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/nikola-tsolov.json"
+      }
+    ]
+  }
+}

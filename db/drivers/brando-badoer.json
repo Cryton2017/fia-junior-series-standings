@@ -1,0 +1,96 @@
+{
+  "driverId": "brando-badoer",
+  "givenName": "Brando",
+  "familyName": "Badoer",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f3",
+      "position": "8",
+      "points": "71",
+      "wins": "1",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Rodin Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f3",
+      "position": "24",
+      "points": "13",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 19,
+    "bySeries": {
+      "f3": {
+        "seasons": 2,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 19
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2006-09-15",
+    "nationality": "Italian",
+    "birthplace": "Montebelluna, Veneto",
+    "birthCountry": "Italy",
+    "bio": "Started in FIA F3 with PREMA Racing in 2025, then moved to Rodin Motorsport for 2026 and took his first win.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F3 driver profile",
+        "url": "https://www.fiaformula3.com/en/drivers/brando-badoer"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q125716910"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brando_Badoer"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/brando-badoer.json"
+      }
+    ]
+  }
+}

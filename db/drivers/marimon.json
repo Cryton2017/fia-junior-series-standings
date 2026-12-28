@@ -1,0 +1,107 @@
+{
+  "driverId": "marimon",
+  "givenName": "Onofre",
+  "familyName": "Marimón",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1954",
+      "series": "f1",
+      "position": "14",
+      "points": "4.14",
+      "wins": "0",
+      "rounds": 5,
+      "teams": [
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1953",
+      "series": "f1",
+      "position": "11",
+      "points": "4",
+      "wins": "0",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1951",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 12,
+    "bySeries": {
+      "f1": {
+        "seasons": 3,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 12
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1923-12-19",
+    "dateOfDeath": "1954-07-31",
+    "nationality": "Argentine",
+    "birthplace": "Zárate, Buenos Aires",
+    "birthCountry": "Argentina",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/marimon/"
+      },
+      {
+        "facts": [
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171624"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Onofre_Marimón"
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "driverId": "sami-meguetounif",
+  "givenName": "Sami",
+  "familyName": "Meguetounif",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2025",
+      "series": "f2",
+      "position": "21",
+      "points": "2",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "trident",
+          "name": "TRIDENT"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f3",
+      "position": "8",
+      "points": "84",
+      "wins": "2",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "trident",
+          "name": "Trident"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 2,
+    "titles": 0,
+    "rounds": 20,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 10
+      },
+      "f3": {
+        "seasons": 1,
+        "wins": 2,
+        "titles": 0,
+        "rounds": 10
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2004-05-24",
+    "nationality": "French",
+    "birthplace": "Marseille, Bouches-du-Rhône",
+    "birthCountry": "France",
+    "bio": "Eighth in FIA F3 with Trident in 2024, winning twice, then moved up to F2 with Trident in 2025.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q108799958"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sami_Meguetounif"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/sami-meguetounif.json"
+      }
+    ]
+  }
+}

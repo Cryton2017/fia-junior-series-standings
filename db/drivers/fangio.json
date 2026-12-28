@@ -1,0 +1,204 @@
+{
+  "driverId": "fangio",
+  "givenName": "Juan",
+  "familyName": "Fangio",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1958",
+      "series": "f1",
+      "position": "14",
+      "points": "7",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1957",
+      "series": "f1",
+      "position": "1",
+      "points": "40",
+      "wins": "4",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1956",
+      "series": "f1",
+      "position": "1",
+      "points": "30",
+      "wins": "3",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1955",
+      "series": "f1",
+      "position": "1",
+      "points": "40",
+      "wins": "4",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1954",
+      "series": "f1",
+      "position": "1",
+      "points": "42",
+      "wins": "6",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        },
+        {
+          "constructorId": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1953",
+      "series": "f1",
+      "position": "2",
+      "points": "28",
+      "wins": "1",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1951",
+      "series": "f1",
+      "position": "1",
+      "points": "31",
+      "wins": "3",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "alfa",
+          "name": "Alfa Romeo"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1950",
+      "series": "f1",
+      "position": "2",
+      "points": "27",
+      "wins": "3",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "alfa",
+          "name": "Alfa Romeo"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 8,
+    "wins": 24,
+    "titles": 5,
+    "rounds": 51,
+    "bySeries": {
+      "f1": {
+        "seasons": 8,
+        "wins": 24,
+        "titles": 5,
+        "rounds": 51
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1911-06-24",
+    "dateOfDeath": "1995-07-17",
+    "nationality": "Argentine",
+    "birthplace": "Balcarce, Buenos Aires",
+    "birthCountry": "Argentina",
+    "bio": "Won five world titles in the 1950s, with Alfa Romeo, Maserati, Mercedes and Ferrari, a record that stood for almost half a century. Retired early in 1958.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/fangio/"
+      },
+      {
+        "facts": [
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q2069"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Juan_Manuel_Fangio"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/fangio.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/fangio.webp",
+    "author": "Unknown author",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Juan_Manuel_Fangio_(circa_1952).jpg"
+  }
+}

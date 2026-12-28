@@ -1,0 +1,107 @@
+{
+  "driverId": "fagioli",
+  "givenName": "Luigi",
+  "familyName": "Fagioli",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1951",
+      "series": "f1",
+      "position": "11",
+      "points": "4",
+      "wins": "1",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "alfa",
+          "name": "Alfa Romeo"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1950",
+      "series": "f1",
+      "position": "3",
+      "points": "24",
+      "wins": "0",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "alfa",
+          "name": "Alfa Romeo"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 7,
+    "bySeries": {
+      "f1": {
+        "seasons": 2,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 7
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1898-06-09",
+    "dateOfDeath": "1952-06-20",
+    "nationality": "Italian",
+    "birthplace": "Osimo, Ancona",
+    "birthCountry": "Italy",
+    "bio": "Finished third in the first world championship, in 1950, with Alfa Romeo. Shared the 1951 French Grand Prix win with Juan Manuel Fangio, who took over his car, and remains the oldest driver to win a championship Grand Prix.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/fagioli/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173038"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Luigi_Fagioli"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/fagioli.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/fagioli.webp",
+    "author": "Agence de presse Meurisse",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Luigi_Fagioli_in_his_Maserati_at_the_1932_Targa_Florio_(cropped).jpg"
+  }
+}

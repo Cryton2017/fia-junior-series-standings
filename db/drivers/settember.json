@@ -1,0 +1,91 @@
+{
+  "driverId": "settember",
+  "givenName": "Tony",
+  "familyName": "Settember",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1963",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "scirocco",
+          "name": "Scirocco"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1962",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "emeryson",
+          "name": "Emeryson"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 9,
+    "bySeries": {
+      "f1": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 9
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1926-07-10",
+    "dateOfDeath": "2014-05-04",
+    "nationality": "American",
+    "birthplace": "Manila",
+    "birthCountry": "Philippines",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/settember/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172361"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tony_Settember"
+      }
+    ]
+  }
+}

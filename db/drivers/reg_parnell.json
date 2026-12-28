@@ -1,0 +1,132 @@
+{
+  "driverId": "reg_parnell",
+  "givenName": "Reg",
+  "familyName": "Parnell",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1954",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1952",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "cooper",
+          "name": "Cooper"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1951",
+      "series": "f1",
+      "position": "10",
+      "points": "5",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        },
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1950",
+      "series": "f1",
+      "position": "11",
+      "points": "4",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "alfa",
+          "name": "Alfa Romeo"
+        },
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 4,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 7,
+    "bySeries": {
+      "f1": {
+        "seasons": 4,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 7
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1911-07-02",
+    "dateOfDeath": "1964-01-07",
+    "nationality": "British",
+    "birthplace": "Derby, Derbyshire, England",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/reg_parnell/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172057"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Reg_Parnell"
+      }
+    ]
+  }
+}

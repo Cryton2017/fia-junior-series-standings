@@ -1,0 +1,247 @@
+{
+  "driverId": "senna",
+  "givenName": "Ayrton",
+  "familyName": "Senna",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1994",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1993",
+      "series": "f1",
+      "position": "2",
+      "points": "73",
+      "wins": "5",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1992",
+      "series": "f1",
+      "position": "4",
+      "points": "50",
+      "wins": "3",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1991",
+      "series": "f1",
+      "position": "1",
+      "points": "96",
+      "wins": "7",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1990",
+      "series": "f1",
+      "position": "1",
+      "points": "78",
+      "wins": "6",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1989",
+      "series": "f1",
+      "position": "2",
+      "points": "60",
+      "wins": "6",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1988",
+      "series": "f1",
+      "position": "1",
+      "points": "90",
+      "wins": "8",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1987",
+      "series": "f1",
+      "position": "3",
+      "points": "57",
+      "wins": "2",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "team_lotus",
+          "name": "Team Lotus"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1986",
+      "series": "f1",
+      "position": "4",
+      "points": "55",
+      "wins": "2",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "team_lotus",
+          "name": "Team Lotus"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1985",
+      "series": "f1",
+      "position": "4",
+      "points": "38",
+      "wins": "2",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "team_lotus",
+          "name": "Team Lotus"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1984",
+      "series": "f1",
+      "position": "9",
+      "points": "13",
+      "wins": "0",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "toleman",
+          "name": "Toleman"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 11,
+    "wins": 41,
+    "titles": 3,
+    "rounds": 161,
+    "bySeries": {
+      "f1": {
+        "seasons": 11,
+        "wins": 41,
+        "titles": 3,
+        "rounds": 161
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1960-03-21",
+    "dateOfDeath": "1994-05-01",
+    "nationality": "Brazilian",
+    "birthplace": "São Paulo",
+    "birthCountry": "Brazil",
+    "bio": "Reached F1 with Toleman in 1984 and won for the first time with Lotus a year later. Took three world titles with McLaren, in 1988, 1990 and 1991, and was best known for his speed over a single lap. Was killed in the 1994 San Marino Grand Prix.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/senna/"
+      },
+      {
+        "facts": [
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q10490"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ayrton_Senna"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/senna.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/senna.webp",
+    "author": "Instituto Ayrton Senna",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ayrton_Senna_9_-_Cropped.jpg"
+  }
+}

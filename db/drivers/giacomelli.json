@@ -1,0 +1,169 @@
+{
+  "driverId": "giacomelli",
+  "givenName": "Bruno",
+  "familyName": "Giacomelli",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1983",
+      "series": "f1",
+      "position": "19",
+      "points": "1",
+      "wins": "0",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "toleman",
+          "name": "Toleman"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1982",
+      "series": "f1",
+      "position": "22",
+      "points": "2",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "alfa",
+          "name": "Alfa Romeo"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1981",
+      "series": "f1",
+      "position": "15",
+      "points": "7",
+      "wins": "0",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "alfa",
+          "name": "Alfa Romeo"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1980",
+      "series": "f1",
+      "position": "18",
+      "points": "4",
+      "wins": "0",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "alfa",
+          "name": "Alfa Romeo"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1979",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "alfa",
+          "name": "Alfa Romeo"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1978",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 5,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1977",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 7,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 69,
+    "bySeries": {
+      "f1": {
+        "seasons": 7,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 69
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1952-09-10",
+    "nationality": "Italian",
+    "birthplace": "Poncarale, Brescia",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/giacomelli/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173112"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bruno_Giacomelli"
+      }
+    ]
+  }
+}

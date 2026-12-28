@@ -1,0 +1,98 @@
+{
+  "driverId": "kaylen-frederick",
+  "givenName": "Kaylen",
+  "familyName": "Frederick",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2023",
+      "series": "f3",
+      "position": "21",
+      "points": "11",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "art_grand_prix",
+          "name": "ART Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f3",
+      "position": "17",
+      "points": "27",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f3",
+      "position": "22",
+      "points": "2",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Carlin Buzz"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 22,
+    "bySeries": {
+      "f3": {
+        "seasons": 3,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 22
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2002-06-04",
+    "nationality": "American",
+    "birthplace": "Potomac, Maryland",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q106302249"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kaylen_Frederick"
+      }
+    ]
+  }
+}

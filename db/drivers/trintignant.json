@@ -1,0 +1,345 @@
+{
+  "driverId": "trintignant",
+  "givenName": "Maurice",
+  "familyName": "Trintignant",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1964",
+      "series": "f1",
+      "position": "17",
+      "points": "2",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1963",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "lola",
+          "name": "Lola"
+        },
+        {
+          "constructorId": "lotus-climax",
+          "name": "Lotus-Climax"
+        },
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1962",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "lotus-climax",
+          "name": "Lotus-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1961",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 5,
+      "teams": [
+        {
+          "constructorId": "cooper-maserati",
+          "name": "Cooper-Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1960",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "cooper-climax",
+          "name": "Cooper-Climax"
+        },
+        {
+          "constructorId": "cooper-maserati",
+          "name": "Cooper-Maserati"
+        },
+        {
+          "constructorId": "aston_martin",
+          "name": "Aston Martin"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1959",
+      "series": "f1",
+      "position": "5",
+      "points": "19",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "cooper-climax",
+          "name": "Cooper-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1958",
+      "series": "f1",
+      "position": "7",
+      "points": "12",
+      "wins": "1",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "cooper",
+          "name": "Cooper"
+        },
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        },
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1957",
+      "series": "f1",
+      "position": "13",
+      "points": "5",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1956",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 5,
+      "teams": [
+        {
+          "constructorId": "vanwall",
+          "name": "Vanwall"
+        },
+        {
+          "constructorId": "bugatti",
+          "name": "Bugatti"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1955",
+      "series": "f1",
+      "position": "4",
+      "points": "10",
+      "wins": "1",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1954",
+      "series": "f1",
+      "position": "4",
+      "points": "17",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1953",
+      "series": "f1",
+      "position": "12",
+      "points": "4",
+      "wins": "0",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "gordini",
+          "name": "Gordini"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1952",
+      "series": "f1",
+      "position": "17",
+      "points": "2",
+      "wins": "0",
+      "rounds": 5,
+      "teams": [
+        {
+          "constructorId": "simca",
+          "name": "Simca"
+        },
+        {
+          "constructorId": "gordini",
+          "name": "Gordini"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1951",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "simca",
+          "name": "Simca"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1950",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "simca",
+          "name": "Simca"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 15,
+    "wins": 2,
+    "titles": 0,
+    "rounds": 83,
+    "bySeries": {
+      "f1": {
+        "seasons": 15,
+        "wins": 2,
+        "titles": 0,
+        "rounds": 83
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1917-10-30",
+    "dateOfDeath": "2005-02-13",
+    "nationality": "French",
+    "birthplace": "Sainte-Cécile-les-Vignes, Vaucluse",
+    "birthCountry": "France",
+    "bio": "Won the Monaco Grand Prix twice, for Ferrari in 1955 and in Rob Walker's Cooper in 1958, and also won the Le Mans 24 Hours in 1954. Raced in the world championship for 15 seasons.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/trintignant/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171438"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurice_Trintignant"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/trintignant.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/trintignant.webp",
+    "author": "El Gráfico",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Maurice_Trintignant_-_El_Gr%C3%A1fico_1801.jpg"
+  }
+}

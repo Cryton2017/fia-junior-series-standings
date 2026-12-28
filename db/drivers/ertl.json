@@ -1,0 +1,124 @@
+{
+  "driverId": "ertl",
+  "givenName": "Harald",
+  "familyName": "Ertl",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1978",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "ensign",
+          "name": "Ensign"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1977",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "hesketh",
+          "name": "Hesketh"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1976",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "hesketh",
+          "name": "Hesketh"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1975",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "hesketh",
+          "name": "Hesketh"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 4,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 20,
+    "bySeries": {
+      "f1": {
+        "seasons": 4,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 20
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1948-08-31",
+    "dateOfDeath": "1982-04-07",
+    "nationality": "Austrian",
+    "birthplace": "Zell am See, Salzburg",
+    "birthCountry": "Austria",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/ertl/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q78548"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harald_Ertl"
+      }
+    ]
+  }
+}

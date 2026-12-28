@@ -1,0 +1,179 @@
+{
+  "driverId": "trips",
+  "givenName": "Wolfgang",
+  "familyName": "von Trips",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1961",
+      "series": "f1",
+      "position": "2",
+      "points": "33",
+      "wins": "2",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1960",
+      "series": "f1",
+      "position": "7",
+      "points": "10",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        },
+        {
+          "constructorId": "cooper-maserati",
+          "name": "Cooper-Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1959",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "porsche",
+          "name": "Porsche"
+        },
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1958",
+      "series": "f1",
+      "position": "11",
+      "points": "9",
+      "wins": "0",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1957",
+      "series": "f1",
+      "position": "14",
+      "points": "4",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1956",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 6,
+    "wins": 2,
+    "titles": 0,
+    "rounds": 28,
+    "bySeries": {
+      "f1": {
+        "seasons": 6,
+        "wins": 2,
+        "titles": 0,
+        "rounds": 28
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1928-05-04",
+    "dateOfDeath": "1961-09-10",
+    "nationality": "German",
+    "birthplace": "Cologne, Rhineland, Prussia",
+    "birthCountry": "Germany",
+    "bio": "Won the Dutch and British Grands Prix for Ferrari in 1961 and led the championship going into Monza, where he was killed in a crash that also killed spectators. Team-mate Phil Hill won the title by a point.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/trips/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q57451"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wolfgang_von_Trips"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/trips.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/trips.webp",
+    "author": "Spin2Win at English Wikipedia",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Wolfgang_von_Trips_in_1957.JPG"
+  }
+}

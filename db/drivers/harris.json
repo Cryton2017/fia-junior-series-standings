@@ -1,0 +1,75 @@
+{
+  "driverId": "harris",
+  "givenName": "Mike",
+  "familyName": "Harris",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1962",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "cooper-alfa_romeo",
+          "name": "Cooper-Alfa Romeo"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 1,
+    "bySeries": {
+      "f1": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 1
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1939-05-25",
+    "dateOfDeath": "2021-11-08",
+    "nationality": "South African",
+    "birthplace": "Mufulira",
+    "birthCountry": "Zambia",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/harris/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172606"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mike_Harris_(racing_driver)"
+      }
+    ]
+  }
+}

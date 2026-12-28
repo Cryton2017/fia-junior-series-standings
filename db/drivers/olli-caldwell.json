@@ -1,0 +1,135 @@
+{
+  "driverId": "olli-caldwell",
+  "givenName": "Olli",
+  "familyName": "Caldwell",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2022",
+      "series": "f2",
+      "position": "21",
+      "points": "12",
+      "wins": "0",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "campos",
+          "name": "Campos Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f2",
+      "position": "26",
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "campos",
+          "name": "Campos Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f3",
+      "position": "8",
+      "points": "93",
+      "wins": "1",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2020",
+      "series": "f3",
+      "position": "16",
+      "points": "18",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "trident",
+          "name": "Trident"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 31,
+    "bySeries": {
+      "f2": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 15
+      },
+      "f3": {
+        "seasons": 2,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 16
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2002-06-11",
+    "nationality": "British",
+    "birthplace": "Winchester",
+    "birthCountry": "United Kingdom",
+    "bio": "Won a FIA F3 race for PREMA Racing in 2021, then raced in F2 with Campos Racing.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q85314596"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olli_Caldwell"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/olli-caldwell.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/olli-caldwell.webp",
+    "author": "KVYTICAL",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Olli_Caldwell_in_2023.jpg"
+  }
+}

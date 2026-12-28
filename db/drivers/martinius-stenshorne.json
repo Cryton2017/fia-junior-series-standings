@@ -1,0 +1,139 @@
+{
+  "driverId": "martinius-stenshorne",
+  "givenName": "Martinius",
+  "familyName": "Stenshorne",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f2",
+      "position": "7",
+      "points": "118",
+      "wins": "2",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Rodin Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f2",
+      "position": "20",
+      "points": "2",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "trident",
+          "name": "TRIDENT"
+        },
+        {
+          "constructorId": "rodin",
+          "name": "Rodin Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f3",
+      "position": "5",
+      "points": "89",
+      "wins": "2",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech TGR"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f3",
+      "position": "18",
+      "points": "38",
+      "wins": "1",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech Pulse-Eight"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 5,
+    "titles": 0,
+    "rounds": 36,
+    "bySeries": {
+      "f2": {
+        "seasons": 2,
+        "wins": 2,
+        "titles": 0,
+        "rounds": 17
+      },
+      "f3": {
+        "seasons": 2,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 19
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2006-02-02",
+    "nationality": "Norwegian",
+    "birthplace": "Hokksund, Buskerud",
+    "birthCountry": "Norway",
+    "bio": "Fifth in FIA F3 with Hitech in 2025, then moved up to F2, winning twice with Rodin Motorsport in 2026.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F2 driver profile",
+        "url": "https://www.fiaformula2.com/en/drivers/martinius-stenshorne"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q115515317"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Martinius_Stenshorne"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/martinius-stenshorne.json"
+      }
+    ]
+  }
+}

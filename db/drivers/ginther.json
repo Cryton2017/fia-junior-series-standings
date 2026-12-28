@@ -1,0 +1,194 @@
+{
+  "driverId": "ginther",
+  "givenName": "Richie",
+  "familyName": "Ginther",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1966",
+      "series": "f1",
+      "position": "11",
+      "points": "5",
+      "wins": "0",
+      "rounds": 5,
+      "teams": [
+        {
+          "constructorId": "cooper-maserati",
+          "name": "Cooper-Maserati"
+        },
+        {
+          "constructorId": "honda",
+          "name": "Honda"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1965",
+      "series": "f1",
+      "position": "7",
+      "points": "11",
+      "wins": "1",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "honda",
+          "name": "Honda"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1964",
+      "series": "f1",
+      "position": "5",
+      "points": "23",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1963",
+      "series": "f1",
+      "position": "3",
+      "points": "29",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1962",
+      "series": "f1",
+      "position": "8",
+      "points": "10",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1961",
+      "series": "f1",
+      "position": "5",
+      "points": "16",
+      "wins": "0",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1960",
+      "series": "f1",
+      "position": "9",
+      "points": "8",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        },
+        {
+          "constructorId": "scarab",
+          "name": "Scarab"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 7,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 53,
+    "bySeries": {
+      "f1": {
+        "seasons": 7,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 53
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1930-08-05",
+    "dateOfDeath": "1989-09-20",
+    "nationality": "American",
+    "birthplace": "Los Angeles, California",
+    "birthCountry": "United States",
+    "bio": "Gave Honda its first Grand Prix win, in Mexico in 1965, the last race of the 1.5-litre era. Earlier raced for Ferrari and BRM, finishing third in 1963.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/ginther/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171460"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Richie_Ginther"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/ginther.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/ginther.webp",
+    "author": "Los Angeles Times",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Richie_Ginther_and_Roger_Penske,_1964_(cropped).jpg"
+  }
+}

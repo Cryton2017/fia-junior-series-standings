@@ -1,0 +1,183 @@
+{
+  "driverId": "kubica",
+  "givenName": "Robert",
+  "familyName": "Kubica",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2021",
+      "series": "f1",
+      "position": "20",
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "alfa",
+          "name": "Alfa Romeo"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2019",
+      "series": "f1",
+      "position": "19",
+      "points": "1",
+      "wins": "0",
+      "rounds": 21,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2010",
+      "series": "f1",
+      "position": "8",
+      "points": "136",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "renault",
+          "name": "Renault"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2009",
+      "series": "f1",
+      "position": "14",
+      "points": "17",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "bmw_sauber",
+          "name": "BMW Sauber"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2008",
+      "series": "f1",
+      "position": "4",
+      "points": "75",
+      "wins": "1",
+      "rounds": 18,
+      "teams": [
+        {
+          "constructorId": "bmw_sauber",
+          "name": "BMW Sauber"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2007",
+      "series": "f1",
+      "position": "6",
+      "points": "39",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "bmw_sauber",
+          "name": "BMW Sauber"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2006",
+      "series": "f1",
+      "position": "16",
+      "points": "6",
+      "wins": "0",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "bmw_sauber",
+          "name": "BMW Sauber"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 7,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 99,
+    "bySeries": {
+      "f1": {
+        "seasons": 7,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 99
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1984-12-07",
+    "nationality": "Polish",
+    "birthplace": "Kraków",
+    "birthCountry": "Poland",
+    "bio": "Won the 2008 Canadian Grand Prix for BMW Sauber, a year after a huge crash at the same circuit. Serious injuries in a rally crash in 2011 kept him out of F1 until 2019, when he returned with Williams.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/kubica/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q160359"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Robert_Kubica"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/kubica.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/kubica.webp",
+    "author": "bonebeast",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Robert_Kubica_at_Monza_2023.jpg"
+  }
+}

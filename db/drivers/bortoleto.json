@@ -1,0 +1,147 @@
+{
+  "driverId": "bortoleto",
+  "givenName": "Gabriel",
+  "familyName": "Bortoleto",
+  "series": [
+    "f3",
+    "f2",
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f1",
+      "position": "14",
+      "points": "15",
+      "wins": "0",
+      "rounds": 23,
+      "teams": [
+        {
+          "constructorId": "audi",
+          "name": "Audi"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f1",
+      "position": "19",
+      "points": "19",
+      "wins": "0",
+      "rounds": 24,
+      "teams": [
+        {
+          "constructorId": "sauber",
+          "name": "Sauber"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f2",
+      "position": "1",
+      "points": "214.5",
+      "wins": "2",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "invicta",
+          "name": "Invicta Racing"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "2023",
+      "series": "f3",
+      "position": "1",
+      "points": "164",
+      "wins": "2",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "trident",
+          "name": "Trident"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    }
+  ],
+  "totals": {
+    "seasons": 4,
+    "wins": 4,
+    "titles": 2,
+    "rounds": 70,
+    "bySeries": {
+      "f1": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 47
+      },
+      "f2": {
+        "seasons": 1,
+        "wins": 2,
+        "titles": 1,
+        "rounds": 14
+      },
+      "f3": {
+        "seasons": 1,
+        "wins": 2,
+        "titles": 1,
+        "rounds": 9
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2004-10-14",
+    "nationality": "Brazilian",
+    "birthplace": "Osasco, São Paulo",
+    "birthCountry": "Brazil",
+    "bio": "Won the FIA F3 title with Trident in 2023 and the F2 title with Invicta Racing in 2024, each in his first season in the series. Moved up to F1 with Sauber in 2025 and stayed on as the team became Audi.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/bortoleto/"
+      },
+      {
+        "facts": [
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q106641273"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gabriel_Bortoleto"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/bortoleto.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/bortoleto.webp",
+    "author": "Lito Cavalcanti",
+    "licence": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:G._Bortoleto_17_Sep_2024.png"
+  }
+}

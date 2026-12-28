@@ -1,0 +1,64 @@
+{
+  "driverId": "francesco-simonazzi",
+  "givenName": "Francesco ",
+  "familyName": "Simonazzi",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2023",
+      "series": "f3",
+      "position": "26",
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Carlin"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 2,
+    "bySeries": {
+      "f3": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 2
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2004-03-08",
+    "nationality": "Italian",
+    "birthplace": "Reggio Emilia",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q108774013"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Francesco_Simonazzi"
+      }
+    ]
+  }
+}

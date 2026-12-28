@@ -1,0 +1,211 @@
+{
+  "driverId": "stewart",
+  "givenName": "Jackie",
+  "familyName": "Stewart",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1973",
+      "series": "f1",
+      "position": "1",
+      "points": "71",
+      "wins": "5",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "tyrrell",
+          "name": "Tyrrell"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1972",
+      "series": "f1",
+      "position": "2",
+      "points": "45",
+      "wins": "4",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "tyrrell",
+          "name": "Tyrrell"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1971",
+      "series": "f1",
+      "position": "1",
+      "points": "62",
+      "wins": "6",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "tyrrell",
+          "name": "Tyrrell"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1970",
+      "series": "f1",
+      "position": "5",
+      "points": "25",
+      "wins": "1",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "march",
+          "name": "March"
+        },
+        {
+          "constructorId": "tyrrell",
+          "name": "Tyrrell"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1969",
+      "series": "f1",
+      "position": "1",
+      "points": "63",
+      "wins": "6",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "matra-ford",
+          "name": "Matra-Ford"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1968",
+      "series": "f1",
+      "position": "2",
+      "points": "36",
+      "wins": "3",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "matra-ford",
+          "name": "Matra-Ford"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1967",
+      "series": "f1",
+      "position": "9",
+      "points": "10",
+      "wins": "0",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1966",
+      "series": "f1",
+      "position": "7",
+      "points": "14",
+      "wins": "1",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1965",
+      "series": "f1",
+      "position": "3",
+      "points": "33",
+      "wins": "1",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 9,
+    "wins": 27,
+    "titles": 3,
+    "rounds": 100,
+    "bySeries": {
+      "f1": {
+        "seasons": 9,
+        "wins": 27,
+        "titles": 3,
+        "rounds": 100
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1939-06-11",
+    "nationality": "British",
+    "birthplace": "Milton, West Dunbartonshire, Scotland",
+    "birthCountry": "United Kingdom",
+    "bio": "Won three world titles: in 1969 with Matra, and in 1971 and 1973 with Tyrrell. Retired at the end of 1973, and campaigned for safer circuits and cars.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/stewart/"
+      },
+      {
+        "facts": [
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q3188"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jackie_Stewart"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/stewart.json"
+      }
+    ]
+  }
+}

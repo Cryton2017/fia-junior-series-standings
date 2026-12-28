@@ -1,0 +1,113 @@
+{
+  "driverId": "callum-ilott",
+  "givenName": "Callum",
+  "familyName": "Ilott",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2020",
+      "series": "f2",
+      "position": "2",
+      "points": "201",
+      "wins": "3",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "invicta",
+          "name": "UNI-Virtuosi"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2019",
+      "series": "f2",
+      "position": "11",
+      "points": "74",
+      "wins": "0",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "Sauber Junior Team by Charouz"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2017",
+      "series": "f2",
+      "position": "26",
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "trident",
+          "name": "Trident"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 3,
+    "titles": 0,
+    "rounds": 24,
+    "bySeries": {
+      "f2": {
+        "seasons": 3,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 24
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1998-11-11",
+    "nationality": "British",
+    "birthplace": "Cambridge, Cambridgeshire, England",
+    "birthCountry": "United Kingdom",
+    "bio": "Was runner-up to Mick Schumacher in F2 in 2020 with UNI-Virtuosi, winning three races. Later raced in IndyCar.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q19204630"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Callum_Ilott"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/callum-ilott.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/callum-ilott.webp",
+    "author": "Morio",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Callum_Ilott_2024_WEC_Fuji.jpg"
+  }
+}

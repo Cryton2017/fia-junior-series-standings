@@ -1,0 +1,80 @@
+{
+  "driverId": "oliver-rowland",
+  "givenName": "Oliver",
+  "familyName": "Rowland",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2017",
+      "series": "f2",
+      "position": "3",
+      "points": "191",
+      "wins": "2",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "dams",
+          "name": "DAMS"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 2,
+    "titles": 0,
+    "rounds": 11,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 2,
+        "titles": 0,
+        "rounds": 11
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1992-08-10",
+    "nationality": "British",
+    "birthplace": "Barnsley, South Yorkshire, England",
+    "birthCountry": "United Kingdom",
+    "bio": "Finished third in the first F2 season, in 2017, with DAMS, winning twice. Later won the Formula E title in 2025.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q1494727"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Oliver_Rowland"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/oliver-rowland.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/oliver-rowland.webp",
+    "author": "Steffen Prößdorf",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2024-05-11_Motorsport,_ABB_FIA_Formula_E_World_Championship,_Berlin_E-Prix_2024_STP_2978_by_Stepro_(Oliver_Rowland).jpg"
+  }
+}

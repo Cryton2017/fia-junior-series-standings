@@ -1,0 +1,176 @@
+{
+  "driverId": "ascari",
+  "givenName": "Alberto",
+  "familyName": "Ascari",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1955",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "lancia",
+          "name": "Lancia"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1954",
+      "series": "f1",
+      "position": "25",
+      "points": "1.1400000000000001",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "maserati",
+          "name": "Maserati"
+        },
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        },
+        {
+          "constructorId": "lancia",
+          "name": "Lancia"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1953",
+      "series": "f1",
+      "position": "1",
+      "points": "34.5",
+      "wins": "5",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1952",
+      "series": "f1",
+      "position": "1",
+      "points": "36",
+      "wins": "6",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1951",
+      "series": "f1",
+      "position": "2",
+      "points": "25",
+      "wins": "2",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1950",
+      "series": "f1",
+      "position": "5",
+      "points": "11",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 6,
+    "wins": 13,
+    "titles": 2,
+    "rounds": 31,
+    "bySeries": {
+      "f1": {
+        "seasons": 6,
+        "wins": 13,
+        "titles": 2,
+        "rounds": 31
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1918-07-13",
+    "dateOfDeath": "1955-05-26",
+    "nationality": "Italian",
+    "birthplace": "Milan, Lombardy",
+    "birthCountry": "Italy",
+    "bio": "Won back-to-back world titles with Ferrari in 1952 and 1953, taking nine Grand Prix wins in a row along the way. Moved to Lancia for 1954 and was killed testing a sports car at Monza in 1955.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/ascari/"
+      },
+      {
+        "facts": [
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q2086"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alberto_Ascari"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/ascari.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/ascari.webp",
+    "author": "El Gráfico",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Alberto_Ascari_-_El_Gr%C3%A1fico_1587.jpg"
+  }
+}

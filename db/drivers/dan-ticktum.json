@@ -1,0 +1,113 @@
+{
+  "driverId": "dan-ticktum",
+  "givenName": "Dan",
+  "familyName": "Ticktum",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2021",
+      "series": "f2",
+      "position": "4",
+      "points": "159.5",
+      "wins": "2",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Carlin Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2020",
+      "series": "f2",
+      "position": "11",
+      "points": "96.5",
+      "wins": "1",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "dams",
+          "name": "DAMS"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2018",
+      "series": "f2",
+      "position": "23",
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "arden",
+          "name": "BWT Arden"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 3,
+    "titles": 0,
+    "rounds": 21,
+    "bySeries": {
+      "f2": {
+        "seasons": 3,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 21
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1999-06-08",
+    "nationality": "British",
+    "birthplace": "London, England",
+    "birthCountry": "United Kingdom",
+    "bio": "Won three F2 races with DAMS and Carlin, finishing fourth in 2021. Then moved to Formula E.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q28420178"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dan_Ticktum"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/dan-ticktum.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/dan-ticktum.webp",
+    "author": "Brunapickler",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dan_Ticktum_em_Macau_2018.jpg"
+  }
+}

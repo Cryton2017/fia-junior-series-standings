@@ -1,0 +1,106 @@
+{
+  "driverId": "roman-bilinski",
+  "givenName": "Roman",
+  "familyName": "Bilinski",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f2",
+      "position": "16",
+      "points": "36",
+      "wins": "0",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "dams",
+          "name": "DAMS Lucas Oil"
+        },
+        {
+          "constructorId": "hitech",
+          "name": "Hitech"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f3",
+      "position": "11",
+      "points": "65",
+      "wins": "1",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Rodin Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 24,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 14
+      },
+      "f3": {
+        "seasons": 1,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 10
+      }
+    }
+  },
+  "about": {
+    "birthYear": 2004,
+    "nationality": "Polish",
+    "birthplace": "Lechlade, Gloucestershire, England",
+    "birthCountry": "United Kingdom",
+    "bio": "Won a race in FIA F3 with Rodin Motorsport in 2025, then moved up to F2 in 2026.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F2 driver profile",
+        "url": "https://www.fiaformula2.com/en/drivers/roman-bilinski"
+      },
+      {
+        "facts": [
+          "birthYear",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q108006520"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Roman_Bilinski"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/roman-bilinski.json"
+      }
+    ]
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "driverId": "jones",
+  "givenName": "Alan",
+  "familyName": "Jones",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1986",
+      "series": "f1",
+      "position": "12",
+      "points": "4",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "lola",
+          "name": "Lola"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1985",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "lola",
+          "name": "Lola"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1983",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "arrows",
+          "name": "Arrows"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1981",
+      "series": "f1",
+      "position": "3",
+      "points": "46",
+      "wins": "2",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1980",
+      "series": "f1",
+      "position": "1",
+      "points": "67",
+      "wins": "5",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1979",
+      "series": "f1",
+      "position": "3",
+      "points": "40",
+      "wins": "4",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1978",
+      "series": "f1",
+      "position": "11",
+      "points": "11",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1977",
+      "series": "f1",
+      "position": "7",
+      "points": "22",
+      "wins": "1",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "shadow",
+          "name": "Shadow"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1976",
+      "series": "f1",
+      "position": "15",
+      "points": "7",
+      "wins": "0",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "surtees",
+          "name": "Surtees"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1975",
+      "series": "f1",
+      "position": "17",
+      "points": "2",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "hesketh",
+          "name": "Hesketh"
+        },
+        {
+          "constructorId": "hill",
+          "name": "Embassy Hill"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 10,
+    "wins": 12,
+    "titles": 1,
+    "rounds": 117,
+    "bySeries": {
+      "f1": {
+        "seasons": 10,
+        "wins": 12,
+        "titles": 1,
+        "rounds": 117
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1946-11-02",
+    "dateOfDeath": "2026-11-05",
+    "nationality": "Australian",
+    "birthplace": "Melbourne, Victoria",
+    "birthCountry": "Australia",
+    "bio": "Won his first Grand Prix with Shadow in 1977 and joined Williams the next year. Won the 1980 world title with Williams, the team's first drivers' championship.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/jones/"
+      },
+      {
+        "facts": [
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172753"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alan_Jones_(racing_driver)"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/jones.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/jones.webp",
+    "author": "Anefo (Nationaal Archief); derivative work by Danyele",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alan_Jones_1980_(cropped).jpg"
+  }
+}

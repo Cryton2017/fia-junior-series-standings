@@ -1,0 +1,157 @@
+{
+  "driverId": "kvyat",
+  "givenName": "Daniil",
+  "familyName": "Kvyat",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2020",
+      "series": "f1",
+      "position": "14",
+      "points": "32",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "alphatauri",
+          "name": "AlphaTauri"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2019",
+      "series": "f1",
+      "position": "13",
+      "points": "37",
+      "wins": "0",
+      "rounds": 21,
+      "teams": [
+        {
+          "constructorId": "toro_rosso",
+          "name": "Toro Rosso"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2017",
+      "series": "f1",
+      "position": "19",
+      "points": "5",
+      "wins": "0",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "toro_rosso",
+          "name": "Toro Rosso"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2016",
+      "series": "f1",
+      "position": "14",
+      "points": "25",
+      "wins": "0",
+      "rounds": 21,
+      "teams": [
+        {
+          "constructorId": "red_bull",
+          "name": "Red Bull"
+        },
+        {
+          "constructorId": "toro_rosso",
+          "name": "Toro Rosso"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2015",
+      "series": "f1",
+      "position": "7",
+      "points": "95",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "red_bull",
+          "name": "Red Bull"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2014",
+      "series": "f1",
+      "position": "15",
+      "points": "8",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "toro_rosso",
+          "name": "Toro Rosso"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 6,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 112,
+    "bySeries": {
+      "f1": {
+        "seasons": 6,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 112
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1994-04-26",
+    "nationality": "Russian",
+    "birthplace": "Ufa, Bashkortostan",
+    "birthCountry": "Russia",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/kvyat/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q979668"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Daniil_Kvyat"
+      }
+    ]
+  }
+}

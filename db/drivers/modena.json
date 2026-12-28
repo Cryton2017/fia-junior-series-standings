@@ -1,0 +1,153 @@
+{
+  "driverId": "modena",
+  "givenName": "Stefano",
+  "familyName": "Modena",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1992",
+      "series": "f1",
+      "position": "17",
+      "points": "1",
+      "wins": "0",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "jordan",
+          "name": "Jordan"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1991",
+      "series": "f1",
+      "position": "8",
+      "points": "10",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "tyrrell",
+          "name": "Tyrrell"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1990",
+      "series": "f1",
+      "position": "17",
+      "points": "2",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "brabham",
+          "name": "Brabham"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1989",
+      "series": "f1",
+      "position": "18",
+      "points": "4",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "brabham",
+          "name": "Brabham"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1988",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "eurobrun",
+          "name": "Euro Brun"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1987",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "brabham",
+          "name": "Brabham"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 6,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 73,
+    "bySeries": {
+      "f1": {
+        "seasons": 6,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 73
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1963-05-12",
+    "nationality": "Italian",
+    "birthplace": "Modena, Emilia-Romagna",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/modena/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171459"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stefano_Modena"
+      }
+    ]
+  }
+}

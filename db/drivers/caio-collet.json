@@ -1,0 +1,112 @@
+{
+  "driverId": "caio-collet",
+  "givenName": "Caio",
+  "familyName": "Collet",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2023",
+      "series": "f3",
+      "position": "9",
+      "points": "73",
+      "wins": "1",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "van_amersfoort",
+          "name": "Van Amersfoort Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f3",
+      "position": "8",
+      "points": "88",
+      "wins": "2",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f3",
+      "position": "9",
+      "points": "93",
+      "wins": "0",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 3,
+    "titles": 0,
+    "rounds": 25,
+    "bySeries": {
+      "f3": {
+        "seasons": 3,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 25
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2002-04-03",
+    "nationality": "Brazilian",
+    "birthplace": "São Paulo",
+    "birthCountry": "Brazil",
+    "bio": "Raced three seasons of FIA F3, winning two races for MP Motorsport in 2022 and one for Van Amersfoort Racing in 2023.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q85844001"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Caio_Collet"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/caio-collet.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/caio-collet.webp",
+    "author": "Lito Cavalcanti on YouTube",
+    "licence": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Caio_Collet,_interview.jpg"
+  }
+}

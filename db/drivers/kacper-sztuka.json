@@ -1,0 +1,65 @@
+{
+  "driverId": "kacper-sztuka",
+  "givenName": "Kacper",
+  "familyName": "Sztuka",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2024",
+      "series": "f3",
+      "position": "27",
+      "points": "6",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 10,
+    "bySeries": {
+      "f3": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 10
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2006-01-28",
+    "nationality": "Polish",
+    "birthplace": "Bielsko-Biała",
+    "birthCountry": "Poland",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q112119269"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kacper_Sztuka"
+      }
+    ]
+  }
+}

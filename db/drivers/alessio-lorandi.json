@@ -1,0 +1,65 @@
+{
+  "driverId": "alessio-lorandi",
+  "givenName": "Alessio",
+  "familyName": "Lorandi",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2018",
+      "series": "f2",
+      "position": "20",
+      "points": "6",
+      "wins": "0",
+      "rounds": 5,
+      "teams": [
+        {
+          "constructorId": "trident",
+          "name": "Trident"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 5,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 5
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1998-09-08",
+    "nationality": "Italian",
+    "birthplace": "Salò",
+    "birthCountry": "Italy",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q18755616"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alessio_Lorandi"
+      }
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "driverId": "devlin-defrancesco",
+  "givenName": "Devlin",
+  "familyName": "DeFrancesco",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2019",
+      "series": "f3",
+      "position": "25",
+      "points": "0",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "trident",
+          "name": "Trident"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 8,
+    "bySeries": {
+      "f3": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 8
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2000-01-17",
+    "nationality": "Canadian",
+    "birthplace": "Toronto, Ontario",
+    "birthCountry": "Canada",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q24572303"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Devlin_DeFrancesco"
+      }
+    ]
+  }
+}

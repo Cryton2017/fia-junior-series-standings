@@ -1,0 +1,79 @@
+{
+  "driverId": "yevan-david",
+  "givenName": "Yevan",
+  "familyName": "David",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f3",
+      "position": "18",
+      "points": "35",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "AIX Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 9,
+    "bySeries": {
+      "f3": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 9
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2007-07-11",
+    "nationality": "Sri Lankan",
+    "birthplace": "Romford, London, England",
+    "birthCountry": "United Kingdom",
+    "bio": "Joined FIA F3 with AIX Racing in 2026.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F3 driver profile",
+        "url": "https://www.fiaformula3.com/en/drivers/yevan-david"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q135527676"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yevan_David"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/yevan-david.json"
+      }
+    ]
+  }
+}

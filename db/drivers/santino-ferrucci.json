@@ -1,0 +1,82 @@
+{
+  "driverId": "santino-ferrucci",
+  "givenName": "Santino",
+  "familyName": "Ferrucci",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2018",
+      "series": "f2",
+      "position": "19",
+      "points": "7",
+      "wins": "0",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "trident",
+          "name": "Trident"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2017",
+      "series": "f2",
+      "position": "22",
+      "points": "4",
+      "wins": "0",
+      "rounds": 5,
+      "teams": [
+        {
+          "constructorId": "trident",
+          "name": "Trident"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 12,
+    "bySeries": {
+      "f2": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 12
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1998-05-31",
+    "nationality": "American",
+    "birthplace": "Woodbury, Connecticut",
+    "birthCountry": "United States",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q15895831"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Santino_Ferrucci"
+      }
+    ]
+  }
+}

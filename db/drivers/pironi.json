@@ -1,0 +1,155 @@
+{
+  "driverId": "pironi",
+  "givenName": "Didier",
+  "familyName": "Pironi",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1982",
+      "series": "f1",
+      "position": "2",
+      "points": "39",
+      "wins": "2",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1981",
+      "series": "f1",
+      "position": "13",
+      "points": "9",
+      "wins": "0",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1980",
+      "series": "f1",
+      "position": "5",
+      "points": "32",
+      "wins": "1",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "ligier",
+          "name": "Ligier"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1979",
+      "series": "f1",
+      "position": "10",
+      "points": "14",
+      "wins": "0",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "tyrrell",
+          "name": "Tyrrell"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1978",
+      "series": "f1",
+      "position": "15",
+      "points": "7",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "tyrrell",
+          "name": "Tyrrell"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 5,
+    "wins": 3,
+    "titles": 0,
+    "rounds": 72,
+    "bySeries": {
+      "f1": {
+        "seasons": 5,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 72
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1952-03-26",
+    "dateOfDeath": "1987-08-23",
+    "nationality": "French",
+    "birthplace": "Villecresnes, Val-de-Marne",
+    "birthCountry": "France",
+    "bio": "Won for Ligier in 1980 and moved to Ferrari. Was leading the 1982 championship when a practice crash at Hockenheim ended his career; he still finished runner-up, five points behind Keke Rosberg.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/pironi/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171432"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Didier_Pironi"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/pironi.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/pironi.webp",
+    "author": "Hans van Dijk for Anefo NL-HaNA, ANEFO / neg. stroken, 1945-1989, 2.24.01.05, item number 932-2373",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Didier_Pironi_1982.jpg"
+  }
+}

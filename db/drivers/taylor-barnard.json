@@ -1,0 +1,104 @@
+{
+  "driverId": "taylor-barnard",
+  "givenName": "Taylor",
+  "familyName": "Barnard",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2024",
+      "series": "f2",
+      "position": "21",
+      "points": "18",
+      "wins": "1",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "AIX Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f3",
+      "position": "10",
+      "points": "72",
+      "wins": "1",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "jenzer",
+          "name": "Jenzer Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 2,
+    "titles": 0,
+    "rounds": 19,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 10
+      },
+      "f3": {
+        "seasons": 1,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 9
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2004-06-01",
+    "nationality": "British",
+    "birthplace": "Norwich, Norfolk, England",
+    "birthCountry": "United Kingdom",
+    "bio": "Won a race in each of his two seasons, with Jenzer in FIA F3 in 2023 and AIX Racing in F2 in 2024. Then moved to Formula E.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q114413758"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Taylor_Barnard"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/taylor-barnard.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/taylor-barnard.webp",
+    "author": "Steffen Prößdorf",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2024-05-12_Motorsport,_ABB_FIA_Formula_E_World_Championship,_Berlin_E-Prix_2024_STP_3190_by_Stepro.jpg"
+  }
+}

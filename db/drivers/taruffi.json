@@ -1,0 +1,175 @@
+{
+  "driverId": "taruffi",
+  "givenName": "Piero",
+  "familyName": "Taruffi",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1956",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "vanwall",
+          "name": "Vanwall"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1955",
+      "series": "f1",
+      "position": "6",
+      "points": "9",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        },
+        {
+          "constructorId": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1954",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1952",
+      "series": "f1",
+      "position": "3",
+      "points": "22",
+      "wins": "1",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1951",
+      "series": "f1",
+      "position": "6",
+      "points": "10",
+      "wins": "0",
+      "rounds": 5,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1950",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "alfa",
+          "name": "Alfa Romeo"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 6,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 18,
+    "bySeries": {
+      "f1": {
+        "seasons": 6,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 18
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1906-10-12",
+    "dateOfDeath": "1988-01-12",
+    "nationality": "Italian",
+    "birthplace": "Albano Laziale, Rome",
+    "birthCountry": "Italy",
+    "bio": "Won the 1952 Swiss Grand Prix for Ferrari and finished third that year. Won the last Mille Miglia, in 1957, and retired straight afterwards.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/taruffi/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171578"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Piero_Taruffi"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/taruffi.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/taruffi.webp",
+    "author": "Indeciso42 at the Italian Wikipedia project.",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Piero_Taruffi.jpg"
+  }
+}

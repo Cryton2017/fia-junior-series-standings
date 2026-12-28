@@ -1,0 +1,129 @@
+{
+  "driverId": "leonardo-fornaroli",
+  "givenName": "Leonardo",
+  "familyName": "Fornaroli",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2025",
+      "series": "f2",
+      "position": "1",
+      "points": "211",
+      "wins": "4",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "invicta",
+          "name": "Invicta Racing"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "2024",
+      "series": "f2",
+      "position": "29",
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Rodin Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f3",
+      "position": "1",
+      "points": "153",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "trident",
+          "name": "Trident"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "2023",
+      "series": "f3",
+      "position": "11",
+      "points": "69",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "trident",
+          "name": "Trident"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 4,
+    "titles": 2,
+    "rounds": 33,
+    "bySeries": {
+      "f2": {
+        "seasons": 2,
+        "wins": 4,
+        "titles": 1,
+        "rounds": 14
+      },
+      "f3": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 1,
+        "rounds": 19
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2004-12-03",
+    "nationality": "Italian",
+    "birthplace": "Piacenza, Emilia-Romagna",
+    "birthCountry": "Italy",
+    "bio": "Won the FIA F3 title with Trident in 2024 without winning a race, then won the F2 title with Invicta Racing in 2025.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q112943678"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Leonardo_Fornaroli"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/leonardo-fornaroli.json"
+      }
+    ]
+  }
+}

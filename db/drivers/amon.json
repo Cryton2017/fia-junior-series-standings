@@ -1,0 +1,304 @@
+{
+  "driverId": "amon",
+  "givenName": "Chris",
+  "familyName": "Amon",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1976",
+      "series": "f1",
+      "position": "18",
+      "points": "2",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "ensign",
+          "name": "Ensign"
+        },
+        {
+          "constructorId": "wolf",
+          "name": "Wolf"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1975",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "ensign",
+          "name": "Ensign"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1974",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "amon",
+          "name": "Amon"
+        },
+        {
+          "constructorId": "brm",
+          "name": "BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1973",
+      "series": "f1",
+      "position": "21",
+      "points": "1",
+      "wins": "0",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "tecno",
+          "name": "Tecno"
+        },
+        {
+          "constructorId": "tyrrell",
+          "name": "Tyrrell"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1972",
+      "series": "f1",
+      "position": "10",
+      "points": "12",
+      "wins": "0",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "matra",
+          "name": "Matra"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1971",
+      "series": "f1",
+      "position": "11",
+      "points": "9",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "matra",
+          "name": "Matra"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1970",
+      "series": "f1",
+      "position": "8",
+      "points": "23",
+      "wins": "0",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "march",
+          "name": "March"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1969",
+      "series": "f1",
+      "position": "12",
+      "points": "4",
+      "wins": "0",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1968",
+      "series": "f1",
+      "position": "10",
+      "points": "10",
+      "wins": "0",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1967",
+      "series": "f1",
+      "position": "5",
+      "points": "20",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1966",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "cooper-maserati",
+          "name": "Cooper-Maserati"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1965",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "lotus-brm",
+          "name": "Lotus-BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1964",
+      "series": "f1",
+      "position": "16",
+      "points": "2",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "lotus-brm",
+          "name": "Lotus-BRM"
+        },
+        {
+          "constructorId": "lotus-climax",
+          "name": "Lotus-Climax"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1963",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "lola",
+          "name": "Lola"
+        },
+        {
+          "constructorId": "lotus-brm",
+          "name": "Lotus-BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 14,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 102,
+    "bySeries": {
+      "f1": {
+        "seasons": 14,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 102
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1943-07-20",
+    "dateOfDeath": "2016-08-03",
+    "nationality": "New Zealander",
+    "birthplace": "Bulls, Rangitikei",
+    "birthCountry": "New Zealand",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/amon/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171469"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chris_Amon"
+      }
+    ]
+  }
+}

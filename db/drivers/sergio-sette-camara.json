@@ -1,0 +1,113 @@
+{
+  "driverId": "sergio-sette-camara",
+  "givenName": "Sérgio",
+  "familyName": "Sette Câmara",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2019",
+      "series": "f2",
+      "position": "4",
+      "points": "204",
+      "wins": "2",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "dams",
+          "name": "DAMS"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2018",
+      "series": "f2",
+      "position": "6",
+      "points": "164",
+      "wins": "0",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Carlin"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2017",
+      "series": "f2",
+      "position": "12",
+      "points": "47",
+      "wins": "1",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 3,
+    "titles": 0,
+    "rounds": 34,
+    "bySeries": {
+      "f2": {
+        "seasons": 3,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 34
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1998-05-23",
+    "nationality": "Brazilian",
+    "birthplace": "Belo Horizonte, Minas Gerais",
+    "birthCountry": "Brazil",
+    "bio": "Won three F2 races and finished fourth with DAMS in 2019. Later raced in Formula E.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q18195633"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sérgio_Sette_Câmara"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/sergio-sette-camara.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/sergio-sette-camara.webp",
+    "author": "Steffen Prößdorf",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2024-05-12_Motorsport,_ABB_FIA_Formula_E_World_Championship,_Berlin_E-Prix_2024_STP_3181_by_Stepro_(S%C3%A9rgio_Sette_C%C3%A2mara).jpg"
+  }
+}

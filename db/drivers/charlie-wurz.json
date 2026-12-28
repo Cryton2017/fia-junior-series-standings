@@ -1,0 +1,89 @@
+{
+  "driverId": "charlie-wurz",
+  "givenName": "Charlie",
+  "familyName": "Wurz",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2025",
+      "series": "f3",
+      "position": "13",
+      "points": "53",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "trident",
+          "name": "TRIDENT"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f3",
+      "position": "22",
+      "points": "10",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "jenzer",
+          "name": "Jenzer Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 20,
+    "bySeries": {
+      "f3": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 20
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2005-12-02",
+    "nationality": "Austrian",
+    "birthplace": "Monte Carlo",
+    "birthCountry": "Monaco",
+    "bio": "Raced in FIA F3 with Jenzer Motorsport in 2024 and Trident in 2025, finishing 13th in his second season.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q111967085"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Charlie_Wurz"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/charlie-wurz.json"
+      }
+    ]
+  }
+}

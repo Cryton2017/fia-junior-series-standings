@@ -1,0 +1,89 @@
+{
+  "driverId": "ambrosio",
+  "givenName": "Jérôme",
+  "familyName": "d'Ambrosio",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2012",
+      "series": "f1",
+      "position": "23",
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "lotus_f1",
+          "name": "Lotus F1"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2011",
+      "series": "f1",
+      "position": "24",
+      "points": "0",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "virgin",
+          "name": "Virgin"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 20,
+    "bySeries": {
+      "f1": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 20
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1985-12-27",
+    "nationality": "Belgian",
+    "birthplace": "Etterbeek, Brussels",
+    "birthCountry": "Belgium",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/ambrosio/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171996"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jérôme_d'Ambrosio"
+      }
+    ]
+  }
+}

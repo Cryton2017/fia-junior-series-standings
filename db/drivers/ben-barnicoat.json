@@ -1,0 +1,66 @@
+{
+  "driverId": "ben-barnicoat",
+  "givenName": "Ben",
+  "familyName": "Barnicoat",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2020",
+      "series": "f3",
+      "position": "22",
+      "points": "1",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Carlin Buzz Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 2,
+    "bySeries": {
+      "f3": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 2
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1996-12-20",
+    "nationality": "British",
+    "birthplace": "Chesterfield, Derbyshire, England",
+    "birthCountry": "United Kingdom",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q18097498"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ben_Barnicoat"
+      }
+    ]
+  }
+}

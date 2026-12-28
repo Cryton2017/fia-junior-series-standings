@@ -1,0 +1,168 @@
+{
+  "driverId": "jake-hughes",
+  "givenName": "Jake",
+  "familyName": "Hughes",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2022",
+      "series": "f2",
+      "position": "16",
+      "points": "26",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "van_amersfoort",
+          "name": "Van Amersfoort Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f2",
+      "position": "18",
+      "points": "8",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "hwa",
+          "name": "HWA Racelab"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f3",
+      "position": "27",
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Carlin Buzz"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2020",
+      "series": "f2",
+      "position": "23",
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "hwa",
+          "name": "BWT HWA Racelab"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2020",
+      "series": "f3",
+      "position": "7",
+      "points": "111.5",
+      "wins": "2",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "hwa",
+          "name": "HWA Racelab"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2019",
+      "series": "f3",
+      "position": "7",
+      "points": "90",
+      "wins": "1",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "hwa",
+          "name": "HWA Racelab"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 4,
+    "wins": 3,
+    "titles": 0,
+    "rounds": 30,
+    "bySeries": {
+      "f2": {
+        "seasons": 3,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 12
+      },
+      "f3": {
+        "seasons": 3,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 18
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1994-05-30",
+    "nationality": "British",
+    "birthplace": "Birmingham, England",
+    "birthCountry": "United Kingdom",
+    "bio": "Won three FIA F3 races for HWA Racelab in 2019 and 2020. Later raced in F2 and then in Formula E.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q17541830"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jake_Hughes"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/jake-hughes.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/jake-hughes.webp",
+    "author": "DriverDatabase1",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hughes_Silverstone_2026.jpg"
+  }
+}

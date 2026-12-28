@@ -1,0 +1,80 @@
+{
+  "driverId": "colton-herta",
+  "givenName": "Colton",
+  "familyName": "Herta",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f2",
+      "position": "19",
+      "points": "26",
+      "wins": "0",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 12,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 12
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2000-03-30",
+    "nationality": "American",
+    "birthplace": "Valencia, Santa Clarita, California",
+    "birthCountry": "United States",
+    "bio": "A race winner in IndyCar in the United States, he switched to F2 with Hitech in 2026.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q21259182"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Colton_Herta"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/colton-herta.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/colton-herta.webp",
+    "author": "Wolkenjaeger",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Colton_Herta_(2021).jpg"
+  }
+}

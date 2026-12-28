@@ -1,0 +1,80 @@
+{
+  "driverId": "maximilian-gunther",
+  "givenName": "Maximilian",
+  "familyName": "Günther",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2018",
+      "series": "f2",
+      "position": "14",
+      "points": "41",
+      "wins": "1",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "arden",
+          "name": "BWT Arden"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 11,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 11
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1997-07-02",
+    "nationality": "German",
+    "birthplace": "Oberstdorf",
+    "birthCountry": "Germany",
+    "bio": "Won an F2 race for BWT Arden in 2018, then made his name in Formula E.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q15834594"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maximilian_Günther"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/maximilian-gunther.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/maximilian-gunther.webp",
+    "author": "Steffen Prößdorf",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2023-04-23_Motorsport,_ABB_FIA_Formula_E_World_Championship,_Berlin_E-Prix_2023_1DX_1761_by_Stepro.jpg"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "driverId": "igor-fraga",
+  "givenName": "Igor",
+  "familyName": "Fraga",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2020",
+      "series": "f3",
+      "position": "24",
+      "points": "1",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "Charouz Racing System"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 8,
+    "bySeries": {
+      "f3": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 8
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1998-09-26",
+    "nationality": "Brazilian",
+    "birthplace": "Kanazawa, Ishikawa Prefecture",
+    "birthCountry": "Japan",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q62001910"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Igor_Fraga"
+      }
+    ]
+  }
+}

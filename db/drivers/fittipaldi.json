@@ -1,0 +1,104 @@
+{
+  "driverId": "fittipaldi",
+  "givenName": "Christian",
+  "familyName": "Fittipaldi",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1994",
+      "series": "f1",
+      "position": "15",
+      "points": "6",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "footwork",
+          "name": "Footwork"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1993",
+      "series": "f1",
+      "position": "14",
+      "points": "5",
+      "wins": "0",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "minardi",
+          "name": "Minardi"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1992",
+      "series": "f1",
+      "position": "18",
+      "points": "1",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "minardi",
+          "name": "Minardi"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 40,
+    "bySeries": {
+      "f1": {
+        "seasons": 3,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 40
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1971-01-18",
+    "nationality": "Brazilian",
+    "birthplace": "São Paulo",
+    "birthCountry": "Brazil",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/fittipaldi/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172954"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Christian_Fittipaldi"
+      }
+    ]
+  }
+}

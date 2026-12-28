@@ -1,0 +1,92 @@
+{
+  "driverId": "campos",
+  "givenName": "Adrián",
+  "familyName": "Campos",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1988",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "minardi",
+          "name": "Minardi"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1987",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "minardi",
+          "name": "Minardi"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 18,
+    "bySeries": {
+      "f1": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 18
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1960-06-17",
+    "dateOfDeath": "2021-01-27",
+    "nationality": "Spanish",
+    "birthplace": "Alzira, Valencia",
+    "birthCountry": "Spain",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/campos/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171456"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adrián_Campos"
+      }
+    ]
+  }
+}

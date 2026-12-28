@@ -1,0 +1,195 @@
+{
+  "driverId": "hunt",
+  "givenName": "James",
+  "familyName": "Hunt",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1979",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "wolf",
+          "name": "Wolf"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1978",
+      "series": "f1",
+      "position": "13",
+      "points": "8",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1977",
+      "series": "f1",
+      "position": "5",
+      "points": "40",
+      "wins": "3",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1976",
+      "series": "f1",
+      "position": "1",
+      "points": "69",
+      "wins": "6",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1975",
+      "series": "f1",
+      "position": "4",
+      "points": "33",
+      "wins": "1",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "hesketh",
+          "name": "Hesketh"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1974",
+      "series": "f1",
+      "position": "8",
+      "points": "15",
+      "wins": "0",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "march",
+          "name": "March"
+        },
+        {
+          "constructorId": "hesketh",
+          "name": "Hesketh"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1973",
+      "series": "f1",
+      "position": "8",
+      "points": "14",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "march",
+          "name": "March"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 7,
+    "wins": 10,
+    "titles": 1,
+    "rounds": 93,
+    "bySeries": {
+      "f1": {
+        "seasons": 7,
+        "wins": 10,
+        "titles": 1,
+        "rounds": 93
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1947-08-29",
+    "dateOfDeath": "1993-06-15",
+    "nationality": "British",
+    "birthplace": "Belmont, London, England",
+    "birthCountry": "United Kingdom",
+    "bio": "Made his name with the Hesketh team, winning for them in 1975. Moved to McLaren and won the 1976 world title by a single point from Niki Lauda.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/hunt/"
+      },
+      {
+        "facts": [
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q140393"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/James_Hunt"
+      },
+      {
+        "facts": [
+          "birthplace"
+        ],
+        "name": "Wikipedia (the place)",
+        "url": "https://en.wikipedia.org/wiki/Belmont,_Sutton"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/hunt.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/hunt.webp",
+    "author": "Uploader's father, digitized and altered by Mr.choppers",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:J._Hunt_in_1977_(cropped).jpg"
+  }
+}

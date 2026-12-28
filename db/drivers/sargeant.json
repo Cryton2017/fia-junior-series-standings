@@ -1,0 +1,198 @@
+{
+  "driverId": "sargeant",
+  "givenName": "Logan",
+  "familyName": "Sargeant",
+  "series": [
+    "f3",
+    "f2",
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2024",
+      "series": "f1",
+      "position": "23",
+      "points": "0",
+      "wins": "0",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f1",
+      "position": "21",
+      "points": "1",
+      "wins": "0",
+      "rounds": 22,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f2",
+      "position": "4",
+      "points": "148",
+      "wins": "2",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Carlin"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f2",
+      "position": "29",
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "hwa",
+          "name": "HWA Racelab"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f3",
+      "position": "7",
+      "points": "102",
+      "wins": "1",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "Charouz Racing System"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2020",
+      "series": "f3",
+      "position": "3",
+      "points": "160",
+      "wins": "2",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2019",
+      "series": "f3",
+      "position": "19",
+      "points": "5",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Carlin Buzz Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 6,
+    "wins": 5,
+    "titles": 0,
+    "rounds": 75,
+    "bySeries": {
+      "f1": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 36
+      },
+      "f2": {
+        "seasons": 2,
+        "wins": 2,
+        "titles": 0,
+        "rounds": 15
+      },
+      "f3": {
+        "seasons": 3,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 24
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2000-12-31",
+    "nationality": "American",
+    "birthplace": "Fort Lauderdale, Florida",
+    "birthCountry": "United States",
+    "bio": "Finished third in FIA F3 in 2020 and fourth in F2 with Carlin in 2022. Moved up to F1 with Williams in 2023, scoring a point at his home race in Austin.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/sargeant/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q28037494"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Logan_Sargeant"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/sargeant.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/sargeant.webp",
+    "author": "JazzyJoeyD",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Logan_Sargeant_NYC_(cropped).jpg"
+  }
+}

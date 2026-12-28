@@ -1,0 +1,151 @@
+{
+  "driverId": "clement-novalak",
+  "givenName": "Clément",
+  "familyName": "Novalak",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2023",
+      "series": "f2",
+      "position": "17",
+      "points": "28",
+      "wins": "1",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "trident",
+          "name": "Trident"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f2",
+      "position": "14",
+      "points": "40",
+      "wins": "0",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f2",
+      "position": "28",
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "mp_motorsport",
+          "name": "MP Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f3",
+      "position": "3",
+      "points": "147",
+      "wins": "0",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "trident",
+          "name": "Trident"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2020",
+      "series": "f3",
+      "position": "12",
+      "points": "45",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "rodin",
+          "name": "Carlin Buzz Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 4,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 44,
+    "bySeries": {
+      "f2": {
+        "seasons": 3,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 28
+      },
+      "f3": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 16
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2000-12-23",
+    "nationality": "French",
+    "birthplace": "Avignon",
+    "birthCountry": "France",
+    "bio": "Finished third in FIA F3 with Trident in 2021 without winning a race. Took his first win in F2, for Trident in 2023.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q86274904"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Clément_Novalak"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/clement-novalak.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/clement-novalak.webp",
+    "author": "KVYTICAL",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cl%C3%A9ment_Novalak_Austria_2022.jpg"
+  }
+}

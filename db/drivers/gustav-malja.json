@@ -1,0 +1,65 @@
+{
+  "driverId": "gustav-malja",
+  "givenName": "Gustav",
+  "familyName": "Malja",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2017",
+      "series": "f2",
+      "position": "13",
+      "points": "44",
+      "wins": "0",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "racing_engineering",
+          "name": "Racing Engineering"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 11,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 11
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1995-11-04",
+    "nationality": "Swedish",
+    "birthplace": "Malmö",
+    "birthCountry": "Sweden",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q16556167"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gustav_Malja"
+      }
+    ]
+  }
+}

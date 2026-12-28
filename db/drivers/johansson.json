@@ -1,0 +1,192 @@
+{
+  "driverId": "johansson",
+  "givenName": "Stefan",
+  "familyName": "Johansson",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1991",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "footwork",
+          "name": "Footwork"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1989",
+      "series": "f1",
+      "position": "12",
+      "points": "6",
+      "wins": "0",
+      "rounds": 8,
+      "teams": [
+        {
+          "constructorId": "onyx",
+          "name": "Onyx"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1988",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "ligier",
+          "name": "Ligier"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1987",
+      "series": "f1",
+      "position": "6",
+      "points": "30",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1986",
+      "series": "f1",
+      "position": "5",
+      "points": "23",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1985",
+      "series": "f1",
+      "position": "7",
+      "points": "26",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "tyrrell",
+          "name": "Tyrrell"
+        },
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1984",
+      "series": "f1",
+      "position": "17",
+      "points": "3",
+      "wins": "0",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "tyrrell",
+          "name": "Tyrrell"
+        },
+        {
+          "constructorId": "toleman",
+          "name": "Toleman"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1983",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "spirit",
+          "name": "Spirit"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 8,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 79,
+    "bySeries": {
+      "f1": {
+        "seasons": 8,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 79
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1956-09-08",
+    "nationality": "Swedish",
+    "birthplace": "Växjö",
+    "birthCountry": "Sweden",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/johansson/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171474"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stefan_Johansson"
+      }
+    ]
+  }
+}

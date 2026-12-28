@@ -1,0 +1,74 @@
+{
+  "driverId": "lorenzo-colombo",
+  "givenName": "Lorenzo",
+  "familyName": "Colombo",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2021",
+      "series": "f3",
+      "position": "15",
+      "points": "32",
+      "wins": "1",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "campos",
+          "name": "Campos Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 7,
+    "bySeries": {
+      "f3": {
+        "seasons": 1,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 7
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2000-09-13",
+    "nationality": "Italian",
+    "birthplace": "Legnano",
+    "birthCountry": "Italy",
+    "bio": "Won a race in his only FIA F3 season, 2021, with Campos Racing.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q104587850"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lorenzo_Colombo_(racing_driver)"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/lorenzo-colombo.json"
+      }
+    ]
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "driverId": "sebastian-montoya",
+  "givenName": "Sebastián",
+  "familyName": "Montoya",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f2",
+      "position": "17",
+      "points": "34",
+      "wins": "0",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        },
+        {
+          "constructorId": "dams",
+          "name": "DAMS Lucas Oil"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f2",
+      "position": "12",
+      "points": "91",
+      "wins": "0",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f3",
+      "position": "17",
+      "points": "40",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "campos",
+          "name": "Campos Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f3",
+      "position": "16",
+      "points": "37",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "hitech",
+          "name": "Hitech Pulse-Eight"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f3",
+      "position": "21",
+      "points": "7",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "campos",
+          "name": "Campos Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 5,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 47,
+    "bySeries": {
+      "f2": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 27
+      },
+      "f3": {
+        "seasons": 3,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 20
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2005-04-11",
+    "nationality": "Colombian",
+    "birthplace": "Miami, Florida",
+    "birthCountry": "United States",
+    "bio": "Raced three seasons of FIA F3, then moved up to F2 with PREMA Racing in 2025.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F2 driver profile",
+        "url": "https://www.fiaformula2.com/en/drivers/sebastian-montoya"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q107203669"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sebastián_Montoya"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/sebastian-montoya.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/sebastian-montoya.webp",
+    "author": "Yu Chu Chin",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sebasti%C3%A1n_Montoya_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8351)_cropped.jpg"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "driverId": "john-bennett",
+  "givenName": "John",
+  "familyName": "Bennett",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f2",
+      "position": "14",
+      "points": "50",
+      "wins": "1",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "trident",
+          "name": "TRIDENT"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f2",
+      "position": "22",
+      "points": "1",
+      "wins": "0",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "van_amersfoort",
+          "name": "Van Amersfoort Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f2",
+      "position": "28",
+      "points": "4",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "van_amersfoort",
+          "name": "Van Amersfoort Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 29,
+    "bySeries": {
+      "f2": {
+        "seasons": 3,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 29
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2003-09-15",
+    "nationality": "British",
+    "birthplace": "Salisbury, Wiltshire, England",
+    "birthCountry": "United Kingdom",
+    "bio": "Raced two seasons of F2 with Van Amersfoort Racing, then took his first win with Trident in 2026.",
+    "sources": [
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F2 driver profile",
+        "url": "https://www.fiaformula2.com/en/drivers/john-bennett"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q126897772"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/John_Bennett_(racing_driver)"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/john-bennett.json"
+      }
+    ]
+  }
+}

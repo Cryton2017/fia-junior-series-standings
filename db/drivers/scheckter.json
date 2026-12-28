@@ -1,0 +1,208 @@
+{
+  "driverId": "scheckter",
+  "givenName": "Jody",
+  "familyName": "Scheckter",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1980",
+      "series": "f1",
+      "position": "19",
+      "points": "2",
+      "wins": "0",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1979",
+      "series": "f1",
+      "position": "1",
+      "points": "51",
+      "wins": "3",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1978",
+      "series": "f1",
+      "position": "7",
+      "points": "24",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "wolf",
+          "name": "Wolf"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1977",
+      "series": "f1",
+      "position": "2",
+      "points": "55",
+      "wins": "3",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "wolf",
+          "name": "Wolf"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1976",
+      "series": "f1",
+      "position": "3",
+      "points": "49",
+      "wins": "1",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "tyrrell",
+          "name": "Tyrrell"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1975",
+      "series": "f1",
+      "position": "7",
+      "points": "20",
+      "wins": "1",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "tyrrell",
+          "name": "Tyrrell"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1974",
+      "series": "f1",
+      "position": "3",
+      "points": "45",
+      "wins": "2",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "tyrrell",
+          "name": "Tyrrell"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1973",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 5,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1972",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 9,
+    "wins": 10,
+    "titles": 1,
+    "rounds": 112,
+    "bySeries": {
+      "f1": {
+        "seasons": 9,
+        "wins": 10,
+        "titles": 1,
+        "rounds": 112
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1950-01-29",
+    "nationality": "South African",
+    "birthplace": "East London, Eastern Cape",
+    "birthCountry": "South Africa",
+    "bio": "Won races for Tyrrell and the new Wolf team, then won the 1979 world title with Ferrari.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/scheckter/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172775"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jody_Scheckter"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/scheckter.json"
+      }
+    ]
+  }
+}

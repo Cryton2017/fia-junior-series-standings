@@ -1,0 +1,89 @@
+{
+  "driverId": "mazzacane",
+  "givenName": "Gastón",
+  "familyName": "Mazzacane",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2001",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 4,
+      "teams": [
+        {
+          "constructorId": "prost",
+          "name": "Prost"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2000",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "minardi",
+          "name": "Minardi"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 21,
+    "bySeries": {
+      "f1": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 21
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1975-05-08",
+    "nationality": "Argentine",
+    "birthplace": "La Plata, Buenos Aires",
+    "birthCountry": "Argentina",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/mazzacane/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172017"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gastón_Mazzacane"
+      }
+    ]
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "driverId": "surer",
+  "givenName": "Marc",
+  "familyName": "Surer",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1986",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 5,
+      "teams": [
+        {
+          "constructorId": "arrows",
+          "name": "Arrows"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1985",
+      "series": "f1",
+      "position": "13",
+      "points": "5",
+      "wins": "0",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "brabham",
+          "name": "Brabham"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1984",
+      "series": "f1",
+      "position": "20",
+      "points": "1",
+      "wins": "0",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "arrows",
+          "name": "Arrows"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1983",
+      "series": "f1",
+      "position": "15",
+      "points": "4",
+      "wins": "0",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "arrows",
+          "name": "Arrows"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1982",
+      "series": "f1",
+      "position": "21",
+      "points": "3",
+      "wins": "0",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "arrows",
+          "name": "Arrows"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1981",
+      "series": "f1",
+      "position": "16",
+      "points": "4",
+      "wins": "0",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "ensign",
+          "name": "Ensign"
+        },
+        {
+          "constructorId": "theodore",
+          "name": "Theodore"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1980",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "ats",
+          "name": "ATS"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1979",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "ensign",
+          "name": "Ensign"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 8,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 83,
+    "bySeries": {
+      "f1": {
+        "seasons": 8,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 83
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1951-09-18",
+    "nationality": "Swiss",
+    "birthplace": "Arisdorf",
+    "birthCountry": "Switzerland",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/surer/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171505"
+      },
+      {
+        "facts": [
+          "dateOfBirth"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Marc_Surer"
+      }
+    ]
+  }
+}

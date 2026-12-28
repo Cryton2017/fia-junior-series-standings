@@ -1,0 +1,135 @@
+{
+  "driverId": "frederik-vesti",
+  "givenName": "Frederik",
+  "familyName": "Vesti",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2023",
+      "series": "f2",
+      "position": "2",
+      "points": "192",
+      "wins": "6",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f2",
+      "position": "9",
+      "points": "117",
+      "wins": "1",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "art_grand_prix",
+          "name": "ART Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f3",
+      "position": "4",
+      "points": "138",
+      "wins": "1",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "art_grand_prix",
+          "name": "ART Grand Prix"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2020",
+      "series": "f3",
+      "position": "4",
+      "points": "146.5",
+      "wins": "3",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 4,
+    "wins": 11,
+    "titles": 0,
+    "rounds": 43,
+    "bySeries": {
+      "f2": {
+        "seasons": 2,
+        "wins": 7,
+        "titles": 0,
+        "rounds": 27
+      },
+      "f3": {
+        "seasons": 2,
+        "wins": 4,
+        "titles": 0,
+        "rounds": 16
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2002-01-13",
+    "nationality": "Danish",
+    "birthplace": "Vejle",
+    "birthCountry": "Denmark",
+    "bio": "Finished fourth in FIA F3 in 2020 and 2021, then moved up to F2. Was runner-up to Théo Pourchaire in 2023 with PREMA Racing, winning six races.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q57315136"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Frederik_Vesti"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/frederik-vesti.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/frederik-vesti.webp",
+    "author": "Asalover2004",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Frederik_Vesti_-_Singapore_Adidas_Orchard_Ignition_(A)_(cropped).jpg"
+  }
+}

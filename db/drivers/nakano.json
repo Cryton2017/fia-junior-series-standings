@@ -1,0 +1,89 @@
+{
+  "driverId": "nakano",
+  "givenName": "Shinji",
+  "familyName": "Nakano",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1998",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "minardi",
+          "name": "Minardi"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1997",
+      "series": "f1",
+      "position": "18",
+      "points": "2",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "prost",
+          "name": "Prost"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 33,
+    "bySeries": {
+      "f1": {
+        "seasons": 2,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 33
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1971-04-01",
+    "nationality": "Japanese",
+    "birthplace": "Takatsuki, Osaka",
+    "birthCountry": "Japan",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/nakano/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171430"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shinji_Nakano"
+      }
+    ]
+  }
+}

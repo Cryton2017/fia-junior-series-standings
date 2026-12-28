@@ -1,0 +1,80 @@
+{
+  "driverId": "tadasuke-makino",
+  "givenName": "Tadasuke",
+  "familyName": "Makino",
+  "series": [
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2018",
+      "series": "f2",
+      "position": "13",
+      "points": "48",
+      "wins": "1",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "invicta",
+          "name": "Russian Time"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 1,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 12,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 12
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1997-06-28",
+    "nationality": "Japanese",
+    "birthplace": "Osaka",
+    "birthCountry": "Japan",
+    "bio": "Won an F2 race for Russian Time in 2018, then returned to race in Japan.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q27979055"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tadasuke_Makino"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/tadasuke-makino.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/tadasuke-makino.webp",
+    "author": "Morio",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tadasuke_Makino_2024_SF_Motegi.jpg"
+  }
+}

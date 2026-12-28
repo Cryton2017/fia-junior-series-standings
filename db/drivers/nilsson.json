@@ -1,0 +1,106 @@
+{
+  "driverId": "nilsson",
+  "givenName": "Gunnar",
+  "familyName": "Nilsson",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1977",
+      "series": "f1",
+      "position": "8",
+      "points": "20",
+      "wins": "1",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "team_lotus",
+          "name": "Team Lotus"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1976",
+      "series": "f1",
+      "position": "10",
+      "points": "11",
+      "wins": "0",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "team_lotus",
+          "name": "Team Lotus"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 2,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 32,
+    "bySeries": {
+      "f1": {
+        "seasons": 2,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 32
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1948-11-20",
+    "dateOfDeath": "1978-10-20",
+    "nationality": "Swedish",
+    "birthplace": "Helsingborg",
+    "birthCountry": "Sweden",
+    "bio": "Won the 1977 Belgian Grand Prix in the rain for Lotus. Illness kept him from racing in 1978, and he died that October.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/nilsson/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171445"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gunnar_Nilsson"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/nilsson.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/nilsson.webp",
+    "author": "Lothar Spurzem",
+    "licence": "CC BY-SA 2.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:1976-07-10_Gunnar_Nilsson_im_BMW_CSL.jpg"
+  }
+}

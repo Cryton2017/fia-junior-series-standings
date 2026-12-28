@@ -24,6 +24,12 @@ problems if any of these is wrong. It never changes a file.
 - `assets/credits.json` (decision 18): every credit names a picture that
   exists, with a subject, author, licence and source, and every circuit
   photo and skyline has a credit.
+- Each driver's career, `db/drivers/<id>.json` (decision 27): named after its
+  `driverId`, with at least one season. Its `about`, when present, has only
+  the known facts, each named by a source with a link. A driver under 18 (decision 22 in the
+  app) has no date of birth, town or bio, and anyone with a date of birth is
+  18 or over today. Its `photo` is a picture in `assets/drivers/` with a
+  credit, and no one under 18 has one.
 """
 
 import glob
@@ -213,6 +219,15 @@ def check_layouts(circuit_id, circuit, problems):
             problems.append(f"{where}: length must be the latest layout's, {latest.get('length')!r}")
 
 
+def credit_images():
+    """The pictures assets/credits.json credits, or none when it can't be read."""
+    try:
+        with open(os.path.join(ASSETS, "credits.json"), encoding="utf-8") as f:
+            return json.load(f).get("images", {})
+    except (OSError, ValueError, AttributeError):
+        return {}
+
+
 def check_credits(problems):
     """
     Checks assets/credits.json (decision 18): who made each photo and drawing
@@ -238,16 +253,82 @@ def check_credits(problems):
             isinstance(credit.get(k), str) and credit[k] for k in ("subject", "author", "licence", "source")
         ):
             problems.append(f"{where}: needs subject, author, licence and source")
-    for folder in ("photos", "skylines"):
+    for folder in ("photos", "skylines", "drivers"):
         for picture in glob.glob(os.path.join(ASSETS, folder, "*.webp")):
             name = f"{folder}/{os.path.basename(picture)}"
             if name not in images and name not in UNCREDITED:
                 problems.append(f"assets/{name}: has no credit in assets/credits.json")
 
+# The facts a driver's `about` may hold; anything else (where they live, for
+# one) is a mistake. under18 drivers may hold only UNDER_18_FACTS.
+# otherNationalities lists a driver's other nationalities after the main one (decision 28).
+ABOUT_FACTS = {"dateOfBirth", "birthYear", "dateOfDeath", "under18", "nationality", "otherNationalities", "birthplace",
+               "birthCountry", "bio", "sources"}
+UNDER_18_FACTS = {"under18", "nationality", "otherNationalities", "birthCountry", "sources"}
+
+
+def age_on(born, today):
+    """Whole years from a YYYY-MM-DD birthday to today."""
+    year, month, day = (int(x) for x in born.split("-"))
+    return today.year - year - ((today.month, today.day) < (month, day))
+
+
+def check_career(path, career, images, problems, today=None):
+    """Checks one db/drivers/<id>.json (decision 27)."""
+    today = today or date.today()
+    where = rel(path)
+    name = os.path.basename(path)[: -len(".json")]
+    if not isinstance(career, dict) or career.get("driverId") != name:
+        problems.append(f"{where}: driverId isn't {name!r}")
+        return
+    if not career.get("seasons"):
+        problems.append(f"{where}: has no seasons")
+    about = career.get("about")
+    if about is not None:
+        unknown = set(about) - ABOUT_FACTS
+        if unknown:
+            problems.append(f"{where}: about has unknown facts {sorted(unknown)}")
+        sources = about.get("sources")
+        if not isinstance(sources, list) or not sources:
+            problems.append(f"{where}: about has no sources")
+        else:
+            # Every fact needs a source that names it and links to it.
+            sourced = {fact for source in sources if isinstance(source, dict) and source.get("url")
+                       for fact in source.get("facts", [])}
+            unsourced = set(about) - {"sources", "under18"} - sourced
+            if unsourced:
+                problems.append(f"{where}: no source for {sorted(unsourced)}")
+        others = about.get("otherNationalities")
+        if others is not None and (not isinstance(others, list) or not others
+                                   or not all(isinstance(o, str) and o.strip() for o in others)
+                                   or about.get("nationality") in others or len(set(others)) != len(others)):
+            problems.append(f"{where}: otherNationalities must be a list of other nationalities, each once, without the main one")
+        if about.get("under18"):
+            extra = set(about) - UNDER_18_FACTS
+            if extra:
+                problems.append(f"{where}: under 18, so mustn't have {sorted(extra)}")
+        born = about.get("dateOfBirth")
+        if born is not None:
+            if not is_real_day(born):
+                problems.append(f"{where}: dateOfBirth {born!r} isn't a day")
+            elif age_on(born, today) < 18:
+                problems.append(f"{where}: under 18, so mustn't have a date of birth")
+    photo = career.get("photo")
+    if photo is not None:
+        file = photo.get("file", "") if isinstance(photo, dict) else ""
+        if not file.startswith("drivers/") or not os.path.exists(os.path.join(ASSETS, file)):
+            problems.append(f"{where}: photo {file!r} isn't in assets/drivers/")
+        elif file not in images:
+            problems.append(f"{where}: photo {file!r} has no credit in assets/credits.json")
+        if about is None or about.get("under18") or about.get("dateOfBirth") is None:
+            problems.append(f"{where}: a photo needs a known adult (a date of birth 18 or more years ago)")
+
+
 def main():
     """Runs every check and exits with 1 if anything is wrong."""
     problems = []
     loaded = load_all(problems)
+    images = credit_images()
     circuits = loaded.get(os.path.join(DB, "circuits.json"), {})
     drivers = loaded.get(os.path.join(DB, "drivers.json"))
     if drivers is not None:
@@ -263,6 +344,9 @@ def main():
         # db/<year>/<series>/calendar.json
         if len(parts) == 3 and parts[2] == "calendar.json":
             check_calendar(path, data, circuits, problems)
+        # db/drivers/<id>.json
+        if len(parts) == 2 and parts[0] == "drivers":
+            check_career(path, data, images, problems)
         # db/<year>/<series>/<round>/<session>.json
         if len(parts) == 4 and not SESSION_NAME.match(parts[3][: -len(".json")]):
             problems.append(f"{rel(path)}: unknown results file name")

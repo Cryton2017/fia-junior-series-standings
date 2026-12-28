@@ -1,0 +1,119 @@
+{
+  "driverId": "arthur-leclerc",
+  "givenName": "Arthur",
+  "familyName": "Leclerc",
+  "series": [
+    "f3",
+    "f2"
+  ],
+  "seasons": [
+    {
+      "season": "2023",
+      "series": "f2",
+      "position": "15",
+      "points": "49",
+      "wins": "0",
+      "rounds": 13,
+      "teams": [
+        {
+          "constructorId": "dams",
+          "name": "DAMS"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f3",
+      "position": "6",
+      "points": "114",
+      "wins": "1",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f3",
+      "position": "10",
+      "points": "79",
+      "wins": "2",
+      "rounds": 7,
+      "teams": [
+        {
+          "constructorId": "prema",
+          "name": "PREMA Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 3,
+    "titles": 0,
+    "rounds": 29,
+    "bySeries": {
+      "f2": {
+        "seasons": 1,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 13
+      },
+      "f3": {
+        "seasons": 2,
+        "wins": 3,
+        "titles": 0,
+        "rounds": 16
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2000-10-14",
+    "nationality": "Monegasque",
+    "birthplace": "Monte Carlo",
+    "birthCountry": "Monaco",
+    "bio": "Charles Leclerc's younger brother, he won three races in two FIA F3 seasons with PREMA Racing. Moved up to F2 with DAMS in 2023.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q63111192"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Arthur_Leclerc"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/arthur-leclerc.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/arthur-leclerc.webp",
+    "author": "KVYTICAL",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arthur_Leclerc_Austria_2022.jpg"
+  }
+}

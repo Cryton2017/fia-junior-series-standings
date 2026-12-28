@@ -1,0 +1,174 @@
+{
+  "driverId": "scarfiotti",
+  "givenName": "Ludovico",
+  "familyName": "Scarfiotti",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1968",
+      "series": "f1",
+      "position": "16",
+      "points": "6",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "cooper-brm",
+          "name": "Cooper-BRM"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1967",
+      "series": "f1",
+      "position": "20",
+      "points": "1",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        },
+        {
+          "constructorId": "eagle-weslake",
+          "name": "Eagle-Weslake"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1966",
+      "series": "f1",
+      "position": "10",
+      "points": "9",
+      "wins": "1",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1965",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1964",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1963",
+      "series": "f1",
+      "position": "17",
+      "points": "1",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 6,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 13,
+    "bySeries": {
+      "f1": {
+        "seasons": 6,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 13
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1933-10-18",
+    "dateOfDeath": "1968-06-08",
+    "nationality": "Italian",
+    "birthplace": "Turin",
+    "birthCountry": "Italy",
+    "bio": "Won the 1966 Italian Grand Prix for Ferrari at Monza, and the Le Mans 24 Hours in 1963. Was killed in a hill climb in 1968.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/scarfiotti/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q171568"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ludovico_Scarfiotti"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/scarfiotti.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/scarfiotti.webp",
+    "author": "Raimund Kommer",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ludivico_Scarfiotti_1966_N%C3%BCrburgring.jpg"
+  }
+}

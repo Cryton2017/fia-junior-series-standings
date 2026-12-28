@@ -1,0 +1,310 @@
+{
+  "driverId": "hulkenberg",
+  "givenName": "Nico",
+  "familyName": "Hülkenberg",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f1",
+      "position": "15",
+      "points": "14",
+      "wins": "0",
+      "rounds": 23,
+      "teams": [
+        {
+          "constructorId": "audi",
+          "name": "Audi"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f1",
+      "position": "11",
+      "points": "51",
+      "wins": "0",
+      "rounds": 24,
+      "teams": [
+        {
+          "constructorId": "sauber",
+          "name": "Sauber"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f1",
+      "position": "11",
+      "points": "41",
+      "wins": "0",
+      "rounds": 24,
+      "teams": [
+        {
+          "constructorId": "haas",
+          "name": "Haas F1 Team"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f1",
+      "position": "16",
+      "points": "9",
+      "wins": "0",
+      "rounds": 22,
+      "teams": [
+        {
+          "constructorId": "haas",
+          "name": "Haas F1 Team"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f1",
+      "position": "22",
+      "points": "0",
+      "wins": "0",
+      "rounds": 2,
+      "teams": [
+        {
+          "constructorId": "aston_martin",
+          "name": "Aston Martin"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2020",
+      "series": "f1",
+      "position": "15",
+      "points": "10",
+      "wins": "0",
+      "rounds": 3,
+      "teams": [
+        {
+          "constructorId": "racing_point",
+          "name": "Racing Point"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2019",
+      "series": "f1",
+      "position": "14",
+      "points": "37",
+      "wins": "0",
+      "rounds": 21,
+      "teams": [
+        {
+          "constructorId": "renault",
+          "name": "Renault"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2018",
+      "series": "f1",
+      "position": "7",
+      "points": "69",
+      "wins": "0",
+      "rounds": 21,
+      "teams": [
+        {
+          "constructorId": "renault",
+          "name": "Renault"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2017",
+      "series": "f1",
+      "position": "10",
+      "points": "43",
+      "wins": "0",
+      "rounds": 20,
+      "teams": [
+        {
+          "constructorId": "renault",
+          "name": "Renault"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2016",
+      "series": "f1",
+      "position": "9",
+      "points": "72",
+      "wins": "0",
+      "rounds": 21,
+      "teams": [
+        {
+          "constructorId": "force_india",
+          "name": "Force India"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2015",
+      "series": "f1",
+      "position": "10",
+      "points": "58",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "force_india",
+          "name": "Force India"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2014",
+      "series": "f1",
+      "position": "9",
+      "points": "96",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "force_india",
+          "name": "Force India"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2013",
+      "series": "f1",
+      "position": "10",
+      "points": "51",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "sauber",
+          "name": "Sauber"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2012",
+      "series": "f1",
+      "position": "11",
+      "points": "63",
+      "wins": "0",
+      "rounds": 20,
+      "teams": [
+        {
+          "constructorId": "force_india",
+          "name": "Force India"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2010",
+      "series": "f1",
+      "position": "14",
+      "points": "22",
+      "wins": "0",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "williams",
+          "name": "Williams"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 15,
+    "wins": 0,
+    "titles": 0,
+    "rounds": 277,
+    "bySeries": {
+      "f1": {
+        "seasons": 15,
+        "wins": 0,
+        "titles": 0,
+        "rounds": 277
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1987-08-19",
+    "nationality": "German",
+    "birthplace": "Emmerich am Rhein, North Rhine-Westphalia",
+    "birthCountry": "Germany",
+    "bio": "Took pole position in his first F1 season, with Williams in 2010, and has since raced for Force India, Sauber, Renault and Haas. Took his first podium with Sauber in 2025 and stayed on as the team became Audi.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/hulkenberg/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q76547"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nico_Hülkenberg"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/hulkenberg.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/hulkenberg.webp",
+    "author": "Original: Marc Alvarado / Derivative work: Danyele",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_Formula_One_tests_Barcelona,_Hulkenberg_(40287128313)_(headshot).jpg"
+  }
+}

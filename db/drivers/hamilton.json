@@ -1,0 +1,390 @@
+{
+  "driverId": "hamilton",
+  "givenName": "Lewis",
+  "familyName": "Hamilton",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "2026",
+      "series": "f1",
+      "position": "5",
+      "points": "283",
+      "wins": "1",
+      "rounds": 23,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2025",
+      "series": "f1",
+      "position": "6",
+      "points": "156",
+      "wins": "0",
+      "rounds": 24,
+      "teams": [
+        {
+          "constructorId": "ferrari",
+          "name": "Ferrari"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f1",
+      "position": "7",
+      "points": "223",
+      "wins": "2",
+      "rounds": 24,
+      "teams": [
+        {
+          "constructorId": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f1",
+      "position": "3",
+      "points": "234",
+      "wins": "0",
+      "rounds": 22,
+      "teams": [
+        {
+          "constructorId": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2022",
+      "series": "f1",
+      "position": "6",
+      "points": "240",
+      "wins": "0",
+      "rounds": 22,
+      "teams": [
+        {
+          "constructorId": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2021",
+      "series": "f1",
+      "position": "2",
+      "points": "387.5",
+      "wins": "8",
+      "rounds": 22,
+      "teams": [
+        {
+          "constructorId": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2020",
+      "series": "f1",
+      "position": "1",
+      "points": "347",
+      "wins": "11",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "2019",
+      "series": "f1",
+      "position": "1",
+      "points": "413",
+      "wins": "11",
+      "rounds": 21,
+      "teams": [
+        {
+          "constructorId": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "2018",
+      "series": "f1",
+      "position": "1",
+      "points": "408",
+      "wins": "11",
+      "rounds": 21,
+      "teams": [
+        {
+          "constructorId": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "2017",
+      "series": "f1",
+      "position": "1",
+      "points": "363",
+      "wins": "9",
+      "rounds": 20,
+      "teams": [
+        {
+          "constructorId": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "2016",
+      "series": "f1",
+      "position": "2",
+      "points": "380",
+      "wins": "10",
+      "rounds": 21,
+      "teams": [
+        {
+          "constructorId": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2015",
+      "series": "f1",
+      "position": "1",
+      "points": "381",
+      "wins": "10",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "2014",
+      "series": "f1",
+      "position": "1",
+      "points": "384",
+      "wins": "11",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "2013",
+      "series": "f1",
+      "position": "4",
+      "points": "189",
+      "wins": "1",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "mercedes",
+          "name": "Mercedes"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2012",
+      "series": "f1",
+      "position": "4",
+      "points": "190",
+      "wins": "4",
+      "rounds": 20,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2011",
+      "series": "f1",
+      "position": "5",
+      "points": "227",
+      "wins": "3",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2010",
+      "series": "f1",
+      "position": "4",
+      "points": "240",
+      "wins": "3",
+      "rounds": 19,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2009",
+      "series": "f1",
+      "position": "5",
+      "points": "49",
+      "wins": "2",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2008",
+      "series": "f1",
+      "position": "1",
+      "points": "98",
+      "wins": "5",
+      "rounds": 18,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "2007",
+      "series": "f1",
+      "position": "2",
+      "points": "109",
+      "wins": "4",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 20,
+    "wins": 106,
+    "titles": 7,
+    "rounds": 403,
+    "bySeries": {
+      "f1": {
+        "seasons": 20,
+        "wins": 106,
+        "titles": 7,
+        "rounds": 403
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1985-01-07",
+    "nationality": "British",
+    "birthplace": "Stevenage, Hertfordshire, England",
+    "birthCountry": "United Kingdom",
+    "bio": "Joined McLaren in 2007 and won the world title in his second season. Six more titles followed with Mercedes, matching Michael Schumacher's record of seven, and he moved to Ferrari in 2025.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/hamilton/"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q9673"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lewis_Hamilton"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/hamilton.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/hamilton.webp",
+    "author": "Picture by Lauren Hurley / No 10 Downing Street",
+    "licence": "OGL 3",
+    "source": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_(54566928382)_(cropped).jpg"
+  }
+}

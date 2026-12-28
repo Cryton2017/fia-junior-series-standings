@@ -1,0 +1,111 @@
+{
+  "driverId": "nikita-bedrin",
+  "givenName": "Nikita",
+  "familyName": "Bedrin",
+  "series": [
+    "f3"
+  ],
+  "seasons": [
+    {
+      "season": "2025",
+      "series": "f3",
+      "position": "21",
+      "points": "17",
+      "wins": "0",
+      "rounds": 1,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "AIX Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2024",
+      "series": "f3",
+      "position": "19",
+      "points": "25",
+      "wins": "1",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "aix",
+          "name": "AIX Racing"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "2023",
+      "series": "f3",
+      "position": "18",
+      "points": "24",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "jenzer",
+          "name": "Jenzer Motorsport"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 3,
+    "wins": 1,
+    "titles": 0,
+    "rounds": 20,
+    "bySeries": {
+      "f3": {
+        "seasons": 3,
+        "wins": 1,
+        "titles": 0,
+        "rounds": 20
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "2006-01-06",
+    "nationality": "Italian",
+    "birthplace": "Belgorod",
+    "birthCountry": "Russia",
+    "bio": "Raced three seasons of FIA F3, with Jenzer Motorsport and AIX Racing, winning a race in 2024.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q114287639"
+      },
+      {
+        "facts": [
+          "nationality",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nikita_Bedrin"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/nikita-bedrin.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/nikita-bedrin.webp",
+    "author": "Maceekim",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nikita_Bedrin_Spa_2025.png"
+  }
+}

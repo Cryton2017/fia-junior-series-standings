@@ -1,0 +1,256 @@
+{
+  "driverId": "emerson_fittipaldi",
+  "givenName": "Emerson",
+  "familyName": "Fittipaldi",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1980",
+      "series": "f1",
+      "position": "15",
+      "points": "5",
+      "wins": "0",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "fittipaldi",
+          "name": "Fittipaldi"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1979",
+      "series": "f1",
+      "position": "21",
+      "points": "1",
+      "wins": "0",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "fittipaldi",
+          "name": "Fittipaldi"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1978",
+      "series": "f1",
+      "position": "10",
+      "points": "17",
+      "wins": "0",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "fittipaldi",
+          "name": "Fittipaldi"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1977",
+      "series": "f1",
+      "position": "12",
+      "points": "11",
+      "wins": "0",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "fittipaldi",
+          "name": "Fittipaldi"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1976",
+      "series": "f1",
+      "position": "17",
+      "points": "3",
+      "wins": "0",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "fittipaldi",
+          "name": "Fittipaldi"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1975",
+      "series": "f1",
+      "position": "2",
+      "points": "45",
+      "wins": "2",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1974",
+      "series": "f1",
+      "position": "1",
+      "points": "55",
+      "wins": "3",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "mclaren",
+          "name": "McLaren"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1973",
+      "series": "f1",
+      "position": "2",
+      "points": "55",
+      "wins": "3",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "team_lotus",
+          "name": "Team Lotus"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1972",
+      "series": "f1",
+      "position": "1",
+      "points": "61",
+      "wins": "5",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "team_lotus",
+          "name": "Team Lotus"
+        }
+      ],
+      "complete": true,
+      "champion": true
+    },
+    {
+      "season": "1971",
+      "series": "f1",
+      "position": "6",
+      "points": "16",
+      "wins": "0",
+      "rounds": 10,
+      "teams": [
+        {
+          "constructorId": "lotus-ford",
+          "name": "Lotus-Ford"
+        },
+        {
+          "constructorId": "lotus-pw",
+          "name": "Lotus-Pratt & Whitney"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1970",
+      "series": "f1",
+      "position": "10",
+      "points": "12",
+      "wins": "1",
+      "rounds": 6,
+      "teams": [
+        {
+          "constructorId": "team_lotus",
+          "name": "Team Lotus"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 11,
+    "wins": 14,
+    "titles": 2,
+    "rounds": 146,
+    "bySeries": {
+      "f1": {
+        "seasons": 11,
+        "wins": 14,
+        "titles": 2,
+        "rounds": 146
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1946-12-12",
+    "nationality": "Brazilian",
+    "birthplace": "São Paulo",
+    "birthCountry": "Brazil",
+    "bio": "Won the world title with Lotus in 1972, the youngest champion at the time, and again with McLaren in 1974. Later raced for his own family team, and went on to win the Indianapolis 500 twice.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/emerson_fittipaldi/"
+      },
+      {
+        "facts": [
+          "nationality"
+        ],
+        "name": "Official F2 driver profile",
+        "url": "https://www.fiaformula2.com/en/drivers/emerson-fittipaldi-jr"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q172849"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emerson_Fittipaldi"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/emerson_fittipaldi.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/emerson_fittipaldi.webp",
+    "author": "Palácio do Planalto",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Emerson_Fittipaldi_in_2020_(cropped).JPG"
+  }
+}

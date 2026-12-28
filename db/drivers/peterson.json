@@ -1,0 +1,226 @@
+{
+  "driverId": "peterson",
+  "givenName": "Ronnie",
+  "familyName": "Peterson",
+  "series": [
+    "f1"
+  ],
+  "seasons": [
+    {
+      "season": "1978",
+      "series": "f1",
+      "position": "2",
+      "points": "51",
+      "wins": "2",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "team_lotus",
+          "name": "Team Lotus"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1977",
+      "series": "f1",
+      "position": "14",
+      "points": "7",
+      "wins": "0",
+      "rounds": 17,
+      "teams": [
+        {
+          "constructorId": "tyrrell",
+          "name": "Tyrrell"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1976",
+      "series": "f1",
+      "position": "11",
+      "points": "10",
+      "wins": "1",
+      "rounds": 16,
+      "teams": [
+        {
+          "constructorId": "team_lotus",
+          "name": "Team Lotus"
+        },
+        {
+          "constructorId": "march",
+          "name": "March"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1975",
+      "series": "f1",
+      "position": "13",
+      "points": "6",
+      "wins": "0",
+      "rounds": 14,
+      "teams": [
+        {
+          "constructorId": "team_lotus",
+          "name": "Team Lotus"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1974",
+      "series": "f1",
+      "position": "5",
+      "points": "35",
+      "wins": "3",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "team_lotus",
+          "name": "Team Lotus"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1973",
+      "series": "f1",
+      "position": "3",
+      "points": "52",
+      "wins": "4",
+      "rounds": 15,
+      "teams": [
+        {
+          "constructorId": "team_lotus",
+          "name": "Team Lotus"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1972",
+      "series": "f1",
+      "position": "9",
+      "points": "12",
+      "wins": "0",
+      "rounds": 12,
+      "teams": [
+        {
+          "constructorId": "march",
+          "name": "March"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1971",
+      "series": "f1",
+      "position": "2",
+      "points": "33",
+      "wins": "0",
+      "rounds": 11,
+      "teams": [
+        {
+          "constructorId": "march-ford",
+          "name": "March-Ford"
+        },
+        {
+          "constructorId": "march-alfa_romeo",
+          "name": "March-Alfa Romeo"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    },
+    {
+      "season": "1970",
+      "series": "f1",
+      "position": null,
+      "points": "0",
+      "wins": "0",
+      "rounds": 9,
+      "teams": [
+        {
+          "constructorId": "march",
+          "name": "March"
+        }
+      ],
+      "complete": true,
+      "champion": false
+    }
+  ],
+  "totals": {
+    "seasons": 9,
+    "wins": 10,
+    "titles": 0,
+    "rounds": 123,
+    "bySeries": {
+      "f1": {
+        "seasons": 9,
+        "wins": 10,
+        "titles": 0,
+        "rounds": 123
+      }
+    }
+  },
+  "about": {
+    "dateOfBirth": "1944-02-14",
+    "dateOfDeath": "1978-09-11",
+    "nationality": "Swedish",
+    "birthplace": "Örebro",
+    "birthCountry": "Sweden",
+    "bio": "Was runner-up in 1971 with March without winning a race, then won ten Grands Prix for Lotus and March. Runner-up again in 1978 as Mario Andretti's team-mate at Lotus, he died after a start-line crash at Monza that September.",
+    "sources": [
+      {
+        "facts": [
+          "dateOfBirth",
+          "nationality"
+        ],
+        "name": "Jolpica",
+        "url": "https://api.jolpi.ca/ergast/f1/drivers/peterson/"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q173280"
+      },
+      {
+        "facts": [
+          "dateOfBirth",
+          "dateOfDeath",
+          "bio"
+        ],
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ronnie_Peterson"
+      },
+      {
+        "facts": [
+          "bio"
+        ],
+        "name": "The Pitwall's results",
+        "url": "https://github.com/Cryton2017/fia-junior-series-standings/blob/main/db/drivers/peterson.json"
+      }
+    ]
+  },
+  "photo": {
+    "file": "drivers/peterson.webp",
+    "author": "Raimund Kommer",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ronnie_Peterson_1971_Hockenheim.JPG"
+  }
+}
