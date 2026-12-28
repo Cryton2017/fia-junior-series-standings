@@ -164,7 +164,7 @@
   "about": {
     "dateOfBirth": "1943-03-11",
     "nationality": "Italian",
-    "birthplace": "Civenna, Como",
+    "birthplace": "Civenna, Bellagio, Como",
     "birthCountry": "Italy",
     "sources": [
       {
@@ -191,6 +191,13 @@
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Arturo_Merzario"
+      },
+      {
+        "facts": [
+          "birthplace"
+        ],
+        "name": "Wikipedia (the place)",
+        "url": "https://en.wikipedia.org/wiki/Civenna"
       }
     ]
   }

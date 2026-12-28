@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "2006-01-16",
     "nationality": "British",
-    "birthplace": "Kingston upon Thames",
+    "birthplace": "Kingston upon Thames, London, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -59,6 +59,13 @@
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/McKenzy_Cresswell"
+      },
+      {
+        "facts": [
+          "birthplace"
+        ],
+        "name": "Wikipedia (the place)",
+        "url": "https://en.wikipedia.org/wiki/Kingston_upon_Thames"
       }
     ]
   }

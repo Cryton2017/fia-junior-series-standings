@@ -95,7 +95,7 @@
   "about": {
     "dateOfBirth": "2006-07-08",
     "nationality": "Australian",
-    "birthplace": "Bundoora, Victoria",
+    "birthplace": "Bundoora, Melbourne, Victoria",
     "birthCountry": "Australia",
     "bio": "Won races in FIA F3 with ART Grand Prix in 2025 and PREMA Racing in 2026, and made his F2 debut with Trident in 2025.",
     "sources": [
@@ -122,6 +122,13 @@
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/James_Wharton_(racing_driver)"
+      },
+      {
+        "facts": [
+          "birthplace"
+        ],
+        "name": "Wikipedia (the place)",
+        "url": "https://en.wikipedia.org/wiki/Bundoora,_Victoria"
       },
       {
         "facts": [

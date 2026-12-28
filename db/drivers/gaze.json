@@ -41,7 +41,7 @@
     "dateOfBirth": "1920-02-03",
     "dateOfDeath": "2013-07-29",
     "nationality": "Australian",
-    "birthplace": "Melbourne, Prahran, Victoria",
+    "birthplace": "Prahran, Melbourne, Victoria",
     "birthCountry": "Australia",
     "sources": [
       {
@@ -70,6 +70,13 @@
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Tony_Gaze"
+      },
+      {
+        "facts": [
+          "birthplace"
+        ],
+        "name": "Wikipedia (the place)",
+        "url": "https://en.wikipedia.org/wiki/Prahran,_Victoria"
       }
     ]
   }

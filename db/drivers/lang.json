@@ -57,7 +57,7 @@
     "dateOfBirth": "1909-04-06",
     "dateOfDeath": "1987-10-19",
     "nationality": "German",
-    "birthplace": "Stuttgart, Cannstatt",
+    "birthplace": "Bad Cannstatt, Stuttgart",
     "birthCountry": "Germany",
     "sources": [
       {
@@ -86,6 +86,13 @@
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Hermann_Lang"
+      },
+      {
+        "facts": [
+          "birthplace"
+        ],
+        "name": "Wikipedia (the place)",
+        "url": "https://en.wikipedia.org/wiki/Bad_Cannstatt"
       }
     ]
   }

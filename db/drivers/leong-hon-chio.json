@@ -40,14 +40,13 @@
   "about": {
     "dateOfBirth": "2001-09-12",
     "nationality": "Macanese",
-    "birthplace": "Zhuhai",
+    "birthplace": "Macau",
     "birthCountry": "China",
     "sources": [
       {
         "facts": [
           "dateOfBirth",
           "nationality",
-          "birthplace",
           "birthCountry"
         ],
         "name": "Wikidata",
@@ -59,6 +58,13 @@
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Hon_Chio_Leong"
+      },
+      {
+        "facts": [
+          "birthplace"
+        ],
+        "name": "Wikipedia (the place)",
+        "url": "https://en.wikipedia.org/wiki/Macau"
       }
     ]
   }

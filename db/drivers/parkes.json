@@ -57,7 +57,7 @@
     "dateOfBirth": "1931-09-24",
     "dateOfDeath": "1977-08-28",
     "nationality": "British",
-    "birthplace": "Richmond, Surrey, England",
+    "birthplace": "Richmond, London, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -86,6 +86,13 @@
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Mike_Parkes"
+      },
+      {
+        "facts": [
+          "birthplace"
+        ],
+        "name": "Wikipedia (the place)",
+        "url": "https://en.wikipedia.org/wiki/Richmond,_London"
       }
     ]
   }

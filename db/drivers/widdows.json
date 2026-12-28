@@ -40,7 +40,7 @@
   "about": {
     "dateOfBirth": "1942-05-27",
     "nationality": "British",
-    "birthplace": "Cowley, Middlesex, England",
+    "birthplace": "Cowley, London, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -66,6 +66,13 @@
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Robin_Widdows"
+      },
+      {
+        "facts": [
+          "birthplace"
+        ],
+        "name": "Wikipedia (the place)",
+        "url": "https://en.wikipedia.org/wiki/Cowley,_London"
       }
     ]
   }

@@ -41,7 +41,7 @@
     "dateOfBirth": "1920-07-18",
     "dateOfDeath": "1982-08-08",
     "nationality": "British",
-    "birthplace": "East Ham, Essex, England",
+    "birthplace": "East Ham, London, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -70,6 +70,13 @@
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Eric_Brandon"
+      },
+      {
+        "facts": [
+          "birthplace"
+        ],
+        "name": "Wikipedia (the place)",
+        "url": "https://en.wikipedia.org/wiki/East_Ham"
       }
     ]
   }

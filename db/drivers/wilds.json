@@ -56,7 +56,7 @@
   "about": {
     "dateOfBirth": "1946-01-07",
     "nationality": "British",
-    "birthplace": "Chiswick, Middlesex, England",
+    "birthplace": "Chiswick, London, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -82,6 +82,13 @@
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Mike_Wilds"
+      },
+      {
+        "facts": [
+          "birthplace"
+        ],
+        "name": "Wikipedia (the place)",
+        "url": "https://en.wikipedia.org/wiki/Chiswick"
       }
     ]
   }

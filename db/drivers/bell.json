@@ -124,7 +124,7 @@
   "about": {
     "dateOfBirth": "1941-10-31",
     "nationality": "British",
-    "birthplace": "Pinner, Middlesex, England",
+    "birthplace": "Pinner, London, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -151,6 +151,13 @@
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Derek_Bell_(racing_driver)"
+      },
+      {
+        "facts": [
+          "birthplace"
+        ],
+        "name": "Wikipedia (the place)",
+        "url": "https://en.wikipedia.org/wiki/Pinner"
       }
     ]
   }

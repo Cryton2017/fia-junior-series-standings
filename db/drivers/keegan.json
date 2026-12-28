@@ -89,7 +89,7 @@
     "dateOfBirth": "1955-02-26",
     "dateOfDeath": "2024-09-23",
     "nationality": "British",
-    "birthplace": "Westcliff-on-Sea, Essex, England",
+    "birthplace": "Westcliff-on-Sea, Southend-on-Sea, Essex, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -118,6 +118,13 @@
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Rupert_Keegan"
+      },
+      {
+        "facts": [
+          "birthplace"
+        ],
+        "name": "Wikipedia (the place)",
+        "url": "https://en.wikipedia.org/wiki/Westcliff-on-Sea"
       }
     ]
   }

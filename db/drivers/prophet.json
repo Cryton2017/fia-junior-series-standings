@@ -57,8 +57,8 @@
     "dateOfBirth": "1937-10-09",
     "dateOfDeath": "1981-03-29",
     "nationality": "British",
-    "birthplace": "British Hong Kong",
-    "birthCountry": "United Kingdom",
+    "birthplace": "Hong Kong",
+    "birthCountry": "China",
     "sources": [
       {
         "facts": [
@@ -72,8 +72,7 @@
         "facts": [
           "dateOfBirth",
           "dateOfDeath",
-          "birthplace",
-          "birthCountry"
+          "birthplace"
         ],
         "name": "Wikidata",
         "url": "https://www.wikidata.org/wiki/Q172513"
@@ -85,6 +84,14 @@
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/David_Prophet"
+      },
+      {
+        "facts": [
+          "birthplace",
+          "birthCountry"
+        ],
+        "name": "Wikipedia (the place)",
+        "url": "https://en.wikipedia.org/wiki/Hong_Kong"
       }
     ]
   }

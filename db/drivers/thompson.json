@@ -41,7 +41,7 @@
     "dateOfBirth": "1919-11-04",
     "dateOfDeath": "2015-08-22",
     "nationality": "British",
-    "birthplace": "Ditton Hill, Surbiton, Surrey, England",
+    "birthplace": "Ditton Hill, Surbiton, London, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -70,6 +70,13 @@
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Eric_Thompson_(racing_driver)"
+      },
+      {
+        "facts": [
+          "birthplace"
+        ],
+        "name": "Wikipedia (the place)",
+        "url": "https://en.wikipedia.org/wiki/Surbiton"
       }
     ]
   }

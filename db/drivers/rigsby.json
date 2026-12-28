@@ -41,7 +41,7 @@
     "dateOfBirth": "1923-06-06",
     "dateOfDeath": "1952-08-31",
     "nationality": "American",
-    "birthplace": "Clarksville, Spadra, Arkansas",
+    "birthplace": "Spadra, Clarksville, Arkansas",
     "birthCountry": "United States",
     "sources": [
       {
@@ -70,6 +70,13 @@
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jim_Rigsby"
+      },
+      {
+        "facts": [
+          "birthplace"
+        ],
+        "name": "Wikipedia (the place)",
+        "url": "https://en.wikipedia.org/wiki/Clarksville,_Arkansas"
       }
     ]
   }

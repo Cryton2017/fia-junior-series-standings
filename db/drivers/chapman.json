@@ -41,7 +41,7 @@
     "dateOfBirth": "1928-05-19",
     "dateOfDeath": "1982-12-16",
     "nationality": "British",
-    "birthplace": "Richmond, Surrey, England",
+    "birthplace": "Richmond, London, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -69,6 +69,13 @@
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Colin_Chapman"
+      },
+      {
+        "facts": [
+          "birthplace"
+        ],
+        "name": "Wikipedia (the place)",
+        "url": "https://en.wikipedia.org/wiki/Richmond,_London"
       }
     ]
   }

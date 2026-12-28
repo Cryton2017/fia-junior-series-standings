@@ -45,7 +45,7 @@
     "dateOfBirth": "1952-03-28",
     "dateOfDeath": "1975-11-29",
     "nationality": "British",
-    "birthplace": "Erith, Kent, England",
+    "birthplace": "Erith, London, England",
     "birthCountry": "United Kingdom",
     "sources": [
       {
@@ -74,6 +74,13 @@
         ],
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Tony_Brise"
+      },
+      {
+        "facts": [
+          "birthplace"
+        ],
+        "name": "Wikipedia (the place)",
+        "url": "https://en.wikipedia.org/wiki/Erith"
       }
     ]
   }
