@@ -6,6 +6,7 @@ This repository is the JSON database behind The Pitwall app (repository `MotoTra
 
 ## Commands
 - `python generate_season_rules.py`: rebuild every `db/<year>/season_rules.json` from the results and `db/circuits.json`
+- `python bump_version.py`: move the data version (`db/version.json`) on; run it in every commit that changes `db/` or `assets/`
 - `python check_data.py`: check every file in `db/` before committing: the JSON parses, session and results-file names are known, session times are UTC or a date, `dates` are real days, from 2023 every circuit is in `circuits.json`, and `drivers.json` gives no ID to two drivers and names only IDs the data uses. It changes nothing
 
 ## Rules
@@ -13,6 +14,7 @@ This repository is the JSON database behind The Pitwall app (repository `MotoTra
 - Keep Jolpica's (Ergast's) JSON shape (brief, section 3). A change to the shape is a change in all three repositories (this one, `MotoTracker` and `fia-junior-series-data-converter`), and needs the user's agreement first.
 - Circuits are identified by Jolpica's `circuitId`, everywhere.
 - Run `python check_data.py` before every commit, and fix what it reports.
+- **Every data change moves the data version on** (decision 29): run `python bump_version.py` in the same commit. `check_data.py` stops a commit that changes `db/` or `assets/` without it.
 - Don't edit files in `imports/` by hand; they're the source CSVs as downloaded.
 
 ## Workflow
