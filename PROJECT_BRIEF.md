@@ -38,6 +38,7 @@ db/
   circuits.json                     circuit facts, keyed by circuit ID, with each layout and its years (decision 18)
   drivers.json                      { drivers: { <driver ID>: { givenName, familyName, otherIds } } }   (decision 16)
   drivers/<driver ID>.json          one driver's career: seasons, totals, and later facts and a photo (decision 27)
+  version.json                      { version: "2026.12.28.1", updated: "2026-12-28" }: the data version (decision 29)
   <year>/
     season_rules.json               laps and distances: circuit ID → series → rules
     <series>/                       f1, f2 or f3
@@ -81,6 +82,7 @@ Everything follows Jolpica's (Ergast's) shape, so the app reads every series the
 - New circuits need an entry in `circuits.json` (with the IANA time zone and its layouts), a map for each layout, and a credited skyline and photo where one can be had. The app reads them from here; it bundles only its defaults (The Pitwall's decision 30).
 - **Every photo and traced map needs a credit** in `assets/credits.json`: a free licence (CC0, CC BY or CC BY-SA, public domain), its author and the page it came from (decision 18). `check_data.py` rejects a photo or skyline without one; only the two default pictures need none. The skylines from before credits were kept have all been replaced (`LEGACY_SKYLINES` is empty).
 - Check JSON is valid before committing; one broken file breaks that screen for every user.
+- **Move the data version on** with `python bump_version.py` in every commit that changes `db/` or `assets/` (decision 29); `check_data.py` checks it.
 
 ## 5. Known issues
 1. ~~**Driver IDs differ between series**~~ (decision 16): `drivers.json` gives each driver one ID.

@@ -30,12 +30,18 @@ problems if any of these is wrong. It never changes a file.
   app) has no date of birth, town or bio, and anyone with a date of birth is
   18 or over today. Its `photo` is a picture in `assets/drivers/` with a
   credit, and no one under 18 has one.
+- `db/version.json` (decision 29) is `{ "version": "YYYY.MM.DD.N", "updated":
+  "YYYY-MM-DD" }`, and whenever anything in `db/` or `assets/` has changed
+  since the last commit, the version has moved on too (run
+  `python bump_version.py`), so the app's Settings and data emails name the
+  data people saw.
 """
 
 import glob
 import json
 import os
 import re
+import subprocess
 import sys
 from datetime import date, datetime
 
@@ -324,6 +330,48 @@ def check_career(path, career, images, problems, today=None):
             problems.append(f"{where}: a photo needs a known adult (a date of birth 18 or more years ago)")
 
 
+VERSION = re.compile(r"^(\d{4})\.(\d{2})\.(\d{2})\.([1-9]\d*)$")
+
+
+def version_key(version):
+    """A version as numbers to compare: 2026.12.28.2 -> (2026, 12, 28, 2)."""
+    return tuple(int(x) for x in VERSION.match(version).groups())
+
+
+def check_version(info, problems):
+    """db/version.json's shape: a version of the day and count, and that day as `updated`."""
+    if not isinstance(info, dict) or not isinstance(info.get("version"), str) or not VERSION.match(info["version"]):
+        problems.append("db/version.json: needs a version such as 2026.12.28.1 (run python bump_version.py)")
+        return False
+    y, m, d, _ = version_key(info["version"])
+    if info.get("updated") != f"{y:04d}-{m:02d}-{d:02d}" or not is_real_day(info["updated"]):
+        problems.append("db/version.json: updated must be the version's day, as YYYY-MM-DD")
+        return False
+    return True
+
+
+def check_version_moved_on(info, problems):
+    """Anything changed in db/ or assets/ since the last commit means a newer version than the last commit's.
+    Skipped outside a git checkout."""
+    root = os.path.dirname(os.path.abspath(__file__))
+    try:
+        status = subprocess.run(["git", "status", "--porcelain", "--", "db", "assets"], cwd=root,
+                                capture_output=True, text=True, check=True).stdout
+        before = subprocess.run(["git", "show", "HEAD:db/version.json"], cwd=root, capture_output=True, text=True)
+    except (OSError, subprocess.CalledProcessError):
+        return
+    changed = [line[3:].strip().strip('"') for line in status.splitlines() if line.strip()]
+    if not [p for p in changed if p != "db/version.json"]:
+        return
+    try:
+        last = json.loads(before.stdout).get("version") if before.returncode == 0 else None
+    except ValueError:
+        last = None
+    if last and VERSION.match(last) and version_key(info["version"]) <= version_key(last):
+        problems.append(f"db/version.json: the data has changed but the version is still {info['version']} "
+                        "(run python bump_version.py)")
+
+
 def main():
     """Runs every check and exits with 1 if anything is wrong."""
     problems = []
@@ -338,6 +386,11 @@ def main():
             if isinstance(circuit, dict):
                 check_layouts(circuit_id, circuit, problems)
     check_credits(problems)
+    version = loaded.get(os.path.join(DB, "version.json"))
+    if version is None:
+        problems.append("db/version.json: missing (run python bump_version.py)")
+    elif check_version(version, problems):
+        check_version_moved_on(version, problems)
 
     for path, data in loaded.items():
         parts = rel(path).split("/")
